@@ -51,9 +51,14 @@ last_verified_at: 2026-10-02
 
 | 标题 | 播客名称 | 日期 | 总结链接 | 逐字稿链接 |
 | --- | --- | --- | --- | --- |
+| [数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉【硅谷101播客】](https://www.bilibili.com/video/BV1fN1qzYE9y/) | 硅谷101 | 2026-12-02 | [总结](./episodes/263-yang-chuanhui/summary.zh-CN.md) | [逐字稿](./episodes/263-yang-chuanhui/transcript.zh-CN.md) |
+| [表演有效、组团出海，韩国美妆如何抢占美国市场？【硅谷101播客】](https://www.bilibili.com/video/BV1hK17zwEz3/) | 硅谷101 | 2026-11-27 | [总结](./episodes/261-korean-beauty/summary.zh-CN.md) | [逐字稿](./episodes/261-korean-beauty/transcript.zh-CN.md) |
+| [黄仁勋归来之际，深聊英伟达、CoreWeave和算力信用市场【硅谷101播客】](https://www.bilibili.com/video/BV1H7yzzgEcZ/) | 硅谷101 | 2026-11-25 | [总结](./episodes/260-maggie-wang-yixing-xu/summary.zh-CN.md) | [逐字稿](./episodes/260-maggie-wang-yixing-xu/transcript.zh-CN.md) |
+| [机械神教与反人性策略：华尔街量化巨头的AI之路【硅谷101播客】](https://www.bilibili.com/video/BV1UPyEztEnH/) | 硅谷101 | 2026-11-23 | [总结](./episodes/259-atlas-wang-wei-wu/summary.zh-CN.md) | [逐字稿](./episodes/259-atlas-wang-wei-wu/transcript.zh-CN.md) |
 | [聊聊中国版MUSE：蚂蚁灵光2.0，支付宝，超级App的生态优势与挑战｜对话蚂蚁灵光CTO【101视频播客】](https://www.bilibili.com/video/BV1R1WL6cEzo/) | 硅谷101 | 2026-11-11 | [总结](./episodes/bili-bv1r1wl6cezo-mo-linjian/summary.zh-CN.md) | [逐字稿](./episodes/bili-bv1r1wl6cezo-mo-linjian/transcript.zh-CN.md) |
 | [揭秘硅谷最火创业孵化器HF0：打造增长奇迹，先学“做减法”【硅谷101视频播客】](https://www.bilibili.com/video/BV1FeW46MEZU/) | 硅谷101 | 2026-11-09 | [总结](./episodes/bili-bv1few46mezu-guo-jing/summary.zh-CN.md) | [逐字稿](./episodes/bili-bv1few46mezu-guo-jing/transcript.zh-CN.md) |
 | [对话Maxinsights：具身“卖铲人”的250倍增长、机器人Ego数据狂潮、Doordash与丰田模式，与“自由的鸟”【101视频播客】](https://www.bilibili.com/video/BV1L4xh6jEqo/) | 硅谷101 | 2026-11-02 | [总结](./episodes/bili-bv1l4xh6jeqo-yuan-yuguang/summary.zh-CN.md) | [逐字稿](./episodes/bili-bv1l4xh6jeqo-yuan-yuguang/transcript.zh-CN.md) |
+| [对话Vitalik：AI安全背后的哲学思想，有效利他主义如何影响硅谷？【硅谷101播客】](https://www.bilibili.com/video/BV1dsso6UEiV/) | 硅谷101 | 2026-10-29 | [总结](./episodes/257-vitalik-buterin/summary.zh-CN.md) | [逐字稿](./episodes/257-vitalik-buterin/transcript.zh-CN.md) |
 | [再访Dyna Robotics：被部署教训了300天后，找到机器人Scaling Law【101视频播客】](https://www.bilibili.com/video/BV1vWnE6wEyj/) | 硅谷101 | 2026-10-19 | [总结](./episodes/bili-bv1vwne6weyj-jason-ma/summary.zh-CN.md) | [逐字稿](./episodes/bili-bv1vwne6weyj-jason-ma/transcript.zh-CN.md) |
 | [模型越来越强，为什么用户没感觉？再访阿里国际站总裁张阔【硅谷101播客】](https://www.bilibili.com/video/BV186pW6kEzU/) | 硅谷101 | 2026-10-09 | [总结](./episodes/255-zhang-kuo/summary.zh-CN.md) | [逐字稿](./episodes/255-zhang-kuo/transcript.zh-CN.md) |
 | [超级厄尔尼诺来了，我们的日常所需真会因它涨价吗？【硅谷101播客】](https://www.bilibili.com/video/BV1fZap6CEw6/) | 硅谷101 | 2026-09-30 | [总结](./episodes/254-zhang-siqi/summary.zh-CN.md) | [逐字稿](./episodes/254-zhang-siqi/transcript.zh-CN.md) |
