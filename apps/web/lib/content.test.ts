@@ -294,7 +294,7 @@ describe("PodWiki content loader", () => {
         typeof file === "string" && file.endsWith(".md") ? [path.resolve(file)] : []
       ));
 
-      expect(cards).toHaveLength(223);
+      expect(cards).toHaveLength(228);
       expect(markdownReads.some((file) => path.basename(file).startsWith("summary."))).toBe(true);
       expect(markdownReads.filter((file) => path.basename(file).startsWith("transcript."))).toEqual([]);
     } finally {
@@ -825,10 +825,10 @@ workflow:`,
       "xuhuazhe",
       "dwarkesh",
     ]);
-    expect(episodes).toHaveLength(223);
+    expect(episodes).toHaveLength(228);
     expect(Object.fromEntries(shows.map((show) => [show.id, show.episodeCount]))).toEqual({
       zhangxiaojun: 38,
-      sv101: 26,
+      sv101: 31,
       svvector: 16,
       latetalk: 28,
       luoyonghao: 39,
@@ -990,22 +990,33 @@ workflow:`,
   });
 
   it("builds search documents from formal content without reading ASR intermediates", async () => {
-    vi.resetModules();
-    const content = await import("@/lib/content");
-    const readFileSync = vi.spyOn(fs, "readFileSync");
-
-    try {
-      const results = await content.searchContent("第一性原理");
-      const markdownReads = readFileSync.mock.calls.flatMap(([file]) => (
-        typeof file === "string" && file.endsWith(".md") ? [path.resolve(file)] : []
-      ));
-
-      expect(results.length).toBeGreaterThan(0);
-      expect(markdownReads.some((file) => file.includes(`${path.sep}asr${path.sep}`))).toBe(false);
-      expect(markdownReads.some((file) => path.basename(file).startsWith("transcript."))).toBe(true);
-    } finally {
-      readFileSync.mockRestore();
-    }
+    await withFixtureRepository((repositoryRoot) => {
+      writeFixtureEpisode({
+        repositoryRoot,
+        folder: "001-search",
+        episodeKey: "001",
+      });
+    }, async (content, repositoryRoot) => {
+      const readFileSync = vi.spyOn(fs, "readFileSync");
+      try {
+        const results = await content.searchContent("这是一条测试逐字稿");
+        const contentReads = readFileSync.mock.calls.flatMap(([file]) => (
+          typeof file === "string" && file.startsWith(`${repositoryRoot}${path.sep}`)
+            ? [path.relative(repositoryRoot, file)]
+            : []
+        ));
+        expect(results).toContainEqual(expect.objectContaining({
+          section: "逐字稿",
+          timestamp: "00:00:00",
+        }));
+        expect(contentReads).toContain(
+          path.join("shows", "example", "episodes", "001-search", "transcript.zh-CN.md"),
+        );
+        expect(contentReads.some((file) => file.split(path.sep).includes("asr"))).toBe(false);
+      } finally {
+        readFileSync.mockRestore();
+      }
+    });
   });
 
   it("indexes curated catalog keywords", async () => {

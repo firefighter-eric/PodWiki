@@ -259,7 +259,7 @@ describe("reader navigation", () => {
     expect(homeHtml).not.toContain('href="/shows/xinkoukaihe"');
     expect(homeHtml).not.toContain('href="/shows/erdesancifang"');
     expect(homeHtml).toContain("查看全部 38 期");
-    expect(homeHtml).toContain("查看全部 26 期");
+    expect(homeHtml).toContain("查看全部 31 期");
     expect(homeHtml).toContain("查看全部 28 期");
     expect(homeHtml).toContain("查看全部 16 期");
     expect(homeHtml).toContain("查看全部 39 期");

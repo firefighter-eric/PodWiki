@@ -1,0 +1,6232 @@
+{
+  "schema_version": 1,
+  "kind": "refined-asr",
+  "episode_id": "sv101:263",
+  "language": "zh-CN",
+  "source": {
+    "input_asr_path": "shows/sv101/episodes/263-yang-chuanhui/asr/qwen3-asr/aligned.json",
+    "input_asr_sha256": "7aa4ee7c854dd997dd4a228b42e6b34bc6370c4889292cc6a60b6ab58555a49f",
+    "engine": "mlx-audio",
+    "model": "mlx-community/Qwen3-ASR-1.7B-8bit",
+    "aligner": "mlx-community/Qwen3-ForcedAligner-0.6B-8bit",
+    "model_identity": {
+      "schema_version": 1,
+      "repository": "mlx-community/Qwen3-ASR-1.7B-8bit",
+      "requested_revision": "a8379a2e2f9e313c9292cdf1af4055ab56d50d55",
+      "resolved_commit": "a8379a2e2f9e313c9292cdf1af4055ab56d50d55",
+      "files_sha256": {
+        ".gitattributes": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+        "README.md": "b356d4bdfbe7287b06b9b5ad084d9557a24ca98ca277a839beb2e682037b08f6",
+        "chat_template.json": "75a8cfca24f00de72d796fbfed6858fc9614ef3dabd8696684cc3bc03a9c58ff",
+        "config.json": "1b76b3b6c655fc54595da025f7a96474ad9fa86363303fbdd61a7d8483ccfaf7",
+        "generation_config.json": "1da527824d81e07118facff437e03f2e24a23311e3bdeb2368973fe77e5f275c",
+        "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "model.safetensors": "bf304b009cc7eca79283056f787b44c952d24ac22cec787b39732bba3c23c13c",
+        "model.safetensors.index.json": "0a5d0ec11188602242ff81a9969883d0fdeb98cd5d85cd1413089d897c201af5",
+        "preprocessor_config.json": "45e120a4eda2c20c5d7f2ea9354e63536bf35e27aa573fb7cdf78017b378770d",
+        "tokenizer_config.json": "4942d005604266809309cabc9f4e9cb89ce855d59b14681fdc0e1cc62ea26c4c",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    },
+    "aligner_identity": {
+      "schema_version": 1,
+      "repository": "mlx-community/Qwen3-ForcedAligner-0.6B-8bit",
+      "requested_revision": "0e1a68e91d815300c7c9754b2a7639378b23db15",
+      "resolved_commit": "0e1a68e91d815300c7c9754b2a7639378b23db15",
+      "files_sha256": {
+        ".gitattributes": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+        "README.md": "28c8a32f6bb223a4082f6bc38062890abbc1c702b13957388e52465dfdc06a56",
+        "chat_template.json": "75a8cfca24f00de72d796fbfed6858fc9614ef3dabd8696684cc3bc03a9c58ff",
+        "config.json": "8dc126e1a4ac001acb02f3a9ca6277c8a20a25485fde293bc99eeab3aedc604d",
+        "generation_config.json": "948d089b23bca1d214e768d59c4438365665f52ec6d33678f4062206b3fbbb8c",
+        "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "model.safetensors": "be19ef8ac4326d032e7673342930b14c2df30bd68c1632493b0f563e30829f91",
+        "model.safetensors.index.json": "766eb50873855eeb4d95ab92def358cfd173bfc8c7aabd8635ababa1edf6db79",
+        "preprocessor_config.json": "45e120a4eda2c20c5d7f2ea9354e63536bf35e27aa573fb7cdf78017b378770d",
+        "tokenizer_config.json": "3ab80063f8511deb9566e6ad438d17b7a6277fcffd52d92854112f19d36bd81c",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    }
+  },
+  "rendered_transcript": {
+    "path": "shows/sv101/episodes/263-yang-chuanhui/asr/qwen3-asr/transcript.zh-CN.md",
+    "sha256": "ccbc1a6ceee3431ef709c2d90ead9be97f371f2ddea8d61f9c82f5ebb2ee44e2"
+  },
+  "generated_at": "2026-12-04T16:07:29.605089Z",
+  "corrections": {
+    "status": "none",
+    "rules": [],
+    "total_hits": 0
+  },
+  "statistics": {
+    "source_segments": 448,
+    "refined_segments": 448,
+    "rendered_blocks": 112,
+    "rendered_lines": 448
+  },
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.8,
+      "text": "AI来了之后，不管是研发呀，还是企业去用AI呀，以后它对存储跟对CPU的使用，包括GPU的使用，会有大幅度的增加，这个趋势是不会变的。",
+      "source_segment_indexes": [
+        0
+      ],
+      "source_segment_ids": [
+        0
+      ]
+    },
+    {
+      "start": 11.44,
+      "end": 18.72,
+      "text": "所以OceanBase我们自己有一个设计目标，就一定要追求低硬件成本，这个东西做好了，我们认为就是杀手锏。",
+      "source_segment_indexes": [
+        1
+      ],
+      "source_segment_ids": [
+        1
+      ]
+    },
+    {
+      "start": 18.8,
+      "end": 27.76,
+      "text": "就我们中国的软件行业或者其他的一些行业，我觉得要真的站在这个世界主流的舞台，一定是要更加开源开放的。",
+      "source_segment_indexes": [
+        2
+      ],
+      "source_segment_ids": [
+        2
+      ]
+    },
+    {
+      "start": 29.76,
+      "end": 32.8,
+      "text": "Hello，大家好，欢迎回到硅谷幺零幺，我是易文。",
+      "source_segment_indexes": [
+        3
+      ],
+      "source_segment_ids": [
+        3
+      ]
+    },
+    {
+      "start": 33.28,
+      "end": 42.16,
+      "text": "说到AI基础设施，大家首先想到的可能是芯片、算力和数据中心，但其实企业每天都在用的数据库也在经历一轮变化。",
+      "source_segment_indexes": [
+        4
+      ],
+      "source_segment_ids": [
+        4
+      ]
+    },
+    {
+      "start": 42.72,
+      "end": 49.44,
+      "text": "越来越多的工作交给A镇之后，它怎么找到数据、用好数据，成了数据库厂商需要解决的新问题。",
+      "source_segment_indexes": [
+        5
+      ],
+      "source_segment_ids": [
+        5
+      ]
+    },
+    {
+      "start": 50.08,
+      "end": 55.92,
+      "text": "比如在一个交易过程中，它需要主动理解需求、比较商品、查库存、再调用工具下单。",
+      "source_segment_indexes": [
+        6
+      ],
+      "source_segment_ids": [
+        6
+      ]
+    },
+    {
+      "start": 56.48,
+      "end": 60.32,
+      "text": "这个过程中，它还需要看懂多模态数据、储存上下文记忆。",
+      "source_segment_indexes": [
+        7
+      ],
+      "source_segment_ids": [
+        7
+      ]
+    },
+    {
+      "start": 61.2,
+      "end": 64.8,
+      "text": "这些任务涉及的数据，过去往往分散在不同的系统里。",
+      "source_segment_indexes": [
+        8
+      ],
+      "source_segment_ids": [
+        8
+      ]
+    },
+    {
+      "start": 65.12,
+      "end": 68.24,
+      "text": "现在越来越多的厂商开始把这些能力整合起来。",
+      "source_segment_indexes": [
+        9
+      ],
+      "source_segment_ids": [
+        9
+      ]
+    },
+    {
+      "start": 68.72,
+      "end": 76.16,
+      "text": "做大数据分析的DataBricks推出了在线数据库LakeBase，Snowflake收购了Crunchy Data，扩展PostgreSQL数据库业务。",
+      "source_segment_indexes": [
+        10
+      ],
+      "source_segment_ids": [
+        10
+      ]
+    },
+    {
+      "start": 76.56,
+      "end": 81.44,
+      "text": "原本做交易数据库的公司，也在加强分析、搜索和多模态处理能力。",
+      "source_segment_indexes": [
+        11
+      ],
+      "source_segment_ids": [
+        11
+      ]
+    },
+    {
+      "start": 81.92,
+      "end": 85.68,
+      "text": "原来分工不同的厂商，如今也有了越来越多的交集。",
+      "source_segment_indexes": [
+        12
+      ],
+      "source_segment_ids": [
+        12
+      ]
+    },
+    {
+      "start": 86.32,
+      "end": 89.52,
+      "text": "全球数据库市场的年收入已经超过千亿美元。",
+      "source_segment_indexes": [
+        13
+      ],
+      "source_segment_ids": [
+        13
+      ]
+    },
+    {
+      "start": 89.92,
+      "end": 92.8,
+      "text": "A镇会让企业在数据上花更多钱吗？",
+      "source_segment_indexes": [
+        14
+      ],
+      "source_segment_ids": [
+        14
+      ]
+    },
+    {
+      "start": 93.2,
+      "end": 95.12,
+      "text": "这笔钱会流向哪些公司呢？",
+      "source_segment_indexes": [
+        15
+      ],
+      "source_segment_ids": [
+        15
+      ]
+    },
+    {
+      "start": 95.52,
+      "end": 99.04,
+      "text": "AI时代企业需要的数据平台又究竟是什么样的？",
+      "source_segment_indexes": [
+        16
+      ],
+      "source_segment_ids": [
+        16
+      ]
+    },
+    {
+      "start": 99.68,
+      "end": 103.68,
+      "text": "带着这些问题，这期我们请到了OceanBase的CTO杨传辉。",
+      "source_segment_indexes": [
+        17
+      ],
+      "source_segment_ids": [
+        17
+      ]
+    },
+    {
+      "start": 104.16,
+      "end": 113.68,
+      "text": "OceanBase是国内有代表性的分布式数据库厂商之一，从蚂蚁的支付和金融场景中发展起来，如今也完成了AI数据平台的转型。",
+      "source_segment_indexes": [
+        18
+      ],
+      "source_segment_ids": [
+        18
+      ]
+    },
+    {
+      "start": 114.08,
+      "end": 120.56,
+      "text": "我们想和他聊聊数据库行业这一轮变化到底发生在哪里，又有哪些值得关注的新机会。",
+      "source_segment_indexes": [
+        19
+      ],
+      "source_segment_ids": [
+        19
+      ]
+    },
+    {
+      "start": 121.2,
+      "end": 128.8,
+      "text": "这期节目录制于十一月下旬，十二月一日，恒生电子发布公告，参与蚂蚁集团旗下OceanBase的A一轮融资。",
+      "source_segment_indexes": [
+        20
+      ],
+      "source_segment_ids": [
+        20
+      ]
+    },
+    {
+      "start": 129.28,
+      "end": 137.68,
+      "text": "OceanBase的首轮融资目前已经接近尾声，总额有望超过四十亿元，创下中国数据库行业单轮融资规模的新纪录。",
+      "source_segment_indexes": [
+        21
+      ],
+      "source_segment_ids": [
+        21
+      ]
+    },
+    {
+      "start": 138.08,
+      "end": 144.88,
+      "text": "这轮投资由超过二十家知名机构参与，全部完成后，投后估值有望超过二百四十亿元。",
+      "source_segment_indexes": [
+        22
+      ],
+      "source_segment_ids": [
+        22
+      ]
+    },
+    {
+      "start": 145.44,
+      "end": 149.92,
+      "text": "这是OceanBase自二零二零年启动商业化以来的首次对外融资。",
+      "source_segment_indexes": [
+        23
+      ],
+      "source_segment_ids": [
+        23
+      ]
+    },
+    {
+      "start": 150.32,
+      "end": 155.52,
+      "text": "这意味着在模型和算力之后，数据正在成为AI产业新的投资焦点。",
+      "source_segment_indexes": [
+        24
+      ],
+      "source_segment_ids": [
+        24
+      ]
+    },
+    {
+      "start": 156.0,
+      "end": 161.28,
+      "text": "比如今年八月，DataBricks完成新一轮融资时，估值已经达到一千九百亿美元。",
+      "source_segment_indexes": [
+        25
+      ],
+      "source_segment_ids": [
+        25
+      ]
+    },
+    {
+      "start": 161.68,
+      "end": 166.4,
+      "text": "市场正在用真金白银奖励那些长期专注技术价值的公司。",
+      "source_segment_indexes": [
+        26
+      ],
+      "source_segment_ids": [
+        26
+      ]
+    },
+    {
+      "start": 166.8,
+      "end": 168.8,
+      "text": "那中美市场有什么不一样呢？",
+      "source_segment_indexes": [
+        27
+      ],
+      "source_segment_ids": [
+        27
+      ]
+    },
+    {
+      "start": 169.2,
+      "end": 172.72,
+      "text": "OceanBase这轮融资对中国市场又有什么意义？",
+      "source_segment_indexes": [
+        28
+      ],
+      "source_segment_ids": [
+        28
+      ]
+    },
+    {
+      "start": 173.12,
+      "end": 175.2,
+      "text": "以下就是我和杨传辉的对话。",
+      "source_segment_indexes": [
+        29
+      ],
+      "source_segment_ids": [
+        29
+      ]
+    },
+    {
+      "start": 179.52,
+      "end": 180.48,
+      "text": "杨老师介绍一下自己吧。",
+      "source_segment_indexes": [
+        30
+      ],
+      "source_segment_ids": [
+        30
+      ]
+    },
+    {
+      "start": 180.88,
+      "end": 191.84,
+      "text": "我是杨传辉，我是二零一零年左右加入到蚂蚁集团，然后呢，一直在做OceanBase的数据库的一个研发工作。",
+      "source_segment_indexes": [
+        31
+      ],
+      "source_segment_ids": [
+        31
+      ]
+    },
+    {
+      "start": 192.48,
+      "end": 202.88,
+      "text": "那OceanBase呢，之前是一个分布式的数据库，到现在呢，我们除了做这个数据库业务本身之外啊，也在做一些数据加AI的一些底层的基础设施。",
+      "source_segment_indexes": [
+        32
+      ],
+      "source_segment_ids": [
+        32
+      ]
+    },
+    {
+      "start": 203.2,
+      "end": 210.08,
+      "text": "明白，那我们就从数据库这个概念以及数据库这个产业现在大概是一个什么样的版图来开始聊吧。",
+      "source_segment_indexes": [
+        33
+      ],
+      "source_segment_ids": [
+        33
+      ]
+    },
+    {
+      "start": 210.4,
+      "end": 219.12,
+      "text": "您要不要先给可能不太了解的观众解释一下数据库说的是什么，然后它在这个AI基础设施当中扮演一个什么样的角色呢？",
+      "source_segment_indexes": [
+        34
+      ],
+      "source_segment_ids": [
+        34
+      ]
+    },
+    {
+      "start": 219.28,
+      "end": 224.32,
+      "text": "呃，传统的IT架构啊，它其实是以数据库作为中心的。",
+      "source_segment_indexes": [
+        35
+      ],
+      "source_segment_ids": [
+        35
+      ]
+    },
+    {
+      "start": 224.72,
+      "end": 235.04,
+      "text": "那数据库呢，基本上分成两类，第一类是用来做交易的数据库叫OLTP，那第二类呢是用来做分析的数据库叫OLAP。",
+      "source_segment_indexes": [
+        36
+      ],
+      "source_segment_ids": [
+        36
+      ]
+    },
+    {
+      "start": 235.04,
+      "end": 236.96,
+      "text": "举个例子啊，比如说我们在",
+      "source_segment_indexes": [
+        37
+      ],
+      "source_segment_ids": [
+        37
+      ]
+    },
+    {
+      "start": 237.264,
+      "end": 247.664,
+      "text": "电商网站上去购物，或者在支付宝里面可能付一笔钱，那底下就要有一个软件，一个基础设施去做记账，甚至做一些算账。",
+      "source_segment_indexes": [
+        38
+      ],
+      "source_segment_ids": [
+        38
+      ]
+    },
+    {
+      "start": 248.064,
+      "end": 254.704,
+      "text": "那这样的软件呢，它要考虑高并发，要考虑数据的一致性，数据不能丢，要准确。",
+      "source_segment_indexes": [
+        39
+      ],
+      "source_segment_ids": [
+        39
+      ]
+    },
+    {
+      "start": 255.024,
+      "end": 256.544,
+      "text": "这个基础设施就叫数据库。",
+      "source_segment_indexes": [
+        40
+      ],
+      "source_segment_ids": [
+        40
+      ]
+    },
+    {
+      "start": 256.864,
+      "end": 265.824,
+      "text": "那同时呢，这个每家企业肯定它每天啊都需要对它产生了大量的数据做一些分析，比如说给企业的高管去做报表。",
+      "source_segment_indexes": [
+        41
+      ],
+      "source_segment_ids": [
+        41
+      ]
+    },
+    {
+      "start": 265.984,
+      "end": 269.664,
+      "text": "那这样的一个数据库呢，叫分析型的OLAP的数据库。",
+      "source_segment_indexes": [
+        42
+      ],
+      "source_segment_ids": [
+        42
+      ]
+    },
+    {
+      "start": 270.224,
+      "end": 274.624,
+      "text": "那到了AI时代呢，有一个很大的变化在于有了大模型。",
+      "source_segment_indexes": [
+        43
+      ],
+      "source_segment_ids": [
+        43
+      ]
+    },
+    {
+      "start": 274.944,
+      "end": 281.344,
+      "text": "所以呢，原先的IT架构啊是以数据库作为中心，应用是构建在数据库之上的。",
+      "source_segment_indexes": [
+        44
+      ],
+      "source_segment_ids": [
+        44
+      ]
+    },
+    {
+      "start": 281.664,
+      "end": 286.704,
+      "text": "那到了AI时代呢，应用它更多是构建在数据加模型之上的。",
+      "source_segment_indexes": [
+        45
+      ],
+      "source_segment_ids": [
+        45
+      ]
+    },
+    {
+      "start": 286.784,
+      "end": 294.224,
+      "text": "一方面既要有原来的数据库的这个数据处理的能力，那另一方面呢，也需要把模型的能力给融入进去。",
+      "source_segment_indexes": [
+        46
+      ],
+      "source_segment_ids": [
+        46
+      ]
+    },
+    {
+      "start": 294.464,
+      "end": 302.384,
+      "text": "那其实我们讲到数据库产业啊，我们可能平时听到的比较多的是像DataBricks和Snowflake这样的两家公司。",
+      "source_segment_indexes": [
+        47
+      ],
+      "source_segment_ids": [
+        47
+      ]
+    },
+    {
+      "start": 302.384,
+      "end": 305.904,
+      "text": "然后这两家公司呢，它其实也是在美国最直接的一个竞争对手。",
+      "source_segment_indexes": [
+        48
+      ],
+      "source_segment_ids": [
+        48
+      ]
+    },
+    {
+      "start": 306.144,
+      "end": 312.304,
+      "text": "但同时呢，也有比较传统的公司，比如说像Oracle还有像MongoDB，他们也是围绕着企业数据做生意的。",
+      "source_segment_indexes": [
+        49
+      ],
+      "source_segment_ids": [
+        49
+      ]
+    },
+    {
+      "start": 312.544,
+      "end": 316.864,
+      "text": "能不能请尹老师带我们理解一下整个数据库的产业的架构到底是怎么样的？",
+      "source_segment_indexes": [
+        50
+      ],
+      "source_segment_ids": [
+        50
+      ]
+    },
+    {
+      "start": 316.944,
+      "end": 322.944,
+      "text": "我们可能需要从哪些不同的维度切入去理解刚才我们提到的这些数据库的供应商呢？",
+      "source_segment_indexes": [
+        51
+      ],
+      "source_segment_ids": [
+        51
+      ]
+    },
+    {
+      "start": 323.264,
+      "end": 328.064,
+      "text": "嗯，这个数据库的产业基本上就是数据库的两种分类了。",
+      "source_segment_indexes": [
+        52
+      ],
+      "source_segment_ids": [
+        52
+      ]
+    },
+    {
+      "start": 328.064,
+      "end": 330.304,
+      "text": "就第一种是这种交易型的数据库。",
+      "source_segment_indexes": [
+        53
+      ],
+      "source_segment_ids": [
+        53
+      ]
+    },
+    {
+      "start": 330.624,
+      "end": 334.064,
+      "text": "交易型的数据库呢，它最典型的代表就是Oracle。",
+      "source_segment_indexes": [
+        54
+      ],
+      "source_segment_ids": [
+        54
+      ]
+    },
+    {
+      "start": 334.224,
+      "end": 341.664,
+      "text": "Oracle应该是全球商业做的最成功的一家数据库的公司，市值肯定也是几千亿美金这样的一个量级。",
+      "source_segment_indexes": [
+        55
+      ],
+      "source_segment_ids": [
+        55
+      ]
+    },
+    {
+      "start": 342.144,
+      "end": 345.184,
+      "text": "那另外一类就是刚才讲的做分析的数据库。",
+      "source_segment_indexes": [
+        56
+      ],
+      "source_segment_ids": [
+        56
+      ]
+    },
+    {
+      "start": 345.584,
+      "end": 349.104,
+      "text": "分析的话，有的人会叫数据仓库，有的人会叫数据湖。",
+      "source_segment_indexes": [
+        57
+      ],
+      "source_segment_ids": [
+        57
+      ]
+    },
+    {
+      "start": 349.584,
+      "end": 360.384,
+      "text": "数据湖的话是最近几年提出来的一个概念，它跟数据仓库的话做的事情还是比较相似的，就由数据仓库到大数据，只不过呢底层的架构会有一些不同。",
+      "source_segment_indexes": [
+        58
+      ],
+      "source_segment_ids": [
+        58
+      ]
+    },
+    {
+      "start": 360.704,
+      "end": 371.184,
+      "text": "数据湖的架构呢，它会更加开放一点，它相当于说我们会定义一种可以开放共享的数据的格式，然后被很多的不同的计算引擎去做共享。",
+      "source_segment_indexes": [
+        59
+      ],
+      "source_segment_ids": [
+        59
+      ]
+    },
+    {
+      "start": 371.504,
+      "end": 375.344,
+      "text": "那数据仓库的话，往往可能是自己定义自己的数据格式。",
+      "source_segment_indexes": [
+        60
+      ],
+      "source_segment_ids": [
+        60
+      ]
+    },
+    {
+      "start": 375.984,
+      "end": 382.784,
+      "text": "那整个数据库产业它是非常大的，肯定是超过千亿美金以上的一个产业。",
+      "source_segment_indexes": [
+        61
+      ],
+      "source_segment_ids": [
+        61
+      ]
+    },
+    {
+      "start": 383.104,
+      "end": 390.544,
+      "text": "所以这里面的很多的公司，不管是闭源的，还有开源的数据库、数据仓库，其实每家企业都做的很不错。",
+      "source_segment_indexes": [
+        62
+      ],
+      "source_segment_ids": [
+        62
+      ]
+    },
+    {
+      "start": 391.344,
+      "end": 400.784,
+      "text": "呃，分析型的数据库的话，包括这种大数据处理系统，比如说DataBricks，那一方面它会有它自己的开源的组件叫Spark。",
+      "source_segment_indexes": [
+        63
+      ],
+      "source_segment_ids": [
+        63
+      ]
+    },
+    {
+      "start": 401.264,
+      "end": 414.944,
+      "text": "那另外一个方面的话，这家商业公司的话，它会基于Spark做一些商业化的产品，包括呢优化版的Spark，也包括跟这种数据处理相关的一系列的数据跟AI相关的软件。",
+      "source_segment_indexes": [
+        64
+      ],
+      "source_segment_ids": [
+        64
+      ]
+    },
+    {
+      "start": 415.184,
+      "end": 424.384,
+      "text": "所以现在每个数据库的这个供应商都是有数据库本身，然后这个是可以有开源可以有闭源的，然后他们在这个之上是有提供产品的。",
+      "source_segment_indexes": [
+        65
+      ],
+      "source_segment_ids": [
+        65
+      ]
+    },
+    {
+      "start": 424.384,
+      "end": 427.984,
+      "text": "现在的可能我理解这样一个商业模式是每家公司都是这样的是吗？",
+      "source_segment_indexes": [
+        66
+      ],
+      "source_segment_ids": [
+        66
+      ]
+    },
+    {
+      "start": 428.064,
+      "end": 436.544,
+      "text": "就基本上中美这两个国家的主流数据库厂商啊，其实都是类似的这样的提供完整数据解决方案的一个模式。",
+      "source_segment_indexes": [
+        67
+      ],
+      "source_segment_ids": [
+        67
+      ]
+    },
+    {
+      "start": 436.784,
+      "end": 444.464,
+      "text": "它的底层肯定会有一个引擎，这个引擎的话，以前可能是闭源的，比如说Oracle，因为它是几十年前的一个公司。",
+      "source_segment_indexes": [
+        68
+      ],
+      "source_segment_ids": [
+        68
+      ]
+    },
+    {
+      "start": 444.464,
+      "end": 448.224,
+      "text": "但是比较新的一些公司肯定是一个开源的一个引擎。",
+      "source_segment_indexes": [
+        69
+      ],
+      "source_segment_ids": [
+        69
+      ]
+    },
+    {
+      "start": 448.304,
+      "end": 456.544,
+      "text": "那基于开源引擎之上呢，它会有各种各样的一些数据跟AI相关的一些产品，比如说这种DataBricks或者Snowflake。",
+      "source_segment_indexes": [
+        70
+      ],
+      "source_segment_ids": [
+        70
+      ]
+    },
+    {
+      "start": 457.344,
+      "end": 462.704,
+      "text": "那一方面它有它的数据库或者是数据湖这个大数据的一个处理引擎。",
+      "source_segment_indexes": [
+        71
+      ],
+      "source_segment_ids": [
+        71
+      ]
+    },
+    {
+      "start": 463.104,
+      "end": 472.784,
+      "text": "那另外一方面呢，它也会有一些这种数据加AI的一些产品，DataBricks叫DataBricks Genie，然后Snowflake叫Snowflake Cortex。",
+      "source_segment_indexes": [
+        72
+      ],
+      "source_segment_ids": [
+        72
+      ]
+    },
+    {
+      "start": 473.356,
+      "end": 478.796,
+      "text": "因为到了这个AI时代啊，客户啊，他往往想要的是一个效果。",
+      "source_segment_indexes": [
+        73
+      ],
+      "source_segment_ids": [
+        73
+      ]
+    },
+    {
+      "start": 479.196,
+      "end": 486.396,
+      "text": "他因为想要效果的话，所以呢，他希望能提供一个端到端的服务，而不仅仅是很小的一个组件。",
+      "source_segment_indexes": [
+        74
+      ],
+      "source_segment_ids": [
+        74
+      ]
+    },
+    {
+      "start": 486.636,
+      "end": 493.596,
+      "text": "就是我们刚才提到的这种不同的类型，就比如说像交易，还有分析，还有这些向量啊、搜索这样的数据库。",
+      "source_segment_indexes": [
+        75
+      ],
+      "source_segment_ids": [
+        75
+      ]
+    },
+    {
+      "start": 493.836,
+      "end": 497.356,
+      "text": "所以他们都是服务什么样的客户的呢？",
+      "source_segment_indexes": [
+        76
+      ],
+      "source_segment_ids": [
+        76
+      ]
+    },
+    {
+      "start": 497.356,
+      "end": 500.316,
+      "text": "就是这里面有一个非常明确的区分嘛。",
+      "source_segment_indexes": [
+        77
+      ],
+      "source_segment_ids": [
+        77
+      ]
+    },
+    {
+      "start": 500.316,
+      "end": 509.676,
+      "text": "这种每一个厂商他们的目标都是非常具体的业务，还是说这个中间即使在AI之前也是有很多的融合和一体化的？",
+      "source_segment_indexes": [
+        78
+      ],
+      "source_segment_ids": [
+        78
+      ]
+    },
+    {
+      "start": 509.916,
+      "end": 512.636,
+      "text": "其实每一个客户都需要用到数据库。",
+      "source_segment_indexes": [
+        79
+      ],
+      "source_segment_ids": [
+        79
+      ]
+    },
+    {
+      "start": 512.716,
+      "end": 519.756,
+      "text": "那对于商业公司来讲的话，商业价值最大的那些客户肯定是一些这种中等或者是一些大型的客户。",
+      "source_segment_indexes": [
+        80
+      ],
+      "source_segment_ids": [
+        80
+      ]
+    },
+    {
+      "start": 520.156,
+      "end": 525.116,
+      "text": "小型的客户的话，更多会通过比如说公有云的方式，它能规模化的去服务。",
+      "source_segment_indexes": [
+        81
+      ],
+      "source_segment_ids": [
+        81
+      ]
+    },
+    {
+      "start": 525.676,
+      "end": 533.756,
+      "text": "那因为数据库分成很多种不同的种类嘛，它主要不是根据客户类型去分的，而是根据客户的业务场景去区分的。",
+      "source_segment_indexes": [
+        82
+      ],
+      "source_segment_ids": [
+        82
+      ]
+    },
+    {
+      "start": 534.236,
+      "end": 548.076,
+      "text": "就任何一家客户，他既有做交易的场景，也有做这种分析的场景，也有说我要处理一下文档，我可能要做一些搜索的一些系统，或者说我要做一些这种向量化呀，做一些文档处理啊，可能要把它向量化、图片处理啊等等。",
+      "source_segment_indexes": [
+        83
+      ],
+      "source_segment_ids": [
+        83
+      ]
+    },
+    {
+      "start": 548.636,
+      "end": 551.676,
+      "text": "不同的场景以前就选了不同的专用的数据库了。",
+      "source_segment_indexes": [
+        84
+      ],
+      "source_segment_ids": [
+        84
+      ]
+    },
+    {
+      "start": 552.156,
+      "end": 557.596,
+      "text": "但是每一家数据库的能力都变得越来越强，大家都想去增加更多的一些功能。",
+      "source_segment_indexes": [
+        85
+      ],
+      "source_segment_ids": [
+        85
+      ]
+    },
+    {
+      "start": 557.916,
+      "end": 574.236,
+      "text": "因为从AI的角度来讲，尤其是Agent，Agent的话，它其实不太care下面的基础设施到底是选A还是选B，它更多看重的是整个的基础设施的效果，比如说成本，比如说这种数据同步的一个时间。",
+      "source_segment_indexes": [
+        86
+      ],
+      "source_segment_ids": [
+        86
+      ]
+    },
+    {
+      "start": 574.316,
+      "end": 579.676,
+      "text": "就Agent完成一件任务的时候，它可能涉及到多个不同的类型的工作负载。",
+      "source_segment_indexes": [
+        87
+      ],
+      "source_segment_ids": [
+        87
+      ]
+    },
+    {
+      "start": 579.996,
+      "end": 585.756,
+      "text": "那数据在整个一套解决方案里面流动需要多长时间，甚至是可能不需要流动。",
+      "source_segment_indexes": [
+        88
+      ],
+      "source_segment_ids": [
+        88
+      ]
+    },
+    {
+      "start": 585.836,
+      "end": 591.516,
+      "text": "所以到了Agent时代，只能说是这种一体化的需求变得更强。",
+      "source_segment_indexes": [
+        89
+      ],
+      "source_segment_ids": [
+        89
+      ]
+    },
+    {
+      "start": 591.916,
+      "end": 597.516,
+      "text": "一个是业务，也就是Agent本身的需求，另外一个就是这些厂商的能力确实在变强。",
+      "source_segment_indexes": [
+        90
+      ],
+      "source_segment_ids": [
+        90
+      ]
+    },
+    {
+      "start": 597.756,
+      "end": 603.436,
+      "text": "对我理解，其实开源软件的兴起也是对整个数据库的产业造成了一些冲击。",
+      "source_segment_indexes": [
+        91
+      ],
+      "source_segment_ids": [
+        91
+      ]
+    },
+    {
+      "start": 603.436,
+      "end": 607.356,
+      "text": "这也是为什么我们后来看到了更多像MySQL这样的开源的数据库。",
+      "source_segment_indexes": [
+        92
+      ],
+      "source_segment_ids": [
+        92
+      ]
+    },
+    {
+      "start": 607.596,
+      "end": 613.676,
+      "text": "能不能请您解释一下，从数据库，比如说供应商的角度来说，为什么会去做开源这个选择呢？",
+      "source_segment_indexes": [
+        93
+      ],
+      "source_segment_ids": [
+        93
+      ]
+    },
+    {
+      "start": 613.756,
+      "end": 617.996,
+      "text": "然后开源给供应商，然后包括他的客户又带来了什么样的好处呢？",
+      "source_segment_indexes": [
+        94
+      ],
+      "source_segment_ids": [
+        94
+      ]
+    },
+    {
+      "start": 618.236,
+      "end": 623.196,
+      "text": "其实开源是一种效率特别高的一种软件分发的方式。",
+      "source_segment_indexes": [
+        95
+      ],
+      "source_segment_ids": [
+        95
+      ]
+    },
+    {
+      "start": 623.516,
+      "end": 631.036,
+      "text": "就在没有开源之前呢，确实当时会有一些商业软件，它能有一个很长的成长周期，慢慢去成长出来。",
+      "source_segment_indexes": [
+        96
+      ],
+      "source_segment_ids": [
+        96
+      ]
+    },
+    {
+      "start": 631.356,
+      "end": 645.116,
+      "text": "但是等开源成了一个大家都认可的一个模式之后啊，基本上啊，以后诞生的一个基础设施的软件，它都会通过开源等等这样的一个模式去快速发展，或者是通过云的模式去快速发展。",
+      "source_segment_indexes": [
+        97
+      ],
+      "source_segment_ids": [
+        97
+      ]
+    },
+    {
+      "start": 645.436,
+      "end": 649.436,
+      "text": "原因很简单，因为开源的效率比商业分发的效率要高很多。",
+      "source_segment_indexes": [
+        98
+      ],
+      "source_segment_ids": [
+        98
+      ]
+    },
+    {
+      "start": 649.996,
+      "end": 656.236,
+      "text": "那另外一个点的话，我觉得我们是一家数据处理的厂商，相比Oracle来讲的话，我们是后来者。",
+      "source_segment_indexes": [
+        99
+      ],
+      "source_segment_ids": [
+        99
+      ]
+    },
+    {
+      "start": 656.636,
+      "end": 662.956,
+      "text": "那我们作为后来者，我们要追上前面的领先者的话，一定是要用更高效的一种方式。",
+      "source_segment_indexes": [
+        100
+      ],
+      "source_segment_ids": [
+        100
+      ]
+    },
+    {
+      "start": 663.516,
+      "end": 665.116,
+      "text": "那开源就是最好的一种选择。",
+      "source_segment_indexes": [
+        101
+      ],
+      "source_segment_ids": [
+        101
+      ]
+    },
+    {
+      "start": 665.436,
+      "end": 670.956,
+      "text": "那另外一个方面的话是开源，它其实也有非常好的商业模式。",
+      "source_segment_indexes": [
+        102
+      ],
+      "source_segment_ids": [
+        102
+      ]
+    },
+    {
+      "start": 671.196,
+      "end": 677.116,
+      "text": "因为数据库的核心在于说你能不能被更多的企业或者更多的开发者去使用。",
+      "source_segment_indexes": [
+        103
+      ],
+      "source_segment_ids": [
+        103
+      ]
+    },
+    {
+      "start": 677.276,
+      "end": 681.276,
+      "text": "当它使用之后呢，它会对这个数据库的软件产生很高的依赖。",
+      "source_segment_indexes": [
+        104
+      ],
+      "source_segment_ids": [
+        104
+      ]
+    },
+    {
+      "start": 681.836,
+      "end": 689.676,
+      "text": "因为企业最核心的资产是数据，那产生依赖之后呢，它一方面可以通过公有云的方式去做商业的变现。",
+      "source_segment_indexes": [
+        105
+      ],
+      "source_segment_ids": [
+        105
+      ]
+    },
+    {
+      "start": 689.676,
+      "end": 699.516,
+      "text": "那另一方面呢，也可以在这种商业版跟开源版之间有少量的一些差异化来形成变现，或者是提供一些服务费来去做这样的商业变现。",
+      "source_segment_indexes": [
+        106
+      ],
+      "source_segment_ids": [
+        106
+      ]
+    },
+    {
+      "start": 699.676,
+      "end": 701.196,
+      "text": "变现的方式还是非常多的。",
+      "source_segment_indexes": [
+        107
+      ],
+      "source_segment_ids": [
+        107
+      ]
+    },
+    {
+      "start": 701.756,
+      "end": 709.196,
+      "text": "对，其实我理解，我们一开始提到像Oracle这样比较老牌的公司，它其实一开始存的也是表单数据。",
+      "source_segment_indexes": [
+        108
+      ],
+      "source_segment_ids": [
+        108
+      ]
+    },
+    {
+      "start": 709.436,
+      "end": 714.556,
+      "text": "所以在这一轮变化当中，他们是怎么样去应用这个新的数据库架构的呢？",
+      "source_segment_indexes": [
+        109
+      ],
+      "source_segment_ids": [
+        109
+      ]
+    },
+    {
+      "start": 714.801,
+      "end": 717.441,
+      "text": "首先，Oracle它也在做很多的事情。",
+      "source_segment_indexes": [
+        110
+      ],
+      "source_segment_ids": [
+        110
+      ]
+    },
+    {
+      "start": 717.521,
+      "end": 733.121,
+      "text": "第一个的话是，Oracle它也在它原来的表单数据之上加了各种各样的多模态的一个管理的功能，包括对文档的管理、对图的支持、对大对象，比如说图片啊或者视频啊等等这样的一些多模态数据的一个支持。",
+      "source_segment_indexes": [
+        111
+      ],
+      "source_segment_ids": [
+        111
+      ]
+    },
+    {
+      "start": 733.361,
+      "end": 741.441,
+      "text": "但是呢，因为Oracle它的代码量太大了，它肯定是千万行以上的代码量，基本上也改不动了。",
+      "source_segment_indexes": [
+        112
+      ],
+      "source_segment_ids": [
+        112
+      ]
+    },
+    {
+      "start": 741.841,
+      "end": 765.681,
+      "text": "它没有办法在底层层面去做比较彻底的改造，它没有办法去很好的支持这种agentic化的一个工作负载，包括我们讲的能够快速的把一张表格或者考很多的分支出来，也包括我们讲的能够支持弹性扩缩容，就存储不变，计算能力能够动态的去按需扩展这些能力，Oracle里面是很难做的，因为有legacy。",
+      "source_segment_indexes": [
+        113
+      ],
+      "source_segment_ids": [
+        113
+      ]
+    },
+    {
+      "start": 766.321,
+      "end": 776.401,
+      "text": "那第二个呢，我们也知道，其实Oracle也是很重视AI的嘛，但是它做的方向可能是往这个云计算去买了很多的这种S层去做了，这个就不太一样了。",
+      "source_segment_indexes": [
+        114
+      ],
+      "source_segment_ids": [
+        114
+      ]
+    },
+    {
+      "start": 776.961,
+      "end": 782.241,
+      "text": "我觉得可能像DataBricks或者Snowflake这样的一些新型的公司会更有借鉴意义。",
+      "source_segment_indexes": [
+        115
+      ],
+      "source_segment_ids": [
+        115
+      ]
+    },
+    {
+      "start": 782.561,
+      "end": 788.881,
+      "text": "像DataBricks跟Snowflake呢，他们原先都是做一些偏大数据或者偏一些分析型的场景。",
+      "source_segment_indexes": [
+        116
+      ],
+      "source_segment_ids": [
+        116
+      ]
+    },
+    {
+      "start": 789.361,
+      "end": 796.401,
+      "text": "那到了AI时代或者A卷变得越来越多的时候，其实大家都知道，离线跟在线是很难区分的。",
+      "source_segment_indexes": [
+        117
+      ],
+      "source_segment_ids": [
+        117
+      ]
+    },
+    {
+      "start": 796.881,
+      "end": 804.961,
+      "text": "A卷基本上是实时决策的，当A卷分析出来了一个结论，它很快就会应用到业务系统里面去做实验。",
+      "source_segment_indexes": [
+        118
+      ],
+      "source_segment_ids": [
+        118
+      ]
+    },
+    {
+      "start": 805.361,
+      "end": 816.081,
+      "text": "那以前人不是这样子的，比如说我们以前人我们去给高管看报表，高管的话你给他白天给一个报表没有用的，因为他只有晚上才不需要开会。",
+      "source_segment_indexes": [
+        119
+      ],
+      "source_segment_ids": [
+        119
+      ]
+    },
+    {
+      "start": 816.561,
+      "end": 825.441,
+      "text": "但A卷是任何时候都在工作，所以这种在离线的融合之后呢，DataBricks它就发布了一个产品，其实也是湖库一体的，叫LakeBase。",
+      "source_segment_indexes": [
+        120
+      ],
+      "source_segment_ids": [
+        120
+      ]
+    },
+    {
+      "start": 826.001,
+      "end": 831.761,
+      "text": "它在离线处理的基础之上啊，把这个数据能比较快的去融入到它的在线引擎里面。",
+      "source_segment_indexes": [
+        121
+      ],
+      "source_segment_ids": [
+        121
+      ]
+    },
+    {
+      "start": 831.761,
+      "end": 837.041,
+      "text": "它前一段时间还收购了一家公司叫Neo，它两个合在一起，最后做这种在离线的融合。",
+      "source_segment_indexes": [
+        122
+      ],
+      "source_segment_ids": [
+        122
+      ]
+    },
+    {
+      "start": 837.441,
+      "end": 854.001,
+      "text": "Snowflake也比较类似，它是一个数仓分析的系统，它后面也是有一家公司或者说一个产品叫仿A卷DB，它原来是做这种在线的交易型的事务处理的，它把这两类产品最后融合在一起，去提供一个统一的解决方案。",
+      "source_segment_indexes": [
+        123
+      ],
+      "source_segment_ids": [
+        123
+      ]
+    },
+    {
+      "start": 854.241,
+      "end": 857.441,
+      "text": "那比如说像MongoDB呢，他们会采取不一样的策略吗？",
+      "source_segment_indexes": [
+        124
+      ],
+      "source_segment_ids": [
+        124
+      ]
+    },
+    {
+      "start": 857.681,
+      "end": 864.721,
+      "text": "MongoDB的话也是比较相似的，就MongoDB原先它最早是一个文档数据库嘛，开发者就特别好用。",
+      "source_segment_indexes": [
+        125
+      ],
+      "source_segment_ids": [
+        125
+      ]
+    },
+    {
+      "start": 865.041,
+      "end": 874.961,
+      "text": "那今天的话，它已经不再是一个单纯的文档数据库了，除了文档支持之后呢，它还支持了这种搜索，支持了一些结构化的就处理等等，都融入到一个引擎。",
+      "source_segment_indexes": [
+        126
+      ],
+      "source_segment_ids": [
+        126
+      ]
+    },
+    {
+      "start": 875.441,
+      "end": 886.881,
+      "text": "今天所有的主流厂商，我觉得都在走一体化的一个架构的思路，把它融入到一套引擎里面，给AI或者说给A卷提供一个端到端的完整解决方案。",
+      "source_segment_indexes": [
+        127
+      ],
+      "source_segment_ids": [
+        127
+      ]
+    },
+    {
+      "start": 887.121,
+      "end": 902.241,
+      "text": "嗯，那我就觉得很有意思啊，因为我们一开始提到这，其实每个供应商它的区别是在于他们有的是做在线，有的是做离线，然后有的是做交易，有的是做分析，所以他们提供给客户的应用场景的专长有所不同。",
+      "source_segment_indexes": [
+        128
+      ],
+      "source_segment_ids": [
+        128
+      ]
+    },
+    {
+      "start": 902.481,
+      "end": 910.001,
+      "text": "那在今天的这些供应商都在往一体化的方向发展的情况下，客户是怎么样去区分不同的供应商的呢？",
+      "source_segment_indexes": [
+        129
+      ],
+      "source_segment_ids": [
+        129
+      ]
+    },
+    {
+      "start": 910.401,
+      "end": 917.041,
+      "text": "我觉得首先这些供应商啊，它提供的能力确实会有越来越多的交集，包括Snowflake跟DataBricks。",
+      "source_segment_indexes": [
+        130
+      ],
+      "source_segment_ids": [
+        130
+      ]
+    },
+    {
+      "start": 917.361,
+      "end": 928.801,
+      "text": "其实原先Snowflake做数仓，DataBricks做大数据，他们原先竞争或者冲突的部分很少的，到后面发现他们都在做湖仓一体，就两家成为主要的竞争对手。",
+      "source_segment_indexes": [
+        131
+      ],
+      "source_segment_ids": [
+        131
+      ]
+    },
+    {
+      "start": 929.281,
+      "end": 939.521,
+      "text": "客户我觉得做选择的话，首先这些供应商啊，它还是有不同的长项的，它原先起家的部分往往可能是它做的最好的部分。",
+      "source_segment_indexes": [
+        132
+      ],
+      "source_segment_ids": [
+        132
+      ]
+    },
+    {
+      "start": 939.841,
+      "end": 953.041,
+      "text": "虽然我们都想一体化，但是MongoDB做文档肯定是最强的，OceanBase做这种分布式的事物型的肯定是最强的，Snowflake做数仓，这个DataBricks做Spark做ETL做大数据是最强的，这些部分是不会变的。",
+      "source_segment_indexes": [
+        133
+      ],
+      "source_segment_ids": [
+        133
+      ]
+    },
+    {
+      "start": 953.381,
+      "end": 957.701,
+      "text": "只不过是我每个不同的应用场景啊，我也会有不同的侧重点。",
+      "source_segment_indexes": [
+        134
+      ],
+      "source_segment_ids": [
+        134
+      ]
+    },
+    {
+      "start": 958.261,
+      "end": 966.901,
+      "text": "我不是每个能力都要一百分，有的能力我是要完整的一百分，有的能力我的要求是最好是一个供应商比较简单。",
+      "source_segment_indexes": [
+        135
+      ],
+      "source_segment_ids": [
+        135
+      ]
+    },
+    {
+      "start": 967.061,
+      "end": 970.181,
+      "text": "所以我觉得客户在做选择的时候，往往要考虑几个方面。",
+      "source_segment_indexes": [
+        136
+      ],
+      "source_segment_ids": [
+        136
+      ]
+    },
+    {
+      "start": 970.181,
+      "end": 974.741,
+      "text": "第一个方面还是说我今天的场景跟供应商提供的能力的匹配的程度。",
+      "source_segment_indexes": [
+        137
+      ],
+      "source_segment_ids": [
+        137
+      ]
+    },
+    {
+      "start": 975.061,
+      "end": 980.341,
+      "text": "这里面的场景不仅仅包括AI Agent这种新的场景，也包括一些老的场景。",
+      "source_segment_indexes": [
+        138
+      ],
+      "source_segment_ids": [
+        138
+      ]
+    },
+    {
+      "start": 980.741,
+      "end": 989.861,
+      "text": "当我场景需要的能力，尤其是我特别重视的能力，是这个供应商所擅长的能力的时候，往往这个选择就会相对比较合理。",
+      "source_segment_indexes": [
+        139
+      ],
+      "source_segment_ids": [
+        139
+      ]
+    },
+    {
+      "start": 990.181,
+      "end": 999.381,
+      "text": "那第二呢，是要从长远的角度来看，我们选择的这个供应商一定是未来能够一体化的去支持整个AI应用的。",
+      "source_segment_indexes": [
+        140
+      ],
+      "source_segment_ids": [
+        140
+      ]
+    },
+    {
+      "start": 999.861,
+      "end": 1004.421,
+      "text": "我们今天做选型不能仅仅考虑今天的需求，还得考虑未来Agent的需求。",
+      "source_segment_indexes": [
+        141
+      ],
+      "source_segment_ids": [
+        141
+      ]
+    },
+    {
+      "start": 1004.901,
+      "end": 1010.101,
+      "text": "而Agent的需求它天然就是要一体化里面解决各种各样的工作负载，要实时做决策。",
+      "source_segment_indexes": [
+        142
+      ],
+      "source_segment_ids": [
+        142
+      ]
+    },
+    {
+      "start": 1010.261,
+      "end": 1016.341,
+      "text": "我们现在就得做好准备，因为每一次数据架构的升级啊，其实都是一个巨大的工程。",
+      "source_segment_indexes": [
+        143
+      ],
+      "source_segment_ids": [
+        143
+      ]
+    },
+    {
+      "start": 1016.981,
+      "end": 1025.701,
+      "text": "那第三个呢，我觉得今天这个时代，尤其是AI Agent，一定要把成本跟性能放在一个特别高的位置。",
+      "source_segment_indexes": [
+        144
+      ],
+      "source_segment_ids": [
+        144
+      ]
+    },
+    {
+      "start": 1026.261,
+      "end": 1034.581,
+      "text": "以前的这种传统的ID时代，它的并发跟这个数据量没有今天这么大，而且当时这个硬件的成本没这么高。",
+      "source_segment_indexes": [
+        145
+      ],
+      "source_segment_ids": [
+        145
+      ]
+    },
+    {
+      "start": 1034.741,
+      "end": 1039.221,
+      "text": "比如说去年可能短短一年，大家应该也知道机器涨价涨了几倍。",
+      "source_segment_indexes": [
+        146
+      ],
+      "source_segment_ids": [
+        146
+      ]
+    },
+    {
+      "start": 1039.621,
+      "end": 1054.021,
+      "text": "那未来的这种软件架构啊，它跟硬件架构应该是协同优化的，而且我们需要把性价比啊当成可能是最重要的设计因素去考虑，而不仅仅说是简单的好用，既要好用，更要考虑性价比。",
+      "source_segment_indexes": [
+        147
+      ],
+      "source_segment_ids": [
+        147
+      ]
+    },
+    {
+      "start": 1054.421,
+      "end": 1054.901,
+      "text": "明白。",
+      "source_segment_indexes": [
+        148
+      ],
+      "source_segment_ids": [
+        148
+      ]
+    },
+    {
+      "start": 1055.141,
+      "end": 1060.341,
+      "text": "其实我们刚刚提到像DataBrick、Snowflake这些公司，他们其实估值都非常的高。",
+      "source_segment_indexes": [
+        149
+      ],
+      "source_segment_ids": [
+        149
+      ]
+    },
+    {
+      "start": 1060.341,
+      "end": 1065.941,
+      "text": "然后DataBrick现在也是大家都在猜它什么时候上市嘛，也是有一个非常高的资本市场的期待。",
+      "source_segment_indexes": [
+        150
+      ],
+      "source_segment_ids": [
+        150
+      ]
+    },
+    {
+      "start": 1066.181,
+      "end": 1080.021,
+      "text": "但是好像我们在聊国内的数据库供应商的时候，它似乎不是一个资本热捧的这样一个对象，就是从估值的角度来看，这个能不能请您分析一下，在美国和中国的这个行业的区别是什么样的？",
+      "source_segment_indexes": [
+        151
+      ],
+      "source_segment_ids": [
+        151
+      ]
+    },
+    {
+      "start": 1080.421,
+      "end": 1088.021,
+      "text": "我觉得中美其实在软件的行业跟软件的生态肯定是有比较大的一个差异的。",
+      "source_segment_indexes": [
+        152
+      ],
+      "source_segment_ids": [
+        152
+      ]
+    },
+    {
+      "start": 1088.341,
+      "end": 1096.901,
+      "text": "就确实啊，这个美国它诞生了很多，尤其是To B领域估值都很高的一些，不管是数据还是SaaS的一些软件的巨头。",
+      "source_segment_indexes": [
+        153
+      ],
+      "source_segment_ids": [
+        153
+      ]
+    },
+    {
+      "start": 1097.301,
+      "end": 1101.061,
+      "text": "但中国我们确实这些公司相对来讲会比较少见一点。",
+      "source_segment_indexes": [
+        154
+      ],
+      "source_segment_ids": [
+        154
+      ]
+    },
+    {
+      "start": 1101.621,
+      "end": 1107.781,
+      "text": "我觉得有一些原因吧，一个是中国的发展阶段肯定相比美国还会更早期一些。",
+      "source_segment_indexes": [
+        155
+      ],
+      "source_segment_ids": [
+        155
+      ]
+    },
+    {
+      "start": 1108.181,
+      "end": 1114.261,
+      "text": "因为软件这个行业属于说经济越发达，付费的比例或者付的钱它的占的比率就会越来越多。",
+      "source_segment_indexes": [
+        156
+      ],
+      "source_segment_ids": [
+        156
+      ]
+    },
+    {
+      "start": 1114.661,
+      "end": 1119.621,
+      "text": "所以它随着时间的往后的推移，它会自然而然会有一个比较快速的增长。",
+      "source_segment_indexes": [
+        157
+      ],
+      "source_segment_ids": [
+        157
+      ]
+    },
+    {
+      "start": 1120.181,
+      "end": 1129.621,
+      "text": "那第二个呢是，中国的企业尤其是软件企业，因为我们以前呢其实相对来讲啊是服务国内市场为主的。",
+      "source_segment_indexes": [
+        158
+      ],
+      "source_segment_ids": [
+        158
+      ]
+    },
+    {
+      "start": 1129.941,
+      "end": 1135.541,
+      "text": "但未来我们发现越来越多的这种数据跟软件类的企业开始也在做全球化。",
+      "source_segment_indexes": [
+        159
+      ],
+      "source_segment_ids": [
+        159
+      ]
+    },
+    {
+      "start": 1135.941,
+      "end": 1140.181,
+      "text": "因为美国的软件企业一开始面向的就是不是美国市场是全球市场。",
+      "source_segment_indexes": [
+        160
+      ],
+      "source_segment_ids": [
+        160
+      ]
+    },
+    {
+      "start": 1140.741,
+      "end": 1145.381,
+      "text": "那中国的企业起步晚，但是可能五到十年之后，我觉得也是类似的。",
+      "source_segment_indexes": [
+        161
+      ],
+      "source_segment_ids": [
+        161
+      ]
+    },
+    {
+      "start": 1145.621,
+      "end": 1148.341,
+      "text": "这也是您现在的就相当于Ocean Base的一个策略。",
+      "source_segment_indexes": [
+        162
+      ],
+      "source_segment_ids": [
+        162
+      ]
+    },
+    {
+      "start": 1148.741,
+      "end": 1154.901,
+      "text": "对Ocean Base的这种出海或者我们叫全球化的一个策略，肯定是我们核心的一个策略。",
+      "source_segment_indexes": [
+        163
+      ],
+      "source_segment_ids": [
+        163
+      ]
+    },
+    {
+      "start": 1155.141,
+      "end": 1159.541,
+      "text": "当一个企业转型到Agent的工作流的时候，这个中间需要经历哪些步骤？",
+      "source_segment_indexes": [
+        164
+      ],
+      "source_segment_ids": [
+        164
+      ]
+    },
+    {
+      "start": 1159.541,
+      "end": 1163.701,
+      "text": "然后其中呢哪里涉及到我们数据库所涉及到这些数据转型？",
+      "source_segment_indexes": [
+        165
+      ],
+      "source_segment_ids": [
+        165
+      ]
+    },
+    {
+      "start": 1163.941,
+      "end": 1173.861,
+      "text": "这个我们也看过不少的企业啊，就是企业去转型AI，首先肯定是一般是CEO或者董事长的这个公司级别的一个整体战略。",
+      "source_segment_indexes": [
+        166
+      ],
+      "source_segment_ids": [
+        166
+      ]
+    },
+    {
+      "start": 1174.261,
+      "end": 1181.061,
+      "text": "那它会分几个阶段，第一个阶段就让大家用Coding的工具，尤其是先让程序员用Coding。",
+      "source_segment_indexes": [
+        167
+      ],
+      "source_segment_ids": [
+        167
+      ]
+    },
+    {
+      "start": 1182.181,
+      "end": 1187.701,
+      "text": "所以前一段时间只要是做Coding的那些软件，它的增长都特别好，就token使用量特别高。",
+      "source_segment_indexes": [
+        168
+      ],
+      "source_segment_ids": [
+        168
+      ]
+    },
+    {
+      "start": 1188.181,
+      "end": 1191.381,
+      "text": "那第二个阶段呢，就是让更多业务人员去使用AI。",
+      "source_segment_indexes": [
+        169
+      ],
+      "source_segment_ids": [
+        169
+      ]
+    },
+    {
+      "start": 1192.209,
+      "end": 1208.289,
+      "text": "才会去做出一些产品，比如说做出一些知识库，或者是做出一些这种比较智能的去查找企业的数据，或者比较智能的让业务人员也能开发出自己的界面，就做出这样的一些软件，让业务人员也能把这种AI给用起来。",
+      "source_segment_indexes": [
+        170
+      ],
+      "source_segment_ids": [
+        170
+      ]
+    },
+    {
+      "start": 1208.769,
+      "end": 1227.249,
+      "text": "那第三个阶段可能是涉及到企业的一些核心业务，企业的核心业务呢又分两个部分，一个部分是说是企业有一些新的业务场景，比如说我们企业想做一些新的这种原生的AI agent，那还有的话就是它的这个原有的业务，我可能要增加一些AI的能力。",
+      "source_segment_indexes": [
+        171
+      ],
+      "source_segment_ids": [
+        171
+      ]
+    },
+    {
+      "start": 1227.729,
+      "end": 1238.849,
+      "text": "新的这种AI agent就有点像，比如说蚂蚁，我们做了一个叫蚂蚁阿福，它相当于说是一个医疗领域里面应该全世界现在是访问量最大的一个医疗的一个agent。",
+      "source_segment_indexes": [
+        172
+      ],
+      "source_segment_ids": [
+        172
+      ]
+    },
+    {
+      "start": 1239.409,
+      "end": 1247.569,
+      "text": "原有的AI业务转型呢，有一个例子是淘宝的万能搜，就淘宝原来它是通过界面的方式可以点进去，对吧？",
+      "source_segment_indexes": [
+        173
+      ],
+      "source_segment_ids": [
+        173
+      ]
+    },
+    {
+      "start": 1247.649,
+      "end": 1252.369,
+      "text": "那我增加了一个tab叫万能搜，所有的操作我可以在那个框框里面就全部给解决掉。",
+      "source_segment_indexes": [
+        174
+      ],
+      "source_segment_ids": [
+        174
+      ]
+    },
+    {
+      "start": 1253.089,
+      "end": 1259.969,
+      "text": "如果你只是用来做一些比较通用的一些coding，其实它对数据的依赖是不高的，因为它主要依赖的是模型。",
+      "source_segment_indexes": [
+        175
+      ],
+      "source_segment_ids": [
+        175
+      ]
+    },
+    {
+      "start": 1260.689,
+      "end": 1266.289,
+      "text": "当你的应用场景啊，它是一个数据密集型的场景，那对数据依赖就比较高了。",
+      "source_segment_indexes": [
+        176
+      ],
+      "source_segment_ids": [
+        176
+      ]
+    },
+    {
+      "start": 1266.529,
+      "end": 1279.649,
+      "text": "这些场景往往是企业的核心业务，不管是它构建新的agent还是原有的业务AI native做的更加的AI化，这一类业务因为它本来就有很多的数据嘛，那就需要数据跟模型结合在一起。",
+      "source_segment_indexes": [
+        177
+      ],
+      "source_segment_ids": [
+        177
+      ]
+    },
+    {
+      "start": 1279.889,
+      "end": 1286.209,
+      "text": "那在这种情况下，您刚才讲到的这些底座，它会发生一个什么样的变化呢？",
+      "source_segment_indexes": [
+        178
+      ],
+      "source_segment_ids": [
+        178
+      ]
+    },
+    {
+      "start": 1286.209,
+      "end": 1294.689,
+      "text": "嗯，首先还是看就是AI时代agent对底层数据的需求嘛，需求我觉得是分成几个部分的。",
+      "source_segment_indexes": [
+        179
+      ],
+      "source_segment_ids": [
+        179
+      ]
+    },
+    {
+      "start": 1294.849,
+      "end": 1305.009,
+      "text": "第一个部分是它既需要考虑原有的应用的需求，也需要考虑agent的需求，因为agent不能说全都是新增的，对吧？",
+      "source_segment_indexes": [
+        180
+      ],
+      "source_segment_ids": [
+        180
+      ]
+    },
+    {
+      "start": 1305.409,
+      "end": 1312.049,
+      "text": "那第二个呢，它是要提供一个一体化的解决方案，去把这两类需求都融到一套引擎里面去。",
+      "source_segment_indexes": [
+        181
+      ],
+      "source_segment_ids": [
+        181
+      ]
+    },
+    {
+      "start": 1312.289,
+      "end": 1323.969,
+      "text": "那第三个呢是这一套的这种解决方案呢，一定需要考虑成本性能，因为我们都知道这个AI时代其实对硬件的消耗啊，它是大幅度的增加了，硬件太贵。",
+      "source_segment_indexes": [
+        182
+      ],
+      "source_segment_ids": [
+        182
+      ]
+    },
+    {
+      "start": 1324.529,
+      "end": 1348.529,
+      "text": "从技术上呢，我们可能会有几个点啊，第一个点是要面向agent去设计，我们叫agent友好，因为agent的话，它的执行过程中是会有各种各样的试错的，它有可能在执行过程中把数据拉出不同的分支，然后每个分支运行一个不同的策略，然后最后看哪一个分支成功了就把它提交，分支不成功的话就把这个数据直接丢掉。",
+      "source_segment_indexes": [
+        183
+      ],
+      "source_segment_ids": [
+        183
+      ]
+    },
+    {
+      "start": 1348.849,
+      "end": 1356.609,
+      "text": "agent的底座呢，它需要有这样的能力去支持我们叫数据库沙箱的功能，就能去动态的去拉数据库的分支。",
+      "source_segment_indexes": [
+        184
+      ],
+      "source_segment_ids": [
+        184
+      ]
+    },
+    {
+      "start": 1356.929,
+      "end": 1378.529,
+      "text": "那第二个呢是它这个agent的工作负载是相对来讲比较弹性的，而且它的这种查找啊，它的这个SQL语句，它是一种混合负载，因为agent它是基于我们的这个大模型去动态的生成一些查询语句，所以它里面不太可能在整个过程有人来review，所以是不太确定的，是弹性的。",
+      "source_segment_indexes": [
+        185
+      ],
+      "source_segment_ids": [
+        185
+      ]
+    },
+    {
+      "start": 1379.329,
+      "end": 1386.529,
+      "text": "因为有了这样的一个agent试错跟弹性的一个需求啊，使得我们需要用湖库一体的架构。",
+      "source_segment_indexes": [
+        186
+      ],
+      "source_segment_ids": [
+        186
+      ]
+    },
+    {
+      "start": 1387.009,
+      "end": 1404.049,
+      "text": "湖库一体的话，首先它跟原有的数据库的架构的区别在于它是存储计算分离的，它的存储层我们要把它的成本做到最低，并且呢尽可能跟不同的计算引擎来去共享数据，要用开放的一种设计，所以我们讲叫湖的设计。",
+      "source_segment_indexes": [
+        187
+      ],
+      "source_segment_ids": [
+        187
+      ]
+    },
+    {
+      "start": 1404.689,
+      "end": 1416.769,
+      "text": "那它的计算层呢，它需要非常的弹性，按需去计算，并且呢它这个计算层也能够去跟这个存储层配合在一起，去把agent的类似并行执行等等能力给支持好。",
+      "source_segment_indexes": [
+        188
+      ],
+      "source_segment_ids": [
+        188
+      ]
+    },
+    {
+      "start": 1417.089,
+      "end": 1421.329,
+      "text": "那第三个点呢是这个agent呢，它需要支持这种多模态的一个数据。",
+      "source_segment_indexes": [
+        189
+      ],
+      "source_segment_ids": [
+        189
+      ]
+    },
+    {
+      "start": 1422.129,
+      "end": 1434.209,
+      "text": "以前我们写的应用啊，基本上是不怎么考虑多模态的，多模态的数据在传统的应用里面基本上是被扔掉的，只有少数极高价值的会用专用的系统在做处理。",
+      "source_segment_indexes": [
+        190
+      ],
+      "source_segment_ids": [
+        190
+      ]
+    },
+    {
+      "start": 1434.597,
+      "end": 1438.197,
+      "text": "但是到了 Agent 的时候，基本上所有的多模态能用模型去处理。",
+      "source_segment_indexes": [
+        191
+      ],
+      "source_segment_ids": [
+        191
+      ]
+    },
+    {
+      "start": 1438.517,
+      "end": 1450.037,
+      "text": "比如我们讲的这个蚂蚁的阿福，这个医疗的信息里面，当我去跟阿福对话的时候，我上传的不仅仅是我自己的一个病情的描述，我还会上传一些图片。",
+      "source_segment_indexes": [
+        192
+      ],
+      "source_segment_ids": [
+        192
+      ]
+    },
+    {
+      "start": 1450.517,
+      "end": 1458.677,
+      "text": "那第四个点呢，是为了让这个基础设施啊被 Agent 去使用，我们需要让这个基础设施能够被 Agent 理解。",
+      "source_segment_indexes": [
+        193
+      ],
+      "source_segment_ids": [
+        193
+      ]
+    },
+    {
+      "start": 1458.917,
+      "end": 1480.917,
+      "text": "它最大的难点在于说，需要理解这个基础设施里面，它每张表、每个字段它的含义到底是什么，它的关系到底是什么，这个企业里面有什么知识，它需要把这样的表、字段、企业的知识等等一系列的东西构成一张这个数据语义的图谱，有的人也会叫做知识图谱。",
+      "source_segment_indexes": [
+        194
+      ],
+      "source_segment_ids": [
+        194
+      ]
+    },
+    {
+      "start": 1481.397,
+      "end": 1489.557,
+      "text": "对，总结起来就是我们要去面向 Agent 友好，同时呢，因为要面向 Agent 友好适应这样的工作负载，我们要用湖库一体的架构。",
+      "source_segment_indexes": [
+        195
+      ],
+      "source_segment_ids": [
+        195
+      ]
+    },
+    {
+      "start": 1489.877,
+      "end": 1502.757,
+      "text": "那同时呢，这个 Agent 它需要处理多模态的数据，再加上呢要有很好的语义支撑来去满足 Agent 的需求，让它就直接就能把数据用起来，而不是有人介入进去，给它一个一个就手工的做确认。",
+      "source_segment_indexes": [
+        196
+      ],
+      "source_segment_ids": [
+        196
+      ]
+    },
+    {
+      "start": 1503.077,
+      "end": 1503.957,
+      "text": "嗯，明白。",
+      "source_segment_indexes": [
+        197
+      ],
+      "source_segment_ids": [
+        197
+      ]
+    },
+    {
+      "start": 1504.197,
+      "end": 1506.037,
+      "text": "对，我们可以拆开来一个一个来说。",
+      "source_segment_indexes": [
+        198
+      ],
+      "source_segment_ids": [
+        198
+      ]
+    },
+    {
+      "start": 1506.037,
+      "end": 1520.997,
+      "text": "第一个就是从 Agent 友好这个点上，呃，您能不能比如说通过阿福的这个例子，帮我们理解一下，就是 Agent 去处理数据，它去搜索数据的这样一个流程和我们人去处理数据是有什么不一样的？",
+      "source_segment_indexes": [
+        199
+      ],
+      "source_segment_ids": [
+        199
+      ]
+    },
+    {
+      "start": 1521.157,
+      "end": 1526.597,
+      "text": "然后我们所谓的 Agent 友好，具体是在哪些方面和人去读数据是不一样的呢？",
+      "source_segment_indexes": [
+        200
+      ],
+      "source_segment_ids": [
+        200
+      ]
+    },
+    {
+      "start": 1526.917,
+      "end": 1534.037,
+      "text": "嗯，举个例子啊，比如说阿福里面或者所有的 Agent 啊，它都会有一个功能叫 Memory，叫记忆。",
+      "source_segment_indexes": [
+        201
+      ],
+      "source_segment_ids": [
+        201
+      ]
+    },
+    {
+      "start": 1534.437,
+      "end": 1537.957,
+      "text": "那记忆它是需要去做进化的。",
+      "source_segment_indexes": [
+        202
+      ],
+      "source_segment_ids": [
+        202
+      ]
+    },
+    {
+      "start": 1538.357,
+      "end": 1542.197,
+      "text": "那记忆进化的过程中呢，其实它涉及到不同的策略。",
+      "source_segment_indexes": [
+        203
+      ],
+      "source_segment_ids": [
+        203
+      ]
+    },
+    {
+      "start": 1542.517,
+      "end": 1552.277,
+      "text": "比如说我一个用户我问了一个问题，我原有的这个已经有很多的一个记忆的数据，当我问了一个新的问题，阿福给了个回答，又会产生了一条新的对话。",
+      "source_segment_indexes": [
+        204
+      ],
+      "source_segment_ids": [
+        204
+      ]
+    },
+    {
+      "start": 1552.597,
+      "end": 1556.037,
+      "text": "那这条新的对话怎么加入到这个原有的记忆里面？",
+      "source_segment_indexes": [
+        205
+      ],
+      "source_segment_ids": [
+        205
+      ]
+    },
+    {
+      "start": 1556.277,
+      "end": 1557.877,
+      "text": "它可能涉及到不同的策略。",
+      "source_segment_indexes": [
+        206
+      ],
+      "source_segment_ids": [
+        206
+      ]
+    },
+    {
+      "start": 1558.357,
+      "end": 1566.677,
+      "text": "我可以是说把这条记忆直接加到对话里面，也可以说替换原有的某条记忆，或者把以前的叫老记忆做一些压缩。",
+      "source_segment_indexes": [
+        207
+      ],
+      "source_segment_ids": [
+        207
+      ]
+    },
+    {
+      "start": 1567.557,
+      "end": 1573.957,
+      "text": "那这些不同的策略呢，最后要应用到生产系统里面，它是要做各种各样的灰度的实验的。",
+      "source_segment_indexes": [
+        208
+      ],
+      "source_segment_ids": [
+        208
+      ]
+    },
+    {
+      "start": 1574.677,
+      "end": 1587.717,
+      "text": "那为了去支持这种记忆的自进化，以及呢在线上在生产系统里面直接做实验，那我们需要让这个基础设施能够支持一个功能叫 Database Branching，什么意思呢？",
+      "source_segment_indexes": [
+        209
+      ],
+      "source_segment_ids": [
+        209
+      ]
+    },
+    {
+      "start": 1587.877,
+      "end": 1598.037,
+      "text": "我能够去毫秒级拉出一个数据的分支，比如说对这张表快速做一个克隆，那克隆出不同的版本，每一个版本支持不同的策略。",
+      "source_segment_indexes": [
+        210
+      ],
+      "source_segment_ids": [
+        210
+      ]
+    },
+    {
+      "start": 1598.197,
+      "end": 1603.717,
+      "text": "最后可能某一个策略我通过一些评测数据发现它是 OK 的，我就让它生效。",
+      "source_segment_indexes": [
+        211
+      ],
+      "source_segment_ids": [
+        211
+      ]
+    },
+    {
+      "start": 1604.117,
+      "end": 1606.117,
+      "text": "很多的策略我就直接给它丢掉了。",
+      "source_segment_indexes": [
+        212
+      ],
+      "source_segment_ids": [
+        212
+      ]
+    },
+    {
+      "start": 1606.517,
+      "end": 1618.437,
+      "text": "那如果是原来写的这个数据库呢，它没有办法做到这一点，它只能去真实的就把数据拷贝出来，可能拷贝好几份，数据量可能是 TB 级，那基本上这个拷贝的时间就会特别长。",
+      "source_segment_indexes": [
+        213
+      ],
+      "source_segment_ids": [
+        213
+      ]
+    },
+    {
+      "start": 1618.677,
+      "end": 1626.917,
+      "text": "而且拷贝完成了之后呢，做完了实验之后呢，只有一个这个分支是成功的，你还得把其他的这种不成功的分支啊给删除掉。",
+      "source_segment_indexes": [
+        214
+      ],
+      "source_segment_ids": [
+        214
+      ]
+    },
+    {
+      "start": 1627.557,
+      "end": 1641.317,
+      "text": "对，这就是 AI Agent 因为有了并行试错以后，它的这种对底层基础设施的要求啊，跟原有的人来去做，因为人所有的都是确定性的，第一步做完第二步，第二步做完第三步，它的一个很大的不同。",
+      "source_segment_indexes": [
+        215
+      ],
+      "source_segment_ids": [
+        215
+      ]
+    },
+    {
+      "start": 1641.557,
+      "end": 1651.397,
+      "text": "其实我们刚刚提到，就 Agent 的工作流比较新，然后有很多不一样的地方，您是不是可以给我们介绍一下传统的数据库它更适合什么样的任务？",
+      "source_segment_indexes": [
+        216
+      ],
+      "source_segment_ids": [
+        216
+      ]
+    },
+    {
+      "start": 1651.637,
+      "end": 1662.117,
+      "text": "为什么刚才提到的这种 Agent 这样并行的任务，它可能没有办法在传统的数据库里面实现，而需要我们这个新的湖库一体的这个数据库来进行实现？",
+      "source_segment_indexes": [
+        217
+      ],
+      "source_segment_ids": [
+        217
+      ]
+    },
+    {
+      "start": 1662.437,
+      "end": 1675.077,
+      "text": "好的，这个传统的数据库呢，它主要是用来处理结构化的数据，相当于一张一张表格里面每个列可能是一些结构化的列，包括整数呀、浮点数啊，甚至是一些比较简短的一些字符串。",
+      "source_segment_indexes": [
+        218
+      ],
+      "source_segment_ids": [
+        218
+      ]
+    },
+    {
+      "start": 1675.752,
+      "end": 1682.312,
+      "text": "而且呢，传统数据库它的设计啊，往往存储跟计算是放在一起的，相当于一台机器里面又有存储又有计算。",
+      "source_segment_indexes": [
+        219
+      ],
+      "source_segment_ids": [
+        219
+      ]
+    },
+    {
+      "start": 1682.712,
+      "end": 1687.752,
+      "text": "湖库一点的架构呢，它跟原来的一个很大的区别在于说，它不是存算一体的，它是存算分离的。",
+      "source_segment_indexes": [
+        220
+      ],
+      "source_segment_ids": [
+        220
+      ]
+    },
+    {
+      "start": 1688.232,
+      "end": 1694.312,
+      "text": "它的存储是放在远程的对象存储里面，而且我们采用的是一种比较开放的数据湖的格式。",
+      "source_segment_indexes": [
+        221
+      ],
+      "source_segment_ids": [
+        221
+      ]
+    },
+    {
+      "start": 1694.632,
+      "end": 1700.312,
+      "text": "那在计算呢，是可以比较好的去做弹性的扩展的一些各种各样不同的计算引擎。",
+      "source_segment_indexes": [
+        222
+      ],
+      "source_segment_ids": [
+        222
+      ]
+    },
+    {
+      "start": 1701.272,
+      "end": 1704.232,
+      "text": "那湖库一点的架构，它主要有几个好处啊。",
+      "source_segment_indexes": [
+        223
+      ],
+      "source_segment_ids": [
+        223
+      ]
+    },
+    {
+      "start": 1704.232,
+      "end": 1714.232,
+      "text": "第一个好处还是对于原有的多模态的数据的处理，因为多模态的数据啊，它涉及到很多的文档、图片，甚至在巨深智能场景里面，可能还会有一些短视频。",
+      "source_segment_indexes": [
+        224
+      ],
+      "source_segment_ids": [
+        224
+      ]
+    },
+    {
+      "start": 1714.552,
+      "end": 1719.272,
+      "text": "那这些数据啊，往往每一个数据它的数据量就比较大。",
+      "source_segment_indexes": [
+        225
+      ],
+      "source_segment_ids": [
+        225
+      ]
+    },
+    {
+      "start": 1719.592,
+      "end": 1724.472,
+      "text": "如果放在数据库的库内，存储跟计算放到一起，没有办法单独做扩展。",
+      "source_segment_indexes": [
+        226
+      ],
+      "source_segment_ids": [
+        226
+      ]
+    },
+    {
+      "start": 1725.032,
+      "end": 1730.072,
+      "text": "因为当存储跟计算放到一起的时候，你加存储也需要加计算，所以肯定是不合适的。",
+      "source_segment_indexes": [
+        227
+      ],
+      "source_segment_ids": [
+        227
+      ]
+    },
+    {
+      "start": 1730.312,
+      "end": 1735.272,
+      "text": "所以应该是存算分离的方式，用湖的方式，湖库一体的方式去做支持。",
+      "source_segment_indexes": [
+        228
+      ],
+      "source_segment_ids": [
+        228
+      ]
+    },
+    {
+      "start": 1735.432,
+      "end": 1738.792,
+      "text": "第二个是AI Agent，它的工作负载是比较动态、比较弹性的。",
+      "source_segment_indexes": [
+        229
+      ],
+      "source_segment_ids": [
+        229
+      ]
+    },
+    {
+      "start": 1739.272,
+      "end": 1751.912,
+      "text": "因为呢，AI Agent它是大模型驱动的嘛，当这个大模型驱动的过程中，它会产生很多的查询，这些查询可能是简单的，也可能是复杂的，也可能突然间有很多的这种查询就冒出来了。",
+      "source_segment_indexes": [
+        230
+      ],
+      "source_segment_ids": [
+        230
+      ]
+    },
+    {
+      "start": 1752.392,
+      "end": 1756.712,
+      "text": "那我们需要有存储跟计算分开的架构支持弹性的计算。",
+      "source_segment_indexes": [
+        231
+      ],
+      "source_segment_ids": [
+        231
+      ]
+    },
+    {
+      "start": 1757.272,
+      "end": 1761.192,
+      "text": "当查询来了的时候，只需要扩展计算节点，不需要扩展存储节点。",
+      "source_segment_indexes": [
+        232
+      ],
+      "source_segment_ids": [
+        232
+      ]
+    },
+    {
+      "start": 1761.432,
+      "end": 1764.312,
+      "text": "其实我理解多模态的数据一定是非结构化的是吗？",
+      "source_segment_indexes": [
+        233
+      ],
+      "source_segment_ids": [
+        233
+      ]
+    },
+    {
+      "start": 1764.552,
+      "end": 1785.752,
+      "text": "多模态的数据是一种结构化跟非结构化的一种混合，因为实际在企业使用数据的时候呢，多模态的数据往往会通过大语言模型或者其他的方式做一层结构化，所以它会既有这个数据部分，也会有一些多模态数据的元数据，比如给这个视频打个标，或者给它做一个向量化，对吧？",
+      "source_segment_indexes": [
+        234
+      ],
+      "source_segment_ids": [
+        234
+      ]
+    },
+    {
+      "start": 1785.752,
+      "end": 1787.112,
+      "text": "所以它是一种混合。",
+      "source_segment_indexes": [
+        235
+      ],
+      "source_segment_ids": [
+        235
+      ]
+    },
+    {
+      "start": 1787.272,
+      "end": 1800.312,
+      "text": "而且这个视频它也有谁的视频，就有一些用户的信息啊，这个元数据，就元数据加视频加它的打标信息加它的这种向量等等这样的一些信息合在一起，这来表示一个多模态的一个数据。",
+      "source_segment_indexes": [
+        236
+      ],
+      "source_segment_ids": [
+        236
+      ]
+    },
+    {
+      "start": 1800.552,
+      "end": 1807.272,
+      "text": "嗯，那比如说在一个搜索的场景里面，为什么这种混合的数据会更加难以搜索？",
+      "source_segment_indexes": [
+        237
+      ],
+      "source_segment_ids": [
+        237
+      ]
+    },
+    {
+      "start": 1807.432,
+      "end": 1809.272,
+      "text": "就相比说一个完全结构化的数据。",
+      "source_segment_indexes": [
+        238
+      ],
+      "source_segment_ids": [
+        238
+      ]
+    },
+    {
+      "start": 1809.672,
+      "end": 1820.552,
+      "text": "嗯，我来举个例子啊，比如说我们使用高德的导航，当我们开到一个酒店附近的时候，我们要高德给我们推荐一个前台的一个位置。",
+      "source_segment_indexes": [
+        239
+      ],
+      "source_segment_ids": [
+        239
+      ]
+    },
+    {
+      "start": 1821.112,
+      "end": 1823.512,
+      "text": "那为了实现这个事情呢，它涉及到几种数据。",
+      "source_segment_indexes": [
+        240
+      ],
+      "source_segment_ids": [
+        240
+      ]
+    },
+    {
+      "start": 1823.592,
+      "end": 1826.872,
+      "text": "第一种数据是这个用户本身的一些数据，包括用户的编号。",
+      "source_segment_indexes": [
+        241
+      ],
+      "source_segment_ids": [
+        241
+      ]
+    },
+    {
+      "start": 1827.272,
+      "end": 1831.432,
+      "text": "第二个呢是一定会用到地理信息的一些数据，所在的位置。",
+      "source_segment_indexes": [
+        242
+      ],
+      "source_segment_ids": [
+        242
+      ]
+    },
+    {
+      "start": 1831.832,
+      "end": 1840.152,
+      "text": "第三个数据呢，它会用到这个高德可能收集了很多各种各样的一些图片的信息，有的图片会跟前台长得比较像。",
+      "source_segment_indexes": [
+        243
+      ],
+      "source_segment_ids": [
+        243
+      ]
+    },
+    {
+      "start": 1840.712,
+      "end": 1853.272,
+      "text": "那我做这个推荐的时候呢，我们会根据这个用户的数据、地理位置的数据，找这个用户可能会比较喜欢的，然后离他比较近的、比较像前台的这样的一个定位点。",
+      "source_segment_indexes": [
+        244
+      ],
+      "source_segment_ids": [
+        244
+      ]
+    },
+    {
+      "start": 1853.912,
+      "end": 1866.072,
+      "text": "那为了去做成这样的混合搜索的功能啊，它的一条SQL语句会同时涉及到结构化数据，也就是用户的信息、地理信息的数据，以及这种图片的数据。",
+      "source_segment_indexes": [
+        245
+      ],
+      "source_segment_ids": [
+        245
+      ]
+    },
+    {
+      "start": 1866.792,
+      "end": 1868.232,
+      "text": "这就会带来两个难度。",
+      "source_segment_indexes": [
+        246
+      ],
+      "source_segment_ids": [
+        246
+      ]
+    },
+    {
+      "start": 1868.472,
+      "end": 1873.752,
+      "text": "第一个难度是你在这个系统里面，你既要存储结构化，又要存储非结构化的数据。",
+      "source_segment_indexes": [
+        247
+      ],
+      "source_segment_ids": [
+        247
+      ]
+    },
+    {
+      "start": 1874.072,
+      "end": 1889.672,
+      "text": "但是你为了把这种图片等等这些数据存储的效率比较高，你不能像设计结构化的数据格式一样，采用相同的设计，因为一个图片可能就特别大，它需要把这个图片啊存到系统之外，又得保证整个系统它的一致性。",
+      "source_segment_indexes": [
+        248
+      ],
+      "source_segment_ids": [
+        248
+      ]
+    },
+    {
+      "start": 1890.312,
+      "end": 1901.832,
+      "text": "那第二个呢是这一条SQL语句，由于涉及到大量的不同的数据类型，它的SQL的执行或者优化会变得更加的复杂。",
+      "source_segment_indexes": [
+        249
+      ],
+      "source_segment_ids": [
+        249
+      ]
+    },
+    {
+      "start": 1902.152,
+      "end": 1904.152,
+      "text": "就你优化的时候，到底选哪条路径？",
+      "source_segment_indexes": [
+        250
+      ],
+      "source_segment_ids": [
+        250
+      ]
+    },
+    {
+      "start": 1904.792,
+      "end": 1911.752,
+      "text": "以前我们讲这个数据库肯定有一个叫数据库优化器的这样的一个组件，那它需要去计算代价。",
+      "source_segment_indexes": [
+        251
+      ],
+      "source_segment_ids": [
+        251
+      ]
+    },
+    {
+      "start": 1911.964,
+      "end": 1916.764,
+      "text": "先找地理信息，还是先找用户的这个信息，还是先找图片的信息？",
+      "source_segment_indexes": [
+        252
+      ],
+      "source_segment_ids": [
+        252
+      ]
+    },
+    {
+      "start": 1917.084,
+      "end": 1920.444,
+      "text": "哪一个它都是先，哪个它都是后，里面都是要算代价的。",
+      "source_segment_indexes": [
+        253
+      ],
+      "source_segment_ids": [
+        253
+      ]
+    },
+    {
+      "start": 1920.924,
+      "end": 1926.444,
+      "text": "当这个多模态信息融入进来以后，存储变复杂了，这个算代价肯定也变得更加的复杂。",
+      "source_segment_indexes": [
+        254
+      ],
+      "source_segment_ids": [
+        254
+      ]
+    },
+    {
+      "start": 1926.844,
+      "end": 1930.204,
+      "text": "所以更多可以认为还是一种工程难度变大了。",
+      "source_segment_indexes": [
+        255
+      ],
+      "source_segment_ids": [
+        255
+      ]
+    },
+    {
+      "start": 1930.444,
+      "end": 1934.364,
+      "text": "对，我觉得其实企业采用这个 agent 的工作流也是近几年的进展嘛。",
+      "source_segment_indexes": [
+        256
+      ],
+      "source_segment_ids": [
+        256
+      ]
+    },
+    {
+      "start": 1934.364,
+      "end": 1945.324,
+      "text": "我其实想了解一下，就是您觉得从你们供应商的角度，是什么时候发现客户在 AI 转型的过程中，他们会对数据包括数据库会有不同的需求的？",
+      "source_segment_indexes": [
+        257
+      ],
+      "source_segment_ids": [
+        257
+      ]
+    },
+    {
+      "start": 1945.484,
+      "end": 1955.724,
+      "text": "嗯，就是我是大概两三年之前开始做一些数据加 AI 的一些研发工作，因为最早 OceanBase 是做数据库嘛。",
+      "source_segment_indexes": [
+        258
+      ],
+      "source_segment_ids": [
+        258
+      ]
+    },
+    {
+      "start": 1955.964,
+      "end": 1962.604,
+      "text": "那刚开始的时候呢，那个时候大模型啊，它对数据库的一个需求主要是向量数据库，这是最开始的一个阶段。",
+      "source_segment_indexes": [
+        259
+      ],
+      "source_segment_ids": [
+        259
+      ]
+    },
+    {
+      "start": 1962.844,
+      "end": 1971.404,
+      "text": "因为那个时候大家都知道有一个技术叫检索增强搜索，叫 RAG，也就是给大模型外挂一个知识库，然后知识库里面做向量化。",
+      "source_segment_indexes": [
+        260
+      ],
+      "source_segment_ids": [
+        260
+      ]
+    },
+    {
+      "start": 1971.884,
+      "end": 1978.444,
+      "text": "但是呢，RAG 这个技术呢，很快就升级了，它升级为这种 agentic 化的一个模式。",
+      "source_segment_indexes": [
+        261
+      ],
+      "source_segment_ids": [
+        261
+      ]
+    },
+    {
+      "start": 1978.844,
+      "end": 2002.044,
+      "text": "大概我的印象中，应该是一点五到两年前之间，对这个业界就出来很多很多的 agentic 化的一些应用，包括我们自己是在阿里集团，在蚂蚁集团嘛，我们也看到一个是蚂蚁的阿福，一个是蚂蚁的灵光，一个是阿里内部也有很多，比如说千问啊等等这些原生的一些 agent 应用，它开始兴起，而且增速非常的快。",
+      "source_segment_indexes": [
+        262
+      ],
+      "source_segment_ids": [
+        262
+      ]
+    },
+    {
+      "start": 2002.364,
+      "end": 2012.124,
+      "text": "那这些 agent 应用兴起的过程中呢，自然就带来了 agentic 化的需求，包括我们讲的 agent，它要比较弹性，agent 它要能够动态的试错。",
+      "source_segment_indexes": [
+        263
+      ],
+      "source_segment_ids": [
+        263
+      ]
+    },
+    {
+      "start": 2012.444,
+      "end": 2022.604,
+      "text": "比如说灵光，灵光呢，它原先是一个用户通过对话式能够就创造自己的 application 的一个这样的应用，它现在它的新的方向应该在做 personal agent。",
+      "source_segment_indexes": [
+        264
+      ],
+      "source_segment_ids": [
+        264
+      ]
+    },
+    {
+      "start": 2023.404,
+      "end": 2035.884,
+      "text": "那灵光它其实在很短的时间之内，它就创造了几千万个应用，因为你为了支持这样的一些场景的话，它天然就会对底层的数据基础设施提出一些新的要求。",
+      "source_segment_indexes": [
+        265
+      ],
+      "source_segment_ids": [
+        265
+      ]
+    },
+    {
+      "start": 2035.964,
+      "end": 2040.364,
+      "text": "那我们做这个基础设施的供应商呢，我们就是去满足这些要求嘛。",
+      "source_segment_indexes": [
+        266
+      ],
+      "source_segment_ids": [
+        266
+      ]
+    },
+    {
+      "start": 2040.604,
+      "end": 2042.684,
+      "text": "Personal agent 会有什么新的数据需求？",
+      "source_segment_indexes": [
+        267
+      ],
+      "source_segment_ids": [
+        267
+      ]
+    },
+    {
+      "start": 2042.924,
+      "end": 2049.084,
+      "text": "就尤其是因为你刚才讲到一个人可能会有多个 agent 嘛，然后这其实对基础设施提出了新的负载需求。",
+      "source_segment_indexes": [
+        268
+      ],
+      "source_segment_ids": [
+        268
+      ]
+    },
+    {
+      "start": 2049.324,
+      "end": 2062.844,
+      "text": "我觉得不管是 personal agent 还是其他的一些这种 AI native 的 agent，因为对我们这种供应商来讲，首先我们的第一个判断就是未来的 agent 一定会特别多，但是哪一种 agent 能够成功，我们是不做判断的。",
+      "source_segment_indexes": [
+        269
+      ],
+      "source_segment_ids": [
+        269
+      ]
+    },
+    {
+      "start": 2063.164,
+      "end": 2069.324,
+      "text": "不管哪个 agent 能成功，能铺的量特别大，我们都是那个卖铲子的，这个就是我们的定位。",
+      "source_segment_indexes": [
+        270
+      ],
+      "source_segment_ids": [
+        270
+      ]
+    },
+    {
+      "start": 2069.804,
+      "end": 2089.884,
+      "text": "所以呢，AI native 也好，personal agent 也好，它的通用的需求就是量变得非常的大，用户数变得非常的多，而且它的工作负载特别的弹性，而且它的这个执行的过程中有一些 agent 特定的需求，包括我们讲的多模态，包括试错，甚至未来我觉得可能有些 agent 还会产生一些新的工作负载。",
+      "source_segment_indexes": [
+        271
+      ],
+      "source_segment_ids": [
+        271
+      ]
+    },
+    {
+      "start": 2090.284,
+      "end": 2096.444,
+      "text": "首先我们在底层上，我们就要先满足最通用的量特别大、特别弹性的需求。",
+      "source_segment_indexes": [
+        272
+      ],
+      "source_segment_ids": [
+        272
+      ]
+    },
+    {
+      "start": 2096.924,
+      "end": 2104.684,
+      "text": "其次呢，我们在功能层面有没有基于我们的底层满足现在已经出现的多模态跟所谓的这种闭经试错的一些需求？",
+      "source_segment_indexes": [
+        273
+      ],
+      "source_segment_ids": [
+        273
+      ]
+    },
+    {
+      "start": 2105.404,
+      "end": 2107.804,
+      "text": "第三呢，我们又有很强的迭代能力。",
+      "source_segment_indexes": [
+        274
+      ],
+      "source_segment_ids": [
+        274
+      ]
+    },
+    {
+      "start": 2107.884,
+      "end": 2111.084,
+      "text": "当下一个 agent 的新的需求出现的时候，我们开发的特别快。",
+      "source_segment_indexes": [
+        275
+      ],
+      "source_segment_ids": [
+        275
+      ]
+    },
+    {
+      "start": 2111.564,
+      "end": 2114.524,
+      "text": "所以综合在一起，不管谁赢，我们都是卖铲子的。",
+      "source_segment_indexes": [
+        276
+      ],
+      "source_segment_ids": [
+        276
+      ]
+    },
+    {
+      "start": 2114.924,
+      "end": 2119.564,
+      "text": "其实我理解向量数据库很大的一个应用场景是在电商领域。",
+      "source_segment_indexes": [
+        277
+      ],
+      "source_segment_ids": [
+        277
+      ]
+    },
+    {
+      "start": 2119.884,
+      "end": 2123.244,
+      "text": "您其实也跟淘宝，然后包括说其他的电商会比较近嘛。",
+      "source_segment_indexes": [
+        278
+      ],
+      "source_segment_ids": [
+        278
+      ]
+    },
+    {
+      "start": 2123.484,
+      "end": 2129.884,
+      "text": "我还蛮感兴趣，因为我们看到了很多个人助手 agent 进入这样一个电商场景，代替人来进行一个交易。",
+      "source_segment_indexes": [
+        279
+      ],
+      "source_segment_ids": [
+        279
+      ]
+    },
+    {
+      "start": 2130.284,
+      "end": 2140.844,
+      "text": "那当我们看到未来的电商，它其实是一个有人在操作，也有 agent 在交易的情况下，对底层的数据库，这个时候会发生一个什么样的变化呢？",
+      "source_segment_indexes": [
+        280
+      ],
+      "source_segment_ids": [
+        280
+      ]
+    },
+    {
+      "start": 2140.844,
+      "end": 2150.684,
+      "text": "就对于电商的场景呢，它确实用了很多的向量库啊，有一些还是用了 OceanBase，因为 OceanBase 有一个能力就是支持向量搜索跟全文搜索。",
+      "source_segment_indexes": [
+        281
+      ],
+      "source_segment_ids": [
+        281
+      ]
+    },
+    {
+      "start": 2151.293,
+      "end": 2157.293,
+      "text": "包括千问啊，包括淘宝的一些万能搜等等，里面都用了我们的向量引擎的能力。",
+      "source_segment_indexes": [
+        282
+      ],
+      "source_segment_ids": [
+        282
+      ]
+    },
+    {
+      "start": 2157.853,
+      "end": 2166.413,
+      "text": "当这个 personal agent 或者其他的 agentic 的这样的一些应用出现的时候呢，我觉得要分两个维度去看。",
+      "source_segment_indexes": [
+        283
+      ],
+      "source_segment_ids": [
+        283
+      ]
+    },
+    {
+      "start": 2166.973,
+      "end": 2171.933,
+      "text": "那第一个维度呢，是原有的这种对数据库的需求，它会变得更多。",
+      "source_segment_indexes": [
+        284
+      ],
+      "source_segment_ids": [
+        284
+      ]
+    },
+    {
+      "start": 2172.333,
+      "end": 2176.093,
+      "text": "就像今天 GPU 的应用其实带动了 CPU 是一个道理。",
+      "source_segment_indexes": [
+        285
+      ],
+      "source_segment_ids": [
+        285
+      ]
+    },
+    {
+      "start": 2176.653,
+      "end": 2177.293,
+      "text": "为什么呢？",
+      "source_segment_indexes": [
+        286
+      ],
+      "source_segment_ids": [
+        286
+      ]
+    },
+    {
+      "start": 2177.293,
+      "end": 2186.813,
+      "text": "因为 agentic 这样的一些 agent 啊，它主要是改变了这种应用最外层跟人打交道的那个界面层。",
+      "source_segment_indexes": [
+        287
+      ],
+      "source_segment_ids": [
+        287
+      ]
+    },
+    {
+      "start": 2187.213,
+      "end": 2192.893,
+      "text": "因为 agent 的方式，它会更加的泛化，更加的灵活，不需要我们一个一个去找 workflow。",
+      "source_segment_indexes": [
+        288
+      ],
+      "source_segment_ids": [
+        288
+      ]
+    },
+    {
+      "start": 2193.293,
+      "end": 2198.973,
+      "text": "我们以前点界面，本质上也是先第一步，在第二步，然后人慢慢形成一个经验，形成了 workflow。",
+      "source_segment_indexes": [
+        289
+      ],
+      "source_segment_ids": [
+        289
+      ]
+    },
+    {
+      "start": 2199.053,
+      "end": 2203.053,
+      "text": "这种方式一定会被 agentic 化的方式、对话的方式就直接能泛化掉。",
+      "source_segment_indexes": [
+        290
+      ],
+      "source_segment_ids": [
+        290
+      ]
+    },
+    {
+      "start": 2203.453,
+      "end": 2208.253,
+      "text": "那第二个呢，它对底层的一些基础能力其实是没有发生变化的。",
+      "source_segment_indexes": [
+        291
+      ],
+      "source_segment_ids": [
+        291
+      ]
+    },
+    {
+      "start": 2208.333,
+      "end": 2224.893,
+      "text": "底层的基础能力包括你做交易的能力，因为我们不可能把做交易让大模型去做，因为大模型会犯错，所以一定是用大模型写出一个代码做交易，或者是做了一个 scale，做了一个函数被大模型去调用，不管是 MCP 啊还是其他的一些方式被调用。",
+      "source_segment_indexes": [
+        292
+      ],
+      "source_segment_ids": [
+        292
+      ]
+    },
+    {
+      "start": 2225.373,
+      "end": 2231.613,
+      "text": "所以这些原子的能力啊，它底层用到的这个数据库，它跟原有的需求是没有发生变化的。",
+      "source_segment_indexes": [
+        293
+      ],
+      "source_segment_ids": [
+        293
+      ]
+    },
+    {
+      "start": 2232.093,
+      "end": 2241.053,
+      "text": "区别只在于说，因为 agent 量更大，所以它的数据量变得更大，它的这个存储也好啊，对这个性能的要求也好，对成本的要求也好，变得会更高。",
+      "source_segment_indexes": [
+        294
+      ],
+      "source_segment_ids": [
+        294
+      ]
+    },
+    {
+      "start": 2241.453,
+      "end": 2246.493,
+      "text": "那另外一块呢，就是 agentic 化那一部分，就偏整个 AI 原生那一部分。",
+      "source_segment_indexes": [
+        295
+      ],
+      "source_segment_ids": [
+        295
+      ]
+    },
+    {
+      "start": 2246.893,
+      "end": 2262.333,
+      "text": "那一部分的话，它是 agent 通过 loop 的方式去调用我们的数据的存储，它的需求就是要用我们前面刚才讲的这种 AI 数据底座也好，AI 数据平台也好，它得是存算分离的一个架构，它得去处理多模态的数据，它得比较灵活的能够拉分支。",
+      "source_segment_indexes": [
+        296
+      ],
+      "source_segment_ids": [
+        296
+      ]
+    },
+    {
+      "start": 2262.733,
+      "end": 2276.733,
+      "text": "我想再问一下准确性这个点，比如说用户交易数据肯定不能出错的，就是我也理解，可能 OceanBase 的很多数据里面其实是存在非常多比较敏感的金融数据的，包括说像央行征信啊，然后银行金融系统等等的这类数据。",
+      "source_segment_indexes": [
+        297
+      ],
+      "source_segment_ids": [
+        297
+      ]
+    },
+    {
+      "start": 2277.133,
+      "end": 2282.013,
+      "text": "我们从数据库的角度是怎么保证 agent 接入之后不会出错的呢？",
+      "source_segment_indexes": [
+        298
+      ],
+      "source_segment_ids": [
+        298
+      ]
+    },
+    {
+      "start": 2282.013,
+      "end": 2287.613,
+      "text": "就是它，比如说在搜索当中出现的这个结果，它不会是一个错误的结果，怎么保证这个准确性的？",
+      "source_segment_indexes": [
+        299
+      ],
+      "source_segment_ids": [
+        299
+      ]
+    },
+    {
+      "start": 2287.613,
+      "end": 2289.933,
+      "text": "这个从数据库的角度可以做到吗？",
+      "source_segment_indexes": [
+        300
+      ],
+      "source_segment_ids": [
+        300
+      ]
+    },
+    {
+      "start": 2289.933,
+      "end": 2292.813,
+      "text": "还是说这更多是一个从模型角度的一个问题？",
+      "source_segment_indexes": [
+        301
+      ],
+      "source_segment_ids": [
+        301
+      ]
+    },
+    {
+      "start": 2293.053,
+      "end": 2302.253,
+      "text": "这是一个数据库或者数据角度的一个问题，因为模型最后它是把整个链路给串起来了，提供了一个统一的对话框式的界面。",
+      "source_segment_indexes": [
+        302
+      ],
+      "source_segment_ids": [
+        302
+      ]
+    },
+    {
+      "start": 2302.733,
+      "end": 2317.293,
+      "text": "但是呢，模型提供的这个界面底下是要用各种各样的一些原子能力的，比如说这个原子能力叫交易，或者这个原子能力叫帮我找一个商品，那这个原子能力呢，它是已经写好的一些代码，或者是一些写好的 scale。",
+      "source_segment_indexes": [
+        303
+      ],
+      "source_segment_ids": [
+        303
+      ]
+    },
+    {
+      "start": 2317.613,
+      "end": 2328.733,
+      "text": "那这些写好的代码或者写好的 scale，它是被充分测试过的，并且呢，这些写好的代码或者 scale，它里面就会用到数据库这样的一些这种一致性的一些保障的能力。",
+      "source_segment_indexes": [
+        304
+      ],
+      "source_segment_ids": [
+        304
+      ]
+    },
+    {
+      "start": 2329.613,
+      "end": 2338.653,
+      "text": "所以原子能力用的那个数据库，它还是原来传统的数据库，但是呢，它的量会变得更大，因为 agent 它的访问并发，它的操作会更加的频繁。",
+      "source_segment_indexes": [
+        305
+      ],
+      "source_segment_ids": [
+        305
+      ]
+    },
+    {
+      "start": 2339.053,
+      "end": 2358.893,
+      "text": "但是还有一部分是驱动 AI agent 的那一部分的这个数据的能力，那个会不太一样，因为它驱动那个 loop 的那一部分的 AI agent，AI agent 可能在执行的过程中一会试试这，一会试试那，那最后是既要有原有的我们讲数据库的需求，也有新的这种 AI 数据平台或者 AI 数据库的需求。",
+      "source_segment_indexes": [
+        306
+      ],
+      "source_segment_ids": [
+        306
+      ]
+    },
+    {
+      "start": 2359.373,
+      "end": 2361.373,
+      "text": "对于数据库来说，最大的成本是什么？",
+      "source_segment_indexes": [
+        307
+      ],
+      "source_segment_ids": [
+        307
+      ]
+    },
+    {
+      "start": 2361.693,
+      "end": 2367.453,
+      "text": "从客户的角度，最大的成本肯定是机器成本，算力，对，机器跟算力。",
+      "source_segment_indexes": [
+        308
+      ],
+      "source_segment_ids": [
+        308
+      ]
+    },
+    {
+      "start": 2367.613,
+      "end": 2373.773,
+      "text": "您会预估在进入 AI 时代之后，算力的成本大概是有实现多少倍数的增长？",
+      "source_segment_indexes": [
+        309
+      ],
+      "source_segment_ids": [
+        309
+      ]
+    },
+    {
+      "start": 2374.013,
+      "end": 2375.453,
+      "text": "这个问题比较大哈。",
+      "source_segment_indexes": [
+        310
+      ],
+      "source_segment_ids": [
+        310
+      ]
+    },
+    {
+      "start": 2375.533,
+      "end": 2392.413,
+      "text": "如果你从很长期的角度来讲的话，我觉得如果模型的架构还是 transformer，以及这种 AI 的普及还会继续，并且应用到所有的行业，包括物理 AI，包括存储，包括算力，包括 CPU，我觉得这里面的增长都是很多倍的。",
+      "source_segment_indexes": [
+        311
+      ],
+      "source_segment_ids": [
+        311
+      ]
+    },
+    {
+      "start": 2392.943,
+      "end": 2397.183,
+      "text": "甚至可以大胆的想，比如说有数量级的，都是有可能的。",
+      "source_segment_indexes": [
+        312
+      ],
+      "source_segment_ids": [
+        312
+      ]
+    },
+    {
+      "start": 2397.423,
+      "end": 2404.623,
+      "text": "那我理解，其实二十四号的时候，你们也要发布一个新的AI数据平台，可不可以给我们讲一下，这里面最核心的创新是什么？",
+      "source_segment_indexes": [
+        313
+      ],
+      "source_segment_ids": [
+        313
+      ]
+    },
+    {
+      "start": 2405.023,
+      "end": 2414.943,
+      "text": "就二十四号是Ocean Base的年度发布会啊，我们这次会发布一个AI数据平台，它是面向AI A卷设计的一个AI数据平台。",
+      "source_segment_indexes": [
+        314
+      ],
+      "source_segment_ids": [
+        314
+      ]
+    },
+    {
+      "start": 2415.103,
+      "end": 2419.743,
+      "text": "因为我们原先面向传统应用场景的数据平台的话，往往会叫湖仓。",
+      "source_segment_indexes": [
+        315
+      ],
+      "source_segment_ids": [
+        315
+      ]
+    },
+    {
+      "start": 2420.143,
+      "end": 2423.183,
+      "text": "到了AI这个时代的话，我们会把它叫成湖库一体。",
+      "source_segment_indexes": [
+        316
+      ],
+      "source_segment_ids": [
+        316
+      ]
+    },
+    {
+      "start": 2423.503,
+      "end": 2433.423,
+      "text": "它不仅仅说是要解决离线的问题，它需要再离线一体，用这个湖库融合的方式去同时解决在线跟离线一体化的问题。",
+      "source_segment_indexes": [
+        317
+      ],
+      "source_segment_ids": [
+        317
+      ]
+    },
+    {
+      "start": 2433.983,
+      "end": 2437.263,
+      "text": "这个产品呢，它有几个核心组件。",
+      "source_segment_indexes": [
+        318
+      ],
+      "source_segment_ids": [
+        318
+      ]
+    },
+    {
+      "start": 2437.503,
+      "end": 2442.463,
+      "text": "第一个核心组件我们叫Ocean Seek，也就是Ocean Base的AI数据库。",
+      "source_segment_indexes": [
+        319
+      ],
+      "source_segment_ids": [
+        319
+      ]
+    },
+    {
+      "start": 2442.783,
+      "end": 2456.383,
+      "text": "它的定位就是面向AI A卷的场景，解决我们刚才提到的AI A卷对多模态数据的一个处理，AI A卷的一些数据库快照的一些功能，A卷友好以及湖库一体架构。",
+      "source_segment_indexes": [
+        320
+      ],
+      "source_segment_ids": [
+        320
+      ]
+    },
+    {
+      "start": 2456.623,
+      "end": 2459.263,
+      "text": "这是Ocean Seek Ocean Base AI数据库。",
+      "source_segment_indexes": [
+        321
+      ],
+      "source_segment_ids": [
+        321
+      ]
+    },
+    {
+      "start": 2459.583,
+      "end": 2483.423,
+      "text": "那另外一块的话是Ocean Lake，它是以Ocean Seek作为我们的核心引擎，在引入了其他的一些业界主流的开放的引擎的能力，包括Spark Ray，包括Duff等等啊，就把这种ETL的计算的能力跟AI算子的一些能力融入到我们整个的平台里面。",
+      "source_segment_indexes": [
+        322
+      ],
+      "source_segment_ids": [
+        322
+      ]
+    },
+    {
+      "start": 2483.983,
+      "end": 2495.423,
+      "text": "在我们的Ocean Lake里面呢，还有一个非常重要的组件，分为两个部分，一个叫Data Studio，它就是面向这个数据平台的开发者，他去操作数据的Agent。",
+      "source_segment_indexes": [
+        323
+      ],
+      "source_segment_ids": [
+        323
+      ]
+    },
+    {
+      "start": 2495.983,
+      "end": 2506.063,
+      "text": "那可以通过这个Agent去给数据做ETL，去给数据做数据的一些治理，也包括这个数据的一些传输啊等等。",
+      "source_segment_indexes": [
+        324
+      ],
+      "source_segment_ids": [
+        324
+      ]
+    },
+    {
+      "start": 2506.783,
+      "end": 2511.103,
+      "text": "那另外一个呢是面向业务人员的一个Agent叫Data Pilot。",
+      "source_segment_indexes": [
+        325
+      ],
+      "source_segment_ids": [
+        325
+      ]
+    },
+    {
+      "start": 2511.423,
+      "end": 2522.703,
+      "text": "那Data Pilot是给这个业务人员来直接做智能问数，做更因的一些分析，做一些业务人员自己通过自然语言的方式做出自己的报表等等。",
+      "source_segment_indexes": [
+        326
+      ],
+      "source_segment_ids": [
+        326
+      ]
+    },
+    {
+      "start": 2523.583,
+      "end": 2529.983,
+      "text": "我们的这个Data Pilot呢，其实它的一个优势在于说它的准确率特别的高。",
+      "source_segment_indexes": [
+        327
+      ],
+      "source_segment_ids": [
+        327
+      ]
+    },
+    {
+      "start": 2530.223,
+      "end": 2536.383,
+      "text": "它的底层是基于Ocean Base Ontos用本体的方式去做自动的一个语义的建模。",
+      "source_segment_indexes": [
+        328
+      ],
+      "source_segment_ids": [
+        328
+      ]
+    },
+    {
+      "start": 2536.783,
+      "end": 2553.663,
+      "text": "那建模之后呢，我们的Agent它的执行的效率在很多的一些实际的场景里面啊，达到了百分之九十以上，就是真正的满足了生产系统里面由BI转向AI的一个场景的需求，并且在很多的一些保险啊、银行等的一些大的客户里面都得到了落地。",
+      "source_segment_indexes": [
+        329
+      ],
+      "source_segment_ids": [
+        329
+      ]
+    },
+    {
+      "start": 2553.983,
+      "end": 2567.823,
+      "text": "您刚刚提到有很多传统企业的大客户都在使用这个产品，尤其是我觉得数据的准确性这个点非常有意思，能不能讲一下，比如说举几个例子，在哪些场景里面数据的准确性是特别重要的，而这个产品可能是有帮助的？",
+      "source_segment_indexes": [
+        330
+      ],
+      "source_segment_ids": [
+        330
+      ]
+    },
+    {
+      "start": 2568.143,
+      "end": 2577.423,
+      "text": "我们这次发布的产品里面，既包括引擎类的产品，也包括像Ocean Base Data Pilot这种面向面向业务的数据应用类的产品。",
+      "source_segment_indexes": [
+        331
+      ],
+      "source_segment_ids": [
+        331
+      ]
+    },
+    {
+      "start": 2577.743,
+      "end": 2593.663,
+      "text": "那引擎类的产品它最大的一个优势呢，肯定是它的成本一体化的一个能力，支持A卷的一个能力，并且呢，因为一体化的就设计加上Ocean Base的工程能力还是做的比较好的，所以最终我们的这种性价比是特别的高。",
+      "source_segment_indexes": [
+        332
+      ],
+      "source_segment_ids": [
+        332
+      ]
+    },
+    {
+      "start": 2593.743,
+      "end": 2598.383,
+      "text": "那相比其他的一些方案的话，应该来讲都能大幅度的节省我们的硬件。",
+      "source_segment_indexes": [
+        333
+      ],
+      "source_segment_ids": [
+        333
+      ]
+    },
+    {
+      "start": 2598.943,
+      "end": 2601.023,
+      "text": "我们的这种数据应用类的产品叫Data Pilot。",
+      "source_segment_indexes": [
+        334
+      ],
+      "source_segment_ids": [
+        334
+      ]
+    },
+    {
+      "start": 2601.583,
+      "end": 2604.943,
+      "text": "那Data Pilot它的一个核心的亮点，我觉得还是准确率。",
+      "source_segment_indexes": [
+        335
+      ],
+      "source_segment_ids": [
+        335
+      ]
+    },
+    {
+      "start": 2605.503,
+      "end": 2622.303,
+      "text": "不管是冷启动，也就是不需要任何人工的介入，还是说在使用的过程中，通过一些人工配合这种Agent的方式，做了很多的一些本体语义建模之后的最终的生产的准确率，其实它都是业界目前做的比较领先的。",
+      "source_segment_indexes": [
+        336
+      ],
+      "source_segment_ids": [
+        336
+      ]
+    },
+    {
+      "start": 2622.863,
+      "end": 2628.463,
+      "text": "那今天我们Data Pilot已经有很多的一些在金融。",
+      "source_segment_indexes": [
+        337
+      ],
+      "source_segment_ids": [
+        337
+      ]
+    },
+    {
+      "start": 2628.762,
+      "end": 2639.962,
+      "text": "呃，航空、交通等等领域的一些客户，比如说某大型保险公司，他就用我们的 DataPilot 去给他的保险代理人去做这种智能问数。",
+      "source_segment_indexes": [
+        338
+      ],
+      "source_segment_ids": [
+        338
+      ]
+    },
+    {
+      "start": 2640.042,
+      "end": 2644.922,
+      "text": "那今天他的使用我们 DataPilot 的保险代理人可能已经达到了几十万这样的一个量级了。",
+      "source_segment_indexes": [
+        339
+      ],
+      "source_segment_ids": [
+        339
+      ]
+    },
+    {
+      "start": 2645.482,
+      "end": 2652.122,
+      "text": "那也包括这个航空公司，它基本上是有一套的这种 BI 的平台是构建在我们 DataPilot 之上的。",
+      "source_segment_indexes": [
+        340
+      ],
+      "source_segment_ids": [
+        340
+      ]
+    },
+    {
+      "start": 2652.762,
+      "end": 2661.882,
+      "text": "前面我也提到了蚂蚁集团本身它的很多的 AI 转型啊，新的 AI 原生的一些应用，不管是 BI 也好，都是用了我们 OceanBase 的一些产品的。",
+      "source_segment_indexes": [
+        341
+      ],
+      "source_segment_ids": [
+        341
+      ]
+    },
+    {
+      "start": 2662.202,
+      "end": 2671.402,
+      "text": "那通过使用 OceanBase 的一些产品，确实准确率提升了，而且呢，用户很喜欢，访问量也是半年之内提升了将近十倍左右。",
+      "source_segment_indexes": [
+        342
+      ],
+      "source_segment_ids": [
+        342
+      ]
+    },
+    {
+      "start": 2671.642,
+      "end": 2672.522,
+      "text": "嗯，明白。",
+      "source_segment_indexes": [
+        343
+      ],
+      "source_segment_ids": [
+        343
+      ]
+    },
+    {
+      "start": 2672.602,
+      "end": 2679.962,
+      "text": "其实您之前也提到了从 BI 到 AI 的转型，能不能讲一下什么是 BI，然后在这个里面系统是怎么样运作的？",
+      "source_segment_indexes": [
+        344
+      ],
+      "source_segment_ids": [
+        344
+      ]
+    },
+    {
+      "start": 2680.202,
+      "end": 2686.682,
+      "text": "就今天我觉得 AI 啊，它对软件行业它的影响应该是革命式的。",
+      "source_segment_indexes": [
+        345
+      ],
+      "source_segment_ids": [
+        345
+      ]
+    },
+    {
+      "start": 2687.082,
+      "end": 2688.922,
+      "text": "那有几个场景影响会比较大。",
+      "source_segment_indexes": [
+        346
+      ],
+      "source_segment_ids": [
+        346
+      ]
+    },
+    {
+      "start": 2689.002,
+      "end": 2694.842,
+      "text": "那第一个场景肯定是 coding 的场景，第二类场景可能是很多的一些 SaaS 类的场景。",
+      "source_segment_indexes": [
+        347
+      ],
+      "source_segment_ids": [
+        347
+      ]
+    },
+    {
+      "start": 2695.242,
+      "end": 2701.002,
+      "text": "AI 主要的优势其实是帮人提效，或者代替一部分人的一些工作。",
+      "source_segment_indexes": [
+        348
+      ],
+      "source_segment_ids": [
+        348
+      ]
+    },
+    {
+      "start": 2701.162,
+      "end": 2702.842,
+      "text": "原来 SaaS 也是干类似的事情。",
+      "source_segment_indexes": [
+        349
+      ],
+      "source_segment_ids": [
+        349
+      ]
+    },
+    {
+      "start": 2703.162,
+      "end": 2710.602,
+      "text": "那 SaaS 里面有很多的领域，包括客服的一些 SaaS，包括这种 CRM 啊等等这些 SaaS，也包括 BI 这样的一些软件。",
+      "source_segment_indexes": [
+        350
+      ],
+      "source_segment_ids": [
+        350
+      ]
+    },
+    {
+      "start": 2710.682,
+      "end": 2713.962,
+      "text": "BI 原来是帮助企业做商业智能的一些分析嘛。",
+      "source_segment_indexes": [
+        351
+      ],
+      "source_segment_ids": [
+        351
+      ]
+    },
+    {
+      "start": 2714.282,
+      "end": 2721.562,
+      "text": "当这样的一些软件被 Agentify 化之后呢，其实它原有的界面设计的逻辑完全就变成对话框的一个模式。",
+      "source_segment_indexes": [
+        352
+      ],
+      "source_segment_ids": [
+        352
+      ]
+    },
+    {
+      "start": 2721.882,
+      "end": 2726.122,
+      "text": "那原先的 BI 软件，它一般来讲是看固定的一些报表的。",
+      "source_segment_indexes": [
+        353
+      ],
+      "source_segment_ids": [
+        353
+      ]
+    },
+    {
+      "start": 2726.602,
+      "end": 2735.082,
+      "text": "当我有一个新的看报表的需求，我们会给 BI 的开发商或者给公司里面做 BI 软件的研发人员提交一个需求。",
+      "source_segment_indexes": [
+        354
+      ],
+      "source_segment_ids": [
+        354
+      ]
+    },
+    {
+      "start": 2735.322,
+      "end": 2738.922,
+      "text": "比如说过了两个礼拜，他开发了一个界面出来，哎，我就可以去看这个东西了。",
+      "source_segment_indexes": [
+        355
+      ],
+      "source_segment_ids": [
+        355
+      ]
+    },
+    {
+      "start": 2739.322,
+      "end": 2746.842,
+      "text": "那今天有了这种 AI 之后呢，往往我们可能就根据我们的对话按需就把我们想要的能力给做出来了。",
+      "source_segment_indexes": [
+        356
+      ],
+      "source_segment_ids": [
+        356
+      ]
+    },
+    {
+      "start": 2747.322,
+      "end": 2752.202,
+      "text": "相对每个用户他也是开发者，这是 BI 到 AI 的一个转变。",
+      "source_segment_indexes": [
+        357
+      ],
+      "source_segment_ids": [
+        357
+      ]
+    },
+    {
+      "start": 2752.602,
+      "end": 2758.522,
+      "text": "我认为就以后的 BI 全部都会 Agentify 化，它这个改变是会非常非常大的。",
+      "source_segment_indexes": [
+        358
+      ],
+      "source_segment_ids": [
+        358
+      ]
+    },
+    {
+      "start": 2758.842,
+      "end": 2765.082,
+      "text": "蚂蚁集团呢，我们内部原先有大量的一些数仓、问数、看报表的这样的一些需求。",
+      "source_segment_indexes": [
+        359
+      ],
+      "source_segment_ids": [
+        359
+      ]
+    },
+    {
+      "start": 2765.402,
+      "end": 2771.002,
+      "text": "那当我们用 Agentify 化的方式去改变之后呢，第一，大家变得特别的方便。",
+      "source_segment_indexes": [
+        360
+      ],
+      "source_segment_ids": [
+        360
+      ]
+    },
+    {
+      "start": 2771.242,
+      "end": 2777.002,
+      "text": "每个业务人员呢，他不仅仅是研发人员，他可以按需去定制自己的 BI 的报表。",
+      "source_segment_indexes": [
+        361
+      ],
+      "source_segment_ids": [
+        361
+      ]
+    },
+    {
+      "start": 2777.402,
+      "end": 2783.002,
+      "text": "那第二，它发生了这个变化之后呢，用户的访问量大幅度的提升。",
+      "source_segment_indexes": [
+        362
+      ],
+      "source_segment_ids": [
+        362
+      ]
+    },
+    {
+      "start": 2783.402,
+      "end": 2787.322,
+      "text": "不到半年的时间啊，我们这一类系统的访问量就提升了十倍。",
+      "source_segment_indexes": [
+        363
+      ],
+      "source_segment_ids": [
+        363
+      ]
+    },
+    {
+      "start": 2787.642,
+      "end": 2787.962,
+      "text": "明白。",
+      "source_segment_indexes": [
+        364
+      ],
+      "source_segment_ids": [
+        364
+      ]
+    },
+    {
+      "start": 2788.282,
+      "end": 2793.882,
+      "text": "其实我们刚才提到了很多全球范围内的竞争对手啊，就包括最大的数据供应商。",
+      "source_segment_indexes": [
+        365
+      ],
+      "source_segment_ids": [
+        365
+      ]
+    },
+    {
+      "start": 2794.122,
+      "end": 2800.922,
+      "text": "您能不能讲一下 OceanBase 在整个行业里面，您觉得它和刚才我们提到这些公司最大的区别是什么？",
+      "source_segment_indexes": [
+        366
+      ],
+      "source_segment_ids": [
+        366
+      ]
+    },
+    {
+      "start": 2801.002,
+      "end": 2802.282,
+      "text": "您最大的竞争优势是什么？",
+      "source_segment_indexes": [
+        367
+      ],
+      "source_segment_ids": [
+        367
+      ]
+    },
+    {
+      "start": 2802.842,
+      "end": 2810.762,
+      "text": "OceanBase 在全球范围之内的话，我们对标的一些产品，主要可能是包括 Oracle、包括 DataBricks、Snowflake 等等。",
+      "source_segment_indexes": [
+        368
+      ],
+      "source_segment_ids": [
+        368
+      ]
+    },
+    {
+      "start": 2811.562,
+      "end": 2818.362,
+      "text": "我觉得这些厂商大家都有自己特别擅长的一些方面啊，而且有很多我觉得也非常值得 OceanBase 学习。",
+      "source_segment_indexes": [
+        369
+      ],
+      "source_segment_ids": [
+        369
+      ]
+    },
+    {
+      "start": 2819.002,
+      "end": 2822.682,
+      "text": "OceanBase 我们最近的 Data 加 AI 的产品主要对标还是 DataBricks。",
+      "source_segment_indexes": [
+        370
+      ],
+      "source_segment_ids": [
+        370
+      ]
+    },
+    {
+      "start": 2823.082,
+      "end": 2829.882,
+      "text": "我觉得我们跟 DataBricks 的一个核心的差异化在于说 OceanBase 原先呢，它是做分布式的事物处理的。",
+      "source_segment_indexes": [
+        371
+      ],
+      "source_segment_ids": [
+        371
+      ]
+    },
+    {
+      "start": 2830.202,
+      "end": 2836.202,
+      "text": "我们相当于说从原来的这个交易型数据库往数据仓库、数据湖这个方向走，由在线往离线走。",
+      "source_segment_indexes": [
+        372
+      ],
+      "source_segment_ids": [
+        372
+      ]
+    },
+    {
+      "start": 2837.002,
+      "end": 2842.842,
+      "text": "那我们在这种高并发的处理，尤其是海量数据高并发保证一致性的处理，肯定是全球最强的。",
+      "source_segment_indexes": [
+        373
+      ],
+      "source_segment_ids": [
+        373
+      ]
+    },
+    {
+      "start": 2843.322,
+      "end": 2847.962,
+      "text": "但是我们在湖啊、仓啊等等这些能力啊，我们肯定是新增的一些能力。",
+      "source_segment_indexes": [
+        374
+      ],
+      "source_segment_ids": [
+        374
+      ]
+    },
+    {
+      "start": 2848.442,
+      "end": 2860.202,
+      "text": "像 DataBricks 的话，它原先是基于 Spark 去做这种 ETL，它肯定是在数据湖，也包括 LakeHouse 数据仓库、湖仓一体等等这些能力，它是业界里面目前做的最好的。",
+      "source_segment_indexes": [
+        375
+      ],
+      "source_segment_ids": [
+        375
+      ]
+    },
+    {
+      "start": 2861.002,
+      "end": 2869.722,
+      "text": "但是呢，它现在在由离线部分往在线部分去走，去做 LakeBase，它的在线部分肯定它做的时间相对来讲是比较短的。",
+      "source_segment_indexes": [
+        376
+      ],
+      "source_segment_ids": [
+        376
+      ]
+    },
+    {
+      "start": 2870.134,
+      "end": 2874.214,
+      "text": "所以我觉得还是不同的厂商各有自己的看家本领吧。",
+      "source_segment_indexes": [
+        377
+      ],
+      "source_segment_ids": [
+        377
+      ]
+    },
+    {
+      "start": 2874.454,
+      "end": 2882.054,
+      "text": "您觉得对你们来说，从分布式数据库转型到现在这样一个湖仓一体的AI数据平台，最大的挑战是什么？",
+      "source_segment_indexes": [
+        378
+      ],
+      "source_segment_ids": [
+        378
+      ]
+    },
+    {
+      "start": 2882.374,
+      "end": 2892.854,
+      "text": "我们是从分布式数据库转型到湖库一体的AI数据平台，就我们希望真的能解决这种在离线融合的问题，来去适应AI A卷的需求。",
+      "source_segment_indexes": [
+        379
+      ],
+      "source_segment_ids": [
+        379
+      ]
+    },
+    {
+      "start": 2893.334,
+      "end": 2898.934,
+      "text": "首先从组织的角度来讲啊，其实一个很大的挑战是要改变这个团队的惯性。",
+      "source_segment_indexes": [
+        380
+      ],
+      "source_segment_ids": [
+        380
+      ]
+    },
+    {
+      "start": 2899.334,
+      "end": 2908.934,
+      "text": "它改变团队的惯性不仅仅是一些技术问题，我觉得从技术的角度，其实分布式的OLTP型的数据库基本上是业界最难的。",
+      "source_segment_indexes": [
+        381
+      ],
+      "source_segment_ids": [
+        381
+      ]
+    },
+    {
+      "start": 2909.174,
+      "end": 2913.494,
+      "text": "它没有所谓的湖仓一体的技术，它有很高的壁垒，对于OceanBase来讲。",
+      "source_segment_indexes": [
+        382
+      ],
+      "source_segment_ids": [
+        382
+      ]
+    },
+    {
+      "start": 2913.894,
+      "end": 2920.614,
+      "text": "但是组织的惯性很大，所以呢，为了去解决组织的惯性呢，我们甚至做了团队上很大的一些调整。",
+      "source_segment_indexes": [
+        383
+      ],
+      "source_segment_ids": [
+        383
+      ]
+    },
+    {
+      "start": 2920.614,
+      "end": 2934.694,
+      "text": "我们会把这个团队拆分成两部分，一部分还是做原有的事务型的数据库，那另外一部分呢，它会去做面向A卷的湖库一体的平台，来去自上而下的直接把组织的惯性给改变掉。",
+      "source_segment_indexes": [
+        384
+      ],
+      "source_segment_ids": [
+        384
+      ]
+    },
+    {
+      "start": 2935.334,
+      "end": 2946.374,
+      "text": "我们其实今年也做了，一方面啊，我们在提供很多的AI的产品，那另外一个方面呢，我们的组织其实也在进行大量的AI的一些转型。",
+      "source_segment_indexes": [
+        385
+      ],
+      "source_segment_ids": [
+        385
+      ]
+    },
+    {
+      "start": 2946.694,
+      "end": 2953.734,
+      "text": "比如说我们也在大量应用AI coding了，那今天OceanBase我们的代码基本上肯定是百分之百都是AI写的。",
+      "source_segment_indexes": [
+        386
+      ],
+      "source_segment_ids": [
+        386
+      ]
+    },
+    {
+      "start": 2953.814,
+      "end": 2960.534,
+      "text": "当然了，我们可能是人工来确认，人工来review的，尤其是核心的一些代码，基本上还是全是要靠人工的。",
+      "source_segment_indexes": [
+        387
+      ],
+      "source_segment_ids": [
+        387
+      ]
+    },
+    {
+      "start": 2960.934,
+      "end": 2963.414,
+      "text": "我们的效率应该来讲也是有了质的飞跃的。",
+      "source_segment_indexes": [
+        388
+      ],
+      "source_segment_ids": [
+        388
+      ]
+    },
+    {
+      "start": 2963.894,
+      "end": 2980.214,
+      "text": "可以举个例子啊，今年年底的时候我们要做明年的预算，对我来讲最大的挑战就是研发服务器需要特别多，因为我们的效率倍数级的提升，那服务器不能倍数级的提升，所以我们也在做大量的研发服务器本身的优化的工作。",
+      "source_segment_indexes": [
+        389
+      ],
+      "source_segment_ids": [
+        389
+      ]
+    },
+    {
+      "start": 2980.694,
+      "end": 2988.214,
+      "text": "OceanBase最近有在启动独立的外部融资，这个和刚才提到的需要新的服务器，需要更多的资金有关系吗？",
+      "source_segment_indexes": [
+        390
+      ],
+      "source_segment_ids": [
+        390
+      ]
+    },
+    {
+      "start": 2988.454,
+      "end": 2996.454,
+      "text": "这个没关系，没关系，因为这种服务器的资金，这个研发服务器那还是偏少的，就不算什么，对，嗯嗯。",
+      "source_segment_indexes": [
+        391
+      ],
+      "source_segment_ids": [
+        391
+      ]
+    },
+    {
+      "start": 2996.534,
+      "end": 3000.054,
+      "text": "但是我们需要做很多的优化来确保我们是真的做到了最优。",
+      "source_segment_indexes": [
+        392
+      ],
+      "source_segment_ids": [
+        392
+      ]
+    },
+    {
+      "start": 3000.774,
+      "end": 3013.014,
+      "text": "主要的一个点在说就是AI来了之后，不管是研发呀，还是企业去用AI以后，以后它对存储跟对CPU的使用，包括GPU的使用会有大幅度的增加，这个趋势是不会变的。",
+      "source_segment_indexes": [
+        393
+      ],
+      "source_segment_ids": [
+        393
+      ]
+    },
+    {
+      "start": 3013.654,
+      "end": 3018.214,
+      "text": "所以OceanBase我们自己有一个设计目标，就一定要追求低硬件成本。",
+      "source_segment_indexes": [
+        394
+      ],
+      "source_segment_ids": [
+        394
+      ]
+    },
+    {
+      "start": 3018.534,
+      "end": 3020.854,
+      "text": "这个东西做好了，我们认为就是杀手锏。",
+      "source_segment_indexes": [
+        395
+      ],
+      "source_segment_ids": [
+        395
+      ]
+    },
+    {
+      "start": 3021.014,
+      "end": 3023.974,
+      "text": "老钱，可以讲一下独立外部融资现在的一个进展吗？",
+      "source_segment_indexes": [
+        396
+      ],
+      "source_segment_ids": [
+        396
+      ]
+    },
+    {
+      "start": 3024.054,
+      "end": 3026.214,
+      "text": "或者就是为什么要进行这样一个外部融资？",
+      "source_segment_indexes": [
+        397
+      ],
+      "source_segment_ids": [
+        397
+      ]
+    },
+    {
+      "start": 3026.694,
+      "end": 3033.494,
+      "text": "OceanBase呢，我们是二零一零年诞生嘛，到现在应该是十五六年的一个发展的一个历程了。",
+      "source_segment_indexes": [
+        398
+      ],
+      "source_segment_ids": [
+        398
+      ]
+    },
+    {
+      "start": 3033.894,
+      "end": 3039.814,
+      "text": "我就被这家公司，其实在二零二零年的六月一号就正式从蚂蚁里面算是业务独立出来了。",
+      "source_segment_indexes": [
+        399
+      ],
+      "source_segment_ids": [
+        399
+      ]
+    },
+    {
+      "start": 3040.054,
+      "end": 3043.574,
+      "text": "我们独立做商业化的运作，其实也有五六年的一个时间。",
+      "source_segment_indexes": [
+        400
+      ],
+      "source_segment_ids": [
+        400
+      ]
+    },
+    {
+      "start": 3043.974,
+      "end": 3049.094,
+      "text": "那我们这家公司的使命，或者说我们还是想成为AI时代的数据基础设施的。",
+      "source_segment_indexes": [
+        401
+      ],
+      "source_segment_ids": [
+        401
+      ]
+    },
+    {
+      "start": 3049.414,
+      "end": 3060.054,
+      "text": "那为了去完成这件事情的话，我们肯定会在全球范围之内，不管是产品还是业务，我们都会做一些更长远、更aggressive的一些布局。",
+      "source_segment_indexes": [
+        402
+      ],
+      "source_segment_ids": [
+        402
+      ]
+    },
+    {
+      "start": 3060.374,
+      "end": 3064.134,
+      "text": "那为了做这些事情，我们当然也需要一些资本的助力。",
+      "source_segment_indexes": [
+        403
+      ],
+      "source_segment_ids": [
+        403
+      ]
+    },
+    {
+      "start": 3064.294,
+      "end": 3070.534,
+      "text": "其实资本的助力不仅仅是解决我们的现金流的问题，那也是解决我们的人才吸引的问题。",
+      "source_segment_indexes": [
+        404
+      ],
+      "source_segment_ids": [
+        404
+      ]
+    },
+    {
+      "start": 3071.094,
+      "end": 3076.294,
+      "text": "所以我们需要用这样的一些资本的手段，来去最终达成我们的长远的目标。",
+      "source_segment_indexes": [
+        405
+      ],
+      "source_segment_ids": [
+        405
+      ]
+    },
+    {
+      "start": 3076.534,
+      "end": 3077.334,
+      "text": "对，我觉得非常好。",
+      "source_segment_indexes": [
+        406
+      ],
+      "source_segment_ids": [
+        406
+      ]
+    },
+    {
+      "start": 3077.494,
+      "end": 3082.534,
+      "text": "而且这也让我想到了OceanBase是二零二一年开始全面开源的是吗？",
+      "source_segment_indexes": [
+        407
+      ],
+      "source_segment_ids": [
+        407
+      ]
+    },
+    {
+      "start": 3082.534,
+      "end": 3085.254,
+      "text": "就是中间有经历过闭源的这样一段时间。",
+      "source_segment_indexes": [
+        408
+      ],
+      "source_segment_ids": [
+        408
+      ]
+    },
+    {
+      "start": 3085.494,
+      "end": 3092.534,
+      "text": "所以其实开源是不是也和作为一个面向所有企业的这样一个基础设施是有关系的？",
+      "source_segment_indexes": [
+        409
+      ],
+      "source_segment_ids": [
+        409
+      ]
+    },
+    {
+      "start": 3092.614,
+      "end": 3095.414,
+      "text": "对你们来说，可能也是扩大业务的这样一种方式。",
+      "source_segment_indexes": [
+        410
+      ],
+      "source_segment_ids": [
+        410
+      ]
+    },
+    {
+      "start": 3095.654,
+      "end": 3104.054,
+      "text": "对，谈到开源哈，如果OceanBase的目标只是支持好蚂蚁内部，就像二零二零年之前，其实开不开源无所谓，没有必要。",
+      "source_segment_indexes": [
+        411
+      ],
+      "source_segment_ids": [
+        411
+      ]
+    },
+    {
+      "start": 3104.694,
+      "end": 3107.654,
+      "text": "那当我们的目标变成去服务全球的时候呢？",
+      "source_segment_indexes": [
+        412
+      ],
+      "source_segment_ids": [
+        412
+      ]
+    },
+    {
+      "start": 3107.974,
+      "end": 3113.814,
+      "text": "因为我们是一个基础设施，基础设施最难解决的一个问题是开发者跟企业的信任的问题。",
+      "source_segment_indexes": [
+        413
+      ],
+      "source_segment_ids": [
+        413
+      ]
+    },
+    {
+      "start": 3114.244,
+      "end": 3122.164,
+      "text": "尤其是今天的这种 geopolitics，我们还要做全球的生意，这个信任的问题，它是第一个必须解决的卡点问题。",
+      "source_segment_indexes": [
+        414
+      ],
+      "source_segment_ids": [
+        414
+      ]
+    },
+    {
+      "start": 3122.724,
+      "end": 3127.764,
+      "text": "那开源，它对于我们去解决信任问题，肯定是非常大的一个助力。",
+      "source_segment_indexes": [
+        415
+      ],
+      "source_segment_ids": [
+        415
+      ]
+    },
+    {
+      "start": 3127.844,
+      "end": 3132.884,
+      "text": "我觉得开源今天也不仅仅是OceanBase的战略，它也是我们国家的一个战略。",
+      "source_segment_indexes": [
+        416
+      ],
+      "source_segment_ids": [
+        416
+      ]
+    },
+    {
+      "start": 3133.284,
+      "end": 3142.244,
+      "text": "就我们中国的软件行业或者其他的一些行业，我觉得要真的站在这个世界主流的舞台，一定是要更加开源开放的。",
+      "source_segment_indexes": [
+        417
+      ],
+      "source_segment_ids": [
+        417
+      ]
+    },
+    {
+      "start": 3142.804,
+      "end": 3147.925,
+      "text": "那从我们的商业的角度来讲呢，开源本身也是让我们的商业发展的更快。",
+      "source_segment_indexes": [
+        418
+      ],
+      "source_segment_ids": [
+        418
+      ]
+    },
+    {
+      "start": 3148.404,
+      "end": 3155.124,
+      "text": "因为当有越来越多的用户去使用OceanBase的时候，它自然而然就会转化为OceanBase的商业用户。",
+      "source_segment_indexes": [
+        419
+      ],
+      "source_segment_ids": [
+        419
+      ]
+    },
+    {
+      "start": 3155.604,
+      "end": 3163.844,
+      "text": "因为在使用的过程中，他们会发现OceanBase的成本、性能、一体化的一些能力，它解决了它的问题。",
+      "source_segment_indexes": [
+        420
+      ],
+      "source_segment_ids": [
+        420
+      ]
+    },
+    {
+      "start": 3164.324,
+      "end": 3174.884,
+      "text": "当它解决了这些问题，能够帮助用户，比如说把硬件成本降低到它原来的二分之一的时候，它付出一些软件成本得到更好的服务，它变成理所当然的一件事情。",
+      "source_segment_indexes": [
+        421
+      ],
+      "source_segment_ids": [
+        421
+      ]
+    },
+    {
+      "start": 3175.044,
+      "end": 3177.364,
+      "text": "目前有看到这样的一个数据吗？",
+      "source_segment_indexes": [
+        422
+      ],
+      "source_segment_ids": [
+        422
+      ]
+    },
+    {
+      "start": 3177.364,
+      "end": 3179.364,
+      "text": "就是很多用户可能是这样做的。",
+      "source_segment_indexes": [
+        423
+      ],
+      "source_segment_ids": [
+        423
+      ]
+    },
+    {
+      "start": 3179.604,
+      "end": 3197.764,
+      "text": "OceanBase因为我们的存储引擎的一些设计啊，使得我们相比传统的，比如说MySQL或者Oracle这样的一些数据库，在使用量达到一定规模的时候，可能需要个几十台的服务器，就这样的一个应用规模的时候，我们都能降低百分之三十到百分之五十以上整体的TCO。",
+      "source_segment_indexes": [
+        424
+      ],
+      "source_segment_ids": [
+        424
+      ]
+    },
+    {
+      "start": 3198.164,
+      "end": 3202.724,
+      "text": "我们的存储成本更是降低了百分之七十，在大部分的主流的场景。",
+      "source_segment_indexes": [
+        425
+      ],
+      "source_segment_ids": [
+        425
+      ]
+    },
+    {
+      "start": 3203.284,
+      "end": 3211.284,
+      "text": "所以很多的客户呢，他使用OceanBase之后，他发现即使我们用了OceanBase的商业服务，它相比原有的开源数据库，它的成本也大幅降低。",
+      "source_segment_indexes": [
+        426
+      ],
+      "source_segment_ids": [
+        426
+      ]
+    },
+    {
+      "start": 3211.764,
+      "end": 3220.084,
+      "text": "所以他越用就觉得越好用，他就觉得越依赖这个OceanBase，也就需要我们的服务，需要我们的公有云，需要我们的商业版等等。",
+      "source_segment_indexes": [
+        427
+      ],
+      "source_segment_ids": [
+        427
+      ]
+    },
+    {
+      "start": 3220.724,
+      "end": 3227.044,
+      "text": "其实我们也非常愿意跟我们的开源客户啊，或者是有的是开源的用户去一起去共创。",
+      "source_segment_indexes": [
+        428
+      ],
+      "source_segment_ids": [
+        428
+      ]
+    },
+    {
+      "start": 3227.364,
+      "end": 3234.884,
+      "text": "因为数据库还有一个特点在于说，它的需求其实是在客户里面挖掘出来的，而且好的数据库都是用出来的。",
+      "source_segment_indexes": [
+        429
+      ],
+      "source_segment_ids": [
+        429
+      ]
+    },
+    {
+      "start": 3235.284,
+      "end": 3241.204,
+      "text": "所以很多的客户呢，他不仅仅是用户，也是OceanBase在外部的开发团队的一员。",
+      "source_segment_indexes": [
+        430
+      ],
+      "source_segment_ids": [
+        430
+      ]
+    },
+    {
+      "start": 3241.604,
+      "end": 3245.684,
+      "text": "对，就是通过用户的反馈是有不断的改进的吗？",
+      "source_segment_indexes": [
+        431
+      ],
+      "source_segment_ids": [
+        431
+      ]
+    },
+    {
+      "start": 3245.684,
+      "end": 3246.084,
+      "text": "还是？",
+      "source_segment_indexes": [
+        432
+      ],
+      "source_segment_ids": [
+        432
+      ]
+    },
+    {
+      "start": 3246.244,
+      "end": 3255.445,
+      "text": "一个是通过用户的反馈，另外的话也有一部分的用户他会因为他的一些需求参与到OceanBase的开源社区里面，然后自己直接写代码，两类都有。",
+      "source_segment_indexes": [
+        433
+      ],
+      "source_segment_ids": [
+        433
+      ]
+    },
+    {
+      "start": 3256.005,
+      "end": 3257.124,
+      "text": "嗯，明白。",
+      "source_segment_indexes": [
+        434
+      ],
+      "source_segment_ids": [
+        434
+      ]
+    },
+    {
+      "start": 3257.445,
+      "end": 3261.524,
+      "text": "那您刚才提到，其实OceanBase已经独立商业运营大概五六年了。",
+      "source_segment_indexes": [
+        435
+      ],
+      "source_segment_ids": [
+        435
+      ]
+    },
+    {
+      "start": 3261.764,
+      "end": 3267.524,
+      "text": "那在这个情况下，就是是怎么处理，比如说支付宝还有双十一的一些内部数据的呢？",
+      "source_segment_indexes": [
+        436
+      ],
+      "source_segment_ids": [
+        436
+      ]
+    },
+    {
+      "start": 3267.684,
+      "end": 3271.204,
+      "text": "这个就是OceanBase跟支付宝之间的一个关系了。",
+      "source_segment_indexes": [
+        437
+      ],
+      "source_segment_ids": [
+        437
+      ]
+    },
+    {
+      "start": 3271.204,
+      "end": 3275.925,
+      "text": "首先，确实我们是支付宝，也就是它的母公司叫蚂蚁集团孵化出来的。",
+      "source_segment_indexes": [
+        438
+      ],
+      "source_segment_ids": [
+        438
+      ]
+    },
+    {
+      "start": 3276.404,
+      "end": 3279.844,
+      "text": "所以呢，我们肯定是有很多的相似之处啊。",
+      "source_segment_indexes": [
+        439
+      ],
+      "source_segment_ids": [
+        439
+      ]
+    },
+    {
+      "start": 3280.005,
+      "end": 3291.044,
+      "text": "那另外一个方面呢，到今天独立之后呢，OceanBase也在给支付宝提供服务，并且呢，支付宝也会用一个合理的价格给OceanBase付费。",
+      "source_segment_indexes": [
+        440
+      ],
+      "source_segment_ids": [
+        440
+      ]
+    },
+    {
+      "start": 3291.524,
+      "end": 3298.244,
+      "text": "对，所以它是一个既是母公司，也是一个这个对它的业务是一个互惠互利助力的一个过程。",
+      "source_segment_indexes": [
+        441
+      ],
+      "source_segment_ids": [
+        441
+      ]
+    },
+    {
+      "start": 3298.644,
+      "end": 3307.284,
+      "text": "全球化的策略和刚才我们所说的开源其实是相辅相成的，是通过开源去做到全球化，然后再去把客户可能转化为商业客户。",
+      "source_segment_indexes": [
+        442
+      ],
+      "source_segment_ids": [
+        442
+      ]
+    },
+    {
+      "start": 3307.604,
+      "end": 3316.804,
+      "text": "我觉得第一是全球化的策略肯定是开源跟商业结合的一个模式，因为开源能够比较好的助力全球化解决客户信任的问题。",
+      "source_segment_indexes": [
+        443
+      ],
+      "source_segment_ids": [
+        443
+      ]
+    },
+    {
+      "start": 3317.204,
+      "end": 3326.244,
+      "text": "而且全球化因为涉及到大量比较分散的国家嘛，那要有比较好的一些技术品牌，能够大幅降低我们前面的一些销售成本。",
+      "source_segment_indexes": [
+        444
+      ],
+      "source_segment_ids": [
+        444
+      ]
+    },
+    {
+      "start": 3326.564,
+      "end": 3328.804,
+      "text": "嗯，好，那谢谢杨总加入我们的节目，感谢。",
+      "source_segment_indexes": [
+        445
+      ],
+      "source_segment_ids": [
+        445
+      ]
+    },
+    {
+      "start": 3329.044,
+      "end": 3329.764,
+      "text": "好，谢谢一文。",
+      "source_segment_indexes": [
+        446
+      ],
+      "source_segment_ids": [
+        446
+      ]
+    },
+    {
+      "start": 3333.124,
+      "end": 3337.925,
+      "text": "好了，以上就是我们这期播客的全部内容了，谢谢大家，那我们下次再见了。",
+      "source_segment_indexes": [
+        447
+      ],
+      "source_segment_ids": [
+        447
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "start": 0.0,
+      "end": 32.8,
+      "text": "AI来了之后，不管是研发呀，还是企业去用AI呀，以后它对存储跟对CPU的使用，包括GPU的使用，会有大幅度的增加，这个趋势是不会变的。所以OceanBase我们自己有一个设计目标，就一定要追求低硬件成本，这个东西做好了，我们认为就是杀手锏。就我们中国的软件行业或者其他的一些行业，我觉得要真的站在这个世界主流的舞台，一定是要更加开源开放的。Hello，大家好，欢迎回到硅谷幺零幺，我是易文。",
+      "refined_segment_indexes": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "start": 33.28,
+      "end": 68.24,
+      "text": "说到AI基础设施，大家首先想到的可能是芯片、算力和数据中心，但其实企业每天都在用的数据库也在经历一轮变化。越来越多的工作交给A镇之后，它怎么找到数据、用好数据，成了数据库厂商需要解决的新问题。比如在一个交易过程中，它需要主动理解需求、比较商品、查库存、再调用工具下单。这个过程中，它还需要看懂多模态数据、储存上下文记忆。这些任务涉及的数据，过去往往分散在不同的系统里。现在越来越多的厂商开始把这些能力整合起来。",
+      "refined_segment_indexes": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "start": 68.72,
+      "end": 103.68,
+      "text": "做大数据分析的DataBricks推出了在线数据库LakeBase，Snowflake收购了Crunchy Data，扩展PostgreSQL数据库业务。原本做交易数据库的公司，也在加强分析、搜索和多模态处理能力。原来分工不同的厂商，如今也有了越来越多的交集。全球数据库市场的年收入已经超过千亿美元。A镇会让企业在数据上花更多钱吗？这笔钱会流向哪些公司呢？AI时代企业需要的数据平台又究竟是什么样的？带着这些问题，这期我们请到了OceanBase的CTO杨传辉。",
+      "refined_segment_indexes": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "start": 104.16,
+      "end": 137.68,
+      "text": "OceanBase是国内有代表性的分布式数据库厂商之一，从蚂蚁的支付和金融场景中发展起来，如今也完成了AI数据平台的转型。我们想和他聊聊数据库行业这一轮变化到底发生在哪里，又有哪些值得关注的新机会。这期节目录制于十一月下旬，十二月一日，恒生电子发布公告，参与蚂蚁集团旗下OceanBase的A一轮融资。OceanBase的首轮融资目前已经接近尾声，总额有望超过四十亿元，创下中国数据库行业单轮融资规模的新纪录。",
+      "refined_segment_indexes": [
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "start": 138.08,
+      "end": 172.72,
+      "text": "这轮投资由超过二十家知名机构参与，全部完成后，投后估值有望超过二百四十亿元。这是OceanBase自二零二零年启动商业化以来的首次对外融资。这意味着在模型和算力之后，数据正在成为AI产业新的投资焦点。比如今年八月，DataBricks完成新一轮融资时，估值已经达到一千九百亿美元。市场正在用真金白银奖励那些长期专注技术价值的公司。那中美市场有什么不一样呢？OceanBase这轮融资对中国市场又有什么意义？",
+      "refined_segment_indexes": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "start": 173.12,
+      "end": 175.2,
+      "text": "以下就是我和杨传辉的对话。",
+      "refined_segment_indexes": [
+        29
+      ]
+    },
+    {
+      "start": 179.52,
+      "end": 210.08,
+      "text": "杨老师介绍一下自己吧。我是杨传辉，我是二零一零年左右加入到蚂蚁集团，然后呢，一直在做OceanBase的数据库的一个研发工作。那OceanBase呢，之前是一个分布式的数据库，到现在呢，我们除了做这个数据库业务本身之外啊，也在做一些数据加AI的一些底层的基础设施。明白，那我们就从数据库这个概念以及数据库这个产业现在大概是一个什么样的版图来开始聊吧。",
+      "refined_segment_indexes": [
+        30,
+        31,
+        32,
+        33
+      ]
+    },
+    {
+      "start": 210.4,
+      "end": 236.96,
+      "text": "您要不要先给可能不太了解的观众解释一下数据库说的是什么，然后它在这个AI基础设施当中扮演一个什么样的角色呢？呃，传统的IT架构啊，它其实是以数据库作为中心的。那数据库呢，基本上分成两类，第一类是用来做交易的数据库叫OLTP，那第二类呢是用来做分析的数据库叫OLAP。举个例子啊，比如说我们在",
+      "refined_segment_indexes": [
+        34,
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "start": 237.264,
+      "end": 269.664,
+      "text": "电商网站上去购物，或者在支付宝里面可能付一笔钱，那底下就要有一个软件，一个基础设施去做记账，甚至做一些算账。那这样的软件呢，它要考虑高并发，要考虑数据的一致性，数据不能丢，要准确。这个基础设施就叫数据库。那同时呢，这个每家企业肯定它每天啊都需要对它产生了大量的数据做一些分析，比如说给企业的高管去做报表。那这样的一个数据库呢，叫分析型的OLAP的数据库。",
+      "refined_segment_indexes": [
+        38,
+        39,
+        40,
+        41,
+        42
+      ]
+    },
+    {
+      "start": 270.224,
+      "end": 302.384,
+      "text": "那到了AI时代呢，有一个很大的变化在于有了大模型。所以呢，原先的IT架构啊是以数据库作为中心，应用是构建在数据库之上的。那到了AI时代呢，应用它更多是构建在数据加模型之上的。一方面既要有原来的数据库的这个数据处理的能力，那另一方面呢，也需要把模型的能力给融入进去。那其实我们讲到数据库产业啊，我们可能平时听到的比较多的是像DataBricks和Snowflake这样的两家公司。",
+      "refined_segment_indexes": [
+        43,
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    {
+      "start": 302.384,
+      "end": 334.064,
+      "text": "然后这两家公司呢，它其实也是在美国最直接的一个竞争对手。但同时呢，也有比较传统的公司，比如说像Oracle还有像MongoDB，他们也是围绕着企业数据做生意的。能不能请尹老师带我们理解一下整个数据库的产业的架构到底是怎么样的？我们可能需要从哪些不同的维度切入去理解刚才我们提到的这些数据库的供应商呢？嗯，这个数据库的产业基本上就是数据库的两种分类了。就第一种是这种交易型的数据库。交易型的数据库呢，它最典型的代表就是Oracle。",
+      "refined_segment_indexes": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "start": 334.224,
+      "end": 360.384,
+      "text": "Oracle应该是全球商业做的最成功的一家数据库的公司，市值肯定也是几千亿美金这样的一个量级。那另外一类就是刚才讲的做分析的数据库。分析的话，有的人会叫数据仓库，有的人会叫数据湖。数据湖的话是最近几年提出来的一个概念，它跟数据仓库的话做的事情还是比较相似的，就由数据仓库到大数据，只不过呢底层的架构会有一些不同。",
+      "refined_segment_indexes": [
+        55,
+        56,
+        57,
+        58
+      ]
+    },
+    {
+      "start": 360.704,
+      "end": 390.544,
+      "text": "数据湖的架构呢，它会更加开放一点，它相当于说我们会定义一种可以开放共享的数据的格式，然后被很多的不同的计算引擎去做共享。那数据仓库的话，往往可能是自己定义自己的数据格式。那整个数据库产业它是非常大的，肯定是超过千亿美金以上的一个产业。所以这里面的很多的公司，不管是闭源的，还有开源的数据库、数据仓库，其实每家企业都做的很不错。",
+      "refined_segment_indexes": [
+        59,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "start": 391.344,
+      "end": 424.384,
+      "text": "呃，分析型的数据库的话，包括这种大数据处理系统，比如说DataBricks，那一方面它会有它自己的开源的组件叫Spark。那另外一个方面的话，这家商业公司的话，它会基于Spark做一些商业化的产品，包括呢优化版的Spark，也包括跟这种数据处理相关的一系列的数据跟AI相关的软件。所以现在每个数据库的这个供应商都是有数据库本身，然后这个是可以有开源可以有闭源的，然后他们在这个之上是有提供产品的。",
+      "refined_segment_indexes": [
+        63,
+        64,
+        65
+      ]
+    },
+    {
+      "start": 424.384,
+      "end": 456.544,
+      "text": "现在的可能我理解这样一个商业模式是每家公司都是这样的是吗？就基本上中美这两个国家的主流数据库厂商啊，其实都是类似的这样的提供完整数据解决方案的一个模式。它的底层肯定会有一个引擎，这个引擎的话，以前可能是闭源的，比如说Oracle，因为它是几十年前的一个公司。但是比较新的一些公司肯定是一个开源的一个引擎。那基于开源引擎之上呢，它会有各种各样的一些数据跟AI相关的一些产品，比如说这种DataBricks或者Snowflake。",
+      "refined_segment_indexes": [
+        66,
+        67,
+        68,
+        69,
+        70
+      ]
+    },
+    {
+      "start": 457.344,
+      "end": 486.396,
+      "text": "那一方面它有它的数据库或者是数据湖这个大数据的一个处理引擎。那另外一方面呢，它也会有一些这种数据加AI的一些产品，DataBricks叫DataBricks Genie，然后Snowflake叫Snowflake Cortex。因为到了这个AI时代啊，客户啊，他往往想要的是一个效果。他因为想要效果的话，所以呢，他希望能提供一个端到端的服务，而不仅仅是很小的一个组件。",
+      "refined_segment_indexes": [
+        71,
+        72,
+        73,
+        74
+      ]
+    },
+    {
+      "start": 486.636,
+      "end": 519.756,
+      "text": "就是我们刚才提到的这种不同的类型，就比如说像交易，还有分析，还有这些向量啊、搜索这样的数据库。所以他们都是服务什么样的客户的呢？就是这里面有一个非常明确的区分嘛。这种每一个厂商他们的目标都是非常具体的业务，还是说这个中间即使在AI之前也是有很多的融合和一体化的？其实每一个客户都需要用到数据库。那对于商业公司来讲的话，商业价值最大的那些客户肯定是一些这种中等或者是一些大型的客户。",
+      "refined_segment_indexes": [
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ]
+    },
+    {
+      "start": 520.156,
+      "end": 551.676,
+      "text": "小型的客户的话，更多会通过比如说公有云的方式，它能规模化的去服务。那因为数据库分成很多种不同的种类嘛，它主要不是根据客户类型去分的，而是根据客户的业务场景去区分的。就任何一家客户，他既有做交易的场景，也有做这种分析的场景，也有说我要处理一下文档，我可能要做一些搜索的一些系统，或者说我要做一些这种向量化呀，做一些文档处理啊，可能要把它向量化、图片处理啊等等。不同的场景以前就选了不同的专用的数据库了。",
+      "refined_segment_indexes": [
+        81,
+        82,
+        83,
+        84
+      ]
+    },
+    {
+      "start": 552.156,
+      "end": 585.756,
+      "text": "但是每一家数据库的能力都变得越来越强，大家都想去增加更多的一些功能。因为从AI的角度来讲，尤其是Agent，Agent的话，它其实不太care下面的基础设施到底是选A还是选B，它更多看重的是整个的基础设施的效果，比如说成本，比如说这种数据同步的一个时间。就Agent完成一件任务的时候，它可能涉及到多个不同的类型的工作负载。那数据在整个一套解决方案里面流动需要多长时间，甚至是可能不需要流动。",
+      "refined_segment_indexes": [
+        85,
+        86,
+        87,
+        88
+      ]
+    },
+    {
+      "start": 585.836,
+      "end": 617.996,
+      "text": "所以到了Agent时代，只能说是这种一体化的需求变得更强。一个是业务，也就是Agent本身的需求，另外一个就是这些厂商的能力确实在变强。对我理解，其实开源软件的兴起也是对整个数据库的产业造成了一些冲击。这也是为什么我们后来看到了更多像MySQL这样的开源的数据库。能不能请您解释一下，从数据库，比如说供应商的角度来说，为什么会去做开源这个选择呢？然后开源给供应商，然后包括他的客户又带来了什么样的好处呢？",
+      "refined_segment_indexes": [
+        89,
+        90,
+        91,
+        92,
+        93,
+        94
+      ]
+    },
+    {
+      "start": 618.236,
+      "end": 649.436,
+      "text": "其实开源是一种效率特别高的一种软件分发的方式。就在没有开源之前呢，确实当时会有一些商业软件，它能有一个很长的成长周期，慢慢去成长出来。但是等开源成了一个大家都认可的一个模式之后啊，基本上啊，以后诞生的一个基础设施的软件，它都会通过开源等等这样的一个模式去快速发展，或者是通过云的模式去快速发展。原因很简单，因为开源的效率比商业分发的效率要高很多。",
+      "refined_segment_indexes": [
+        95,
+        96,
+        97,
+        98
+      ]
+    },
+    {
+      "start": 649.996,
+      "end": 681.276,
+      "text": "那另外一个点的话，我觉得我们是一家数据处理的厂商，相比Oracle来讲的话，我们是后来者。那我们作为后来者，我们要追上前面的领先者的话，一定是要用更高效的一种方式。那开源就是最好的一种选择。那另外一个方面的话是开源，它其实也有非常好的商业模式。因为数据库的核心在于说你能不能被更多的企业或者更多的开发者去使用。当它使用之后呢，它会对这个数据库的软件产生很高的依赖。",
+      "refined_segment_indexes": [
+        99,
+        100,
+        101,
+        102,
+        103,
+        104
+      ]
+    },
+    {
+      "start": 681.836,
+      "end": 714.556,
+      "text": "因为企业最核心的资产是数据，那产生依赖之后呢，它一方面可以通过公有云的方式去做商业的变现。那另一方面呢，也可以在这种商业版跟开源版之间有少量的一些差异化来形成变现，或者是提供一些服务费来去做这样的商业变现。变现的方式还是非常多的。对，其实我理解，我们一开始提到像Oracle这样比较老牌的公司，它其实一开始存的也是表单数据。所以在这一轮变化当中，他们是怎么样去应用这个新的数据库架构的呢？",
+      "refined_segment_indexes": [
+        105,
+        106,
+        107,
+        108,
+        109
+      ]
+    },
+    {
+      "start": 714.801,
+      "end": 741.441,
+      "text": "首先，Oracle它也在做很多的事情。第一个的话是，Oracle它也在它原来的表单数据之上加了各种各样的多模态的一个管理的功能，包括对文档的管理、对图的支持、对大对象，比如说图片啊或者视频啊等等这样的一些多模态数据的一个支持。但是呢，因为Oracle它的代码量太大了，它肯定是千万行以上的代码量，基本上也改不动了。",
+      "refined_segment_indexes": [
+        110,
+        111,
+        112
+      ]
+    },
+    {
+      "start": 741.841,
+      "end": 776.401,
+      "text": "它没有办法在底层层面去做比较彻底的改造，它没有办法去很好的支持这种agentic化的一个工作负载，包括我们讲的能够快速的把一张表格或者考很多的分支出来，也包括我们讲的能够支持弹性扩缩容，就存储不变，计算能力能够动态的去按需扩展这些能力，Oracle里面是很难做的，因为有legacy。那第二个呢，我们也知道，其实Oracle也是很重视AI的嘛，但是它做的方向可能是往这个云计算去买了很多的这种S层去做了，这个就不太一样了。",
+      "refined_segment_indexes": [
+        113,
+        114
+      ]
+    },
+    {
+      "start": 776.961,
+      "end": 804.961,
+      "text": "我觉得可能像DataBricks或者Snowflake这样的一些新型的公司会更有借鉴意义。像DataBricks跟Snowflake呢，他们原先都是做一些偏大数据或者偏一些分析型的场景。那到了AI时代或者A卷变得越来越多的时候，其实大家都知道，离线跟在线是很难区分的。A卷基本上是实时决策的，当A卷分析出来了一个结论，它很快就会应用到业务系统里面去做实验。",
+      "refined_segment_indexes": [
+        115,
+        116,
+        117,
+        118
+      ]
+    },
+    {
+      "start": 805.361,
+      "end": 837.041,
+      "text": "那以前人不是这样子的，比如说我们以前人我们去给高管看报表，高管的话你给他白天给一个报表没有用的，因为他只有晚上才不需要开会。但A卷是任何时候都在工作，所以这种在离线的融合之后呢，DataBricks它就发布了一个产品，其实也是湖库一体的，叫LakeBase。它在离线处理的基础之上啊，把这个数据能比较快的去融入到它的在线引擎里面。它前一段时间还收购了一家公司叫Neo，它两个合在一起，最后做这种在离线的融合。",
+      "refined_segment_indexes": [
+        119,
+        120,
+        121,
+        122
+      ]
+    },
+    {
+      "start": 837.441,
+      "end": 864.721,
+      "text": "Snowflake也比较类似，它是一个数仓分析的系统，它后面也是有一家公司或者说一个产品叫仿A卷DB，它原来是做这种在线的交易型的事务处理的，它把这两类产品最后融合在一起，去提供一个统一的解决方案。那比如说像MongoDB呢，他们会采取不一样的策略吗？MongoDB的话也是比较相似的，就MongoDB原先它最早是一个文档数据库嘛，开发者就特别好用。",
+      "refined_segment_indexes": [
+        123,
+        124,
+        125
+      ]
+    },
+    {
+      "start": 865.041,
+      "end": 886.881,
+      "text": "那今天的话，它已经不再是一个单纯的文档数据库了，除了文档支持之后呢，它还支持了这种搜索，支持了一些结构化的就处理等等，都融入到一个引擎。今天所有的主流厂商，我觉得都在走一体化的一个架构的思路，把它融入到一套引擎里面，给AI或者说给A卷提供一个端到端的完整解决方案。",
+      "refined_segment_indexes": [
+        126,
+        127
+      ]
+    },
+    {
+      "start": 887.121,
+      "end": 917.041,
+      "text": "嗯，那我就觉得很有意思啊，因为我们一开始提到这，其实每个供应商它的区别是在于他们有的是做在线，有的是做离线，然后有的是做交易，有的是做分析，所以他们提供给客户的应用场景的专长有所不同。那在今天的这些供应商都在往一体化的方向发展的情况下，客户是怎么样去区分不同的供应商的呢？我觉得首先这些供应商啊，它提供的能力确实会有越来越多的交集，包括Snowflake跟DataBricks。",
+      "refined_segment_indexes": [
+        128,
+        129,
+        130
+      ]
+    },
+    {
+      "start": 917.361,
+      "end": 939.521,
+      "text": "其实原先Snowflake做数仓，DataBricks做大数据，他们原先竞争或者冲突的部分很少的，到后面发现他们都在做湖仓一体，就两家成为主要的竞争对手。客户我觉得做选择的话，首先这些供应商啊，它还是有不同的长项的，它原先起家的部分往往可能是它做的最好的部分。",
+      "refined_segment_indexes": [
+        131,
+        132
+      ]
+    },
+    {
+      "start": 939.841,
+      "end": 974.741,
+      "text": "虽然我们都想一体化，但是MongoDB做文档肯定是最强的，OceanBase做这种分布式的事物型的肯定是最强的，Snowflake做数仓，这个DataBricks做Spark做ETL做大数据是最强的，这些部分是不会变的。只不过是我每个不同的应用场景啊，我也会有不同的侧重点。我不是每个能力都要一百分，有的能力我是要完整的一百分，有的能力我的要求是最好是一个供应商比较简单。所以我觉得客户在做选择的时候，往往要考虑几个方面。第一个方面还是说我今天的场景跟供应商提供的能力的匹配的程度。",
+      "refined_segment_indexes": [
+        133,
+        134,
+        135,
+        136,
+        137
+      ]
+    },
+    {
+      "start": 975.061,
+      "end": 1004.421,
+      "text": "这里面的场景不仅仅包括AI Agent这种新的场景，也包括一些老的场景。当我场景需要的能力，尤其是我特别重视的能力，是这个供应商所擅长的能力的时候，往往这个选择就会相对比较合理。那第二呢，是要从长远的角度来看，我们选择的这个供应商一定是未来能够一体化的去支持整个AI应用的。我们今天做选型不能仅仅考虑今天的需求，还得考虑未来Agent的需求。",
+      "refined_segment_indexes": [
+        138,
+        139,
+        140,
+        141
+      ]
+    },
+    {
+      "start": 1004.901,
+      "end": 1039.221,
+      "text": "而Agent的需求它天然就是要一体化里面解决各种各样的工作负载，要实时做决策。我们现在就得做好准备，因为每一次数据架构的升级啊，其实都是一个巨大的工程。那第三个呢，我觉得今天这个时代，尤其是AI Agent，一定要把成本跟性能放在一个特别高的位置。以前的这种传统的ID时代，它的并发跟这个数据量没有今天这么大，而且当时这个硬件的成本没这么高。比如说去年可能短短一年，大家应该也知道机器涨价涨了几倍。",
+      "refined_segment_indexes": [
+        142,
+        143,
+        144,
+        145,
+        146
+      ]
+    },
+    {
+      "start": 1039.621,
+      "end": 1065.941,
+      "text": "那未来的这种软件架构啊，它跟硬件架构应该是协同优化的，而且我们需要把性价比啊当成可能是最重要的设计因素去考虑，而不仅仅说是简单的好用，既要好用，更要考虑性价比。明白。其实我们刚刚提到像DataBrick、Snowflake这些公司，他们其实估值都非常的高。然后DataBrick现在也是大家都在猜它什么时候上市嘛，也是有一个非常高的资本市场的期待。",
+      "refined_segment_indexes": [
+        147,
+        148,
+        149,
+        150
+      ]
+    },
+    {
+      "start": 1066.181,
+      "end": 1101.061,
+      "text": "但是好像我们在聊国内的数据库供应商的时候，它似乎不是一个资本热捧的这样一个对象，就是从估值的角度来看，这个能不能请您分析一下，在美国和中国的这个行业的区别是什么样的？我觉得中美其实在软件的行业跟软件的生态肯定是有比较大的一个差异的。就确实啊，这个美国它诞生了很多，尤其是To B领域估值都很高的一些，不管是数据还是SaaS的一些软件的巨头。但中国我们确实这些公司相对来讲会比较少见一点。",
+      "refined_segment_indexes": [
+        151,
+        152,
+        153,
+        154
+      ]
+    },
+    {
+      "start": 1101.621,
+      "end": 1135.541,
+      "text": "我觉得有一些原因吧，一个是中国的发展阶段肯定相比美国还会更早期一些。因为软件这个行业属于说经济越发达，付费的比例或者付的钱它的占的比率就会越来越多。所以它随着时间的往后的推移，它会自然而然会有一个比较快速的增长。那第二个呢是，中国的企业尤其是软件企业，因为我们以前呢其实相对来讲啊是服务国内市场为主的。但未来我们发现越来越多的这种数据跟软件类的企业开始也在做全球化。",
+      "refined_segment_indexes": [
+        155,
+        156,
+        157,
+        158,
+        159
+      ]
+    },
+    {
+      "start": 1135.941,
+      "end": 1163.701,
+      "text": "因为美国的软件企业一开始面向的就是不是美国市场是全球市场。那中国的企业起步晚，但是可能五到十年之后，我觉得也是类似的。这也是您现在的就相当于Ocean Base的一个策略。对Ocean Base的这种出海或者我们叫全球化的一个策略，肯定是我们核心的一个策略。当一个企业转型到Agent的工作流的时候，这个中间需要经历哪些步骤？然后其中呢哪里涉及到我们数据库所涉及到这些数据转型？",
+      "refined_segment_indexes": [
+        160,
+        161,
+        162,
+        163,
+        164,
+        165
+      ]
+    },
+    {
+      "start": 1163.941,
+      "end": 1191.381,
+      "text": "这个我们也看过不少的企业啊，就是企业去转型AI，首先肯定是一般是CEO或者董事长的这个公司级别的一个整体战略。那它会分几个阶段，第一个阶段就让大家用Coding的工具，尤其是先让程序员用Coding。所以前一段时间只要是做Coding的那些软件，它的增长都特别好，就token使用量特别高。那第二个阶段呢，就是让更多业务人员去使用AI。",
+      "refined_segment_indexes": [
+        166,
+        167,
+        168,
+        169
+      ]
+    },
+    {
+      "start": 1192.209,
+      "end": 1208.289,
+      "text": "才会去做出一些产品，比如说做出一些知识库，或者是做出一些这种比较智能的去查找企业的数据，或者比较智能的让业务人员也能开发出自己的界面，就做出这样的一些软件，让业务人员也能把这种AI给用起来。",
+      "refined_segment_indexes": [
+        170
+      ]
+    },
+    {
+      "start": 1208.769,
+      "end": 1238.849,
+      "text": "那第三个阶段可能是涉及到企业的一些核心业务，企业的核心业务呢又分两个部分，一个部分是说是企业有一些新的业务场景，比如说我们企业想做一些新的这种原生的AI agent，那还有的话就是它的这个原有的业务，我可能要增加一些AI的能力。新的这种AI agent就有点像，比如说蚂蚁，我们做了一个叫蚂蚁阿福，它相当于说是一个医疗领域里面应该全世界现在是访问量最大的一个医疗的一个agent。",
+      "refined_segment_indexes": [
+        171,
+        172
+      ]
+    },
+    {
+      "start": 1239.409,
+      "end": 1266.289,
+      "text": "原有的AI业务转型呢，有一个例子是淘宝的万能搜，就淘宝原来它是通过界面的方式可以点进去，对吧？那我增加了一个tab叫万能搜，所有的操作我可以在那个框框里面就全部给解决掉。如果你只是用来做一些比较通用的一些coding，其实它对数据的依赖是不高的，因为它主要依赖的是模型。当你的应用场景啊，它是一个数据密集型的场景，那对数据依赖就比较高了。",
+      "refined_segment_indexes": [
+        173,
+        174,
+        175,
+        176
+      ]
+    },
+    {
+      "start": 1266.529,
+      "end": 1294.689,
+      "text": "这些场景往往是企业的核心业务，不管是它构建新的agent还是原有的业务AI native做的更加的AI化，这一类业务因为它本来就有很多的数据嘛，那就需要数据跟模型结合在一起。那在这种情况下，您刚才讲到的这些底座，它会发生一个什么样的变化呢？嗯，首先还是看就是AI时代agent对底层数据的需求嘛，需求我觉得是分成几个部分的。",
+      "refined_segment_indexes": [
+        177,
+        178,
+        179
+      ]
+    },
+    {
+      "start": 1294.849,
+      "end": 1323.969,
+      "text": "第一个部分是它既需要考虑原有的应用的需求，也需要考虑agent的需求，因为agent不能说全都是新增的，对吧？那第二个呢，它是要提供一个一体化的解决方案，去把这两类需求都融到一套引擎里面去。那第三个呢是这一套的这种解决方案呢，一定需要考虑成本性能，因为我们都知道这个AI时代其实对硬件的消耗啊，它是大幅度的增加了，硬件太贵。",
+      "refined_segment_indexes": [
+        180,
+        181,
+        182
+      ]
+    },
+    {
+      "start": 1324.529,
+      "end": 1356.609,
+      "text": "从技术上呢，我们可能会有几个点啊，第一个点是要面向agent去设计，我们叫agent友好，因为agent的话，它的执行过程中是会有各种各样的试错的，它有可能在执行过程中把数据拉出不同的分支，然后每个分支运行一个不同的策略，然后最后看哪一个分支成功了就把它提交，分支不成功的话就把这个数据直接丢掉。agent的底座呢，它需要有这样的能力去支持我们叫数据库沙箱的功能，就能去动态的去拉数据库的分支。",
+      "refined_segment_indexes": [
+        183,
+        184
+      ]
+    },
+    {
+      "start": 1356.929,
+      "end": 1386.529,
+      "text": "那第二个呢是它这个agent的工作负载是相对来讲比较弹性的，而且它的这种查找啊，它的这个SQL语句，它是一种混合负载，因为agent它是基于我们的这个大模型去动态的生成一些查询语句，所以它里面不太可能在整个过程有人来review，所以是不太确定的，是弹性的。因为有了这样的一个agent试错跟弹性的一个需求啊，使得我们需要用湖库一体的架构。",
+      "refined_segment_indexes": [
+        185,
+        186
+      ]
+    },
+    {
+      "start": 1387.009,
+      "end": 1421.329,
+      "text": "湖库一体的话，首先它跟原有的数据库的架构的区别在于它是存储计算分离的，它的存储层我们要把它的成本做到最低，并且呢尽可能跟不同的计算引擎来去共享数据，要用开放的一种设计，所以我们讲叫湖的设计。那它的计算层呢，它需要非常的弹性，按需去计算，并且呢它这个计算层也能够去跟这个存储层配合在一起，去把agent的类似并行执行等等能力给支持好。那第三个点呢是这个agent呢，它需要支持这种多模态的一个数据。",
+      "refined_segment_indexes": [
+        187,
+        188,
+        189
+      ]
+    },
+    {
+      "start": 1422.129,
+      "end": 1450.037,
+      "text": "以前我们写的应用啊，基本上是不怎么考虑多模态的，多模态的数据在传统的应用里面基本上是被扔掉的，只有少数极高价值的会用专用的系统在做处理。但是到了 Agent 的时候，基本上所有的多模态能用模型去处理。比如我们讲的这个蚂蚁的阿福，这个医疗的信息里面，当我去跟阿福对话的时候，我上传的不仅仅是我自己的一个病情的描述，我还会上传一些图片。",
+      "refined_segment_indexes": [
+        190,
+        191,
+        192
+      ]
+    },
+    {
+      "start": 1450.517,
+      "end": 1480.917,
+      "text": "那第四个点呢，是为了让这个基础设施啊被 Agent 去使用，我们需要让这个基础设施能够被 Agent 理解。它最大的难点在于说，需要理解这个基础设施里面，它每张表、每个字段它的含义到底是什么，它的关系到底是什么，这个企业里面有什么知识，它需要把这样的表、字段、企业的知识等等一系列的东西构成一张这个数据语义的图谱，有的人也会叫做知识图谱。",
+      "refined_segment_indexes": [
+        193,
+        194
+      ]
+    },
+    {
+      "start": 1481.397,
+      "end": 1506.037,
+      "text": "对，总结起来就是我们要去面向 Agent 友好，同时呢，因为要面向 Agent 友好适应这样的工作负载，我们要用湖库一体的架构。那同时呢，这个 Agent 它需要处理多模态的数据，再加上呢要有很好的语义支撑来去满足 Agent 的需求，让它就直接就能把数据用起来，而不是有人介入进去，给它一个一个就手工的做确认。嗯，明白。对，我们可以拆开来一个一个来说。",
+      "refined_segment_indexes": [
+        195,
+        196,
+        197,
+        198
+      ]
+    },
+    {
+      "start": 1506.037,
+      "end": 1537.957,
+      "text": "第一个就是从 Agent 友好这个点上，呃，您能不能比如说通过阿福的这个例子，帮我们理解一下，就是 Agent 去处理数据，它去搜索数据的这样一个流程和我们人去处理数据是有什么不一样的？然后我们所谓的 Agent 友好，具体是在哪些方面和人去读数据是不一样的呢？嗯，举个例子啊，比如说阿福里面或者所有的 Agent 啊，它都会有一个功能叫 Memory，叫记忆。那记忆它是需要去做进化的。",
+      "refined_segment_indexes": [
+        199,
+        200,
+        201,
+        202
+      ]
+    },
+    {
+      "start": 1538.357,
+      "end": 1566.677,
+      "text": "那记忆进化的过程中呢，其实它涉及到不同的策略。比如说我一个用户我问了一个问题，我原有的这个已经有很多的一个记忆的数据，当我问了一个新的问题，阿福给了个回答，又会产生了一条新的对话。那这条新的对话怎么加入到这个原有的记忆里面？它可能涉及到不同的策略。我可以是说把这条记忆直接加到对话里面，也可以说替换原有的某条记忆，或者把以前的叫老记忆做一些压缩。",
+      "refined_segment_indexes": [
+        203,
+        204,
+        205,
+        206,
+        207
+      ]
+    },
+    {
+      "start": 1567.557,
+      "end": 1598.037,
+      "text": "那这些不同的策略呢，最后要应用到生产系统里面，它是要做各种各样的灰度的实验的。那为了去支持这种记忆的自进化，以及呢在线上在生产系统里面直接做实验，那我们需要让这个基础设施能够支持一个功能叫 Database Branching，什么意思呢？我能够去毫秒级拉出一个数据的分支，比如说对这张表快速做一个克隆，那克隆出不同的版本，每一个版本支持不同的策略。",
+      "refined_segment_indexes": [
+        208,
+        209,
+        210
+      ]
+    },
+    {
+      "start": 1598.197,
+      "end": 1626.917,
+      "text": "最后可能某一个策略我通过一些评测数据发现它是 OK 的，我就让它生效。很多的策略我就直接给它丢掉了。那如果是原来写的这个数据库呢，它没有办法做到这一点，它只能去真实的就把数据拷贝出来，可能拷贝好几份，数据量可能是 TB 级，那基本上这个拷贝的时间就会特别长。而且拷贝完成了之后呢，做完了实验之后呢，只有一个这个分支是成功的，你还得把其他的这种不成功的分支啊给删除掉。",
+      "refined_segment_indexes": [
+        211,
+        212,
+        213,
+        214
+      ]
+    },
+    {
+      "start": 1627.557,
+      "end": 1662.117,
+      "text": "对，这就是 AI Agent 因为有了并行试错以后，它的这种对底层基础设施的要求啊，跟原有的人来去做，因为人所有的都是确定性的，第一步做完第二步，第二步做完第三步，它的一个很大的不同。其实我们刚刚提到，就 Agent 的工作流比较新，然后有很多不一样的地方，您是不是可以给我们介绍一下传统的数据库它更适合什么样的任务？为什么刚才提到的这种 Agent 这样并行的任务，它可能没有办法在传统的数据库里面实现，而需要我们这个新的湖库一体的这个数据库来进行实现？",
+      "refined_segment_indexes": [
+        215,
+        216,
+        217
+      ]
+    },
+    {
+      "start": 1662.437,
+      "end": 1694.312,
+      "text": "好的，这个传统的数据库呢，它主要是用来处理结构化的数据，相当于一张一张表格里面每个列可能是一些结构化的列，包括整数呀、浮点数啊，甚至是一些比较简短的一些字符串。而且呢，传统数据库它的设计啊，往往存储跟计算是放在一起的，相当于一台机器里面又有存储又有计算。湖库一点的架构呢，它跟原来的一个很大的区别在于说，它不是存算一体的，它是存算分离的。它的存储是放在远程的对象存储里面，而且我们采用的是一种比较开放的数据湖的格式。",
+      "refined_segment_indexes": [
+        218,
+        219,
+        220,
+        221
+      ]
+    },
+    {
+      "start": 1694.632,
+      "end": 1724.472,
+      "text": "那在计算呢，是可以比较好的去做弹性的扩展的一些各种各样不同的计算引擎。那湖库一点的架构，它主要有几个好处啊。第一个好处还是对于原有的多模态的数据的处理，因为多模态的数据啊，它涉及到很多的文档、图片，甚至在巨深智能场景里面，可能还会有一些短视频。那这些数据啊，往往每一个数据它的数据量就比较大。如果放在数据库的库内，存储跟计算放到一起，没有办法单独做扩展。",
+      "refined_segment_indexes": [
+        222,
+        223,
+        224,
+        225,
+        226
+      ]
+    },
+    {
+      "start": 1725.032,
+      "end": 1756.712,
+      "text": "因为当存储跟计算放到一起的时候，你加存储也需要加计算，所以肯定是不合适的。所以应该是存算分离的方式，用湖的方式，湖库一体的方式去做支持。第二个是AI Agent，它的工作负载是比较动态、比较弹性的。因为呢，AI Agent它是大模型驱动的嘛，当这个大模型驱动的过程中，它会产生很多的查询，这些查询可能是简单的，也可能是复杂的，也可能突然间有很多的这种查询就冒出来了。那我们需要有存储跟计算分开的架构支持弹性的计算。",
+      "refined_segment_indexes": [
+        227,
+        228,
+        229,
+        230,
+        231
+      ]
+    },
+    {
+      "start": 1757.272,
+      "end": 1787.112,
+      "text": "当查询来了的时候，只需要扩展计算节点，不需要扩展存储节点。其实我理解多模态的数据一定是非结构化的是吗？多模态的数据是一种结构化跟非结构化的一种混合，因为实际在企业使用数据的时候呢，多模态的数据往往会通过大语言模型或者其他的方式做一层结构化，所以它会既有这个数据部分，也会有一些多模态数据的元数据，比如给这个视频打个标，或者给它做一个向量化，对吧？所以它是一种混合。",
+      "refined_segment_indexes": [
+        232,
+        233,
+        234,
+        235
+      ]
+    },
+    {
+      "start": 1787.272,
+      "end": 1820.552,
+      "text": "而且这个视频它也有谁的视频，就有一些用户的信息啊，这个元数据，就元数据加视频加它的打标信息加它的这种向量等等这样的一些信息合在一起，这来表示一个多模态的一个数据。嗯，那比如说在一个搜索的场景里面，为什么这种混合的数据会更加难以搜索？就相比说一个完全结构化的数据。嗯，我来举个例子啊，比如说我们使用高德的导航，当我们开到一个酒店附近的时候，我们要高德给我们推荐一个前台的一个位置。",
+      "refined_segment_indexes": [
+        236,
+        237,
+        238,
+        239
+      ]
+    },
+    {
+      "start": 1821.112,
+      "end": 1853.272,
+      "text": "那为了实现这个事情呢，它涉及到几种数据。第一种数据是这个用户本身的一些数据，包括用户的编号。第二个呢是一定会用到地理信息的一些数据，所在的位置。第三个数据呢，它会用到这个高德可能收集了很多各种各样的一些图片的信息，有的图片会跟前台长得比较像。那我做这个推荐的时候呢，我们会根据这个用户的数据、地理位置的数据，找这个用户可能会比较喜欢的，然后离他比较近的、比较像前台的这样的一个定位点。",
+      "refined_segment_indexes": [
+        240,
+        241,
+        242,
+        243,
+        244
+      ]
+    },
+    {
+      "start": 1853.912,
+      "end": 1873.752,
+      "text": "那为了去做成这样的混合搜索的功能啊，它的一条SQL语句会同时涉及到结构化数据，也就是用户的信息、地理信息的数据，以及这种图片的数据。这就会带来两个难度。第一个难度是你在这个系统里面，你既要存储结构化，又要存储非结构化的数据。",
+      "refined_segment_indexes": [
+        245,
+        246,
+        247
+      ]
+    },
+    {
+      "start": 1874.072,
+      "end": 1904.152,
+      "text": "但是你为了把这种图片等等这些数据存储的效率比较高，你不能像设计结构化的数据格式一样，采用相同的设计，因为一个图片可能就特别大，它需要把这个图片啊存到系统之外，又得保证整个系统它的一致性。那第二个呢是这一条SQL语句，由于涉及到大量的不同的数据类型，它的SQL的执行或者优化会变得更加的复杂。就你优化的时候，到底选哪条路径？",
+      "refined_segment_indexes": [
+        248,
+        249,
+        250
+      ]
+    },
+    {
+      "start": 1904.792,
+      "end": 1934.364,
+      "text": "以前我们讲这个数据库肯定有一个叫数据库优化器的这样的一个组件，那它需要去计算代价。先找地理信息，还是先找用户的这个信息，还是先找图片的信息？哪一个它都是先，哪个它都是后，里面都是要算代价的。当这个多模态信息融入进来以后，存储变复杂了，这个算代价肯定也变得更加的复杂。所以更多可以认为还是一种工程难度变大了。对，我觉得其实企业采用这个 agent 的工作流也是近几年的进展嘛。",
+      "refined_segment_indexes": [
+        251,
+        252,
+        253,
+        254,
+        255,
+        256
+      ]
+    },
+    {
+      "start": 1934.364,
+      "end": 1962.604,
+      "text": "我其实想了解一下，就是您觉得从你们供应商的角度，是什么时候发现客户在 AI 转型的过程中，他们会对数据包括数据库会有不同的需求的？嗯，就是我是大概两三年之前开始做一些数据加 AI 的一些研发工作，因为最早 OceanBase 是做数据库嘛。那刚开始的时候呢，那个时候大模型啊，它对数据库的一个需求主要是向量数据库，这是最开始的一个阶段。",
+      "refined_segment_indexes": [
+        257,
+        258,
+        259
+      ]
+    },
+    {
+      "start": 1962.844,
+      "end": 1978.444,
+      "text": "因为那个时候大家都知道有一个技术叫检索增强搜索，叫 RAG，也就是给大模型外挂一个知识库，然后知识库里面做向量化。但是呢，RAG 这个技术呢，很快就升级了，它升级为这种 agentic 化的一个模式。",
+      "refined_segment_indexes": [
+        260,
+        261
+      ]
+    },
+    {
+      "start": 1978.844,
+      "end": 2012.124,
+      "text": "大概我的印象中，应该是一点五到两年前之间，对这个业界就出来很多很多的 agentic 化的一些应用，包括我们自己是在阿里集团，在蚂蚁集团嘛，我们也看到一个是蚂蚁的阿福，一个是蚂蚁的灵光，一个是阿里内部也有很多，比如说千问啊等等这些原生的一些 agent 应用，它开始兴起，而且增速非常的快。那这些 agent 应用兴起的过程中呢，自然就带来了 agentic 化的需求，包括我们讲的 agent，它要比较弹性，agent 它要能够动态的试错。",
+      "refined_segment_indexes": [
+        262,
+        263
+      ]
+    },
+    {
+      "start": 2012.444,
+      "end": 2042.684,
+      "text": "比如说灵光，灵光呢，它原先是一个用户通过对话式能够就创造自己的 application 的一个这样的应用，它现在它的新的方向应该在做 personal agent。那灵光它其实在很短的时间之内，它就创造了几千万个应用，因为你为了支持这样的一些场景的话，它天然就会对底层的数据基础设施提出一些新的要求。那我们做这个基础设施的供应商呢，我们就是去满足这些要求嘛。Personal agent 会有什么新的数据需求？",
+      "refined_segment_indexes": [
+        264,
+        265,
+        266,
+        267
+      ]
+    },
+    {
+      "start": 2042.924,
+      "end": 2069.324,
+      "text": "就尤其是因为你刚才讲到一个人可能会有多个 agent 嘛，然后这其实对基础设施提出了新的负载需求。我觉得不管是 personal agent 还是其他的一些这种 AI native 的 agent，因为对我们这种供应商来讲，首先我们的第一个判断就是未来的 agent 一定会特别多，但是哪一种 agent 能够成功，我们是不做判断的。不管哪个 agent 能成功，能铺的量特别大，我们都是那个卖铲子的，这个就是我们的定位。",
+      "refined_segment_indexes": [
+        268,
+        269,
+        270
+      ]
+    },
+    {
+      "start": 2069.804,
+      "end": 2104.684,
+      "text": "所以呢，AI native 也好，personal agent 也好，它的通用的需求就是量变得非常的大，用户数变得非常的多，而且它的工作负载特别的弹性，而且它的这个执行的过程中有一些 agent 特定的需求，包括我们讲的多模态，包括试错，甚至未来我觉得可能有些 agent 还会产生一些新的工作负载。首先我们在底层上，我们就要先满足最通用的量特别大、特别弹性的需求。其次呢，我们在功能层面有没有基于我们的底层满足现在已经出现的多模态跟所谓的这种闭经试错的一些需求？",
+      "refined_segment_indexes": [
+        271,
+        272,
+        273
+      ]
+    },
+    {
+      "start": 2105.404,
+      "end": 2129.884,
+      "text": "第三呢，我们又有很强的迭代能力。当下一个 agent 的新的需求出现的时候，我们开发的特别快。所以综合在一起，不管谁赢，我们都是卖铲子的。其实我理解向量数据库很大的一个应用场景是在电商领域。您其实也跟淘宝，然后包括说其他的电商会比较近嘛。我还蛮感兴趣，因为我们看到了很多个人助手 agent 进入这样一个电商场景，代替人来进行一个交易。",
+      "refined_segment_indexes": [
+        274,
+        275,
+        276,
+        277,
+        278,
+        279
+      ]
+    },
+    {
+      "start": 2130.284,
+      "end": 2157.293,
+      "text": "那当我们看到未来的电商，它其实是一个有人在操作，也有 agent 在交易的情况下，对底层的数据库，这个时候会发生一个什么样的变化呢？就对于电商的场景呢，它确实用了很多的向量库啊，有一些还是用了 OceanBase，因为 OceanBase 有一个能力就是支持向量搜索跟全文搜索。包括千问啊，包括淘宝的一些万能搜等等，里面都用了我们的向量引擎的能力。",
+      "refined_segment_indexes": [
+        280,
+        281,
+        282
+      ]
+    },
+    {
+      "start": 2157.853,
+      "end": 2186.813,
+      "text": "当这个 personal agent 或者其他的 agentic 的这样的一些应用出现的时候呢，我觉得要分两个维度去看。那第一个维度呢，是原有的这种对数据库的需求，它会变得更多。就像今天 GPU 的应用其实带动了 CPU 是一个道理。为什么呢？因为 agentic 这样的一些 agent 啊，它主要是改变了这种应用最外层跟人打交道的那个界面层。",
+      "refined_segment_indexes": [
+        283,
+        284,
+        285,
+        286,
+        287
+      ]
+    },
+    {
+      "start": 2187.213,
+      "end": 2208.253,
+      "text": "因为 agent 的方式，它会更加的泛化，更加的灵活，不需要我们一个一个去找 workflow。我们以前点界面，本质上也是先第一步，在第二步，然后人慢慢形成一个经验，形成了 workflow。这种方式一定会被 agentic 化的方式、对话的方式就直接能泛化掉。那第二个呢，它对底层的一些基础能力其实是没有发生变化的。",
+      "refined_segment_indexes": [
+        288,
+        289,
+        290,
+        291
+      ]
+    },
+    {
+      "start": 2208.333,
+      "end": 2241.053,
+      "text": "底层的基础能力包括你做交易的能力，因为我们不可能把做交易让大模型去做，因为大模型会犯错，所以一定是用大模型写出一个代码做交易，或者是做了一个 scale，做了一个函数被大模型去调用，不管是 MCP 啊还是其他的一些方式被调用。所以这些原子的能力啊，它底层用到的这个数据库，它跟原有的需求是没有发生变化的。区别只在于说，因为 agent 量更大，所以它的数据量变得更大，它的这个存储也好啊，对这个性能的要求也好，对成本的要求也好，变得会更高。",
+      "refined_segment_indexes": [
+        292,
+        293,
+        294
+      ]
+    },
+    {
+      "start": 2241.453,
+      "end": 2262.333,
+      "text": "那另外一块呢，就是 agentic 化那一部分，就偏整个 AI 原生那一部分。那一部分的话，它是 agent 通过 loop 的方式去调用我们的数据的存储，它的需求就是要用我们前面刚才讲的这种 AI 数据底座也好，AI 数据平台也好，它得是存算分离的一个架构，它得去处理多模态的数据，它得比较灵活的能够拉分支。",
+      "refined_segment_indexes": [
+        295,
+        296
+      ]
+    },
+    {
+      "start": 2262.733,
+      "end": 2292.813,
+      "text": "我想再问一下准确性这个点，比如说用户交易数据肯定不能出错的，就是我也理解，可能 OceanBase 的很多数据里面其实是存在非常多比较敏感的金融数据的，包括说像央行征信啊，然后银行金融系统等等的这类数据。我们从数据库的角度是怎么保证 agent 接入之后不会出错的呢？就是它，比如说在搜索当中出现的这个结果，它不会是一个错误的结果，怎么保证这个准确性的？这个从数据库的角度可以做到吗？还是说这更多是一个从模型角度的一个问题？",
+      "refined_segment_indexes": [
+        297,
+        298,
+        299,
+        300,
+        301
+      ]
+    },
+    {
+      "start": 2293.053,
+      "end": 2317.293,
+      "text": "这是一个数据库或者数据角度的一个问题，因为模型最后它是把整个链路给串起来了，提供了一个统一的对话框式的界面。但是呢，模型提供的这个界面底下是要用各种各样的一些原子能力的，比如说这个原子能力叫交易，或者这个原子能力叫帮我找一个商品，那这个原子能力呢，它是已经写好的一些代码，或者是一些写好的 scale。",
+      "refined_segment_indexes": [
+        302,
+        303
+      ]
+    },
+    {
+      "start": 2317.613,
+      "end": 2338.653,
+      "text": "那这些写好的代码或者写好的 scale，它是被充分测试过的，并且呢，这些写好的代码或者 scale，它里面就会用到数据库这样的一些这种一致性的一些保障的能力。所以原子能力用的那个数据库，它还是原来传统的数据库，但是呢，它的量会变得更大，因为 agent 它的访问并发，它的操作会更加的频繁。",
+      "refined_segment_indexes": [
+        304,
+        305
+      ]
+    },
+    {
+      "start": 2339.053,
+      "end": 2373.773,
+      "text": "但是还有一部分是驱动 AI agent 的那一部分的这个数据的能力，那个会不太一样，因为它驱动那个 loop 的那一部分的 AI agent，AI agent 可能在执行的过程中一会试试这，一会试试那，那最后是既要有原有的我们讲数据库的需求，也有新的这种 AI 数据平台或者 AI 数据库的需求。对于数据库来说，最大的成本是什么？从客户的角度，最大的成本肯定是机器成本，算力，对，机器跟算力。您会预估在进入 AI 时代之后，算力的成本大概是有实现多少倍数的增长？",
+      "refined_segment_indexes": [
+        306,
+        307,
+        308,
+        309
+      ]
+    },
+    {
+      "start": 2374.013,
+      "end": 2404.623,
+      "text": "这个问题比较大哈。如果你从很长期的角度来讲的话，我觉得如果模型的架构还是 transformer，以及这种 AI 的普及还会继续，并且应用到所有的行业，包括物理 AI，包括存储，包括算力，包括 CPU，我觉得这里面的增长都是很多倍的。甚至可以大胆的想，比如说有数量级的，都是有可能的。那我理解，其实二十四号的时候，你们也要发布一个新的AI数据平台，可不可以给我们讲一下，这里面最核心的创新是什么？",
+      "refined_segment_indexes": [
+        310,
+        311,
+        312,
+        313
+      ]
+    },
+    {
+      "start": 2405.023,
+      "end": 2437.263,
+      "text": "就二十四号是Ocean Base的年度发布会啊，我们这次会发布一个AI数据平台，它是面向AI A卷设计的一个AI数据平台。因为我们原先面向传统应用场景的数据平台的话，往往会叫湖仓。到了AI这个时代的话，我们会把它叫成湖库一体。它不仅仅说是要解决离线的问题，它需要再离线一体，用这个湖库融合的方式去同时解决在线跟离线一体化的问题。这个产品呢，它有几个核心组件。",
+      "refined_segment_indexes": [
+        314,
+        315,
+        316,
+        317,
+        318
+      ]
+    },
+    {
+      "start": 2437.503,
+      "end": 2459.263,
+      "text": "第一个核心组件我们叫Ocean Seek，也就是Ocean Base的AI数据库。它的定位就是面向AI A卷的场景，解决我们刚才提到的AI A卷对多模态数据的一个处理，AI A卷的一些数据库快照的一些功能，A卷友好以及湖库一体架构。这是Ocean Seek Ocean Base AI数据库。",
+      "refined_segment_indexes": [
+        319,
+        320,
+        321
+      ]
+    },
+    {
+      "start": 2459.583,
+      "end": 2483.423,
+      "text": "那另外一块的话是Ocean Lake，它是以Ocean Seek作为我们的核心引擎，在引入了其他的一些业界主流的开放的引擎的能力，包括Spark Ray，包括Duff等等啊，就把这种ETL的计算的能力跟AI算子的一些能力融入到我们整个的平台里面。",
+      "refined_segment_indexes": [
+        322
+      ]
+    },
+    {
+      "start": 2483.983,
+      "end": 2511.103,
+      "text": "在我们的Ocean Lake里面呢，还有一个非常重要的组件，分为两个部分，一个叫Data Studio，它就是面向这个数据平台的开发者，他去操作数据的Agent。那可以通过这个Agent去给数据做ETL，去给数据做数据的一些治理，也包括这个数据的一些传输啊等等。那另外一个呢是面向业务人员的一个Agent叫Data Pilot。",
+      "refined_segment_indexes": [
+        323,
+        324,
+        325
+      ]
+    },
+    {
+      "start": 2511.423,
+      "end": 2536.383,
+      "text": "那Data Pilot是给这个业务人员来直接做智能问数，做更因的一些分析，做一些业务人员自己通过自然语言的方式做出自己的报表等等。我们的这个Data Pilot呢，其实它的一个优势在于说它的准确率特别的高。它的底层是基于Ocean Base Ontos用本体的方式去做自动的一个语义的建模。",
+      "refined_segment_indexes": [
+        326,
+        327,
+        328
+      ]
+    },
+    {
+      "start": 2536.783,
+      "end": 2567.823,
+      "text": "那建模之后呢，我们的Agent它的执行的效率在很多的一些实际的场景里面啊，达到了百分之九十以上，就是真正的满足了生产系统里面由BI转向AI的一个场景的需求，并且在很多的一些保险啊、银行等的一些大的客户里面都得到了落地。您刚刚提到有很多传统企业的大客户都在使用这个产品，尤其是我觉得数据的准确性这个点非常有意思，能不能讲一下，比如说举几个例子，在哪些场景里面数据的准确性是特别重要的，而这个产品可能是有帮助的？",
+      "refined_segment_indexes": [
+        329,
+        330
+      ]
+    },
+    {
+      "start": 2568.143,
+      "end": 2601.023,
+      "text": "我们这次发布的产品里面，既包括引擎类的产品，也包括像Ocean Base Data Pilot这种面向面向业务的数据应用类的产品。那引擎类的产品它最大的一个优势呢，肯定是它的成本一体化的一个能力，支持A卷的一个能力，并且呢，因为一体化的就设计加上Ocean Base的工程能力还是做的比较好的，所以最终我们的这种性价比是特别的高。那相比其他的一些方案的话，应该来讲都能大幅度的节省我们的硬件。我们的这种数据应用类的产品叫Data Pilot。",
+      "refined_segment_indexes": [
+        331,
+        332,
+        333,
+        334
+      ]
+    },
+    {
+      "start": 2601.583,
+      "end": 2628.463,
+      "text": "那Data Pilot它的一个核心的亮点，我觉得还是准确率。不管是冷启动，也就是不需要任何人工的介入，还是说在使用的过程中，通过一些人工配合这种Agent的方式，做了很多的一些本体语义建模之后的最终的生产的准确率，其实它都是业界目前做的比较领先的。那今天我们Data Pilot已经有很多的一些在金融。",
+      "refined_segment_indexes": [
+        335,
+        336,
+        337
+      ]
+    },
+    {
+      "start": 2628.762,
+      "end": 2661.882,
+      "text": "呃，航空、交通等等领域的一些客户，比如说某大型保险公司，他就用我们的 DataPilot 去给他的保险代理人去做这种智能问数。那今天他的使用我们 DataPilot 的保险代理人可能已经达到了几十万这样的一个量级了。那也包括这个航空公司，它基本上是有一套的这种 BI 的平台是构建在我们 DataPilot 之上的。前面我也提到了蚂蚁集团本身它的很多的 AI 转型啊，新的 AI 原生的一些应用，不管是 BI 也好，都是用了我们 OceanBase 的一些产品的。",
+      "refined_segment_indexes": [
+        338,
+        339,
+        340,
+        341
+      ]
+    },
+    {
+      "start": 2662.202,
+      "end": 2694.842,
+      "text": "那通过使用 OceanBase 的一些产品，确实准确率提升了，而且呢，用户很喜欢，访问量也是半年之内提升了将近十倍左右。嗯，明白。其实您之前也提到了从 BI 到 AI 的转型，能不能讲一下什么是 BI，然后在这个里面系统是怎么样运作的？就今天我觉得 AI 啊，它对软件行业它的影响应该是革命式的。那有几个场景影响会比较大。那第一个场景肯定是 coding 的场景，第二类场景可能是很多的一些 SaaS 类的场景。",
+      "refined_segment_indexes": [
+        342,
+        343,
+        344,
+        345,
+        346,
+        347
+      ]
+    },
+    {
+      "start": 2695.242,
+      "end": 2726.122,
+      "text": "AI 主要的优势其实是帮人提效，或者代替一部分人的一些工作。原来 SaaS 也是干类似的事情。那 SaaS 里面有很多的领域，包括客服的一些 SaaS，包括这种 CRM 啊等等这些 SaaS，也包括 BI 这样的一些软件。BI 原来是帮助企业做商业智能的一些分析嘛。当这样的一些软件被 Agentify 化之后呢，其实它原有的界面设计的逻辑完全就变成对话框的一个模式。那原先的 BI 软件，它一般来讲是看固定的一些报表的。",
+      "refined_segment_indexes": [
+        348,
+        349,
+        350,
+        351,
+        352,
+        353
+      ]
+    },
+    {
+      "start": 2726.602,
+      "end": 2758.522,
+      "text": "当我有一个新的看报表的需求，我们会给 BI 的开发商或者给公司里面做 BI 软件的研发人员提交一个需求。比如说过了两个礼拜，他开发了一个界面出来，哎，我就可以去看这个东西了。那今天有了这种 AI 之后呢，往往我们可能就根据我们的对话按需就把我们想要的能力给做出来了。相对每个用户他也是开发者，这是 BI 到 AI 的一个转变。我认为就以后的 BI 全部都会 Agentify 化，它这个改变是会非常非常大的。",
+      "refined_segment_indexes": [
+        354,
+        355,
+        356,
+        357,
+        358
+      ]
+    },
+    {
+      "start": 2758.842,
+      "end": 2787.962,
+      "text": "蚂蚁集团呢，我们内部原先有大量的一些数仓、问数、看报表的这样的一些需求。那当我们用 Agentify 化的方式去改变之后呢，第一，大家变得特别的方便。每个业务人员呢，他不仅仅是研发人员，他可以按需去定制自己的 BI 的报表。那第二，它发生了这个变化之后呢，用户的访问量大幅度的提升。不到半年的时间啊，我们这一类系统的访问量就提升了十倍。明白。",
+      "refined_segment_indexes": [
+        359,
+        360,
+        361,
+        362,
+        363,
+        364
+      ]
+    },
+    {
+      "start": 2788.282,
+      "end": 2818.362,
+      "text": "其实我们刚才提到了很多全球范围内的竞争对手啊，就包括最大的数据供应商。您能不能讲一下 OceanBase 在整个行业里面，您觉得它和刚才我们提到这些公司最大的区别是什么？您最大的竞争优势是什么？OceanBase 在全球范围之内的话，我们对标的一些产品，主要可能是包括 Oracle、包括 DataBricks、Snowflake 等等。我觉得这些厂商大家都有自己特别擅长的一些方面啊，而且有很多我觉得也非常值得 OceanBase 学习。",
+      "refined_segment_indexes": [
+        365,
+        366,
+        367,
+        368,
+        369
+      ]
+    },
+    {
+      "start": 2819.002,
+      "end": 2847.962,
+      "text": "OceanBase 我们最近的 Data 加 AI 的产品主要对标还是 DataBricks。我觉得我们跟 DataBricks 的一个核心的差异化在于说 OceanBase 原先呢，它是做分布式的事物处理的。我们相当于说从原来的这个交易型数据库往数据仓库、数据湖这个方向走，由在线往离线走。那我们在这种高并发的处理，尤其是海量数据高并发保证一致性的处理，肯定是全球最强的。但是我们在湖啊、仓啊等等这些能力啊，我们肯定是新增的一些能力。",
+      "refined_segment_indexes": [
+        370,
+        371,
+        372,
+        373,
+        374
+      ]
+    },
+    {
+      "start": 2848.442,
+      "end": 2882.054,
+      "text": "像 DataBricks 的话，它原先是基于 Spark 去做这种 ETL，它肯定是在数据湖，也包括 LakeHouse 数据仓库、湖仓一体等等这些能力，它是业界里面目前做的最好的。但是呢，它现在在由离线部分往在线部分去走，去做 LakeBase，它的在线部分肯定它做的时间相对来讲是比较短的。所以我觉得还是不同的厂商各有自己的看家本领吧。您觉得对你们来说，从分布式数据库转型到现在这样一个湖仓一体的AI数据平台，最大的挑战是什么？",
+      "refined_segment_indexes": [
+        375,
+        376,
+        377,
+        378
+      ]
+    },
+    {
+      "start": 2882.374,
+      "end": 2913.494,
+      "text": "我们是从分布式数据库转型到湖库一体的AI数据平台，就我们希望真的能解决这种在离线融合的问题，来去适应AI A卷的需求。首先从组织的角度来讲啊，其实一个很大的挑战是要改变这个团队的惯性。它改变团队的惯性不仅仅是一些技术问题，我觉得从技术的角度，其实分布式的OLTP型的数据库基本上是业界最难的。它没有所谓的湖仓一体的技术，它有很高的壁垒，对于OceanBase来讲。",
+      "refined_segment_indexes": [
+        379,
+        380,
+        381,
+        382
+      ]
+    },
+    {
+      "start": 2913.894,
+      "end": 2946.374,
+      "text": "但是组织的惯性很大，所以呢，为了去解决组织的惯性呢，我们甚至做了团队上很大的一些调整。我们会把这个团队拆分成两部分，一部分还是做原有的事务型的数据库，那另外一部分呢，它会去做面向A卷的湖库一体的平台，来去自上而下的直接把组织的惯性给改变掉。我们其实今年也做了，一方面啊，我们在提供很多的AI的产品，那另外一个方面呢，我们的组织其实也在进行大量的AI的一些转型。",
+      "refined_segment_indexes": [
+        383,
+        384,
+        385
+      ]
+    },
+    {
+      "start": 2946.694,
+      "end": 2980.214,
+      "text": "比如说我们也在大量应用AI coding了，那今天OceanBase我们的代码基本上肯定是百分之百都是AI写的。当然了，我们可能是人工来确认，人工来review的，尤其是核心的一些代码，基本上还是全是要靠人工的。我们的效率应该来讲也是有了质的飞跃的。可以举个例子啊，今年年底的时候我们要做明年的预算，对我来讲最大的挑战就是研发服务器需要特别多，因为我们的效率倍数级的提升，那服务器不能倍数级的提升，所以我们也在做大量的研发服务器本身的优化的工作。",
+      "refined_segment_indexes": [
+        386,
+        387,
+        388,
+        389
+      ]
+    },
+    {
+      "start": 2980.694,
+      "end": 3013.014,
+      "text": "OceanBase最近有在启动独立的外部融资，这个和刚才提到的需要新的服务器，需要更多的资金有关系吗？这个没关系，没关系，因为这种服务器的资金，这个研发服务器那还是偏少的，就不算什么，对，嗯嗯。但是我们需要做很多的优化来确保我们是真的做到了最优。主要的一个点在说就是AI来了之后，不管是研发呀，还是企业去用AI以后，以后它对存储跟对CPU的使用，包括GPU的使用会有大幅度的增加，这个趋势是不会变的。",
+      "refined_segment_indexes": [
+        390,
+        391,
+        392,
+        393
+      ]
+    },
+    {
+      "start": 3013.654,
+      "end": 3043.574,
+      "text": "所以OceanBase我们自己有一个设计目标，就一定要追求低硬件成本。这个东西做好了，我们认为就是杀手锏。老钱，可以讲一下独立外部融资现在的一个进展吗？或者就是为什么要进行这样一个外部融资？OceanBase呢，我们是二零一零年诞生嘛，到现在应该是十五六年的一个发展的一个历程了。我就被这家公司，其实在二零二零年的六月一号就正式从蚂蚁里面算是业务独立出来了。我们独立做商业化的运作，其实也有五六年的一个时间。",
+      "refined_segment_indexes": [
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400
+      ]
+    },
+    {
+      "start": 3043.974,
+      "end": 3077.334,
+      "text": "那我们这家公司的使命，或者说我们还是想成为AI时代的数据基础设施的。那为了去完成这件事情的话，我们肯定会在全球范围之内，不管是产品还是业务，我们都会做一些更长远、更aggressive的一些布局。那为了做这些事情，我们当然也需要一些资本的助力。其实资本的助力不仅仅是解决我们的现金流的问题，那也是解决我们的人才吸引的问题。所以我们需要用这样的一些资本的手段，来去最终达成我们的长远的目标。对，我觉得非常好。",
+      "refined_segment_indexes": [
+        401,
+        402,
+        403,
+        404,
+        405,
+        406
+      ]
+    },
+    {
+      "start": 3077.494,
+      "end": 3107.654,
+      "text": "而且这也让我想到了OceanBase是二零二一年开始全面开源的是吗？就是中间有经历过闭源的这样一段时间。所以其实开源是不是也和作为一个面向所有企业的这样一个基础设施是有关系的？对你们来说，可能也是扩大业务的这样一种方式。对，谈到开源哈，如果OceanBase的目标只是支持好蚂蚁内部，就像二零二零年之前，其实开不开源无所谓，没有必要。那当我们的目标变成去服务全球的时候呢？",
+      "refined_segment_indexes": [
+        407,
+        408,
+        409,
+        410,
+        411,
+        412
+      ]
+    },
+    {
+      "start": 3107.974,
+      "end": 3142.244,
+      "text": "因为我们是一个基础设施，基础设施最难解决的一个问题是开发者跟企业的信任的问题。尤其是今天的这种 geopolitics，我们还要做全球的生意，这个信任的问题，它是第一个必须解决的卡点问题。那开源，它对于我们去解决信任问题，肯定是非常大的一个助力。我觉得开源今天也不仅仅是OceanBase的战略，它也是我们国家的一个战略。就我们中国的软件行业或者其他的一些行业，我觉得要真的站在这个世界主流的舞台，一定是要更加开源开放的。",
+      "refined_segment_indexes": [
+        413,
+        414,
+        415,
+        416,
+        417
+      ]
+    },
+    {
+      "start": 3142.804,
+      "end": 3177.364,
+      "text": "那从我们的商业的角度来讲呢，开源本身也是让我们的商业发展的更快。因为当有越来越多的用户去使用OceanBase的时候，它自然而然就会转化为OceanBase的商业用户。因为在使用的过程中，他们会发现OceanBase的成本、性能、一体化的一些能力，它解决了它的问题。当它解决了这些问题，能够帮助用户，比如说把硬件成本降低到它原来的二分之一的时候，它付出一些软件成本得到更好的服务，它变成理所当然的一件事情。目前有看到这样的一个数据吗？",
+      "refined_segment_indexes": [
+        418,
+        419,
+        420,
+        421,
+        422
+      ]
+    },
+    {
+      "start": 3177.364,
+      "end": 3211.284,
+      "text": "就是很多用户可能是这样做的。OceanBase因为我们的存储引擎的一些设计啊，使得我们相比传统的，比如说MySQL或者Oracle这样的一些数据库，在使用量达到一定规模的时候，可能需要个几十台的服务器，就这样的一个应用规模的时候，我们都能降低百分之三十到百分之五十以上整体的TCO。我们的存储成本更是降低了百分之七十，在大部分的主流的场景。所以很多的客户呢，他使用OceanBase之后，他发现即使我们用了OceanBase的商业服务，它相比原有的开源数据库，它的成本也大幅降低。",
+      "refined_segment_indexes": [
+        423,
+        424,
+        425,
+        426
+      ]
+    },
+    {
+      "start": 3211.764,
+      "end": 3246.084,
+      "text": "所以他越用就觉得越好用，他就觉得越依赖这个OceanBase，也就需要我们的服务，需要我们的公有云，需要我们的商业版等等。其实我们也非常愿意跟我们的开源客户啊，或者是有的是开源的用户去一起去共创。因为数据库还有一个特点在于说，它的需求其实是在客户里面挖掘出来的，而且好的数据库都是用出来的。所以很多的客户呢，他不仅仅是用户，也是OceanBase在外部的开发团队的一员。对，就是通过用户的反馈是有不断的改进的吗？还是？",
+      "refined_segment_indexes": [
+        427,
+        428,
+        429,
+        430,
+        431,
+        432
+      ]
+    },
+    {
+      "start": 3246.244,
+      "end": 3279.844,
+      "text": "一个是通过用户的反馈，另外的话也有一部分的用户他会因为他的一些需求参与到OceanBase的开源社区里面，然后自己直接写代码，两类都有。嗯，明白。那您刚才提到，其实OceanBase已经独立商业运营大概五六年了。那在这个情况下，就是是怎么处理，比如说支付宝还有双十一的一些内部数据的呢？这个就是OceanBase跟支付宝之间的一个关系了。首先，确实我们是支付宝，也就是它的母公司叫蚂蚁集团孵化出来的。所以呢，我们肯定是有很多的相似之处啊。",
+      "refined_segment_indexes": [
+        433,
+        434,
+        435,
+        436,
+        437,
+        438,
+        439
+      ]
+    },
+    {
+      "start": 3280.005,
+      "end": 3307.284,
+      "text": "那另外一个方面呢，到今天独立之后呢，OceanBase也在给支付宝提供服务，并且呢，支付宝也会用一个合理的价格给OceanBase付费。对，所以它是一个既是母公司，也是一个这个对它的业务是一个互惠互利助力的一个过程。全球化的策略和刚才我们所说的开源其实是相辅相成的，是通过开源去做到全球化，然后再去把客户可能转化为商业客户。",
+      "refined_segment_indexes": [
+        440,
+        441,
+        442
+      ]
+    },
+    {
+      "start": 3307.604,
+      "end": 3329.764,
+      "text": "我觉得第一是全球化的策略肯定是开源跟商业结合的一个模式，因为开源能够比较好的助力全球化解决客户信任的问题。而且全球化因为涉及到大量比较分散的国家嘛，那要有比较好的一些技术品牌，能够大幅降低我们前面的一些销售成本。嗯，好，那谢谢杨总加入我们的节目，感谢。好，谢谢一文。",
+      "refined_segment_indexes": [
+        443,
+        444,
+        445,
+        446
+      ]
+    },
+    {
+      "start": 3333.124,
+      "end": 3337.925,
+      "text": "好了，以上就是我们这期播客的全部内容了，谢谢大家，那我们下次再见了。",
+      "refined_segment_indexes": [
+        447
+      ]
+    }
+  ],
+  "lineage_schema_version": 2
+}
