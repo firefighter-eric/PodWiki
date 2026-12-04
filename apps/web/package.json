@@ -59,8 +59,11 @@
     "@next/eslint-plugin-next": {
       "fast-glob": "$fast-glob"
     },
+    "eslint": {
+      "minimatch": "^11.0.8"
+    },
     "typescript-eslint": {
-      "minimatch": "^11.0.1"
+      "minimatch": "^11.0.8"
     }
   }
 }
