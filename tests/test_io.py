@@ -11,7 +11,12 @@ SCRIPTS = ROOT / "scripts"
 if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
-from podwiki_io import loads_json_strict, read_json_strict_file, write_json_atomically  # noqa: E402
+from podwiki_io import (  # noqa: E402
+    loads_json_strict,
+    read_json_strict_file,
+    resolve_aligned_artifact,
+    write_json_atomically,
+)
 
 
 class SharedIoTests(unittest.TestCase):
@@ -22,6 +27,27 @@ class SharedIoTests(unittest.TestCase):
                 write_json_atomically(target, {"bad": float("nan")})
             self.assertFalse(target.exists())
             self.assertEqual(list(Path(directory).iterdir()), [])
+
+    def test_write_json_atomically_produces_deterministic_gzip(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            first = Path(directory) / "first.json.gz"
+            second = Path(directory) / "second.json.gz"
+            payload = {"segments": [{"start": 0.0, "end": 1.25, "text": "测试"}]}
+            write_json_atomically(first, payload)
+            write_json_atomically(second, payload)
+            self.assertEqual(first.read_bytes(), second.read_bytes())
+            self.assertEqual(read_json_strict_file(first), payload)
+
+    def test_resolve_aligned_artifact_prefers_gzip_and_rejects_ambiguity(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            run_dir = Path(directory)
+            self.assertEqual(resolve_aligned_artifact(run_dir), run_dir / "aligned.json")
+            gz_path = run_dir / "aligned.json.gz"
+            write_json_atomically(gz_path, {"ok": True})
+            self.assertEqual(resolve_aligned_artifact(run_dir), gz_path)
+            (run_dir / "aligned.json").write_text("{}\n", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "ambiguous aligned artifacts"):
+                resolve_aligned_artifact(run_dir)
 
     def test_loads_json_strict_rejects_duplicates_and_non_finite(self) -> None:
         with self.assertRaisesRegex(ValueError, "duplicate JSON key"):

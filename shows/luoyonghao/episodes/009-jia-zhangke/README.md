@@ -96,7 +96,7 @@ asr_artifacts:
     git_ignored: false
     format: podwiki-raw-asr-json-v1
   aligned:
-    path: asr/qwen3-asr/aligned.json
+    path: asr/qwen3-asr/aligned.json.gz
     git_ignored: false
     format: podwiki-aligned-asr-json-v1
   refined:
@@ -117,7 +117,7 @@ asr_runs:
     generated_at: "2026-08-09T14:25:21.285828Z"
     artifacts:
       raw: asr/qwen3-asr/raw.json
-      aligned: asr/qwen3-asr/aligned.json
+      aligned: asr/qwen3-asr/aligned.json.gz
       refined: asr/qwen3-asr/refined.json
       transcript: asr/qwen3-asr/transcript.zh-CN.md
 local_audio_cache:

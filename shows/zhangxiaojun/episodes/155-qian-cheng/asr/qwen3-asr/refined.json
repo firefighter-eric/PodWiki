@@ -4,8 +4,8 @@
   "episode_id": "zhangxiaojun:155",
   "language": "zh-CN",
   "source": {
-    "input_asr_path": "shows/zhangxiaojun/episodes/155-qian-cheng/asr/qwen3-asr/aligned.json",
-    "input_asr_sha256": "7f5d18684ab24de71a094ab71ff56b781370f6f75550657e0759fad747106f7d",
+    "input_asr_path": "shows/zhangxiaojun/episodes/155-qian-cheng/asr/qwen3-asr/aligned.json.gz",
+    "input_asr_sha256": "184c5eb6a6170f87794288d856b8fe08953a91c163016cd895809b58ba593980",
     "engine": "mlx-audio",
     "model": "mlx-community/Qwen3-ASR-1.7B-8bit",
     "aligner": "mlx-community/Qwen3-ForcedAligner-0.6B-8bit",
@@ -56,10 +56,10 @@
   "corrections": {
     "status": "applied",
     "map_path": "shows/zhangxiaojun/episodes/155-qian-cheng/asr/corrections.json",
-    "map_sha256": "dcb9343847cde232127125da4c727dcbf41a59b78555357b9ae5d9573be39e2c",
+    "map_sha256": "8d667595fd14479906341e63b51c16c9b20917fa352d6d223de337a9c65f140f",
     "schema_version": 1,
     "version": "publisher-confirmed-names-v1",
-    "input_asr_sha256": "7f5d18684ab24de71a094ab71ff56b781370f6f75550657e0759fad747106f7d",
+    "input_asr_sha256": "184c5eb6a6170f87794288d856b8fe08953a91c163016cd895809b58ba593980",
     "rules": [
       {
         "id": "guest-name",

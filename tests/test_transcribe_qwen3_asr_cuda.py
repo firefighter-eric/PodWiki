@@ -4594,8 +4594,10 @@ class ResumableWorkerTests(unittest.TestCase):
             / "asr"
             / "qwen3-asr"
         )
+        from podwiki_io import resolve_aligned_artifact
+
         raw_path = episode / "raw.json"
-        aligned_path = episode / "aligned.json"
+        aligned_path = resolve_aligned_artifact(episode)
         raw = read_json_strict(raw_path)
         aligned = read_json_strict(aligned_path)
         self.assertNotIn("lineage_schema_version", raw)
@@ -4604,6 +4606,7 @@ class ResumableWorkerTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             args = worker_args(root)
+            args.aligned_output = args.aligned_output.with_name(aligned_path.name)
             self.assertEqual(
                 cuda_worker.raw_backend_options(args)["torch_version"],
                 "2.13.0",

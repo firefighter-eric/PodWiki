@@ -4,8 +4,8 @@
   "episode_id": "svvector:bili-bv1dnjs66e44",
   "language": "zh-CN",
   "source": {
-    "input_asr_path": "shows/svvector/episodes/bili-bv1dnjs66e44-li-yanbing/asr/qwen3-asr/aligned.json",
-    "input_asr_sha256": "c81099575cd4f94e9bc730f69d9041096097e8b6da643b552ac08fbcd6c32e46",
+    "input_asr_path": "shows/svvector/episodes/bili-bv1dnjs66e44-li-yanbing/asr/qwen3-asr/aligned.json.gz",
+    "input_asr_sha256": "8cbd272b02fb51f0ec53e3774d03640f7af75cdb557e8ac0030905c5449d739b",
     "engine": "mlx-audio",
     "model": "mlx-community/Qwen3-ASR-1.7B-8bit",
     "aligner": "mlx-community/Qwen3-ForcedAligner-0.6B-8bit",
@@ -56,10 +56,10 @@
   "corrections": {
     "status": "applied",
     "map_path": "shows/svvector/episodes/bili-bv1dnjs66e44-li-yanbing/asr/corrections.json",
-    "map_sha256": "39f0b53dbfaae6f03a022516709eec2ef24a7881e33d4b1e8a4981df36c5cb9c",
+    "map_sha256": "9e150f29dac090db289a781824ac8f5c30b54f235e91830927544e7c06e15050",
     "schema_version": 1,
     "version": "publisher-confirmed-names-v1",
-    "input_asr_sha256": "c81099575cd4f94e9bc730f69d9041096097e8b6da643b552ac08fbcd6c32e46",
+    "input_asr_sha256": "8cbd272b02fb51f0ec53e3774d03640f7af75cdb557e8ac0030905c5449d739b",
     "rules": [
       {
         "id": "guest-name",

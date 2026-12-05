@@ -4,8 +4,8 @@
   "episode_id": "sv101:244",
   "language": "zh-CN",
   "source": {
-    "input_asr_path": "shows/sv101/episodes/244-han-zheng/asr/qwen3-asr/aligned.json",
-    "input_asr_sha256": "966c58bb0fb19041714d9e5b018b227f4d01c2e6bebd6b12cbe8554dc517655a",
+    "input_asr_path": "shows/sv101/episodes/244-han-zheng/asr/qwen3-asr/aligned.json.gz",
+    "input_asr_sha256": "32c3d83190b14791100e458823b618e6a57e1095ca1c9b3d69f310d9225607d3",
     "engine": "mlx-audio",
     "model": "mlx-community/Qwen3-ASR-1.7B-8bit",
     "aligner": "mlx-community/Qwen3-ForcedAligner-0.6B-8bit",
@@ -56,10 +56,10 @@
   "corrections": {
     "status": "applied",
     "map_path": "shows/sv101/episodes/244-han-zheng/asr/corrections.json",
-    "map_sha256": "1767a0604741575ddb8eee52fd9b07889c2531e43228488946d15dcd1cca3abd",
+    "map_sha256": "8989155c6ac9b311bcb3ed3a476a48073dd60554734a7affeb5dad7b9e9ec884",
     "schema_version": 1,
     "version": "publisher-confirmed-names-v1",
-    "input_asr_sha256": "966c58bb0fb19041714d9e5b018b227f4d01c2e6bebd6b12cbe8554dc517655a",
+    "input_asr_sha256": "32c3d83190b14791100e458823b618e6a57e1095ca1c9b3d69f310d9225607d3",
     "rules": [
       {
         "id": "host-name-hongjun",

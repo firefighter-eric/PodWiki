@@ -4,8 +4,8 @@
   "episode_id": "zhangxiaojun:154",
   "language": "zh-CN",
   "source": {
-    "input_asr_path": "shows/zhangxiaojun/episodes/154-lindon-gao/asr/qwen3-asr/aligned.json",
-    "input_asr_sha256": "3457a60e628df2fff9349e99f90d310a9f9ea869e27df9dc1c4e29a0e3dd4c51",
+    "input_asr_path": "shows/zhangxiaojun/episodes/154-lindon-gao/asr/qwen3-asr/aligned.json.gz",
+    "input_asr_sha256": "cdca59f3a68a6ba9ae5b3b86c1f8e8166ed9f33ef94dc9136e83f6bf2e5b6fce",
     "engine": "mlx-audio",
     "model": "mlx-community/Qwen3-ASR-1.7B-8bit",
     "aligner": "mlx-community/Qwen3-ForcedAligner-0.6B-8bit",
@@ -56,10 +56,10 @@
   "corrections": {
     "status": "applied",
     "map_path": "shows/zhangxiaojun/episodes/154-lindon-gao/asr/corrections.json",
-    "map_sha256": "ab27cc36d49b3c2a9de1187d4f3db36795c55325b3a6aa2c208ccffeb9257b1d",
+    "map_sha256": "1436ff9ec39d5ce37173fa3a32f8eb3d274cfcfc3281356ad6cf652fea3a5d2a",
     "schema_version": 1,
     "version": "publisher-confirmed-names-v2",
-    "input_asr_sha256": "3457a60e628df2fff9349e99f90d310a9f9ea869e27df9dc1c4e29a0e3dd4c51",
+    "input_asr_sha256": "cdca59f3a68a6ba9ae5b3b86c1f8e8166ed9f33ef94dc9136e83f6bf2e5b6fce",
     "rules": [
       {
         "id": "publisher-company-name",

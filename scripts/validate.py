@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import gzip
 import hashlib
 import json
 import math
@@ -284,7 +285,10 @@ def read_json_strict(
     errors: list[str],
 ) -> dict[str, Any] | None:
     try:
-        text = path.read_text(encoding="utf-8")
+        raw_bytes = path.read_bytes()
+        if path.suffix == ".gz":
+            raw_bytes = gzip.decompress(raw_bytes)
+        text = raw_bytes.decode("utf-8")
         document = json.loads(
             text,
             object_pairs_hook=reject_duplicate_keys,
@@ -2887,8 +2891,20 @@ def validate_qwen_chain(
         qwen_runs=qwen_runs,
         errors=errors,
     )
-    paths = {name: qwen_dir / name for name in QWEN_JSON_ARTIFACT_NAMES}
-    paths[transcript_name] = qwen_dir / transcript_name
+    aligned_gz = qwen_dir / "aligned.json.gz"
+    aligned_plain = qwen_dir / "aligned.json"
+    if aligned_gz.is_file() and aligned_plain.is_file():
+        errors.append(
+            f"{display_path(qwen_dir, repository_root)} contains both aligned.json and aligned.json.gz"
+        )
+        return True
+    aligned_name = "aligned.json.gz" if aligned_gz.is_file() else "aligned.json"
+    paths = {
+        "raw.json": qwen_dir / "raw.json",
+        aligned_name: qwen_dir / aligned_name,
+        "refined.json": qwen_dir / "refined.json",
+        transcript_name: qwen_dir / transcript_name,
+    }
     missing = [name for name, path in paths.items() if not path.is_file()]
     if missing:
         if selected_runs:
@@ -2899,7 +2915,7 @@ def validate_qwen_chain(
         return False
 
     raw_path = paths["raw.json"]
-    aligned_path = paths["aligned.json"]
+    aligned_path = paths[aligned_name]
     refined_path = paths["refined.json"]
     transcript_path = paths[transcript_name]
     raw = read_json_strict(raw_path, repository_root=repository_root, errors=errors)
@@ -3096,7 +3112,7 @@ def validate_qwen_chain(
         errors=errors,
     )
     if refined_aligned_sha is not None and refined_aligned_sha != aligned_sha:
-        errors.append("refined.source.input_asr_sha256 does not match aligned.json")
+        errors.append(f"refined.source.input_asr_sha256 does not match {aligned_path.name}")
 
     rendered_path = mapping_value(
         refined,

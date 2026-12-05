@@ -4,8 +4,8 @@
   "episode_id": "latetalk:184",
   "language": "zh-CN",
   "source": {
-    "input_asr_path": "shows/latetalk/episodes/184-chen-zhe/asr/qwen3-asr/aligned.json",
-    "input_asr_sha256": "9b8bb84a18ead08ddecf04ac4fcaa89c73563f7b600ebb5da925ef4fd95ce804",
+    "input_asr_path": "shows/latetalk/episodes/184-chen-zhe/asr/qwen3-asr/aligned.json.gz",
+    "input_asr_sha256": "c3a043c3cec4f503c393f139955f4ff0c4f97c6efe24fb443828a004fa529b86",
     "engine": "mlx-audio",
     "model": "mlx-community/Qwen3-ASR-1.7B-8bit",
     "aligner": "mlx-community/Qwen3-ForcedAligner-0.6B-8bit",
@@ -56,10 +56,10 @@
   "corrections": {
     "status": "applied",
     "map_path": "shows/latetalk/episodes/184-chen-zhe/asr/corrections.json",
-    "map_sha256": "5c640a7072b38df6f10a2bdb06e53aab0126c5a9857f795759d5fb1b726df135",
+    "map_sha256": "9bd59a2469dbb8d0fbf743085693d3adb92c7c13f84a2e1284fa3707e541f641",
     "schema_version": 1,
     "version": "publisher-confirmed-names-v1",
-    "input_asr_sha256": "9b8bb84a18ead08ddecf04ac4fcaa89c73563f7b600ebb5da925ef4fd95ce804",
+    "input_asr_sha256": "c3a043c3cec4f503c393f139955f4ff0c4f97c6efe24fb443828a004fa529b86",
     "rules": [
       {
         "id": "publisher-confirmed-term-1",

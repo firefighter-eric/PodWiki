@@ -13,7 +13,10 @@ import unicodedata
 from datetime import datetime, UTC
 from pathlib import Path
 
-from podwiki_io import write_json_atomically as _shared_write_json_atomically
+from podwiki_io import (
+    read_json_strict_file as _shared_read_json_strict_file,
+    write_json_atomically as _shared_write_json_atomically,
+)
 from typing import Any
 
 from asr_lineage import (
@@ -1350,22 +1353,7 @@ def write_json_atomically(path: Path, document: dict[str, Any]) -> None:
 
 
 def read_json_strict(path: Path) -> Any:
-    def reject_constant(constant: str) -> None:
-        raise ValueError(f"non-standard JSON constant {constant!r} in {path}")
-
-    def reject_duplicate_keys(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
-        document: dict[str, Any] = {}
-        for key, value in pairs:
-            if key in document:
-                raise ValueError(f"duplicate JSON key {key!r} in {path}")
-            document[key] = value
-        return document
-
-    return json.loads(
-        path.read_text(encoding="utf-8"),
-        object_pairs_hook=reject_duplicate_keys,
-        parse_constant=reject_constant,
-    )
+    return _shared_read_json_strict_file(path)
 
 
 def is_cjk_character(character: str) -> bool:
