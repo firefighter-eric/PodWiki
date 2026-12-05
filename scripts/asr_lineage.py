@@ -7,9 +7,10 @@ import hashlib
 import json
 import os
 import re
-import tempfile
 from pathlib import Path, PurePosixPath
 from typing import Any
+
+from podwiki_io import write_json_atomically as _shared_write_json_atomically
 
 
 LINEAGE_SCHEMA_VERSION = 2
@@ -201,27 +202,7 @@ def _file_digests(path: Path) -> tuple[str, str]:
 
 
 def _write_json_atomically(path: Path, document: dict[str, Any]) -> None:
-    temporary_path: Path | None = None
-    try:
-        with tempfile.NamedTemporaryFile(
-            mode="w",
-            encoding="utf-8",
-            newline="\n",
-            dir=path.parent,
-            prefix=f".{path.name}.",
-            suffix=".tmp",
-            delete=False,
-        ) as stream:
-            temporary_path = Path(stream.name)
-            json.dump(document, stream, ensure_ascii=False, indent=2, allow_nan=False)
-            stream.write("\n")
-            stream.flush()
-            os.fsync(stream.fileno())
-        temporary_path.replace(path)
-        temporary_path = None
-    finally:
-        if temporary_path is not None:
-            temporary_path.unlink(missing_ok=True)
+    _shared_write_json_atomically(path, document)
 
 
 def build_model_identity(
