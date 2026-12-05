@@ -8,12 +8,15 @@ import gc
 import hashlib
 import json
 import math
-import os
-import tempfile
 import time
 import unicodedata
 from datetime import datetime, UTC
 from pathlib import Path
+
+from podwiki_io import (
+    read_json_strict_file as _shared_read_json_strict_file,
+    write_json_atomically as _shared_write_json_atomically,
+)
 from typing import Any
 
 from asr_lineage import (
@@ -1341,54 +1344,16 @@ def validate_aligned_document(
 
 
 def write_json_atomically(path: Path, document: dict[str, Any]) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    temporary_path: Path | None = None
-    try:
-        with tempfile.NamedTemporaryFile(
-            mode="w",
-            encoding="utf-8",
-            newline="\n",
-            dir=path.parent,
-            prefix=f".podwiki-{path.name}.",
-            suffix=".tmp",
-            delete=False,
-        ) as stream:
-            temporary_path = Path(stream.name)
-            json.dump(
-                document,
-                stream,
-                ensure_ascii=False,
-                indent=2,
-                allow_nan=False,
-            )
-            stream.write("\n")
-            stream.flush()
-            os.fsync(stream.fileno())
-        temporary_path.replace(path)
-        path.chmod(0o644)
-        temporary_path = None
-    finally:
-        if temporary_path is not None:
-            temporary_path.unlink(missing_ok=True)
+    _shared_write_json_atomically(
+        path,
+        document,
+        prefix=f".podwiki-{path.name}.",
+        chmod_mode=0o644,
+    )
 
 
 def read_json_strict(path: Path) -> Any:
-    def reject_constant(constant: str) -> None:
-        raise ValueError(f"non-standard JSON constant {constant!r} in {path}")
-
-    def reject_duplicate_keys(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
-        document: dict[str, Any] = {}
-        for key, value in pairs:
-            if key in document:
-                raise ValueError(f"duplicate JSON key {key!r} in {path}")
-            document[key] = value
-        return document
-
-    return json.loads(
-        path.read_text(encoding="utf-8"),
-        object_pairs_hook=reject_duplicate_keys,
-        parse_constant=reject_constant,
-    )
+    return _shared_read_json_strict_file(path)
 
 
 def is_cjk_character(character: str) -> bool:

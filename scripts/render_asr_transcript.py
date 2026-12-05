@@ -17,6 +17,11 @@ from datetime import datetime, UTC
 from pathlib import Path
 from typing import Any
 
+from podwiki_io import (
+    read_json_strict_file as _shared_read_json_strict_file,
+    write_json_atomically as _shared_write_json_atomically,
+)
+
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 LEGACY_CORRECTION_MIGRATION_VERSION = "legacy-global-v1-migration"
@@ -310,22 +315,7 @@ def sha256_text(text: str) -> str:
 
 
 def read_json_strict(path: Path) -> dict[str, Any]:
-    def reject_constant(value: str) -> None:
-        raise ValueError(f"non-finite JSON number {value} in {path}")
-
-    def reject_duplicates(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
-        document: dict[str, Any] = {}
-        for key, value in pairs:
-            if key in document:
-                raise ValueError(f"duplicate JSON key {key!r} in {path}")
-            document[key] = value
-        return document
-
-    document = json.loads(
-        path.read_text(encoding="utf-8"),
-        parse_constant=reject_constant,
-        object_pairs_hook=reject_duplicates,
-    )
+    document = _shared_read_json_strict_file(path)
     if not isinstance(document, dict):
         raise ValueError(f"JSON root must be an object: {path}")
     return document
@@ -481,28 +471,7 @@ def render_transaction_path(*, refined_path: Path, transcript_path: Path) -> Pat
 
 
 def write_json_atomically(path: Path, document: dict[str, Any]) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    temporary_path: Path | None = None
-    try:
-        with tempfile.NamedTemporaryFile(
-            mode="w",
-            encoding="utf-8",
-            newline="\n",
-            dir=path.parent,
-            prefix=f".{path.name}.",
-            suffix=".tmp",
-            delete=False,
-        ) as stream:
-            temporary_path = Path(stream.name)
-            json.dump(document, stream, ensure_ascii=False, indent=2, allow_nan=False)
-            stream.write("\n")
-            stream.flush()
-            os.fsync(stream.fileno())
-        temporary_path.replace(path)
-        temporary_path = None
-    finally:
-        if temporary_path is not None:
-            temporary_path.unlink(missing_ok=True)
+    _shared_write_json_atomically(path, document)
 
 
 def promote_transaction_artifact(temporary_path: Path, target_path: Path) -> None:

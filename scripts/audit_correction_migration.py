@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 from typing import Any
 
+from podwiki_io import resolve_aligned_artifact
 from render_asr_transcript import (
     load_correction_map,
     merge_blocks,
@@ -36,7 +37,7 @@ def _require_mapping(value: Any, *, label: str) -> dict[str, Any]:
 
 def audit_map(map_path: Path) -> dict[str, Any]:
     run_directory = map_path.parent / "qwen3-asr"
-    aligned_path = run_directory / "aligned.json"
+    aligned_path = resolve_aligned_artifact(run_directory)
     refined_path = run_directory / "refined.json"
     for path in (aligned_path, refined_path):
         if not path.is_file():

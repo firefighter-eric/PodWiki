@@ -4,8 +4,8 @@
   "episode_id": "zhangxiaojun:153",
   "language": "zh-CN",
   "source": {
-    "input_asr_path": "shows/zhangxiaojun/episodes/153-zeng-ming/asr/qwen3-asr/aligned.json",
-    "input_asr_sha256": "b2d9a2bbd1ad1cca9cfcb9c39bd04488dae810ad3197a11dcea9e0698e107f6a",
+    "input_asr_path": "shows/zhangxiaojun/episodes/153-zeng-ming/asr/qwen3-asr/aligned.json.gz",
+    "input_asr_sha256": "16dcefda008f8f9e62e8ff20a4032ca026669f991dd8be8349141a5023a3c429",
     "engine": "mlx-audio",
     "model": "mlx-community/Qwen3-ASR-1.7B-8bit",
     "aligner": "mlx-community/Qwen3-ForcedAligner-0.6B-8bit",
@@ -56,10 +56,10 @@
   "corrections": {
     "status": "applied",
     "map_path": "shows/zhangxiaojun/episodes/153-zeng-ming/asr/corrections.json",
-    "map_sha256": "24db7251d5912be4e01603f5daad5a866fe7eb34cfa0ddc199c4c110e576f70c",
+    "map_sha256": "31545626b715aec36111b31a09fa6c6961009b5271bfde6b8449e1cd132a5ea2",
     "schema_version": 1,
     "version": "publisher-names-and-local-terms-v1",
-    "input_asr_sha256": "b2d9a2bbd1ad1cca9cfcb9c39bd04488dae810ad3197a11dcea9e0698e107f6a",
+    "input_asr_sha256": "16dcefda008f8f9e62e8ff20a4032ca026669f991dd8be8349141a5023a3c429",
     "rules": [
       {
         "id": "guest-name-professor",

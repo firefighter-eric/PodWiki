@@ -245,3 +245,64 @@ test("keeps preferences interactive when localStorage throws SecurityError", asy
   await expect(page.getByRole("button", { name: "展开节目栏" })).toBeVisible();
   assertConsoleIsClean();
 });
+
+test("retains sidebar scope across client navigation and resets on deep-link reload", async ({
+  page,
+}, testInfo) => {
+  test.skip(testInfo.project.name !== "chromium-desktop", "desktop sidebar navigation check");
+  const assertConsoleIsClean = watchConsole(page);
+
+  await page.goto("/shows");
+  await expect(page.locator(".episode-list-heading p")).toHaveText("全部单集");
+  await page.locator(".episode-list a.episode-card").first().click();
+  await expect(page).toHaveURL(/\/shows\/[^/]+\/episodes\/[^/]+$/u);
+  await expect(page.locator(".episode-list-heading p")).toHaveText("全部单集");
+
+  await page.locator('#global-sidebar a.show-tag[href="/shows/sv101"]').click();
+  await expect(page).toHaveURL("/shows/sv101");
+  await expect(page.locator(".episode-list-heading p")).toHaveText("节目单集");
+  await page.locator(".episode-list a.episode-card").first().click();
+  await expect(page).toHaveURL(/\/shows\/sv101\/episodes\/[^/]+$/u);
+  await expect(page.locator(".episode-list-heading p")).toHaveText("节目单集");
+
+  await page.reload();
+  await expect(page.locator(".episode-list-heading p")).toHaveText("节目单集");
+  assertConsoleIsClean();
+});
+
+test("persists sidebar and reading preferences across reload", async ({
+  page,
+}, testInfo) => {
+  test.skip(testInfo.project.name !== "chromium-desktop", "desktop preference persistence check");
+  const assertConsoleIsClean = watchConsole(page);
+
+  await page.goto(episodePath);
+  await page.getByRole("button", { name: "收起节目栏" }).click();
+  await page.locator("#reading-settings").getByRole("radio", { name: "大" }).check({ force: true });
+  await page.locator("#reading-settings").getByRole("radio", { name: "宽行" }).check({ force: true });
+
+  await expect(page.locator("html")).toHaveAttribute("data-sidebar-state", "collapsed");
+  await expect(page.locator("html")).toHaveAttribute("data-reader-font-size", "large");
+  await expect(page.locator("html")).toHaveAttribute("data-reader-measure", "wide");
+
+  await page.reload();
+  await expect(page.locator("html")).toHaveAttribute("data-sidebar-state", "collapsed");
+  await expect(page.locator("html")).toHaveAttribute("data-reader-font-size", "large");
+  await expect(page.locator("html")).toHaveAttribute("data-reader-measure", "wide");
+  assertConsoleIsClean();
+});
+
+test("redirects legacy ?view=transcript query and serves 404 for unknown routes", async ({
+  request,
+}) => {
+  const redirectResponse = await request.get(`${episodePath}?view=transcript`, {
+    maxRedirects: 0,
+  });
+  expect(redirectResponse.status()).toBe(308);
+  expect(redirectResponse.headers().location).toMatch(
+    new RegExp(`^${episodePath}/transcript(?:\\?|$)`),
+  );
+
+  const notFoundResponse = await request.get("/shows/sv101/episodes/does-not-exist-9999");
+  expect(notFoundResponse.status()).toBe(404);
+});

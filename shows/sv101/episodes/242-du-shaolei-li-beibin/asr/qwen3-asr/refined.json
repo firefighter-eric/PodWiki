@@ -4,8 +4,8 @@
   "episode_id": "sv101:242",
   "language": "zh-CN",
   "source": {
-    "input_asr_path": "shows/sv101/episodes/242-du-shaolei-li-beibin/asr/qwen3-asr/aligned.json",
-    "input_asr_sha256": "bdb0deb0c3c6b513bebde368c4173c82b26b53f201e2676f86f4a60355da14e7",
+    "input_asr_path": "shows/sv101/episodes/242-du-shaolei-li-beibin/asr/qwen3-asr/aligned.json.gz",
+    "input_asr_sha256": "76fbc95c82dfb68e5f13b75528228d4f006b3b5ff68db32f63843f70ca9b126c",
     "engine": "mlx-audio",
     "model": "mlx-community/Qwen3-ASR-1.7B-8bit",
     "aligner": "mlx-community/Qwen3-ForcedAligner-0.6B-8bit",
@@ -56,10 +56,10 @@
   "corrections": {
     "status": "applied",
     "map_path": "shows/sv101/episodes/242-du-shaolei-li-beibin/asr/corrections.json",
-    "map_sha256": "261988175495afc86d47b0a313a0ca63200a5e45aa224396ef84df8406745ecd",
+    "map_sha256": "864e6f2f38b444642d2eb1488b67820ce6ca9b984f7434cd7fa2182fe373a3eb",
     "schema_version": 1,
     "version": "publisher-confirmed-names-v1",
-    "input_asr_sha256": "bdb0deb0c3c6b513bebde368c4173c82b26b53f201e2676f86f4a60355da14e7",
+    "input_asr_sha256": "76fbc95c82dfb68e5f13b75528228d4f006b3b5ff68db32f63843f70ca9b126c",
     "rules": [
       {
         "id": "host-name-hongjun",

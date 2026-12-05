@@ -107,10 +107,10 @@ asr_artifacts:
     format: podwiki-raw-asr-json-v1
     sha256: a6e77c1e40e0c92525ad979593b8dc598e2facdd6e52d8fe04a75d5b59690028
   aligned:
-    path: asr/qwen3-asr/aligned.json
+    path: asr/qwen3-asr/aligned.json.gz
     git_ignored: false
     format: podwiki-aligned-asr-json-v1
-    sha256: e628e7d2cdf90c1f6303c416d37d0bde1d7d07a5474b8336c427d7075119199a
+    sha256: a93bf6414bf5a38967c8dfdd7c549920d5def2ff2996d57788668fa1dcfe0cce
   refined:
     path: asr/qwen3-asr/refined.json
     git_ignored: false
@@ -131,7 +131,7 @@ asr_runs:
     generated_at: "2026-08-08T14:52:49.491935Z"
     artifacts:
       raw: asr/qwen3-asr/raw.json
-      aligned: asr/qwen3-asr/aligned.json
+      aligned: asr/qwen3-asr/aligned.json.gz
       refined: asr/qwen3-asr/refined.json
       transcript: asr/qwen3-asr/transcript.zh-CN.md
 local_audio_cache:
