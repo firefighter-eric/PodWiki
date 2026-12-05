@@ -371,4 +371,3 @@ def validate_wiki_indexes(
     for episode in episodes:
         if episode["show_id"] not in shows:
             errors.append(f"episode index record references unknown show {episode['show_id']!r}")
-
