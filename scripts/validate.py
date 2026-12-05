@@ -1152,7 +1152,7 @@ def validate_mlx_adaptive_generation_plan(
     if (
         validated_boundaries[0] != 0
         or validated_boundaries[-1] != sample_count
-        or any(right <= left for left, right in zip(validated_boundaries, validated_boundaries[1:]))
+        or any(right <= left for left, right in zip(validated_boundaries, validated_boundaries[1:], strict=False))
     ):
         errors.append("Qwen MLX adaptive initial boundaries must continuously cover the audio")
         return final_leaf_count
@@ -1302,7 +1302,7 @@ def validate_mlx_adaptive_generation_plan(
         "text",
         "generation_tokens",
     }
-    for index, (segment, leaf) in enumerate(zip(segments, ordered_leaves)):
+    for index, (segment, leaf) in enumerate(zip(segments, ordered_leaves, strict=False)):
         field_prefix = f"Qwen MLX adaptive raw.segments[{index}]"
         if not isinstance(segment, dict) or set(segment) != segment_fields:
             errors.append(f"{field_prefix} has invalid adaptive leaf fields")
@@ -2810,7 +2810,7 @@ def validate_episode_translations(
                 "number of segment lines"
             )
         for line_number, (source_timestamp, translation_timestamp) in enumerate(
-            zip(source_timestamps, translation_timestamps), start=1
+            zip(source_timestamps, translation_timestamps, strict=False), start=1
         ):
             if (
                 source_timestamp is not None

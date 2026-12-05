@@ -9,7 +9,7 @@ import json
 import os
 import re
 import tempfile
-from datetime import datetime, timezone
+from datetime import datetime, UTC
 from pathlib import Path
 from typing import Any
 
@@ -50,7 +50,7 @@ def parse_args() -> argparse.Namespace:
 
 
 def utc_now() -> str:
-    return datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    return datetime.now(UTC).isoformat().replace("+00:00", "Z")
 
 
 def sha256_bytes(payload: bytes) -> str:
@@ -170,7 +170,7 @@ def validate_aligned_translation(
 ) -> None:
     if len(source) != len(translation):
         raise ValueError("source and translated captions must have the same event count")
-    for index, (source_segment, translation_segment) in enumerate(zip(source, translation)):
+    for index, (source_segment, translation_segment) in enumerate(zip(source, translation, strict=False)):
         for key in ("source_event_index", "start_ms", "end_ms"):
             if source_segment[key] != translation_segment[key]:
                 raise ValueError(

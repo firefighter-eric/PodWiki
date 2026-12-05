@@ -7,7 +7,8 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
-from typing import Any, Callable
+from typing import Any
+from collections.abc import Callable
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -694,7 +695,7 @@ class QwenArtifactChainTests(unittest.TestCase):
                 "parent_prompt_tokens": 20,
                 "parent_generation_tokens": 4096,
             }
-            for depth, (path, parent_end) in enumerate(zip(split_paths, parent_ends))
+            for depth, (path, parent_end) in enumerate(zip(split_paths, parent_ends, strict=False))
         ]
         generation_tokens = sum(segment["generation_tokens"] for segment in segments)
         prompt_tokens = 20 * len(segments)
@@ -1437,7 +1438,9 @@ class QwenArtifactChainTests(unittest.TestCase):
                 fixture = QwenChainFixture(Path(directory))
                 fixture.upgrade_to_v2()
                 fixture.rewrite_raw(
-                    lambda document: document["segments"][segment_index].__setitem__("start", start)
+                    lambda document, idx=segment_index, value=start: document["segments"][
+                        idx
+                    ].__setitem__("start", value)
                 )
 
                 _, errors = fixture.validate()
@@ -1491,7 +1494,9 @@ class QwenArtifactChainTests(unittest.TestCase):
                 )
                 self.assertEqual(fixture.validate(), (True, []))
                 fixture.rewrite_aligned(
-                    lambda d: d["options"].__setitem__("audio_decode_profile", changed)
+                    lambda d, profile=changed: d["options"].__setitem__(
+                        "audio_decode_profile", profile
+                    )
                 )
                 _, errors = fixture.validate()
                 self.assertTrue(any("audio decode profile" in e for e in errors), errors)
@@ -1681,8 +1686,8 @@ class QwenArtifactChainTests(unittest.TestCase):
                     raw["model_identity"]["schema_version"] = schema_version
                 write_json(fixture.raw_path, raw)
                 fixture.rewrite_aligned(
-                    lambda document: document["source"].__setitem__(
-                        "raw_asr_sha256", sha256_bytes(fixture.raw_path.read_bytes())
+                    lambda document, raw_path=fixture.raw_path: document["source"].__setitem__(
+                        "raw_asr_sha256", sha256_bytes(raw_path.read_bytes())
                     )
                 )
 
@@ -1711,8 +1716,8 @@ class QwenArtifactChainTests(unittest.TestCase):
                 mutate(raw["model_identity"])
                 write_json(fixture.raw_path, raw)
                 fixture.rewrite_aligned(
-                    lambda document: document["source"].__setitem__(
-                        "raw_asr_sha256", sha256_bytes(fixture.raw_path.read_bytes())
+                    lambda document, raw_path=fixture.raw_path: document["source"].__setitem__(
+                        "raw_asr_sha256", sha256_bytes(raw_path.read_bytes())
                     )
                 )
 

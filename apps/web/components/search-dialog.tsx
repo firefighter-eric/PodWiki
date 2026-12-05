@@ -1,7 +1,6 @@
 "use client";
 
 import { ArrowRight, MagnifyingGlass, X } from "@phosphor-icons/react";
-import { AnimatePresence, domAnimation, LazyMotion, m, MotionConfig } from "motion/react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import {
@@ -179,34 +178,24 @@ export function SearchDialog({
     }
   };
 
+  if (!open) return null;
+
   return (
-    <MotionConfig reducedMotion="user">
-      <LazyMotion features={domAnimation} strict>
-        <AnimatePresence>
-          {open ? (
-          <m.div
-          className="search-overlay"
-          role="presentation"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          exit={{ opacity: 0 }}
-          transition={{ duration: 0.16 }}
-          onMouseDown={(event) => {
-            if (event.target === event.currentTarget) onClose();
-          }}
-        >
-          <m.div
-            ref={dialogRef}
-            className="search-dialog"
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="search-title"
-            initial={{ opacity: 0, y: -12, scale: 0.985 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: -8, scale: 0.99 }}
-            transition={{ duration: 0.18, ease: [0.2, 0.8, 0.2, 1] }}
-            onKeyDown={handleKeyDown}
-          >
+    <div
+      className="search-overlay"
+      role="presentation"
+      onMouseDown={(event) => {
+        if (event.target === event.currentTarget) onClose();
+      }}
+    >
+      <div
+        ref={dialogRef}
+        className="search-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="search-title"
+        onKeyDown={handleKeyDown}
+      >
             <div className="search-box">
               <MagnifyingGlass size={22} aria-hidden="true" />
               <label id="search-title" className="sr-only" htmlFor="global-search">搜索全文</label>
@@ -273,7 +262,7 @@ export function SearchDialog({
                   draggable={false}
                   role="option"
                   aria-selected={index === currentIndex}
-                  onMouseMove={() => setActiveIndex(index)}
+                  onMouseEnter={() => setActiveIndex(index)}
                   onClick={(event) => {
                     if (
                       !event.metaKey
@@ -299,11 +288,7 @@ export function SearchDialog({
             </div>
 
             <p className="search-help">↑↓ 选择 · Enter 打开 · Esc 关闭</p>
-          </m.div>
-          </m.div>
-          ) : null}
-        </AnimatePresence>
-      </LazyMotion>
-    </MotionConfig>
+      </div>
+    </div>
   );
 }

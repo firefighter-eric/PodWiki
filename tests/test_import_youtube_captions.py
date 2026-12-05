@@ -58,7 +58,7 @@ class YoutubeCaptionImportTests(unittest.TestCase):
             "model_revision": "a" * 40, "generated_at": "2026-09-25T00:00:00Z",
             "source_payload_sha256": hashlib.sha256(source).hexdigest(),
             "source_transcript_sha256": hashlib.sha256(english).hexdigest(),
-            "segments": [{**segment, "text": text} for segment, text in zip(segments, ("你好世界", "第二段"))],
+            "segments": [{**segment, "text": text} for segment, text in zip(segments, ("你好世界", "第二段"), strict=False)],
         }
         return source, segments, english, document
 

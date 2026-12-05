@@ -10,7 +10,7 @@ import re
 import subprocess
 import sys
 import tempfile
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timedelta, UTC
 from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qs, urlencode, urlsplit, urlunsplit
@@ -235,7 +235,7 @@ def incremental_coverage_start(episodes: list[dict[str, Any]]) -> str | None:
     ninety_days_before_newest = publications[0] - timedelta(days=90)
     stored_overlap = publications[2] if len(publications) >= 3 else publications[-1]
     start = min(ninety_days_before_newest, stored_overlap)
-    return start.astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
+    return start.astimezone(UTC).isoformat().replace("+00:00", "Z")
 
 
 def build_inventory(
@@ -316,7 +316,7 @@ def build_inventory(
         if missing:
             raise ValueError(f"unknown show id(s): {', '.join(missing)}")
     shows.sort(key=lambda item: item["show_id"])
-    timestamp = generated_at or datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    timestamp = generated_at or datetime.now(UTC).isoformat().replace("+00:00", "Z")
     return {
         "schema_version": 1,
         "kind": "podwiki-repository-episode-inventory",
