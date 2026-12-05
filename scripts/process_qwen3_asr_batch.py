@@ -521,7 +521,7 @@ def main() -> int:
                 "chunks": transcribe_output.get("chunks"),
                 "sentence_segments": transcribe_output.get("sentence_segments"),
                 "rendered_lines": render_output.get("rendered_lines"),
-                "log": str(log_path.relative_to(ROOT)),
+                "log": log_path.relative_to(ROOT).as_posix(),
             }
             results.append(result)
             print(f"[{index}/{len(episodes)}] DONE {label}", flush=True)

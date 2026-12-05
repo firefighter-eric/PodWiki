@@ -5,7 +5,7 @@ const sfPro = localFont({
   src: "./font-assets/sf-pro-variable.woff2",
   display: "swap",
   adjustFontFallback: false,
-  preload: true,
+  preload: false,
   variable: "--font-sf-pro",
   weight: "1 1000",
 });
@@ -24,7 +24,7 @@ const georgia = localFont({
   ],
   display: "swap",
   adjustFontFallback: false,
-  preload: true,
+  preload: false,
   variable: "--font-georgia",
 });
 
