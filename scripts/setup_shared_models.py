@@ -43,8 +43,16 @@ def setup_shared_models(local: Path, shared: Path) -> Path:
         except OSError:
             if os.name != "nt":
                 raise
+            for candidate in (str(local), str(shared)):
+                if any(ch in candidate for ch in '&|^%<>!"\r\n') or any(
+                    ord(ch) < 32 for ch in candidate
+                ):
+                    raise ValueError(
+                        f"Refusing Windows junction with unsafe path characters: {candidate!r}"
+                    ) from None
+            comspec = os.environ.get("COMSPEC", "cmd.exe")
             subprocess.run(
-                ["cmd", "/c", "mklink", "/J", str(local), str(shared)],
+                [comspec, "/c", "mklink", "/J", str(local), str(shared)],
                 check=True,
                 capture_output=True,
                 text=True,

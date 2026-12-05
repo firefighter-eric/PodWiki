@@ -31,20 +31,22 @@ function linkTimestampReferences(
   );
 }
 
+const markdownProcessor = unified()
+  .use(remarkParse)
+  .use(remarkGfm)
+  .use(remarkRehype)
+  .use(rehypeSlug)
+  .use(rehypeSanitize)
+  .use(rehypeStringify)
+  .freeze();
+
 export async function markdownToHtml(
   markdown: string,
   episodeHref: string,
   transcriptSegments?: TranscriptSegment[],
 ): Promise<string> {
   const linkedMarkdown = linkTimestampReferences(markdown, episodeHref, transcriptSegments);
-  const file = await unified()
-    .use(remarkParse)
-    .use(remarkGfm)
-    .use(remarkRehype)
-    .use(rehypeSlug)
-    .use(rehypeSanitize)
-    .use(rehypeStringify)
-    .process(linkedMarkdown);
+  const file = await markdownProcessor.process(linkedMarkdown);
   return String(file);
 }
 

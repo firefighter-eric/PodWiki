@@ -123,6 +123,9 @@ Windows/CUDA 使用官方模型：
 | `scripts/transcribe_audio.py` | 生成 MLX Whisper 对比基线 | Whisper `raw.json` |
 | `scripts/validate.py` | 校验内容、来源和 ASR 产物链 | 终端校验结果 |
 | `scripts/audit_correction_migration.py` | 重放按集修正规则并校验旧产物等价性 | JSON 审计报告 |
+| `scripts/setup_shared_models.py` | 建立项目 `.cache/models` 到本机共享模型目录的软链接或 junction | `.cache/models` 链接 |
+| `scripts/asr_lineage.py` | 校验并记录本地 Hugging Face 模型 commit、ETag 与关键文件 SHA-256 | `model_identity` / `aligner_identity` 元数据 |
+| `scripts/qwen3_asr_transformers_adapter.py` | 在无 Accelerate 环境下加载本地分片 Qwen3-ASR 权重并执行推理 | CUDA 原生推理适配层 |
 
 ### Bilibili 字幕正文的交互式备用获取
 
@@ -260,9 +263,10 @@ uv run --no-sync python scripts/acquire_media.py \
 
 先检查 sidecar 中的 `source.subtitle_languages`、
 `source.automatic_caption_languages` 和
-`source.platform_metadata.subtitle.tracks`。仓库目前尚未提供公开字幕的下载、
-转换与 lineage 导入工具；发现可用字幕时应停止自动流程、报告该分支尚未实现，
-不要绕过字幕直接启动 ASR。只有确认没有可用公开字幕且来源允许处理时，才下载音频。
+`source.platform_metadata.subtitle.tracks`。发现可用发布者字幕（如 YouTube 英文
+`json3`）或已授权 Bilibili 中文 AI 字幕时，优先使用
+`scripts/import_youtube_captions.py` 或 `scripts/import_bilibili_subtitles.py`
+导入，不要绕过字幕直接启动 ASR。只有确认没有可用字幕且来源允许处理时，才下载音频。
 
 已有音频默认不会被替换；只有明确需要覆盖时才使用 `--overwrite`。
 

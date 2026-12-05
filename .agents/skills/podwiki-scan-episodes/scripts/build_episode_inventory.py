@@ -338,11 +338,11 @@ def write_json_atomic(path: Path, document: dict[str, Any]) -> None:
             suffix=".tmp",
             delete=False,
         ) as handle:
+            temporary = handle.name
             json.dump(document, handle, ensure_ascii=False, indent=2, sort_keys=True, allow_nan=False)
             handle.write("\n")
             handle.flush()
             os.fsync(handle.fileno())
-            temporary = handle.name
         os.replace(temporary, path)
         temporary = None
     finally:

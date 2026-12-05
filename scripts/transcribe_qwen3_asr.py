@@ -8,6 +8,7 @@ import gc
 import hashlib
 import json
 import math
+import os
 import tempfile
 import time
 import unicodedata
@@ -1352,6 +1353,7 @@ def write_json_atomically(path: Path, document: dict[str, Any]) -> None:
             suffix=".tmp",
             delete=False,
         ) as stream:
+            temporary_path = Path(stream.name)
             json.dump(
                 document,
                 stream,
@@ -1360,7 +1362,8 @@ def write_json_atomically(path: Path, document: dict[str, Any]) -> None:
                 allow_nan=False,
             )
             stream.write("\n")
-            temporary_path = Path(stream.name)
+            stream.flush()
+            os.fsync(stream.fileno())
         temporary_path.replace(path)
         path.chmod(0o644)
         temporary_path = None

@@ -21,7 +21,7 @@ export async function SummaryView({ episode }: { episode: Episode }) {
   const corePoints = getCorePoints(readerSummary);
   const corePointTable = getCorePointTable(readerSummary);
   const corePointDetails = getCorePointDetails(readerSummary);
-  const highlightedPoint = corePoints.find((point) => point.title.includes("第一性原理")) ?? corePoints[0];
+  const highlightedPoint = corePoints[0];
   const targetTimestamp = getFirstTimestamp(highlightedPoint?.body ?? readerSummary);
   const targetSegment = targetTimestamp
     ? findNearestTranscriptSegment(episode.transcriptSegments, targetTimestamp)

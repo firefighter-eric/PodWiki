@@ -134,7 +134,7 @@ def append_text(left: str, right: str) -> str:
 
 
 def finite_number(value: Any, *, field: str, segment_index: int) -> float:
-    if not isinstance(value, (int, float)) or not math.isfinite(value):
+    if isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(value):
         raise ValueError(
             f"segment {segment_index} has invalid {field}: {value!r}"
         )
@@ -261,6 +261,8 @@ def merge_blocks(refined_segments: list[dict[str, Any]]) -> list[dict[str, Any]]
 def format_timestamp(seconds: float) -> str:
     total_seconds = max(0, math.floor(seconds))
     hours, remainder = divmod(total_seconds, 3600)
+    if hours > 99:
+        raise ValueError(f"timestamp exceeds supported 99:59:59 contract: {seconds!r}")
     minutes, remaining_seconds = divmod(remainder, 60)
     return f"{hours:02d}:{minutes:02d}:{remaining_seconds:02d}"
 
@@ -270,6 +272,8 @@ def render_markdown(
     refined_segments: list[dict[str, Any]],
     title: str,
 ) -> str:
+    if not isinstance(title, str) or not title.strip() or "\n" in title or "\r" in title:
+        raise ValueError(f"transcript title must be a non-empty single line: {title!r}")
     body = "\n".join(
         f'[{format_timestamp(segment["start"])}] {segment["text"]}  '
         for segment in refined_segments
@@ -484,11 +488,11 @@ def write_json_atomically(path: Path, document: dict[str, Any]) -> None:
             suffix=".tmp",
             delete=False,
         ) as stream:
+            temporary_path = Path(stream.name)
             json.dump(document, stream, ensure_ascii=False, indent=2, allow_nan=False)
             stream.write("\n")
             stream.flush()
             os.fsync(stream.fileno())
-            temporary_path = Path(stream.name)
         temporary_path.replace(path)
         temporary_path = None
     finally:
@@ -603,10 +607,10 @@ def write_artifact_pair_atomically(
                 suffix=".tmp",
                 delete=False,
             ) as stream:
+                temporary_paths[label] = Path(stream.name)
                 stream.write(text)
                 stream.flush()
                 os.fsync(stream.fileno())
-                temporary_paths[label] = Path(stream.name)
 
         write_json_atomically(
             transaction_path,
