@@ -16,6 +16,7 @@ import {
   useCallback,
   useEffect,
   useLayoutEffect,
+  useMemo,
   useRef,
   useState,
   useSyncExternalStore,
@@ -40,9 +41,32 @@ const SearchDialog = dynamic(() =>
 
 type AppShellProps = {
   shows: ShowSummary[];
-  episodes: SidebarEpisode[];
+  recentEpisodes: SidebarEpisode[];
   children: React.ReactNode;
 };
+
+let cachedSidebarEpisodes: SidebarEpisode[] | null = null;
+let sidebarEpisodesRequest: Promise<SidebarEpisode[]> | null = null;
+
+function fetchAllSidebarEpisodes(): Promise<SidebarEpisode[]> {
+  if (cachedSidebarEpisodes) return Promise.resolve(cachedSidebarEpisodes);
+  if (!sidebarEpisodesRequest) {
+    sidebarEpisodesRequest = fetch("/api/sidebar-episodes")
+      .then((response) => {
+        if (!response.ok) throw new Error(`Sidebar catalog request failed: ${response.status}`);
+        return response.json() as Promise<SidebarEpisode[]>;
+      })
+      .then((data) => {
+        cachedSidebarEpisodes = data;
+        return data;
+      })
+      .catch((error) => {
+        sidebarEpisodesRequest = null;
+        throw error;
+      });
+  }
+  return sidebarEpisodesRequest;
+}
 
 function sidebarIsCollapsed(): boolean {
   return readLocalStorage(sidebarStorageKey, "expanded") === "collapsed";
@@ -78,8 +102,12 @@ function preserveSelectableLinkText(event: React.MouseEvent<HTMLDivElement>) {
   }
 }
 
-export function AppShell({ shows, episodes, children }: AppShellProps) {
+export function AppShell({ shows, recentEpisodes, children }: AppShellProps) {
   const pathname = usePathname();
+  const [allEpisodes, setAllEpisodes] = useState<SidebarEpisode[] | null>(
+    () => cachedSidebarEpisodes,
+  );
+  const episodes = allEpisodes ?? recentEpisodes;
   const catalogScope = getSidebarCatalogScope(pathname, shows);
   const [sidebarScopeState, setSidebarScopeState] = useState(() => ({
     catalogScope,
@@ -127,11 +155,39 @@ export function AppShell({ shows, episodes, children }: AppShellProps) {
     () => false,
   );
   const isReaderRoute = pathname.includes("/episodes/");
-  const totalEpisodes = shows.reduce((total, show) => total + show.episodeCount, 0);
+  const totalEpisodes = useMemo(
+    () => shows.reduce((total, show) => total + show.episodeCount, 0),
+    [shows],
+  );
   const selectedShowId = getSidebarScopeShowId(sidebarScope);
-  const selectedShow = shows.find((show) => show.id === selectedShowId);
-  const visibleEpisodes = getSidebarEpisodes(episodes, selectedShow?.id);
-  const showShortTitleById = new Map(shows.map((show) => [show.id, show.shortTitle]));
+  const selectedShow = useMemo(
+    () => shows.find((show) => show.id === selectedShowId),
+    [shows, selectedShowId],
+  );
+  const visibleEpisodes = useMemo(
+    () => getSidebarEpisodes(episodes, selectedShow?.id),
+    [episodes, selectedShow?.id],
+  );
+  const showShortTitleById = useMemo(
+    () => new Map(shows.map((show) => [show.id, show.shortTitle])),
+    [shows],
+  );
+  const visibleEpisodeCount = selectedShow ? selectedShow.episodeCount : totalEpisodes;
+
+  useEffect(() => {
+    if (allEpisodes) return;
+    let cancelled = false;
+    fetchAllSidebarEpisodes()
+      .then((loaded) => {
+        if (!cancelled) setAllEpisodes(loaded);
+      })
+      .catch(() => {
+        // Keep recentEpisodes fallback if the static sidebar catalog fails to load.
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [allEpisodes]);
 
   useLayoutEffect(() => {
     syncSidebarDocumentState();
@@ -167,7 +223,7 @@ export function AppShell({ shows, episodes, children }: AppShellProps) {
       activeEpisodeRef.current?.scrollIntoView({ block: "nearest" });
     });
     return () => window.cancelAnimationFrame(animationFrame);
-  }, [isMobile, mobileOpen, pathname]);
+  }, [allEpisodes, isMobile, mobileOpen, pathname]);
 
   useEffect(() => {
     if (!mobileOpen || !isMobile) return;
@@ -372,7 +428,7 @@ export function AppShell({ shows, episodes, children }: AppShellProps) {
 
               <div className="sidebar-section-heading episode-list-heading sidebar-label">
                 <p>{selectedShow ? "节目单集" : "全部单集"}</p>
-                <span>{visibleEpisodes.length} 期</span>
+                <span>{visibleEpisodeCount} 期</span>
               </div>
               <div className="episode-nav-list">
                 <section
@@ -389,6 +445,7 @@ export function AppShell({ shows, episodes, children }: AppShellProps) {
                             ref={active ? activeEpisodeRef : undefined}
                             className={`episode-nav-row selectable-content-link${active ? " active" : ""}`}
                             href={episode.href}
+                            prefetch={false}
                             draggable={false}
                             aria-label={getSidebarEpisodeAriaLabel(
                               episode,
@@ -442,7 +499,7 @@ export function AppShell({ shows, episodes, children }: AppShellProps) {
         <SearchDialog
           open={searchOpen}
           onClose={() => setSearchOpen(false)}
-          recentEpisodes={episodes.slice(0, 8)}
+          recentEpisodes={recentEpisodes}
           returnFocusRef={searchReturnFocusRef}
         />
       ) : null}

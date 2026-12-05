@@ -1,24 +1,33 @@
 import { createHash } from "node:crypto";
-import { gunzipSync } from "node:zlib";
+import { brotliDecompressSync } from "node:zlib";
 import type { GeneratedSearchIndex } from "@/lib/search-core";
 
-type SearchIndexBundle = {
+export const searchBundleFormat = "podwiki-search-index-brotli-v1" as const;
+
+export type SearchIndexManifest = {
   format: string;
   contentDigest: string;
-  payload: string;
+  payloadSha256: string;
+  bytes: number;
+  compressedBytes: number;
 };
 
-export function unpackSearchIndex(bundle: SearchIndexBundle): GeneratedSearchIndex {
-  if (bundle.format !== "podwiki-search-index-gzip-v1") {
+export function unpackSearchIndexBuffer(
+  compressedPayload: Buffer,
+  manifest: SearchIndexManifest,
+): GeneratedSearchIndex {
+  if (manifest.format !== searchBundleFormat) {
     throw new Error("Unsupported search index bundle format");
   }
-  const index = JSON.parse(
-    gunzipSync(Buffer.from(bundle.payload, "base64")).toString("utf8"),
-  ) as GeneratedSearchIndex;
-  const digest = createHash("sha256")
-    .update(JSON.stringify(index.documents))
+  const rawBuffer = brotliDecompressSync(compressedPayload);
+  const actualPayloadSha256 = createHash("sha256")
+    .update(rawBuffer)
     .digest("hex");
-  if (digest !== bundle.contentDigest || digest !== index.contentDigest) {
+  if (actualPayloadSha256 !== manifest.payloadSha256) {
+    throw new Error("Search index bundle payload SHA-256 mismatch");
+  }
+  const index = JSON.parse(rawBuffer.toString("utf8")) as GeneratedSearchIndex;
+  if (index.contentDigest !== manifest.contentDigest) {
     throw new Error("Search index bundle content digest mismatch");
   }
   return index;

@@ -1155,8 +1155,11 @@ function episodeCardFromMetadata({
   };
 }
 
-const loadCatalog = cache(async (): Promise<ContentCatalog> => {
-  const repositoryRoot = findRepositoryRoot();
+const isProductionBuildCacheEnabled = process.env.NODE_ENV === "production" && !process.env.VITEST;
+const productionCatalogCache = new Map<string, Promise<ContentCatalog>>();
+const productionEpisodeCache = new Map<string, Promise<Episode | undefined>>();
+
+async function loadCatalogUncached(repositoryRoot: string): Promise<ContentCatalog> {
   const showsRoot = path.join(repositoryRoot, "shows");
   const showDirectories = fs
     .readdirSync(showsRoot, { withFileTypes: true })
@@ -1270,13 +1273,26 @@ const loadCatalog = cache(async (): Promise<ContentCatalog> => {
     .sort(compareShowOrder);
 
   return { shows, episodeEntries };
+}
+
+const loadCatalog = cache(async (): Promise<ContentCatalog> => {
+  const repositoryRoot = findRepositoryRoot();
+  if (!isProductionBuildCacheEnabled) {
+    return loadCatalogUncached(repositoryRoot);
+  }
+  let cached = productionCatalogCache.get(repositoryRoot);
+  if (!cached) {
+    cached = loadCatalogUncached(repositoryRoot);
+    productionCatalogCache.set(repositoryRoot, cached);
+  }
+  return cached;
 });
 
-const loadEpisodeByLocation = cache(async (
+async function loadEpisodeByLocationUncached(
+  repositoryRoot: string,
   showId: string,
   folder: string,
-): Promise<Episode | undefined> => {
-  const repositoryRoot = findRepositoryRoot();
+): Promise<Episode | undefined> {
   const showsRoot = path.join(repositoryRoot, "shows");
   const showRoot = resolveNamedDirectory(showsRoot, showId);
   if (!showRoot) return undefined;
@@ -1443,6 +1459,23 @@ const loadEpisodeByLocation = cache(async (
     transcriptSegments,
   );
   return episode;
+}
+
+const loadEpisodeByLocation = cache(async (
+  showId: string,
+  folder: string,
+): Promise<Episode | undefined> => {
+  const repositoryRoot = findRepositoryRoot();
+  if (!isProductionBuildCacheEnabled) {
+    return loadEpisodeByLocationUncached(repositoryRoot, showId, folder);
+  }
+  const cacheKey = `${repositoryRoot}:${showId}/${folder}`;
+  let cached = productionEpisodeCache.get(cacheKey);
+  if (!cached) {
+    cached = loadEpisodeByLocationUncached(repositoryRoot, showId, folder);
+    productionEpisodeCache.set(cacheKey, cached);
+  }
+  return cached;
 });
 
 const loadAllEpisodes = cache(async (): Promise<Episode[]> => {

@@ -2,9 +2,10 @@ import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { gunzipSync } from "node:zlib";
+import { brotliDecompressSync } from "node:zlib";
 
 const searchIndexMarker = "podwiki-search-index-v1";
+const searchBundleFormat = "podwiki-search-index-brotli-v1";
 const maximumTraceBytes = 30 * 1024 * 1024;
 const webRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const tracePath = path.join(
@@ -12,7 +13,8 @@ const tracePath = path.join(
   ".next/server/app/api/search/route.js.nft.json",
 );
 const generatedIndexPath = path.join(webRoot, ".generated/search-index.json");
-const bundlePath = path.join(webRoot, ".generated/search-index-bundle.json");
+const compressedIndexPath = path.join(webRoot, ".generated/search-index.json.br");
+const manifestPath = path.join(webRoot, ".generated/search-index-manifest.json");
 
 if (!fs.existsSync(tracePath)) {
   throw new Error(`Search route trace is missing; run npm run build first: ${tracePath}`);
@@ -20,10 +22,17 @@ if (!fs.existsSync(tracePath)) {
 if (!fs.existsSync(generatedIndexPath)) {
   throw new Error(`Generated search index is missing: ${generatedIndexPath}`);
 }
+if (!fs.existsSync(compressedIndexPath)) {
+  throw new Error(`Compressed search index is missing: ${compressedIndexPath}`);
+}
+if (!fs.existsSync(manifestPath)) {
+  throw new Error(`Search index manifest is missing: ${manifestPath}`);
+}
 
 const trace = JSON.parse(fs.readFileSync(tracePath, "utf8"));
 if (!Array.isArray(trace.files)) throw new Error("Search route trace has no files array");
-const generatedIndex = JSON.parse(fs.readFileSync(generatedIndexPath, "utf8"));
+const rawIndexBytes = fs.readFileSync(generatedIndexPath);
+const generatedIndex = JSON.parse(rawIndexBytes.toString("utf8"));
 if (generatedIndex.format !== searchIndexMarker) {
   throw new Error(`Generated search index has an unexpected format: ${String(generatedIndex.format)}`);
 }
@@ -36,20 +45,29 @@ const actualContentDigest = createHash("sha256")
 if (actualContentDigest !== generatedIndex.contentDigest) {
   throw new Error("Generated search index content digest does not match its documents");
 }
-const bundle = JSON.parse(fs.readFileSync(bundlePath, "utf8"));
+const actualPayloadSha256 = createHash("sha256")
+  .update(rawIndexBytes)
+  .digest("hex");
+const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
+const compressedBytes = fs.readFileSync(compressedIndexPath);
 if (
-  bundle.format !== "podwiki-search-index-gzip-v1"
-  || bundle.contentDigest !== actualContentDigest
-  || !gunzipSync(Buffer.from(bundle.payload, "base64")).equals(fs.readFileSync(generatedIndexPath))
+  manifest.format !== searchBundleFormat
+  || manifest.contentDigest !== actualContentDigest
+  || manifest.payloadSha256 !== actualPayloadSha256
+  || manifest.bytes !== rawIndexBytes.byteLength
+  || manifest.compressedBytes !== compressedBytes.byteLength
+  || !brotliDecompressSync(compressedBytes).equals(rawIndexBytes)
 ) {
-  throw new Error("Compressed search bundle does not match the generated search index");
+  throw new Error("Compressed search index does not match the generated search index");
 }
 
 const traceDirectory = path.dirname(tracePath);
 const traceFiles = [...new Set(trace.files)];
 let totalBytes = 0;
-let containsGeneratedIndex = false;
+let containsCompressedIndex = false;
+let containsManifestDigest = false;
 const tracedMarkdown = [];
+const tracedRawIndex = [];
 
 for (const relativePath of traceFiles) {
   if (typeof relativePath !== "string") continue;
@@ -63,10 +81,15 @@ for (const relativePath of traceFiles) {
 
   const normalizedPath = absolutePath.split(path.sep).join("/");
   if (/\/shows\/.+\.md$/u.test(normalizedPath)) tracedMarkdown.push(absolutePath);
+  if (absolutePath === generatedIndexPath) tracedRawIndex.push(absolutePath);
+  if (absolutePath === compressedIndexPath) containsCompressedIndex = true;
   if (relativePath.endsWith(".js") || relativePath.endsWith(".json")) {
     const source = fs.readFileSync(absolutePath, "utf8");
-    if (source.includes(generatedIndex.contentDigest) && source.includes(bundle.payload)) {
-      containsGeneratedIndex = true;
+    if (
+      source.includes(generatedIndex.contentDigest)
+      && source.includes(manifest.payloadSha256)
+    ) {
+      containsManifestDigest = true;
     }
   }
 }
@@ -74,9 +97,15 @@ for (const relativePath of traceFiles) {
 if (tracedMarkdown.length > 0) {
   throw new Error(`Search route still traces source Markdown:\n${tracedMarkdown.join("\n")}`);
 }
-if (!containsGeneratedIndex) {
+if (tracedRawIndex.length > 0) {
+  throw new Error(`Search route must not trace uncompressed search-index.json:\n${tracedRawIndex.join("\n")}`);
+}
+if (!containsCompressedIndex) {
+  throw new Error(`Search route trace does not include compressed index ${compressedIndexPath}`);
+}
+if (!containsManifestDigest) {
   throw new Error(
-    `Search route trace does not contain generated index ${generatedIndex.contentDigest}`,
+    `Search route trace does not contain generated index manifest ${generatedIndex.contentDigest}`,
   );
 }
 if (totalBytes > maximumTraceBytes) {
@@ -90,6 +119,6 @@ console.log(JSON.stringify({
   bytes: totalBytes,
   mebibytes: Number((totalBytes / 1024 / 1024).toFixed(2)),
   sourceMarkdownFiles: tracedMarkdown.length,
-  format: searchIndexMarker,
+  format: searchBundleFormat,
   contentDigest: generatedIndex.contentDigest,
 }));

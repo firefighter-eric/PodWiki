@@ -761,9 +761,9 @@ def validate_participant_profiles(
                 errors.append(f"{base_field}.{current_list_name} must be a YAML list")
                 current_list_item = None
                 continue
-            item: dict[str, str | None] = {}
-            state["items"].append(item)
-            current_list_item = item
+            list_item: dict[str, str | None] = {}
+            state["items"].append(list_item)
+            current_list_item = list_item
             inline = stripped[1:].strip()
             if not inline:
                 continue
@@ -771,7 +771,7 @@ def validate_participant_profiles(
                 errors.append(f"{base_field}.{current_list_name} items must be YAML mappings")
                 continue
             key, raw_value = inline.split(":", 1)
-            item[key.strip()] = decode_non_empty_yaml_scalar(raw_value)
+            list_item[key.strip()] = decode_non_empty_yaml_scalar(raw_value)
             continue
 
         if indent == 10 and current_list_name is not None and current_list_item is not None:
@@ -1019,7 +1019,11 @@ def validate_mlx_adaptive_generation_plan(
     if not isinstance(options, dict) or not isinstance(performance, dict):
         return None
     adaptive_scope = options.get("token_budget_scope")
-    adaptive_max_depth = MLX_ADAPTIVE_DEPTH_BY_SCOPE.get(adaptive_scope)
+    adaptive_max_depth = (
+        MLX_ADAPTIVE_DEPTH_BY_SCOPE.get(adaptive_scope)
+        if isinstance(adaptive_scope, str)
+        else None
+    )
     if adaptive_max_depth is None:
         errors.append("Qwen MLX adaptive raw has an unsupported token budget scope")
         return None
@@ -1534,11 +1538,16 @@ def validate_mlx_qwen_v2_raw_coverage(raw: dict[str, Any], *, errors: list[str])
         errors.append("Qwen MLX v2 raw.segments have excessive cumulative chunk-boundary overlaps")
     if per_chunk_token_budget:
         raw_text = raw.get("text")
-        segment_texts = [segment.get("text") for segment in segments if isinstance(segment, dict)]
+        segment_texts: list[str] = [
+            text
+            for segment in segments
+            if isinstance(segment, dict)
+            for text in (segment.get("text"),)
+            if isinstance(text, str)
+        ]
         if (
             not isinstance(raw_text, str)
             or len(segment_texts) != len(segments)
-            or any(not isinstance(text, str) for text in segment_texts)
             or raw_text != " ".join(segment_texts)
         ):
             errors.append("Qwen MLX v2 raw.text must equal the ordered per-chunk segment text")
@@ -1709,8 +1718,10 @@ def validate_qwen_v2_backend_contract(
 ) -> None:
     """Require one of the two supported, pinned Qwen v2 backends."""
 
-    aligned_source = aligned.get("source") if isinstance(aligned.get("source"), dict) else {}
-    refined_source = refined.get("source") if isinstance(refined.get("source"), dict) else {}
+    aligned_source_raw = aligned.get("source")
+    aligned_source: dict[str, Any] = aligned_source_raw if isinstance(aligned_source_raw, dict) else {}
+    refined_source_raw = refined.get("source")
+    refined_source: dict[str, Any] = refined_source_raw if isinstance(refined_source_raw, dict) else {}
     raw_engine = raw.get("engine")
     raw_model = raw.get("model")
     raw_options = raw.get("options")
@@ -2170,12 +2181,12 @@ def validate_participants_contract(
 
 def expected_navigation_person(participants: list[dict[str, Any]]) -> str | None:
     for role in ("guest", "participant", "host"):
-        names = [
-            participant.get("name")
+        names: list[str] = [
+            name
             for participant in participants
             if participant.get("role") == role
-            and isinstance(participant.get("name"), str)
-            and participant.get("name")
+            for name in (participant.get("name"),)
+            if isinstance(name, str) and name
         ]
         if names:
             return "、".join(names)
@@ -2904,8 +2915,14 @@ def validate_qwen_chain(
             "or the strict integer 2 on raw, aligned, and refined"
         )
     if v2_lineage:
-        aligned_source = aligned.get("source") if isinstance(aligned.get("source"), dict) else {}
-        refined_source = refined.get("source") if isinstance(refined.get("source"), dict) else {}
+        aligned_source_raw = aligned.get("source")
+        aligned_source: dict[str, Any] = (
+            aligned_source_raw if isinstance(aligned_source_raw, dict) else {}
+        )
+        refined_source_raw = refined.get("source")
+        refined_source: dict[str, Any] = (
+            refined_source_raw if isinstance(refined_source_raw, dict) else {}
+        )
         raw_model = validate_model_identity(
             raw.get("model_identity"), field="raw.model_identity", errors=errors
         )
@@ -3338,7 +3355,8 @@ def validate_bilibili_subtitle_chain(
     if refined.get("kind") != "podwiki-bilibili-subtitle-refined":
         errors.append("Bilibili subtitle refined.kind is invalid")
 
-    raw_source = raw.get("source") if isinstance(raw.get("source"), dict) else {}
+    raw_source_raw = raw.get("source")
+    raw_source: dict[str, Any] = raw_source_raw if isinstance(raw_source_raw, dict) else {}
     if raw_source.get("track_type") != "bilibili-ai-subtitle":
         errors.append("Bilibili subtitle raw.source.track_type is invalid")
     if raw_source.get("format") != "bilibili-ai-subtitle-json":
@@ -3361,18 +3379,28 @@ def validate_bilibili_subtitle_chain(
         identifiers = source.get("identifiers")
         identifiers = identifiers if isinstance(identifiers, dict) else {}
         for key in ("bvid", "aid", "cid", "page"):
-            if str(raw_source.get(key)) != str(identifiers.get(key)):
+            raw_value = raw_source.get(key)
+            id_value = identifiers.get(key)
+            if (
+                raw_value is None
+                or id_value is None
+                or str(raw_value).strip() == ""
+                or str(id_value).strip() == ""
+                or str(raw_value) != str(id_value)
+            ):
                 errors.append(f"Bilibili subtitle raw source {key} does not match episode source")
 
-    payload = raw.get("payload") if isinstance(raw.get("payload"), dict) else {}
+    payload_raw = raw.get("payload")
+    payload: dict[str, Any] = payload_raw if isinstance(payload_raw, dict) else {}
     body = payload.get("body")
     if payload.get("type") != "AIsubtitle" or payload.get("lang") != "zh":
         errors.append("Bilibili subtitle raw payload must be a Chinese AIsubtitle document")
     if not isinstance(body, list) or not body:
         errors.append("Bilibili subtitle raw payload body must be non-empty")
 
-    refined_source = (
-        refined.get("source") if isinstance(refined.get("source"), dict) else {}
+    refined_source_raw = refined.get("source")
+    refined_source: dict[str, Any] = (
+        refined_source_raw if isinstance(refined_source_raw, dict) else {}
     )
     expected_raw_path = raw_path.relative_to(repository_root).as_posix()
     if refined_source.get("raw_path") != expected_raw_path:
@@ -3389,22 +3417,143 @@ def validate_bilibili_subtitle_chain(
     if isinstance(body, list) and segment_count is not None and len(body) != segment_count:
         errors.append("Bilibili subtitle raw and refined segment counts do not match")
 
-    rendered = (
-        refined.get("rendered_transcript")
-        if isinstance(refined.get("rendered_transcript"), dict)
-        else {}
-    )
+    rendered_raw = refined.get("rendered_transcript")
+    rendered: dict[str, Any] = rendered_raw if isinstance(rendered_raw, dict) else {}
     expected_transcript_path = transcript_path.relative_to(repository_root).as_posix()
     if rendered.get("path") != expected_transcript_path:
         errors.append("Bilibili subtitle rendered_transcript.path is invalid")
     if rendered.get("sha256") != sha256_file(transcript_path):
         errors.append("Bilibili subtitle rendered transcript SHA-256 does not match")
 
-    quality = refined.get("quality") if isinstance(refined.get("quality"), dict) else {}
+    quality_raw = refined.get("quality")
+    quality: dict[str, Any] = quality_raw if isinstance(quality_raw, dict) else {}
     if segment_count is not None:
         for field in ("source_segments", "rendered_lines"):
             if quality.get(field) != segment_count:
                 errors.append(f"Bilibili subtitle quality.{field} does not match segments")
+
+    return True
+
+
+def validate_youtube_subtitle_chain(
+    episode_dir: Path,
+    *,
+    repository_root: Path,
+    readme_text: str,
+    errors: list[str],
+) -> bool:
+    """Validate tracked YouTube publisher subtitle artifact chains."""
+
+    run_dir = episode_dir / "asr" / "youtube-subtitles"
+    if not run_dir.exists():
+        return False
+
+    raw_path = run_dir / "raw.json"
+    refined_path = run_dir / "refined.json"
+    transcript_path = run_dir / "transcript.en.md"
+    missing = [path.name for path in (raw_path, refined_path, transcript_path) if not path.exists()]
+    if missing:
+        errors.append(
+            f"{run_dir.relative_to(repository_root).as_posix()} is missing required artifacts: "
+            + ", ".join(missing)
+        )
+        return True
+
+    raw = read_json_strict(raw_path, repository_root=repository_root, errors=errors)
+    refined = read_json_strict(refined_path, repository_root=repository_root, errors=errors)
+    if raw is None or refined is None:
+        return True
+
+    if raw.get("kind") != "podwiki-youtube-subtitle-raw":
+        errors.append("YouTube subtitle raw.kind is invalid")
+    if refined.get("kind") != "podwiki-youtube-subtitle-refined":
+        errors.append("YouTube subtitle refined.kind is invalid")
+
+    raw_source_raw = raw.get("source")
+    raw_source: dict[str, Any] = raw_source_raw if isinstance(raw_source_raw, dict) else {}
+    if raw_source.get("platform") != "youtube":
+        errors.append("YouTube subtitle raw.source.platform must equal 'youtube'")
+    if raw_source.get("track_type") != "publisher-subtitle":
+        errors.append("YouTube subtitle raw.source.track_type is invalid")
+    if raw_source.get("format") != "json3":
+        errors.append("YouTube subtitle raw.source.format must equal 'json3'")
+
+    lines = extract_front_matter_lines(readme_text)
+    sources = parse_front_matter_list(lines, "sources")[1]
+    youtube_sources = [
+        source
+        for source in sources
+        if source.get("platform") == "youtube" and source.get("kind") == "video"
+    ]
+    if len(youtube_sources) != 1:
+        errors.append("YouTube subtitle episode must contain exactly one YouTube video source")
+    else:
+        source = youtube_sources[0]
+        if raw_source.get("canonical_url") != source.get("url"):
+            errors.append("YouTube subtitle raw canonical URL does not match episode source")
+        identifiers = source.get("identifiers")
+        identifiers = identifiers if isinstance(identifiers, dict) else {}
+        for key in ("video_id", "channel_id"):
+            raw_value = raw_source.get(key)
+            id_value = identifiers.get(key)
+            if (
+                not isinstance(raw_value, str)
+                or not isinstance(id_value, str)
+                or not raw_value.strip()
+                or raw_value != id_value
+            ):
+                errors.append(f"YouTube subtitle raw source {key} does not match episode source")
+
+    refined_source_raw = refined.get("source")
+    refined_source: dict[str, Any] = (
+        refined_source_raw if isinstance(refined_source_raw, dict) else {}
+    )
+    expected_raw_path = raw_path.relative_to(repository_root).as_posix()
+    if refined_source.get("raw_path") != expected_raw_path:
+        errors.append("YouTube subtitle refined.source.raw_path is invalid")
+    if refined_source.get("raw_sha256") != sha256_file(raw_path):
+        errors.append("YouTube subtitle refined.source.raw_sha256 does not match raw.json")
+
+    segments = refined.get("segments")
+    if not isinstance(segments, list) or not segments:
+        errors.append("YouTube subtitle refined.segments must be non-empty")
+        segment_count = None
+    else:
+        segment_count = len(segments)
+
+    rendered_raw = refined.get("rendered_transcript")
+    rendered: dict[str, Any] = rendered_raw if isinstance(rendered_raw, dict) else {}
+    expected_transcript_path = transcript_path.relative_to(repository_root).as_posix()
+    if rendered.get("path") != expected_transcript_path:
+        errors.append("YouTube subtitle rendered_transcript.path is invalid")
+    if rendered.get("sha256") != sha256_file(transcript_path):
+        errors.append("YouTube subtitle rendered transcript SHA-256 does not match")
+
+    translation_raw = refined.get("translation")
+    if isinstance(translation_raw, dict):
+        if translation_raw.get("language") != "zh-CN":
+            errors.append("YouTube subtitle refined.translation.language must equal 'zh-CN'")
+        if segment_count is not None and translation_raw.get("event_count") != segment_count:
+            errors.append("YouTube subtitle translation event_count does not match segments")
+        rendered_trans_path = translation_raw.get("rendered_path")
+        expected_trans_path = (
+            (episode_dir / "transcript.zh-CN.md").relative_to(repository_root).as_posix()
+        )
+        if rendered_trans_path != expected_trans_path:
+            errors.append("YouTube subtitle translation.rendered_path is invalid")
+        else:
+            trans_file = repository_root / rendered_trans_path
+            if not trans_file.exists():
+                errors.append("YouTube subtitle translation rendered file does not exist")
+            elif translation_raw.get("rendered_sha256") != sha256_file(trans_file):
+                errors.append("YouTube subtitle translation rendered SHA-256 does not match")
+        payload_path = translation_raw.get("payload_path")
+        if isinstance(payload_path, str):
+            payload_file = repository_root / payload_path
+            if not payload_file.exists():
+                errors.append("YouTube subtitle translation payload_path does not exist")
+            elif translation_raw.get("payload_sha256") != sha256_file(payload_file):
+                errors.append("YouTube subtitle translation payload SHA-256 does not match")
 
     return True
 
@@ -3883,9 +4032,13 @@ def main() -> int:
                     front_matter, errors=translation_parse_errors
                 )[1]
                 for translation in translations:
-                    path = translation.get("path")
-                    if translation.get("language") == "zh-CN" and isinstance(path, str) and path:
-                        translation_name = path
+                    translation_path = translation.get("path")
+                    if (
+                        translation.get("language") == "zh-CN"
+                        and isinstance(translation_path, str)
+                        and translation_path
+                    ):
+                        translation_name = translation_path
                         break
             relative_episode = episode_dir.relative_to(ROOT).as_posix()
             episode_record = {
@@ -3927,6 +4080,12 @@ def main() -> int:
             errors=errors,
         )
         validate_bilibili_subtitle_chain(
+            episode_dir,
+            repository_root=ROOT,
+            readme_text=readme_text,
+            errors=errors,
+        )
+        validate_youtube_subtitle_chain(
             episode_dir,
             repository_root=ROOT,
             readme_text=readme_text,

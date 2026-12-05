@@ -371,8 +371,8 @@ def build_outputs(
             "google-translate-web": "web-machine-translation",
             "codex-subagent": "subagent-machine-translation",
         }.get(translation_provenance["engine"], "local-machine-translation")
-        translation_provenance["payload_path"] = str(
-            Path(translation_repository_path).with_name("translation.zh-CN.json")
+        translation_provenance["payload_path"] = (
+            Path(translation_repository_path).with_name("translation.zh-CN.json").as_posix()
         )
     else:
         translation_payload = load_json3(translation_payload_bytes, label="translated caption")
@@ -483,7 +483,12 @@ def main() -> int:
     if not isinstance(title, str):
         raise ValueError("YouTube metadata has no title")
     generated_at = utc_now()
-    run_dir = episode_dir / "asr" / args.run_id
+    if re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", args.run_id) is None:
+        raise ValueError(f"invalid --run-id: {args.run_id!r}")
+    asr_root = (episode_dir / "asr").resolve()
+    run_dir = (asr_root / args.run_id).resolve()
+    if run_dir.parent != asr_root:
+        raise ValueError(f"--run-id must resolve directly under episode asr/: {args.run_id!r}")
     if args.replace_translation:
         existing_raw = json.loads((run_dir / "raw.json").read_bytes())
         generated_at = existing_raw["generated_at"]

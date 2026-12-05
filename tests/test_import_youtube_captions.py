@@ -387,6 +387,48 @@ class YoutubeCaptionImportTests(unittest.TestCase):
                 translation_repository_path="transcript.zh-CN.md",
             )
 
+    def test_rejects_run_id_path_traversal(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory).resolve()
+            episode = root / "shows/example/episodes/ep1"
+            episode.mkdir(parents=True)
+            for bad_run_id in ("../escape", "nested/run", "/tmp/evil", "Bad_Run"):
+                with self.subTest(run_id=bad_run_id):
+                    args = argparse.Namespace(
+                        url="https://www.youtube.com/watch?v=-RXD4bTuFTo",
+                        episode_dir=episode,
+                        run_id=bad_run_id,
+                        title="Test Episode",
+                        source_language="en",
+                        translation_track="zh-Hans-en",
+                        metadata_json=None,
+                        source_json3=None,
+                        translation_json3=None,
+                        translation_segments_json=None,
+                        replace_translation=False,
+                        overwrite=False,
+                        verbose=False,
+                    )
+                    with (
+                        patch.object(importer, "ROOT", root),
+                        patch.object(importer, "parse_args", return_value=args),
+                        patch.object(
+                            importer,
+                            "download_caption_payloads",
+                            return_value=(
+                                {
+                                    "id": "-RXD4bTuFTo",
+                                    "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
+                                    "title": "Test Episode",
+                                },
+                                caption_payload("One", "Two"),
+                                caption_payload("一", "二"),
+                            ),
+                        ),
+                    ):
+                        with self.assertRaisesRegex(ValueError, "invalid --run-id"):
+                            importer.main()
+
 
 if __name__ == "__main__":
     unittest.main()

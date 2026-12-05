@@ -3264,5 +3264,134 @@ class ExistingMarkdownValidationTests(unittest.TestCase):
         self.assertTrue(any("non-canonical Xiaoyuzhou URL" in error for error in errors))
 
 
+class SubtitleChainSecurityTests(unittest.TestCase):
+    def test_bilibili_subtitle_chain_rejects_both_sides_missing_identifier(self) -> None:
+        from validate import validate_bilibili_subtitle_chain
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory).resolve()
+            episode_dir = root / "shows" / "demo" / "episodes" / "ep1"
+            run_dir = episode_dir / "asr" / "bilibili-subtitles"
+            run_dir.mkdir(parents=True)
+            transcript = run_dir / "transcript.zh-CN.md"
+            transcript.write_text("# Demo\n\n[00:00:00] 你好\n", encoding="utf-8")
+            raw_doc = {
+                "kind": "podwiki-bilibili-subtitle-raw",
+                "source": {
+                    "canonical_url": "https://www.bilibili.com/video/BV1abc123/",
+                    "track_type": "bilibili-ai-subtitle",
+                    "format": "bilibili-ai-subtitle-json",
+                    "access_context": "authenticated",
+                    "bvid": "BV1abc123",
+                },
+                "payload": {"type": "AIsubtitle", "lang": "zh", "body": [{"content": "你好"}]},
+            }
+            raw_path = run_dir / "raw.json"
+            raw_path.write_text(json.dumps(raw_doc), encoding="utf-8")
+            refined_doc = {
+                "kind": "podwiki-bilibili-subtitle-refined",
+                "source": {
+                    "raw_path": raw_path.relative_to(root).as_posix(),
+                    "raw_sha256": hashlib.sha256(raw_path.read_bytes()).hexdigest(),
+                },
+                "segments": [{"start": 0.0, "text": "你好"}],
+                "rendered_transcript": {
+                    "path": transcript.relative_to(root).as_posix(),
+                    "sha256": hashlib.sha256(transcript.read_bytes()).hexdigest(),
+                },
+                "quality": {"source_segments": 1, "rendered_lines": 1},
+            }
+            (run_dir / "refined.json").write_text(json.dumps(refined_doc), encoding="utf-8")
+            readme = (
+                "---\n"
+                "sources:\n"
+                "  - platform: bilibili\n"
+                "    kind: video\n"
+                "    url: https://www.bilibili.com/video/BV1abc123/\n"
+                "    identifiers:\n"
+                "      bvid: BV1abc123\n"
+                "asr_runs:\n"
+                "  - engine: bilibili-subtitles\n"
+                "    artifacts:\n"
+                "      raw: asr/bilibili-subtitles/raw.json\n"
+                "      refined: asr/bilibili-subtitles/refined.json\n"
+                "      transcript: asr/bilibili-subtitles/transcript.zh-CN.md\n"
+                "---\n"
+            )
+            errors: list[str] = []
+            validate_bilibili_subtitle_chain(
+                episode_dir, repository_root=root, readme_text=readme, errors=errors
+            )
+            for key in ("aid", "cid", "page"):
+                self.assertTrue(
+                    any(f"raw source {key} does not match" in error for error in errors),
+                    errors,
+                )
+
+    def test_youtube_subtitle_chain_detects_tampered_raw_sha256(self) -> None:
+        from validate import validate_youtube_subtitle_chain
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory).resolve()
+            episode_dir = root / "shows" / "demo" / "episodes" / "ep1"
+            run_dir = episode_dir / "asr" / "youtube-subtitles"
+            run_dir.mkdir(parents=True)
+            transcript = run_dir / "transcript.en.md"
+            transcript.write_text("# Demo\n\n[00:00:00] Hello\n", encoding="utf-8")
+            raw_path = run_dir / "raw.json"
+            raw_path.write_text(
+                json.dumps(
+                    {
+                        "kind": "podwiki-youtube-subtitle-raw",
+                        "source": {
+                            "platform": "youtube",
+                            "canonical_url": "https://www.youtube.com/watch?v=-RXD4bTuFTo",
+                            "video_id": "-RXD4bTuFTo",
+                            "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
+                            "track_type": "publisher-subtitle",
+                            "format": "json3",
+                        },
+                    }
+                ),
+                encoding="utf-8",
+            )
+            (run_dir / "refined.json").write_text(
+                json.dumps(
+                    {
+                        "kind": "podwiki-youtube-subtitle-refined",
+                        "source": {
+                            "raw_path": raw_path.relative_to(root).as_posix(),
+                            "raw_sha256": "0" * 64,
+                        },
+                        "segments": [{"start_ms": 0, "text": "Hello"}],
+                        "rendered_transcript": {
+                            "path": transcript.relative_to(root).as_posix(),
+                            "sha256": hashlib.sha256(transcript.read_bytes()).hexdigest(),
+                        },
+                    }
+                ),
+                encoding="utf-8",
+            )
+            readme = (
+                "---\n"
+                "sources:\n"
+                "  - platform: youtube\n"
+                "    kind: video\n"
+                "    url: https://www.youtube.com/watch?v=-RXD4bTuFTo\n"
+                "    identifiers:\n"
+                "      video_id: -RXD4bTuFTo\n"
+                "      channel_id: UCXl4i9dYBrFOabk0xGmbkRA\n"
+                "---\n"
+            )
+            errors: list[str] = []
+            validate_youtube_subtitle_chain(
+                episode_dir, repository_root=root, readme_text=readme, errors=errors
+            )
+            self.assertTrue(
+                any("raw_sha256 does not match raw.json" in error for error in errors),
+                errors,
+            )
+
+
 if __name__ == "__main__":
     unittest.main()
