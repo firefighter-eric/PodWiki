@@ -212,11 +212,11 @@ def _write_json_atomically(path: Path, document: dict[str, Any]) -> None:
             suffix=".tmp",
             delete=False,
         ) as stream:
+            temporary_path = Path(stream.name)
             json.dump(document, stream, ensure_ascii=False, indent=2, allow_nan=False)
             stream.write("\n")
             stream.flush()
             os.fsync(stream.fileno())
-            temporary_path = Path(stream.name)
         temporary_path.replace(path)
         temporary_path = None
     finally:

@@ -801,12 +801,33 @@ export function findNearestTranscriptSegment(
   timestamp: string,
 ): TranscriptSegment | undefined {
   const targetSeconds = timestampToSeconds(timestamp);
-  return segments.reduce<TranscriptSegment | undefined>((nearest, segment) => {
-    if (!nearest) return segment;
-    const currentDistance = Math.abs(segment.seconds - targetSeconds);
-    const nearestDistance = Math.abs(nearest.seconds - targetSeconds);
-    return currentDistance < nearestDistance ? segment : nearest;
-  }, undefined);
+  if (segments.length === 0) return undefined;
+  let low = 0;
+  let high = segments.length - 1;
+  while (low < high) {
+    const mid = (low + high) >> 1;
+    if (segments[mid].seconds < targetSeconds) {
+      low = mid + 1;
+    } else {
+      high = mid;
+    }
+  }
+  let bestIndex = low;
+  let bestDistance = Math.abs(segments[bestIndex].seconds - targetSeconds);
+  if (low > 0) {
+    const prevDistance = Math.abs(segments[low - 1].seconds - targetSeconds);
+    if (prevDistance <= bestDistance) {
+      bestIndex = low - 1;
+      bestDistance = prevDistance;
+    }
+  }
+  while (
+    bestIndex > 0
+    && Math.abs(segments[bestIndex - 1].seconds - targetSeconds) === bestDistance
+  ) {
+    bestIndex -= 1;
+  }
+  return segments[bestIndex];
 }
 
 function parseTranscript(raw: string): TranscriptSegment[] {

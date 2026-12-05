@@ -93,7 +93,18 @@ function resolveEpisodeAsset(episodeRoot, relativePath, label) {
     throw new Error(`${label} must name one file in the episode directory: ${value}`);
   }
   if (!fs.existsSync(resolved)) throw new Error(`${label} does not exist: ${resolved}`);
-  return resolved;
+  const realEpisodeRoot = fs.realpathSync.native(episodeRoot);
+  const realResolved = fs.realpathSync.native(resolved);
+  const realRelative = path.relative(realEpisodeRoot, realResolved);
+  if (
+    !realRelative
+    || realRelative.startsWith(`..${path.sep}`)
+    || path.isAbsolute(realRelative)
+    || realRelative.includes(path.sep)
+  ) {
+    throw new Error(`${label} escapes episode directory via symlink: ${value}`);
+  }
+  return realResolved;
 }
 
 function parseTranscript(markdown, label) {

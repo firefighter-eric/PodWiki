@@ -74,11 +74,9 @@ export function SearchDialog({
     if (!open) return;
     previousFocusRef.current = document.activeElement as HTMLElement | null;
     const returnFocusTarget = returnFocusRef?.current ?? previousFocusRef.current;
-    const previousOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-    window.setTimeout(() => inputRef.current?.focus(), 0);
+    const focusTimer = window.setTimeout(() => inputRef.current?.focus(), 0);
     return () => {
-      document.body.style.overflow = previousOverflow;
+      window.clearTimeout(focusTimer);
       window.requestAnimationFrame(() => {
         if (returnFocusTarget?.isConnected) returnFocusTarget.focus();
       });
@@ -220,7 +218,7 @@ export function SearchDialog({
                 placeholder="搜索节目、嘉宾、观点或逐字稿…"
                 autoComplete="off"
                 role="combobox"
-                aria-expanded="true"
+                aria-expanded={items.length > 0}
                 aria-autocomplete="list"
                 aria-controls="search-results"
                 aria-activedescendant={items[currentIndex] ? `search-option-${currentIndex}` : undefined}

@@ -77,6 +77,7 @@ export function ShowCatalog({
                         <Link
                           className="podcast-preview-episode selectable-content-link"
                           href={episode.href}
+                          prefetch={false}
                           draggable={false}
                           aria-label={`${show.title} · ${episode.navigationTitle} · ${episode.publishedDate}`}
                         >
@@ -116,6 +117,7 @@ export function ShowCatalog({
                 <Link
                   key={episode.id}
                   href={episode.href}
+                  prefetch={false}
                   className="episode-card show-episode-card selectable-content-link"
                   draggable={false}
                   aria-label={`${episode.navigationTitle} · ${episode.showTitle} · ${episode.publishedDate}`}
@@ -137,6 +139,7 @@ export function ShowCatalog({
               <Link
                 key={episode.id}
                 href={episode.href}
+                prefetch={false}
                 className="episode-card selectable-content-link"
                 draggable={false}
               >

@@ -23,7 +23,7 @@ from pathlib import Path
 from typing import Any
 from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qs, urlparse
-from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -919,9 +919,11 @@ def write_json_atomically(path: Path, document: dict[str, Any]) -> None:
             suffix=".tmp",
             delete=False,
         ) as stream:
+            temporary_path = Path(stream.name)
             json.dump(document, stream, ensure_ascii=False, indent=2, allow_nan=False)
             stream.write("\n")
-            temporary_path = Path(stream.name)
+            stream.flush()
+            os.fsync(stream.fileno())
         temporary_path.replace(path)
         temporary_path = None
     finally:
@@ -958,6 +960,22 @@ def compact_chapters(value: Any) -> list[dict[str, Any]]:
     ]
 
 
+BILIBILI_API_MAX_BYTES = 16 * 1024 * 1024
+
+
+def _strict_json_object_pairs(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
+    result: dict[str, Any] = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"duplicate JSON key: {key!r}")
+        result[key] = value
+    return result
+
+
+def _reject_non_finite_json_constant(token: str) -> Any:
+    raise ValueError(f"non-finite JSON constant: {token!r}")
+
+
 def fetch_bilibili_api(path: str, parameters: str) -> dict[str, Any]:
     request = Request(
         f"https://api.bilibili.com{path}?{parameters}",
@@ -967,12 +985,20 @@ def fetch_bilibili_api(path: str, parameters: str) -> dict[str, Any]:
             "User-Agent": "Mozilla/5.0 PodWiki/0.1",
         },
     )
+    opener = build_opener(RejectRedirects())
     document: dict[str, Any] | None = None
     last_error: Exception | None = None
     for attempt in range(4):
         try:
-            with urlopen(request, timeout=60) as response:
-                candidate = json.load(response)
+            with opener.open(request, timeout=60) as response:
+                raw_bytes = response.read(BILIBILI_API_MAX_BYTES + 1)
+                if len(raw_bytes) > BILIBILI_API_MAX_BYTES:
+                    raise ValueError(f"Bilibili API {path} response exceeded size limit")
+                candidate = json.loads(
+                    raw_bytes.decode("utf-8"),
+                    object_pairs_hook=_strict_json_object_pairs,
+                    parse_constant=_reject_non_finite_json_constant,
+                )
             if not isinstance(candidate, dict):
                 raise ValueError(f"Bilibili API {path} returned invalid JSON")
             document = candidate
@@ -2094,10 +2120,10 @@ def commit_acquired_media_pair(
             suffix=".tmp",
             delete=False,
         ) as stream:
+            metadata_temporary = Path(stream.name)
             stream.write(metadata_text)
             stream.flush()
             os.fsync(stream.fileno())
-            metadata_temporary = Path(stream.name)
         write_json_atomically(
             transaction_path,
             {
