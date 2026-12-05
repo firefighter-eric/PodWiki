@@ -56,9 +56,10 @@ function compactSearchText(text: string): string {
 
 export function indexSearchText(text: string): IndexedSearchText {
   const compact = compactSearchText(text);
+  const normalized = compact.toLocaleLowerCase("zh-CN");
   return {
     text: compact,
-    normalized: compact.toLocaleLowerCase("zh-CN"),
+    normalized: normalized === compact ? compact : normalized,
   };
 }
 
@@ -102,14 +103,16 @@ export function hydrateSearchIndex(index: GeneratedSearchIndex): SearchEpisodeDo
   return index.documents.map((document) => {
     const readerSummary = document.summaryRaw;
     assertReaderFacingSummary(readerSummary);
+    const titleLower = document.titleSource.toLocaleLowerCase("zh-CN");
+    const summaryLower = readerSummary.toLocaleLowerCase("zh-CN");
     return {
       id: document.id,
       title: document.title,
-      titleNormalized: document.titleSource.toLocaleLowerCase("zh-CN"),
+      titleNormalized: titleLower === document.titleSource ? document.titleSource : titleLower,
       showTitle: document.showTitle,
       href: document.href,
       episodeHaystack: indexSearchText(document.episodeHaystack),
-      summaryNormalized: readerSummary.toLocaleLowerCase("zh-CN"),
+      summaryNormalized: summaryLower === readerSummary ? readerSummary : summaryLower,
       summarySnippet: indexSearchText(readerSummary.replace(/[#*`>\[\]]/gu, "")),
       transcriptSegments: hydrateSegments(document.transcriptSegments),
       translationSegments: hydrateSegments(document.translationSegments),
@@ -144,10 +147,94 @@ function findFirstSegmentMatches(
   return matches;
 }
 
+function addTextBigrams(text: string, episodeIndex: number, index: Map<string, number[]>): void {
+  const length = text.length;
+  if (length < 2) return;
+  for (let i = 0; i < length - 1; i += 1) {
+    const bigram = text.slice(i, i + 2);
+    const list = index.get(bigram);
+    if (!list) {
+      index.set(bigram, [episodeIndex]);
+    } else if (list[list.length - 1] !== episodeIndex) {
+      list.push(episodeIndex);
+    }
+  }
+}
+
+function buildEpisodeBigramIndex(documents: SearchEpisodeDocument[]): Map<string, number[]> {
+  const index = new Map<string, number[]>();
+  for (let episodeIndex = 0; episodeIndex < documents.length; episodeIndex += 1) {
+    const episode = documents[episodeIndex];
+    addTextBigrams(episode.episodeHaystack.normalized, episodeIndex, index);
+    addTextBigrams(episode.titleNormalized, episodeIndex, index);
+    addTextBigrams(episode.summaryNormalized, episodeIndex, index);
+    for (const segment of episode.transcriptSegments) {
+      addTextBigrams(segment.content.normalized, episodeIndex, index);
+    }
+    for (const segment of episode.translationSegments) {
+      addTextBigrams(segment.content.normalized, episodeIndex, index);
+    }
+  }
+  return index;
+}
+
+function intersectSortedArrays(a: number[], b: number[]): number[] {
+  const result: number[] = [];
+  let i = 0;
+  let j = 0;
+  while (i < a.length && j < b.length) {
+    if (a[i] === b[j]) {
+      result.push(a[i]);
+      i += 1;
+      j += 1;
+    } else if (a[i] < b[j]) {
+      i += 1;
+    } else {
+      j += 1;
+    }
+  }
+  return result;
+}
+
+function getCandidateEpisodeIndices(
+  bigramIndex: Map<string, number[]>,
+  lowerQuery: string,
+): number[] | null {
+  if (lowerQuery.length < 2) return null;
+  const seenBigrams = new Set<string>();
+  const postings: number[][] = [];
+  for (let i = 0; i < lowerQuery.length - 1; i += 1) {
+    const bigram = lowerQuery.slice(i, i + 2);
+    if (seenBigrams.has(bigram)) continue;
+    seenBigrams.add(bigram);
+    const list = bigramIndex.get(bigram);
+    if (!list || list.length === 0) return [];
+    postings.push(list);
+  }
+  postings.sort((left, right) => left.length - right.length);
+  let candidates = postings[0];
+  for (let i = 1; i < postings.length; i += 1) {
+    candidates = intersectSortedArrays(candidates, postings[i]);
+    if (candidates.length === 0) return [];
+  }
+  return candidates;
+}
+
 export function createSearchContent(
   getDocuments: () => Promise<SearchEpisodeDocument[]>,
 ): (rawQuery: string) => Promise<SearchResult[]> {
   const searchResultCache = new Map<string, SearchResult[]>();
+  let cachedDocumentsRef: SearchEpisodeDocument[] | null = null;
+  let cachedBigramIndex: Map<string, number[]> | null = null;
+
+  function getBigramIndex(documents: SearchEpisodeDocument[]): Map<string, number[]> {
+    if (cachedDocumentsRef === documents && cachedBigramIndex) {
+      return cachedBigramIndex;
+    }
+    cachedDocumentsRef = documents;
+    cachedBigramIndex = buildEpisodeBigramIndex(documents);
+    return cachedBigramIndex;
+  }
 
   function getCachedSearchResults(query: string): SearchResult[] | undefined {
     const cached = searchResultCache.get(query);
@@ -172,9 +259,18 @@ export function createSearchContent(
     const lowerQuery = query.toLocaleLowerCase("zh-CN");
     const cached = getCachedSearchResults(lowerQuery);
     if (cached) return cached;
+
+    const documents = await getDocuments();
+    const candidateIndices = getCandidateEpisodeIndices(getBigramIndex(documents), lowerQuery);
+    if (candidateIndices !== null && candidateIndices.length === 0) {
+      return cacheSearchResults(lowerQuery, []);
+    }
+    const episodesToScan = candidateIndices === null
+      ? documents
+      : candidateIndices.map((index) => documents[index]);
     const results: SearchResult[] = [];
 
-    for (const episode of await getDocuments()) {
+    for (const episode of episodesToScan) {
       if (episode.episodeHaystack.normalized.includes(lowerQuery)) {
         results.push({
           id: `${episode.id}:episode`,

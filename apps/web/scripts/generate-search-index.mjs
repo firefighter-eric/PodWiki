@@ -2,16 +2,19 @@ import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { gzipSync } from "node:zlib";
+import { brotliCompressSync, constants as zlibConstants } from "node:zlib";
 import matter from "gray-matter";
 
 const searchIndexFormat = "podwiki-search-index-v1";
+const searchBundleFormat = "podwiki-search-index-brotli-v1";
 const webRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const repositoryRoot = path.resolve(webRoot, "../..");
 const showsRoot = path.join(repositoryRoot, "shows");
 const outputDirectory = path.join(webRoot, ".generated");
 const outputPath = path.join(outputDirectory, "search-index.json");
-const bundlePath = path.join(outputDirectory, "search-index-bundle.json");
+const compressedPath = path.join(outputDirectory, "search-index.json.br");
+const manifestPath = path.join(outputDirectory, "search-index-manifest.json");
+const legacyBundlePath = path.join(outputDirectory, "search-index-bundle.json");
 const summaryH2 = /^##\s+(.+?)\s*$/gmu;
 const expectedSummaryHeadings = [
   "一句话总结",
@@ -273,24 +276,73 @@ function buildSearchIndex() {
   };
 }
 
+function atomicWriteFile(filePath, content) {
+  const temporaryPath = `${filePath}.${process.pid}.tmp`;
+  fs.writeFileSync(temporaryPath, content);
+  fs.renameSync(temporaryPath, filePath);
+}
+
 const searchIndex = buildSearchIndex();
 const serialized = `${JSON.stringify(searchIndex)}\n`;
+const payloadSha256 = createHash("sha256").update(serialized).digest("hex");
+const rawBytes = Buffer.byteLength(serialized);
 fs.mkdirSync(outputDirectory, { recursive: true });
-const temporaryPath = `${outputPath}.${process.pid}.tmp`;
-fs.writeFileSync(temporaryPath, serialized);
-fs.renameSync(temporaryPath, outputPath);
-const bundled = `${JSON.stringify({
-  format: "podwiki-search-index-gzip-v1",
-  contentDigest: searchIndex.contentDigest,
-  payload: gzipSync(serialized, { level: 9 }).toString("base64"),
-})}\n`;
-const temporaryBundlePath = `${bundlePath}.${process.pid}.tmp`;
-fs.writeFileSync(temporaryBundlePath, bundled);
-fs.renameSync(temporaryBundlePath, bundlePath);
+if (fs.existsSync(legacyBundlePath)) {
+  fs.rmSync(legacyBundlePath, { force: true });
+}
+
+let reused = false;
+let compressedBytes = 0;
+if (
+  fs.existsSync(outputPath)
+  && fs.existsSync(compressedPath)
+  && fs.existsSync(manifestPath)
+) {
+  try {
+    const existingManifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
+    const compressedStat = fs.statSync(compressedPath);
+    if (
+      existingManifest.format === searchBundleFormat
+      && existingManifest.contentDigest === searchIndex.contentDigest
+      && existingManifest.payloadSha256 === payloadSha256
+      && existingManifest.bytes === rawBytes
+      && existingManifest.compressedBytes === compressedStat.size
+    ) {
+      reused = true;
+      compressedBytes = compressedStat.size;
+    }
+  } catch {
+    reused = false;
+  }
+}
+
+if (!reused) {
+  atomicWriteFile(outputPath, serialized);
+  const compressed = brotliCompressSync(Buffer.from(serialized, "utf8"), {
+    params: {
+      [zlibConstants.BROTLI_PARAM_MODE]: zlibConstants.BROTLI_MODE_TEXT,
+      [zlibConstants.BROTLI_PARAM_QUALITY]: 9,
+      [zlibConstants.BROTLI_PARAM_SIZE_HINT]: rawBytes,
+    },
+  });
+  compressedBytes = compressed.byteLength;
+  atomicWriteFile(compressedPath, compressed);
+  const manifest = `${JSON.stringify({
+    format: searchBundleFormat,
+    contentDigest: searchIndex.contentDigest,
+    payloadSha256,
+    bytes: rawBytes,
+    compressedBytes,
+  })}\n`;
+  atomicWriteFile(manifestPath, manifest);
+}
+
 console.log(JSON.stringify({
   output: path.relative(repositoryRoot, outputPath),
+  compressedOutput: path.relative(repositoryRoot, compressedPath),
   episodes: searchIndex.documents.length,
-  bytes: Buffer.byteLength(serialized),
-  bundleBytes: Buffer.byteLength(bundled),
+  bytes: rawBytes,
+  compressedBytes,
+  reused,
   contentDigest: searchIndex.contentDigest,
 }));

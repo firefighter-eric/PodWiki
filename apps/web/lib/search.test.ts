@@ -1,7 +1,9 @@
+import fs from "node:fs";
+import path from "node:path";
 import { describe, expect, it } from "vitest";
 import generatedSearchIndex from "@/.generated/search-index.json";
-import generatedSearchBundle from "@/.generated/search-index-bundle.json";
-import { unpackSearchIndex } from "@/lib/search-bundle";
+import generatedSearchManifest from "@/.generated/search-index-manifest.json";
+import { unpackSearchIndexBuffer } from "@/lib/search-bundle";
 import { searchContent as searchGeneratedIndex } from "@/lib/search";
 import {
   buildSearchDocumentsForTesting,
@@ -14,23 +16,40 @@ import {
   type GeneratedSearchIndex,
 } from "@/lib/search-core";
 
+const compressedSearchIndexPath = path.join(
+  process.cwd(),
+  ".generated",
+  "search-index.json.br",
+);
+
 describe("generated search index", () => {
-  it("round-trips the entire deployment bundle without changing any document", () => {
-    expect(unpackSearchIndex(generatedSearchBundle)).toEqual(generatedSearchIndex);
+  it("round-trips the entire compressed deployment index without changing any document", () => {
+    const compressed = fs.readFileSync(compressedSearchIndexPath);
+    expect(unpackSearchIndexBuffer(compressed, generatedSearchManifest))
+      .toEqual(generatedSearchIndex);
   });
 
-  it("rejects a deployment bundle bound to different content", () => {
-    expect(() => unpackSearchIndex({
-      ...generatedSearchBundle,
+  it("rejects a deployment manifest bound to a different content digest", () => {
+    const compressed = fs.readFileSync(compressedSearchIndexPath);
+    expect(() => unpackSearchIndexBuffer(compressed, {
+      ...generatedSearchManifest,
       contentDigest: "0".repeat(64),
     })).toThrow("content digest mismatch");
   });
 
-  it("rejects a damaged deployment bundle", () => {
-    expect(() => unpackSearchIndex({
-      ...generatedSearchBundle,
-      payload: "corrupted",
-    })).toThrow();
+  it("rejects a deployment manifest bound to a different payload SHA-256", () => {
+    const compressed = fs.readFileSync(compressedSearchIndexPath);
+    expect(() => unpackSearchIndexBuffer(compressed, {
+      ...generatedSearchManifest,
+      payloadSha256: "0".repeat(64),
+    })).toThrow("payload SHA-256 mismatch");
+  });
+
+  it("rejects a damaged compressed deployment payload", () => {
+    expect(() => unpackSearchIndexBuffer(
+      Buffer.from("corrupted"),
+      generatedSearchManifest,
+    )).toThrow();
   });
 
   it("matches every document built by the formal content loader", async () => {
@@ -57,15 +76,17 @@ describe("generated search index", () => {
     })).toThrow("invalid content digest");
   });
 
-  it("preserves the runtime content search contract", async () => {
+  it("preserves the runtime content search contract across short, long, case-insensitive, and miss queries", async () => {
     for (const query of [
+      "田",
       "田渊栋",
       "第一性原理",
       "端到端延迟必须很低",
       "AI",
+      "openai",
       "不存在词条xyz",
     ]) {
-      expect(await searchGeneratedIndex(query)).toEqual(await searchRuntimeContent(query));
+      expect(await searchGeneratedIndex(query), query).toEqual(await searchRuntimeContent(query));
     }
   });
 

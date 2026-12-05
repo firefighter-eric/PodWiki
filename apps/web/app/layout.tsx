@@ -49,7 +49,10 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
         <script dangerouslySetInnerHTML={{ __html: preHydrationPreferencesScript }} />
       </head>
       <body>
-        <AppShell shows={shows} episodes={episodes.map(toSidebarEpisode)}>
+        <AppShell
+          shows={shows}
+          recentEpisodes={episodes.slice(0, 8).map(toSidebarEpisode)}
+        >
           {children}
         </AppShell>
       </body>

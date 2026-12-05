@@ -5,6 +5,12 @@ const repositoryRoot = path.resolve(process.cwd(), "../..");
 
 const nextConfig: NextConfig = {
   outputFileTracingRoot: repositoryRoot,
+  outputFileTracingIncludes: {
+    "/api/search": ["./.generated/search-index.json.br"],
+  },
+  outputFileTracingExcludes: {
+    "/api/search": ["./.generated/search-index.json"],
+  },
   async redirects() {
     return [
       {
