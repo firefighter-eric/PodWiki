@@ -112,7 +112,7 @@ asr_artifacts:
     git_ignored: false
     format: "podwiki-raw-asr-json-v1"
   aligned:
-    path: "asr/qwen3-asr/aligned.json"
+    path: "asr/qwen3-asr/aligned.json.gz"
     git_ignored: false
     format: "podwiki-aligned-asr-json-v1"
   refined:
@@ -152,7 +152,7 @@ asr_runs:
     generated_at: "2026-11-09T01:44:08.188585Z"
     artifacts:
       raw: "asr/qwen3-asr/raw.json"
-      aligned: "asr/qwen3-asr/aligned.json"
+      aligned: "asr/qwen3-asr/aligned.json.gz"
       refined: "asr/qwen3-asr/refined.json"
       transcript: "asr/qwen3-asr/transcript.zh-CN.md"
     quality:
@@ -218,7 +218,7 @@ last_verified_at: "2026-11-09"
 | 产物 | SHA-256 |
 | --- | --- |
 | [raw](./asr/qwen3-asr/raw.json) | `724146f01df6603640e718fcfee84a001660cb2cdde9f3c3f2324d24ff21bb12` |
-| [aligned](./asr/qwen3-asr/aligned.json) | `8108752ba2004e1624248e550fae8a3f2a20fc28088b4ac6f44a28eb5af90cec` |
+| [aligned](./asr/qwen3-asr/aligned.json.gz) | `95dc761e0d7cafd1a672506221e9150a9eb91c21b6356b64328e8283df5a9941` |
 | [refined](./asr/qwen3-asr/refined.json) | `c6a9a4a29942644b6b1237976fc980752672c6d90d807f68d3e5b3df838d95bc` |
 | [selected 运行稿](./asr/qwen3-asr/transcript.zh-CN.md) | `c66536f60cfa1f287e6fab702cdba27dce9640a96e89fee44c01bd174323a7cf` |
 | [根逐字稿](./transcript.zh-CN.md) | `c66536f60cfa1f287e6fab702cdba27dce9640a96e89fee44c01bd174323a7cf` |

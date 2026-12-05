@@ -388,7 +388,12 @@ def main() -> int:
 
             run_dir = episode_dir / "asr" / "qwen3-asr"
             raw_path = run_dir / "raw.json"
-            aligned_path = run_dir / "aligned.json"
+            existing_plain_aligned = run_dir / "aligned.json"
+            aligned_path = (
+                existing_plain_aligned
+                if existing_plain_aligned.is_file() and not args.realign
+                else run_dir / "aligned.json.gz"
+            )
             refined_path = run_dir / "refined.json"
             transcript_path = run_dir / rendered_transcript_name
             log_path = (

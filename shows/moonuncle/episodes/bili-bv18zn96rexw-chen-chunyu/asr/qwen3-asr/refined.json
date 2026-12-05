@@ -4,8 +4,8 @@
   "episode_id": "moonuncle:bili-bv18zn96rexw",
   "language": "zh-CN",
   "source": {
-    "input_asr_path": "shows/moonuncle/episodes/bili-bv18zn96rexw-chen-chunyu/asr/qwen3-asr/aligned.json",
-    "input_asr_sha256": "77c40be1c449468da1b29f32e57e3d983151a385150ae59f6ba0a0412ba9032c",
+    "input_asr_path": "shows/moonuncle/episodes/bili-bv18zn96rexw-chen-chunyu/asr/qwen3-asr/aligned.json.gz",
+    "input_asr_sha256": "7eaea3357de200faf7b1383cc87889a13acd999b56172dd0b023279f2357ff89",
     "engine": "mlx-audio",
     "model": "mlx-community/Qwen3-ASR-1.7B-8bit",
     "aligner": "mlx-community/Qwen3-ForcedAligner-0.6B-8bit",
@@ -56,10 +56,10 @@
   "corrections": {
     "status": "applied",
     "map_path": "shows/moonuncle/episodes/bili-bv18zn96rexw-chen-chunyu/asr/corrections.json",
-    "map_sha256": "910a20c9592e0bd697e835099d5e40bfc41887937bb0a9aa2bdaa5ec1f130b35",
+    "map_sha256": "f7fcc11829579f18cd1a054b39f1fbb2214ccf94b83d9f03b44189b5d68d2683",
     "schema_version": 1,
     "version": "publisher-confirmed-names-v1",
-    "input_asr_sha256": "77c40be1c449468da1b29f32e57e3d983151a385150ae59f6ba0a0412ba9032c",
+    "input_asr_sha256": "7eaea3357de200faf7b1383cc87889a13acd999b56172dd0b023279f2357ff89",
     "rules": [
       {
         "id": "guest-name",

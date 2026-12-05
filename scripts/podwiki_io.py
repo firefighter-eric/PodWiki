@@ -55,6 +55,20 @@ def sha256_file(path: Path) -> str:
     return digest.hexdigest()
 
 
+def resolve_aligned_artifact(run_directory: Path) -> Path:
+    """Resolve aligned.json.gz or aligned.json inside a Qwen ASR run directory."""
+
+    compressed = run_directory / "aligned.json.gz"
+    plain = run_directory / "aligned.json"
+    if compressed.is_file() and plain.is_file():
+        raise ValueError(
+            f"ambiguous aligned artifacts (both .json and .json.gz exist): {run_directory}"
+        )
+    if compressed.is_file():
+        return compressed
+    return plain
+
+
 def write_json_atomically(
     path: Path,
     document: Any,
@@ -63,30 +77,35 @@ def write_json_atomically(
     sort_keys: bool = False,
     chmod_mode: int | None = None,
 ) -> None:
-    """Atomically write UTF-8 JSON with fsync and guaranteed temp-file cleanup."""
+    """Atomically write UTF-8 JSON (or deterministic .json.gz) with fsync and cleanup."""
 
     path.parent.mkdir(parents=True, exist_ok=True)
+    rendered = (
+        json.dumps(
+            document,
+            ensure_ascii=False,
+            indent=2,
+            sort_keys=sort_keys,
+            allow_nan=False,
+        )
+        + "\n"
+    )
+    payload_bytes = (
+        gzip.compress(rendered.encode("utf-8"), compresslevel=9, mtime=0)
+        if path.suffix == ".gz"
+        else rendered.encode("utf-8")
+    )
     temporary_path: Path | None = None
     try:
         with tempfile.NamedTemporaryFile(
-            mode="w",
-            encoding="utf-8",
-            newline="\n",
+            mode="wb",
             dir=path.parent,
             prefix=prefix if prefix is not None else f".{path.name}.",
             suffix=".tmp",
             delete=False,
         ) as stream:
             temporary_path = Path(stream.name)
-            json.dump(
-                document,
-                stream,
-                ensure_ascii=False,
-                indent=2,
-                sort_keys=sort_keys,
-                allow_nan=False,
-            )
-            stream.write("\n")
+            stream.write(payload_bytes)
             stream.flush()
             os.fsync(stream.fileno())
         temporary_path.replace(path)

@@ -4,8 +4,8 @@
   "episode_id": "svvector:bili-bv1r2hu6deh1",
   "language": "zh-CN",
   "source": {
-    "input_asr_path": "shows/svvector/episodes/bili-bv1r2hu6deh1-hysta-ai-next/asr/qwen3-asr/aligned.json",
-    "input_asr_sha256": "9b380dc2be1fdb38d6d6fa0d62095761106cc8fc4b48ee300622eaaad7020d9a",
+    "input_asr_path": "shows/svvector/episodes/bili-bv1r2hu6deh1-hysta-ai-next/asr/qwen3-asr/aligned.json.gz",
+    "input_asr_sha256": "dc982b6bb5a8a8af7ae07482b931e791f5e2ce532cf12e36c580c9104dc4e2cf",
     "engine": "mlx-audio",
     "model": "mlx-community/Qwen3-ASR-1.7B-8bit",
     "aligner": "mlx-community/Qwen3-ForcedAligner-0.6B-8bit",
@@ -56,10 +56,10 @@
   "corrections": {
     "status": "applied",
     "map_path": "shows/svvector/episodes/bili-bv1r2hu6deh1-hysta-ai-next/asr/corrections.json",
-    "map_sha256": "83a4795b429b0b12df688475252ffdded109ace4ca5dfb52f196b720673c0224",
+    "map_sha256": "ad36810772f49eb70a36d7a7558254e4eddf904e8319c4594963ae0cbbffcd3d",
     "schema_version": 1,
     "version": "publisher-confirmed-names-v1",
-    "input_asr_sha256": "9b380dc2be1fdb38d6d6fa0d62095761106cc8fc4b48ee300622eaaad7020d9a",
+    "input_asr_sha256": "dc982b6bb5a8a8af7ae07482b931e791f5e2ce532cf12e36c580c9104dc4e2cf",
     "rules": [
       {
         "id": "guest-name",
