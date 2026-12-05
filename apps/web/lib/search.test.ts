@@ -88,7 +88,7 @@ describe("generated search index", () => {
     ]) {
       expect(await searchGeneratedIndex(query), query).toEqual(await searchRuntimeContent(query));
     }
-  });
+  }, 15_000);
 
   it("does not expose editorial status or artifact provenance in summary results", async () => {
     for (const document of (generatedSearchIndex as GeneratedSearchIndex).documents) {

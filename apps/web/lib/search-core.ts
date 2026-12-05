@@ -147,22 +147,25 @@ function findFirstSegmentMatches(
   return matches;
 }
 
-function addTextBigrams(text: string, episodeIndex: number, index: Map<string, number[]>): void {
+function addTextBigrams(text: string, episodeIndex: number, index: Map<number, number[]>): void {
   const length = text.length;
   if (length < 2) return;
-  for (let i = 0; i < length - 1; i += 1) {
-    const bigram = text.slice(i, i + 2);
-    const list = index.get(bigram);
+  let prev = text.charCodeAt(0);
+  for (let i = 1; i < length; i += 1) {
+    const curr = text.charCodeAt(i);
+    const bigramKey = (prev << 16) | curr;
+    prev = curr;
+    const list = index.get(bigramKey);
     if (!list) {
-      index.set(bigram, [episodeIndex]);
+      index.set(bigramKey, [episodeIndex]);
     } else if (list[list.length - 1] !== episodeIndex) {
       list.push(episodeIndex);
     }
   }
 }
 
-function buildEpisodeBigramIndex(documents: SearchEpisodeDocument[]): Map<string, number[]> {
-  const index = new Map<string, number[]>();
+function buildEpisodeBigramIndex(documents: SearchEpisodeDocument[]): Map<number, number[]> {
+  const index = new Map<number, number[]>();
   for (let episodeIndex = 0; episodeIndex < documents.length; episodeIndex += 1) {
     const episode = documents[episodeIndex];
     addTextBigrams(episode.episodeHaystack.normalized, episodeIndex, index);
@@ -197,17 +200,20 @@ function intersectSortedArrays(a: number[], b: number[]): number[] {
 }
 
 function getCandidateEpisodeIndices(
-  bigramIndex: Map<string, number[]>,
+  bigramIndex: Map<number, number[]>,
   lowerQuery: string,
 ): number[] | null {
   if (lowerQuery.length < 2) return null;
-  const seenBigrams = new Set<string>();
+  const seenBigrams = new Set<number>();
   const postings: number[][] = [];
-  for (let i = 0; i < lowerQuery.length - 1; i += 1) {
-    const bigram = lowerQuery.slice(i, i + 2);
-    if (seenBigrams.has(bigram)) continue;
-    seenBigrams.add(bigram);
-    const list = bigramIndex.get(bigram);
+  let prev = lowerQuery.charCodeAt(0);
+  for (let i = 1; i < lowerQuery.length; i += 1) {
+    const curr = lowerQuery.charCodeAt(i);
+    const bigramKey = (prev << 16) | curr;
+    prev = curr;
+    if (seenBigrams.has(bigramKey)) continue;
+    seenBigrams.add(bigramKey);
+    const list = bigramIndex.get(bigramKey);
     if (!list || list.length === 0) return [];
     postings.push(list);
   }
@@ -225,9 +231,9 @@ export function createSearchContent(
 ): (rawQuery: string) => Promise<SearchResult[]> {
   const searchResultCache = new Map<string, SearchResult[]>();
   let cachedDocumentsRef: SearchEpisodeDocument[] | null = null;
-  let cachedBigramIndex: Map<string, number[]> | null = null;
+  let cachedBigramIndex: Map<number, number[]> | null = null;
 
-  function getBigramIndex(documents: SearchEpisodeDocument[]): Map<string, number[]> {
+  function getBigramIndex(documents: SearchEpisodeDocument[]): Map<number, number[]> {
     if (cachedDocumentsRef === documents && cachedBigramIndex) {
       return cachedBigramIndex;
     }
