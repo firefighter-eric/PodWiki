@@ -16,7 +16,8 @@ import time
 from contextvars import ContextVar
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any, Iterator
+from typing import Any
+from collections.abc import Iterator
 
 from asr_lineage import (
     LINEAGE_SCHEMA_VERSION,
@@ -1674,7 +1675,7 @@ def validate_cuda_raw_integrity(
         raise ValueError("raw ASR source chunk count does not match its audio windows")
     previous_ownership_end = 0.0
     for index, (segment, expected_window) in enumerate(
-        zip(segments, expected_windows)
+        zip(segments, expected_windows, strict=False)
     ):
         if not isinstance(segment, dict):
             raise ValueError(f"raw ASR source chunk {index} is invalid")
@@ -2093,7 +2094,7 @@ def validate_cuda_aligned_integrity(
     if len(chunks) != len(raw_chunks):
         raise ValueError("aligned ASR CUDA chunk count does not match raw")
     previous_start = -1.0
-    for index, (chunk, raw_chunk) in enumerate(zip(chunks, raw_chunks)):
+    for index, (chunk, raw_chunk) in enumerate(zip(chunks, raw_chunks, strict=False)):
         if not isinstance(chunk, dict) or not isinstance(raw_chunk, dict):
             raise ValueError(f"aligned ASR CUDA chunk {index} is invalid")
         for field in (
@@ -5103,7 +5104,7 @@ def alignment_coverage_suspicions(
 
     for left_interval, right_interval in zip(
         merged_intervals,
-        merged_intervals[1:],
+        merged_intervals[1:], strict=False,
     ):
         gap_start = left_interval[1]
         gap_end = right_interval[0]
@@ -5459,8 +5460,7 @@ def probe_audio_duration(input_path: Path, *, ffprobe: str) -> float:
             "json",
             input_path.as_posix(),
         ],
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
+        capture_output=True,
         text=True,
         check=False,
     )
@@ -5520,8 +5520,7 @@ def decode_audio_chunk(
             "f32le",
             "pipe:1",
         ],
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
+        capture_output=True,
         check=False,
     )
     if completed.returncode != 0:
@@ -5651,7 +5650,7 @@ def transformers_sentence_segments(
         mismatch_index = next(
             (
                 index
-                for index, pair in enumerate(zip(expected_text, actual_text))
+                for index, pair in enumerate(zip(expected_text, actual_text, strict=False))
                 if pair[0] != pair[1]
             ),
             min(len(expected_text), len(actual_text)),
@@ -6315,7 +6314,7 @@ def run_worker(args: argparse.Namespace) -> int:
     reconciled_raw_chunks: list[dict[str, Any]] = []
     aligned_chunks: list[dict[str, Any]] = []
     for candidate, (start_item, stop_item) in zip(
-        aligned_candidates, ownership_slices
+        aligned_candidates, ownership_slices, strict=False
     ):
         chunk = candidate["chunk"]
         relative_alignment = candidate["relative_alignment"]
@@ -6423,7 +6422,7 @@ def run_worker(args: argparse.Namespace) -> int:
                         previous_segments
                         if isinstance(previous_segments, list)
                         else [],
-                        reconciled_raw_chunks,
+                        reconciled_raw_chunks, strict=False,
                     )
                 )
                 if previous != current
@@ -6439,7 +6438,7 @@ def run_worker(args: argparse.Namespace) -> int:
                 for index, (previous, current) in enumerate(
                     zip(
                         previous_seams if isinstance(previous_seams, list) else [],
-                        seam_records,
+                        seam_records, strict=False,
                     )
                 )
                 if previous != current

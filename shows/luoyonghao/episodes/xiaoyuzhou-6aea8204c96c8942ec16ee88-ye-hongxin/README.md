@@ -56,9 +56,9 @@ sources:
       cid: "43306911178"
       page: 1
 workflow:
-  metadata: "verified"
-  summary: "draft"
-  transcript: "machine"
+  metadata: verified
+  summary: draft
+  transcript: machine
 summary_basis:
   - "publisher-description"
   - "publisher-chapters"

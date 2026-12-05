@@ -16,7 +16,7 @@ import sys
 import tempfile
 import time
 from contextlib import ExitStack, contextmanager
-from datetime import datetime, timezone
+from datetime import datetime, UTC
 from html.parser import HTMLParser
 from http.client import HTTPException
 from pathlib import Path
@@ -148,7 +148,7 @@ def parse_args() -> argparse.Namespace:
 
 
 def utc_now() -> str:
-    return datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    return datetime.now(UTC).isoformat().replace("+00:00", "Z")
 
 
 def canonical_source_url(url: str) -> tuple[str, str]:
@@ -1747,7 +1747,7 @@ def _download_xiaoyuzhou_public_audio_locked(
             last_error = error
             if is_strong_etag(response_etag):
                 if not isinstance(response_etag, str):
-                    raise AssertionError("strong ETag validator accepted a non-string")
+                    raise AssertionError("strong ETag validator accepted a non-string") from None
                 write_partial_checkpoint(
                     partial_path=partial_path,
                     checkpoint_path=checkpoint_path,

@@ -13,7 +13,7 @@ import re
 import tempfile
 import unicodedata
 from dataclasses import dataclass
-from datetime import datetime, timezone
+from datetime import datetime, UTC
 from pathlib import Path
 from typing import Any
 
@@ -94,9 +94,14 @@ def clean_text(
             count = text.count(rule.match)
             text = text.replace(rule.match, rule.replacement)
         else:
+            def _replace(
+                _match: re.Match[str], replacement: str = rule.replacement
+            ) -> str:
+                return replacement
+
             text, count = re.subn(
                 re.escape(rule.match),
-                lambda _match: rule.replacement,
+                _replace,
                 text,
                 flags=re.IGNORECASE,
             )
@@ -817,7 +822,7 @@ def main() -> int:
     )
     validate_correction_hits(correction_map, hits=correction_hits)
     blocks = merge_blocks(refined_segments)
-    generated_at = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    generated_at = datetime.now(UTC).isoformat().replace("+00:00", "Z")
     markdown = render_markdown(
         refined_segments=refined_segments,
         title=args.title,

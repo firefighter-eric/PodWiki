@@ -47,9 +47,9 @@ sources:
       pid: "6951e312febad13106eb017e"
       media_id: "6951e312febad13106eb017e/loY93jA5uMbXWAPEH3F6v8uk7ryX.m4a"
 workflow:
-  metadata: "verified"
-  summary: "draft"
-  transcript: "machine"
+  metadata: verified
+  summary: draft
+  transcript: machine
 summary_basis:
   - "publisher-description"
   - "publisher-chapters"

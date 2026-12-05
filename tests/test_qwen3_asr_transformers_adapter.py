@@ -36,7 +36,7 @@ class FakeInputs(dict[str, object]):
         super().__init__(input_ids=SimpleNamespace(shape=(1, 3)), feature="audio")
         self.moves: list[tuple[object, object]] = []
 
-    def to(self, device: object, dtype: object) -> "FakeInputs":
+    def to(self, device: object, dtype: object) -> FakeInputs:
         self.moves.append((device, dtype))
         return self
 

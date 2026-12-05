@@ -46,9 +46,9 @@ sources:
       feed_url: "https://feed.xyzfm.space/dk4yh3pkpjp3"
       guid: "6a8472b95aeb2a5712e8de78"
 workflow:
-  metadata: "verified"
-  summary: "draft"
-  transcript: "machine"
+  metadata: verified
+  summary: draft
+  transcript: machine
 summary_basis:
   - "publisher-description"
   - "publisher-chapters"

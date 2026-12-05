@@ -12,7 +12,7 @@ import os
 import tempfile
 import time
 import unicodedata
-from datetime import datetime, timezone
+from datetime import datetime, UTC
 from pathlib import Path
 from typing import Any
 
@@ -144,7 +144,7 @@ def parse_args() -> argparse.Namespace:
 
 
 def utc_now() -> str:
-    return datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    return datetime.now(UTC).isoformat().replace("+00:00", "Z")
 
 
 def rounded_seconds(value: float) -> float:
@@ -775,7 +775,7 @@ def validate_adaptive_generation_plan_document(
     if (
         validated_boundaries[0] != 0
         or validated_boundaries[-1] != sample_count
-        or any(right <= left for left, right in zip(validated_boundaries, validated_boundaries[1:]))
+        or any(right <= left for left, right in zip(validated_boundaries, validated_boundaries[1:], strict=False))
     ):
         raise ValueError("raw ASR adaptive initial boundaries do not continuously cover the audio")
 
@@ -888,7 +888,7 @@ def validate_adaptive_generation_plan_document(
         "text",
         "generation_tokens",
     }
-    for index, (segment, leaf) in enumerate(zip(segments, ordered_leaves)):
+    for index, (segment, leaf) in enumerate(zip(segments, ordered_leaves, strict=False)):
         if not isinstance(segment, dict) or set(segment) != segment_fields:
             raise ValueError(f"raw ASR adaptive segment {index} has invalid fields")
         start, end, initial_chunk_id, split_path = leaf
@@ -1301,7 +1301,7 @@ def validate_aligned_document(
         raise ValueError("aligned ASR has invalid chunk data")
     if len(chunks) != len(raw_chunks):
         raise ValueError("aligned ASR chunk count does not match raw ASR")
-    for index, (chunk, raw_chunk) in enumerate(zip(chunks, raw_chunks)):
+    for index, (chunk, raw_chunk) in enumerate(zip(chunks, raw_chunks, strict=False)):
         if not isinstance(chunk, dict):
             raise ValueError(f"aligned ASR chunk {index} is invalid")
         for field in ("id", "start", "end", "text"):
@@ -1417,10 +1417,13 @@ def alignment_units(text: str, *, language: str = "Chinese") -> list[str]:
             )
             spaced_latin_buffer: list[str] = []
 
-            def flush_space_latin() -> None:
-                if spaced_latin_buffer:
-                    spaced_units.append("".join(spaced_latin_buffer))
-                    spaced_latin_buffer.clear()
+            def flush_space_latin(
+                buffer: list[str] = spaced_latin_buffer,
+                units: list[str] = spaced_units,
+            ) -> None:
+                if buffer:
+                    units.append("".join(buffer))
+                    buffer.clear()
 
             for character in cleaned:
                 if is_cjk_character(character):
@@ -1495,7 +1498,7 @@ def sentence_segments(
         mismatch_index = next(
             (
                 index
-                for index, pair in enumerate(zip(expected_units, actual_units))
+                for index, pair in enumerate(zip(expected_units, actual_units, strict=False))
                 if pair[0] != pair[1]
             ),
             min(len(expected_units), len(actual_units)),

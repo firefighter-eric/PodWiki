@@ -86,7 +86,7 @@ class WorkerHarness:
 
         class FakeASRModel:
             @classmethod
-            def from_pretrained(cls, target: str, **kwargs: object) -> "FakeASRModel":
+            def from_pretrained(cls, target: str, **kwargs: object) -> FakeASRModel:
                 events.append(("load-asr", (target, kwargs)))
                 return cls()
 
@@ -96,7 +96,7 @@ class WorkerHarness:
 
         class FakeAligner:
             @classmethod
-            def from_pretrained(cls, target: str, **kwargs: object) -> "FakeAligner":
+            def from_pretrained(cls, target: str, **kwargs: object) -> FakeAligner:
                 events.append(("load-aligner", (target, kwargs)))
                 return cls()
 
@@ -3058,7 +3058,7 @@ class ArgumentAndResultValidationTests(unittest.TestCase):
             return list(
                 zip(
                     range(left_start, left_end + 1),
-                    range(right_start, right_end + 1),
+                    range(right_start, right_end + 1), strict=False,
                 )
             )
 
@@ -4377,7 +4377,7 @@ class ResumableWorkerTests(unittest.TestCase):
 
             class MultiChunkASR:
                 @classmethod
-                def from_pretrained(cls, target: str, **kwargs: object) -> "MultiChunkASR":
+                def from_pretrained(cls, target: str, **kwargs: object) -> MultiChunkASR:
                     events.append(("load-asr", (target, kwargs)))
                     return cls()
 
@@ -4389,7 +4389,7 @@ class ResumableWorkerTests(unittest.TestCase):
                 @classmethod
                 def from_pretrained(
                     cls, target: str, **kwargs: object
-                ) -> "MultiChunkAligner":
+                ) -> MultiChunkAligner:
                     events.append(("load-aligner", (target, kwargs)))
                     return cls()
 
@@ -4793,7 +4793,7 @@ class ResumableWorkerTests(unittest.TestCase):
                     @classmethod
                     def from_pretrained(
                         cls, target: str, **kwargs: object
-                    ) -> "EvidenceAligner":
+                    ) -> EvidenceAligner:
                         events.append(("load-aligner", (target, kwargs)))
                         return cls()
 
