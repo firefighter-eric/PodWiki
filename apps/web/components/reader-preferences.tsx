@@ -152,12 +152,12 @@ export function ReadingControls({ id }: { id?: string }) {
               key={value}
               className={measure === value ? "selected" : undefined}
               title={label}
-              aria-label={label}
             >
               <input
                 type="radio"
                 name={`${id ?? "reader"}-measure`}
                 value={value}
+                aria-label={label}
                 checked={measure === value}
                 onChange={() => setMeasure(value)}
               />

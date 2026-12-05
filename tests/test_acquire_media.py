@@ -834,8 +834,8 @@ class BilibiliFallbackTests(unittest.TestCase):
                 def __exit__(self, *args) -> None:
                     return None
 
-                def download(self, urls) -> None:
-                    raise expected_error
+                def download(self, urls, err=expected_error) -> None:
+                    raise err
 
             with self.subTest(error=type(expected_error).__name__):
                 with self.assertRaises(type(expected_error)) as caught:

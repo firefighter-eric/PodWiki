@@ -10,18 +10,24 @@ import math
 import os
 import re
 import shutil
-import subprocess
 import sys
 import time
-from contextvars import ContextVar
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any, Iterator
+from typing import Any
+from collections.abc import Iterator
 
 from asr_lineage import (
     LINEAGE_SCHEMA_VERSION,
     build_model_identity,
     require_requested_identity,
+)
+from podwiki_cuda.audio import (
+    AUDIO_DECODE_PROFILE,
+    LEGACY_AUDIO_DECODE_PROFILE,
+    NORMALIZED_AUDIO_DECODE_PROFILE,
+    decode_audio_chunk,
+    probe_audio_duration,
 )
 from qwen3_asr_transformers_adapter import (
     DEFAULT_ALIGNER,
@@ -69,11 +75,6 @@ FINAL_AUDIO_DECODE_SHORTFALL_TOLERANCE_SECONDS = 0.125
 DEFAULT_CHUNK_CONTEXT_SECONDS = 5.0
 DEFAULT_FINAL_OUTRO_EXEMPTION_SECONDS = 0.0
 MAX_FINAL_OUTRO_EXEMPTION_SECONDS = 30.0
-LEGACY_AUDIO_DECODE_PROFILE = "legacy-rematrix-v1"
-NORMALIZED_AUDIO_DECODE_PROFILE = "normalized-rematrix-v1"
-AUDIO_DECODE_PROFILE: ContextVar[str] = ContextVar(
-    "qwen_audio_decode_profile", default=LEGACY_AUDIO_DECODE_PROFILE
-)
 SEAM_MATCH_TOLERANCE_SECONDS = 1.0
 SEAM_ANCHOR_SEARCH_RADIUS_SECONDS = 3.0
 MIN_SEAM_ANCHOR_RUN_CHARACTERS = 3
@@ -1674,7 +1675,7 @@ def validate_cuda_raw_integrity(
         raise ValueError("raw ASR source chunk count does not match its audio windows")
     previous_ownership_end = 0.0
     for index, (segment, expected_window) in enumerate(
-        zip(segments, expected_windows)
+        zip(segments, expected_windows, strict=False)
     ):
         if not isinstance(segment, dict):
             raise ValueError(f"raw ASR source chunk {index} is invalid")
@@ -2093,7 +2094,7 @@ def validate_cuda_aligned_integrity(
     if len(chunks) != len(raw_chunks):
         raise ValueError("aligned ASR CUDA chunk count does not match raw")
     previous_start = -1.0
-    for index, (chunk, raw_chunk) in enumerate(zip(chunks, raw_chunks)):
+    for index, (chunk, raw_chunk) in enumerate(zip(chunks, raw_chunks, strict=False)):
         if not isinstance(chunk, dict) or not isinstance(raw_chunk, dict):
             raise ValueError(f"aligned ASR CUDA chunk {index} is invalid")
         for field in (
@@ -5103,7 +5104,7 @@ def alignment_coverage_suspicions(
 
     for left_interval, right_interval in zip(
         merged_intervals,
-        merged_intervals[1:],
+        merged_intervals[1:], strict=False,
     ):
         gap_start = left_interval[1]
         gap_end = right_interval[0]
@@ -5447,94 +5448,6 @@ def enforce_alignment_coverage(
                 )
 
 
-def probe_audio_duration(input_path: Path, *, ffprobe: str) -> float:
-    completed = subprocess.run(
-        [
-            ffprobe,
-            "-v",
-            "error",
-            "-show_entries",
-            "format=duration",
-            "-of",
-            "json",
-            input_path.as_posix(),
-        ],
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-        text=True,
-        check=False,
-    )
-    if completed.returncode != 0:
-        raise RuntimeError(
-            "ffprobe could not read the input audio: "
-            f"{completed.stderr.strip() or 'unknown error'}"
-        )
-    try:
-        document = json.loads(completed.stdout)
-        duration = float(document["format"]["duration"])
-    except (KeyError, TypeError, ValueError, json.JSONDecodeError) as error:
-        raise ValueError("ffprobe returned no finite audio duration") from error
-    if not math.isfinite(duration) or duration <= 0:
-        raise ValueError("ffprobe returned no finite audio duration")
-    return duration
-
-
-def decode_audio_chunk(
-    input_path: Path,
-    *,
-    start_seconds: float,
-    end_seconds: float,
-    ffmpeg: str,
-    numpy_module: Any,
-) -> Any:
-    duration = end_seconds - start_seconds
-    mixing_options = (
-        ["-af", "aresample=rematrix_maxval=1.0"]
-        if AUDIO_DECODE_PROFILE.get() == NORMALIZED_AUDIO_DECODE_PROFILE
-        else []
-    )
-    completed = subprocess.run(
-        [
-            ffmpeg,
-            "-nostdin",
-            "-hide_banner",
-            "-loglevel",
-            "error",
-            "-ss",
-            f"{start_seconds:.6f}",
-            "-i",
-            input_path.as_posix(),
-            "-t",
-            f"{duration:.6f}",
-            "-map",
-            "0:a:0",
-            "-vn",
-            *mixing_options,
-            "-ac",
-            "1",
-            "-ar",
-            str(SAMPLE_RATE),
-            "-c:a",
-            "pcm_f32le",
-            "-f",
-            "f32le",
-            "pipe:1",
-        ],
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-        check=False,
-    )
-    if completed.returncode != 0:
-        detail = completed.stderr.decode("utf-8", errors="replace").strip()
-        raise RuntimeError(f"ffmpeg could not decode an audio chunk: {detail}")
-    if len(completed.stdout) % 4 != 0:
-        raise ValueError("ffmpeg returned malformed float32 audio")
-    audio = numpy_module.frombuffer(completed.stdout, dtype=numpy_module.float32).copy()
-    if getattr(audio, "ndim", None) != 1 or len(audio) == 0:
-        raise ValueError("ffmpeg returned an empty audio chunk")
-    return audio
-
-
 def load_cuda_runtime() -> Any:
     return load_transformers_native_runtime()
 
@@ -5651,7 +5564,7 @@ def transformers_sentence_segments(
         mismatch_index = next(
             (
                 index
-                for index, pair in enumerate(zip(expected_text, actual_text))
+                for index, pair in enumerate(zip(expected_text, actual_text, strict=False))
                 if pair[0] != pair[1]
             ),
             min(len(expected_text), len(actual_text)),
@@ -6315,7 +6228,7 @@ def run_worker(args: argparse.Namespace) -> int:
     reconciled_raw_chunks: list[dict[str, Any]] = []
     aligned_chunks: list[dict[str, Any]] = []
     for candidate, (start_item, stop_item) in zip(
-        aligned_candidates, ownership_slices
+        aligned_candidates, ownership_slices, strict=False
     ):
         chunk = candidate["chunk"]
         relative_alignment = candidate["relative_alignment"]
@@ -6423,7 +6336,7 @@ def run_worker(args: argparse.Namespace) -> int:
                         previous_segments
                         if isinstance(previous_segments, list)
                         else [],
-                        reconciled_raw_chunks,
+                        reconciled_raw_chunks, strict=False,
                     )
                 )
                 if previous != current
@@ -6439,7 +6352,7 @@ def run_worker(args: argparse.Namespace) -> int:
                 for index, (previous, current) in enumerate(
                     zip(
                         previous_seams if isinstance(previous_seams, list) else [],
-                        seam_records,
+                        seam_records, strict=False,
                     )
                 )
                 if previous != current

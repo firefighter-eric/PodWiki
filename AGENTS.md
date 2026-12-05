@@ -64,7 +64,8 @@
 - 英文正式逐字稿必须同时提供逐段对齐的中文译稿，并保持英文稿为 selected 原文。
 - YouTube 官方完整正片播放列表可以作为发现面；tracked 视频必须保留大小写敏感的
   `video_id`、官方 `channel_id` 和扫描时的 `playlist_id`。存在发布者英文 `json3`
-  字幕时优先使用字幕导入器，保留发布者原始字幕并配对逐段中译稿。重导既有平台
+  字幕时优先使用字幕导入器，保留发布者原始字幕并配对逐段中译稿，且 `asr/youtube-subtitles/`
+  产物链受 `scripts/validate.py` 的严格 JSON、来源 ID 与 SHA-256 校验约束。重导既有平台
   `zh-Hans-en` 机器译轨时，逐事件时间轴必须完全一致。
 - 发布者材料概览使用 `summary: outline`，完整机器稿生成的总结使用
   `summary: draft`，机器逐字稿和机器译稿使用 `machine`；没有完成对应人工工作，
@@ -75,14 +76,27 @@
 提交前至少完成以下检查，并分别报告每集达到的状态和剩余人工审核项：
 
 ```bash
+uv run --no-sync ruff check scripts tests .agents/skills/podwiki-scan-episodes/scripts
+uv run --no-sync mypy scripts .agents/skills/podwiki-scan-episodes/scripts
 uv run --no-sync python -m unittest discover -s tests -v
 uv run --no-sync python scripts/validate.py
+uv run --no-sync python scripts/audit_correction_migration.py
 npm --prefix apps/web run check
 git diff --check
 git status --short
 ```
 
 同时确认根 README 与对应节目 README 的索引已同步，媒体仍被忽略，预期的 ASR 与 Markdown 产物可被 Git 跟踪。
+
+## Vercel 发布后的部署清理
+
+- 每次获授权发布 PodWiki 时，发布收尾必须包含旧部署清理；仅作用于 PodWiki，其他项目不在此规则范围内。
+- 必须先确认本次正式部署为 `READY`、提交 SHA 与本次发布一致，且 `podwiki.vercel.app` 已指向该部署；完成线上功能核验后才能删除旧部署。构建成功或 Preview 成功不满足此条件。
+- 分页列出该项目全部部署，记录团队、项目、保留部署和待删除的精确 ID；只保留最新且已通过上述核验的正式部署，删除更早的正式部署和本次发布之前遗留的终态 Preview／失败／取消部署。保留正在构建、排队、较新的并行部署以及其他未合并分支的活跃 Preview；无法确认用途时报告阻塞，不猜测删除。
+- 删除前重新核对正式域名绑定和当前正式部署，防止并行发布后删除正在服务的版本；若其他正式域名仍绑定旧部署，先停止并报告，不擅自迁移域名。使用精确部署 ID，禁止按项目名批量删除。
+- 该规则是用户对今后 PodWiki 发布收尾清理的持续授权，无需每次重复确认；不包含删除项目、存储数据或清空 Recently Deleted。清理旧版本后无法直接回滚到该部署，需要重新部署历史提交。
+- 清理后再次核对部署列表、正式域名和保留部署的 `READY` 状态；在被 Git 忽略的 `.cache/` 保存清理记录，并分别报告发布与清理结果。清理失败不得声称发布收尾全部完成。
+- 删除成功不等于已核实配额释放；只有取得当前 Usage 中的 Deployment Storage 已用量和上限，才能报告剩余容量。此规则由执行发布的维护者落实，不代表已经安装了 Vercel 或 GitHub 后台自动清理任务。
 
 ## 网页查看与浏览器会话
 

@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 from typing import Any
 
+from podwiki_io import resolve_aligned_artifact
 from render_asr_transcript import (
     load_correction_map,
     merge_blocks,
@@ -36,15 +37,25 @@ def _require_mapping(value: Any, *, label: str) -> dict[str, Any]:
 
 def audit_map(map_path: Path) -> dict[str, Any]:
     run_directory = map_path.parent / "qwen3-asr"
-    aligned_path = run_directory / "aligned.json"
+    aligned_path = resolve_aligned_artifact(run_directory)
     refined_path = run_directory / "refined.json"
-    transcript_path = run_directory / "transcript.zh-CN.md"
-    for path in (aligned_path, refined_path, transcript_path):
+    for path in (aligned_path, refined_path):
         if not path.is_file():
             raise FileNotFoundError(f"correction map has no selected artifact: {path}")
 
     aligned = read_json_strict(aligned_path)
     refined = read_json_strict(refined_path)
+    rendered_transcript = _require_mapping(
+        refined.get("rendered_transcript"), label="refined.rendered_transcript"
+    )
+    recorded_transcript_path = rendered_transcript.get("path")
+    if not isinstance(recorded_transcript_path, str) or not recorded_transcript_path:
+        raise ValueError(f"refined artifact has no rendered_transcript.path: {refined_path}")
+    transcript_path = (PROJECT_ROOT / recorded_transcript_path).resolve()
+    if transcript_path.parent != run_directory.resolve() or not transcript_path.is_file():
+        raise FileNotFoundError(
+            f"correction map has no selected transcript in run directory: {transcript_path}"
+        )
     episode_id = refined.get("episode_id")
     if not isinstance(episode_id, str) or not episode_id:
         raise ValueError(f"refined artifact has no episode_id: {refined_path}")

@@ -20,7 +20,11 @@ PodWiki 是一个使用 Markdown 构建的播客 Wiki，只收录可核实播客
 
 ## Web 阅读器
 
-`apps/web` 是基于 Next.js App Router 的浅色阅读器，直接从仓库中的节目 Markdown 构建页面，提供节目切换、全文搜索、章节定位、摘要/逐字稿切换和本地阅读设置。当前版本专注文字阅读，不包含音频播放器。
+`apps/web` 是基于 Next.js App Router 的浅色阅读器，直接从仓库中的节目 Markdown 静态预生成页面，提供节目切换、全文搜索、章节定位、摘要/逐字稿切换和本地阅读设置。当前版本专注文字阅读，不包含音频播放器。
+
+- 全文搜索在构建期生成二进制 Brotli 索引（`.generated/search-index.json.br`）与摘要清单，运行时配合 int32 Bigram 倒排预过滤与进程内 LRU 缓存，同时通过 `check:search-trace` 确保搜索函数零源 Markdown 泄漏并控制在 30 MiB 门禁内；
+- 全量侧栏目录通过静态预渲染路由 `/api/sidebar-episodes` 按需拉取，避免在每个单集静态页中重复内联全库列表；
+- 响应默认附带基线 HTTP 安全头（`X-Content-Type-Options`、`Referrer-Policy`、`X-Frame-Options`、`Permissions-Policy`、`Content-Security-Policy`）。
 
 ```bash
 cd apps/web

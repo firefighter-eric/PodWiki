@@ -8,11 +8,15 @@ import gc
 import hashlib
 import json
 import math
-import tempfile
 import time
 import unicodedata
-from datetime import datetime, timezone
+from datetime import datetime, UTC
 from pathlib import Path
+
+from podwiki_io import (
+    read_json_strict_file as _shared_read_json_strict_file,
+    write_json_atomically as _shared_write_json_atomically,
+)
 from typing import Any
 
 from asr_lineage import (
@@ -143,7 +147,7 @@ def parse_args() -> argparse.Namespace:
 
 
 def utc_now() -> str:
-    return datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    return datetime.now(UTC).isoformat().replace("+00:00", "Z")
 
 
 def rounded_seconds(value: float) -> float:
@@ -774,7 +778,7 @@ def validate_adaptive_generation_plan_document(
     if (
         validated_boundaries[0] != 0
         or validated_boundaries[-1] != sample_count
-        or any(right <= left for left, right in zip(validated_boundaries, validated_boundaries[1:]))
+        or any(right <= left for left, right in zip(validated_boundaries, validated_boundaries[1:], strict=False))
     ):
         raise ValueError("raw ASR adaptive initial boundaries do not continuously cover the audio")
 
@@ -887,7 +891,7 @@ def validate_adaptive_generation_plan_document(
         "text",
         "generation_tokens",
     }
-    for index, (segment, leaf) in enumerate(zip(segments, ordered_leaves)):
+    for index, (segment, leaf) in enumerate(zip(segments, ordered_leaves, strict=False)):
         if not isinstance(segment, dict) or set(segment) != segment_fields:
             raise ValueError(f"raw ASR adaptive segment {index} has invalid fields")
         start, end, initial_chunk_id, split_path = leaf
@@ -1300,7 +1304,7 @@ def validate_aligned_document(
         raise ValueError("aligned ASR has invalid chunk data")
     if len(chunks) != len(raw_chunks):
         raise ValueError("aligned ASR chunk count does not match raw ASR")
-    for index, (chunk, raw_chunk) in enumerate(zip(chunks, raw_chunks)):
+    for index, (chunk, raw_chunk) in enumerate(zip(chunks, raw_chunks, strict=False)):
         if not isinstance(chunk, dict):
             raise ValueError(f"aligned ASR chunk {index} is invalid")
         for field in ("id", "start", "end", "text"):
@@ -1340,52 +1344,16 @@ def validate_aligned_document(
 
 
 def write_json_atomically(path: Path, document: dict[str, Any]) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    temporary_path: Path | None = None
-    try:
-        with tempfile.NamedTemporaryFile(
-            mode="w",
-            encoding="utf-8",
-            newline="\n",
-            dir=path.parent,
-            prefix=f".podwiki-{path.name}.",
-            suffix=".tmp",
-            delete=False,
-        ) as stream:
-            json.dump(
-                document,
-                stream,
-                ensure_ascii=False,
-                indent=2,
-                allow_nan=False,
-            )
-            stream.write("\n")
-            temporary_path = Path(stream.name)
-        temporary_path.replace(path)
-        path.chmod(0o644)
-        temporary_path = None
-    finally:
-        if temporary_path is not None:
-            temporary_path.unlink(missing_ok=True)
+    _shared_write_json_atomically(
+        path,
+        document,
+        prefix=f".podwiki-{path.name}.",
+        chmod_mode=0o644,
+    )
 
 
 def read_json_strict(path: Path) -> Any:
-    def reject_constant(constant: str) -> None:
-        raise ValueError(f"non-standard JSON constant {constant!r} in {path}")
-
-    def reject_duplicate_keys(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
-        document: dict[str, Any] = {}
-        for key, value in pairs:
-            if key in document:
-                raise ValueError(f"duplicate JSON key {key!r} in {path}")
-            document[key] = value
-        return document
-
-    return json.loads(
-        path.read_text(encoding="utf-8"),
-        object_pairs_hook=reject_duplicate_keys,
-        parse_constant=reject_constant,
-    )
+    return _shared_read_json_strict_file(path)
 
 
 def is_cjk_character(character: str) -> bool:
@@ -1414,10 +1382,13 @@ def alignment_units(text: str, *, language: str = "Chinese") -> list[str]:
             )
             spaced_latin_buffer: list[str] = []
 
-            def flush_space_latin() -> None:
-                if spaced_latin_buffer:
-                    spaced_units.append("".join(spaced_latin_buffer))
-                    spaced_latin_buffer.clear()
+            def flush_space_latin(
+                buffer: list[str] = spaced_latin_buffer,
+                units: list[str] = spaced_units,
+            ) -> None:
+                if buffer:
+                    units.append("".join(buffer))
+                    buffer.clear()
 
             for character in cleaned:
                 if is_cjk_character(character):
@@ -1492,7 +1463,7 @@ def sentence_segments(
         mismatch_index = next(
             (
                 index
-                for index, pair in enumerate(zip(expected_units, actual_units))
+                for index, pair in enumerate(zip(expected_units, actual_units, strict=False))
                 if pair[0] != pair[1]
             ),
             min(len(expected_units), len(actual_units)),

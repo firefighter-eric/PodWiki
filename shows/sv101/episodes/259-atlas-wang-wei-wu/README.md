@@ -141,10 +141,10 @@ asr_artifacts:
     format: podwiki-qwen3-asr-raw-v1
     sha256: 957b967174f834456721325a50f2a328cb0f4943c7ad943d1a375669d4c00ae3
   aligned:
-    path: asr/qwen3-asr/aligned.json
+    path: asr/qwen3-asr/aligned.json.gz
     git_ignored: false
     format: podwiki-qwen3-asr-aligned-v1
-    sha256: 0e5bd57d3332b21aa806f71abab373fdc2c2876c8e564f6f5a91409d9dacafbd
+    sha256: 1c6ea88b17aa5243f458fa791db3912784374a393a47d042b288d5507c85e0f0
   refined:
     path: asr/qwen3-asr/refined.json
     git_ignored: false
@@ -164,7 +164,7 @@ asr_runs:
     aligner: mlx-community/Qwen3-ForcedAligner-0.6B-8bit
     artifacts:
       raw: asr/qwen3-asr/raw.json
-      aligned: asr/qwen3-asr/aligned.json
+      aligned: asr/qwen3-asr/aligned.json.gz
       refined: asr/qwen3-asr/refined.json
       transcript: asr/qwen3-asr/transcript.zh-CN.md
     generated_at: '2026-12-04T15:57:28.038415Z'

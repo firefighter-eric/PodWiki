@@ -4,8 +4,8 @@
   "episode_id": "alanshao:bili-bv1fchd6cew3",
   "language": "zh-CN",
   "source": {
-    "input_asr_path": "shows/alanshao/episodes/bili-bv1fchd6cew3-sun-yuchen/asr/qwen3-asr/aligned.json",
-    "input_asr_sha256": "da7406a147245c5f12f9911a5b72da86cec3fecd7d39c6077a93f18c2954b57c",
+    "input_asr_path": "shows/alanshao/episodes/bili-bv1fchd6cew3-sun-yuchen/asr/qwen3-asr/aligned.json.gz",
+    "input_asr_sha256": "c8e33c9f3b6288ddbb22667e1931eb0952fbd5741a74045f00cc16cc7354469e",
     "engine": "mlx-audio",
     "model": "mlx-community/Qwen3-ASR-1.7B-8bit",
     "aligner": "mlx-community/Qwen3-ForcedAligner-0.6B-8bit",
@@ -56,10 +56,10 @@
   "corrections": {
     "status": "applied",
     "map_path": "shows/alanshao/episodes/bili-bv1fchd6cew3-sun-yuchen/asr/corrections.json",
-    "map_sha256": "140dcac2f18408eb83a96ff7f30c92ae58bcb58094f454e63cb5408307ee0f89",
+    "map_sha256": "4ce1309a8dad8fd7b3bf05a29016a03dc967ab863733771e942b8b5b7cc523a0",
     "schema_version": 1,
     "version": "publisher-confirmed-host-and-lean-muscle-v2",
-    "input_asr_sha256": "da7406a147245c5f12f9911a5b72da86cec3fecd7d39c6077a93f18c2954b57c",
+    "input_asr_sha256": "c8e33c9f3b6288ddbb22667e1931eb0952fbd5741a74045f00cc16cc7354469e",
     "rules": [
       {
         "id": "host-name",

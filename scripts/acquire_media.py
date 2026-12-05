@@ -16,14 +16,16 @@ import sys
 import tempfile
 import time
 from contextlib import ExitStack, contextmanager
-from datetime import datetime, timezone
+from datetime import datetime, UTC
 from html.parser import HTMLParser
 from http.client import HTTPException
 from pathlib import Path
 from typing import Any
 from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qs, urlparse
-from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener
+
+from podwiki_io import loads_json_strict, write_json_atomically as _shared_write_json_atomically
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -148,7 +150,7 @@ def parse_args() -> argparse.Namespace:
 
 
 def utc_now() -> str:
-    return datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    return datetime.now(UTC).isoformat().replace("+00:00", "Z")
 
 
 def canonical_source_url(url: str) -> tuple[str, str]:
@@ -907,26 +909,7 @@ def xiaoyuzhou_platform_metadata(episode_id: str) -> dict[str, Any]:
 
 
 def write_json_atomically(path: Path, document: dict[str, Any]) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    temporary_path: Path | None = None
-    try:
-        with tempfile.NamedTemporaryFile(
-            mode="w",
-            encoding="utf-8",
-            newline="\n",
-            dir=path.parent,
-            prefix=f".{path.name}.",
-            suffix=".tmp",
-            delete=False,
-        ) as stream:
-            json.dump(document, stream, ensure_ascii=False, indent=2, allow_nan=False)
-            stream.write("\n")
-            temporary_path = Path(stream.name)
-        temporary_path.replace(path)
-        temporary_path = None
-    finally:
-        if temporary_path is not None:
-            temporary_path.unlink(missing_ok=True)
+    _shared_write_json_atomically(path, document)
 
 
 def render_json_for_stdout(
@@ -958,6 +941,9 @@ def compact_chapters(value: Any) -> list[dict[str, Any]]:
     ]
 
 
+BILIBILI_API_MAX_BYTES = 16 * 1024 * 1024
+
+
 def fetch_bilibili_api(path: str, parameters: str) -> dict[str, Any]:
     request = Request(
         f"https://api.bilibili.com{path}?{parameters}",
@@ -967,12 +953,16 @@ def fetch_bilibili_api(path: str, parameters: str) -> dict[str, Any]:
             "User-Agent": "Mozilla/5.0 PodWiki/0.1",
         },
     )
+    opener = build_opener(RejectRedirects())
     document: dict[str, Any] | None = None
     last_error: Exception | None = None
     for attempt in range(4):
         try:
-            with urlopen(request, timeout=60) as response:
-                candidate = json.load(response)
+            with opener.open(request, timeout=60) as response:
+                raw_bytes = response.read(BILIBILI_API_MAX_BYTES + 1)
+                if len(raw_bytes) > BILIBILI_API_MAX_BYTES:
+                    raise ValueError(f"Bilibili API {path} response exceeded size limit")
+                candidate = loads_json_strict(raw_bytes.decode("utf-8"))
             if not isinstance(candidate, dict):
                 raise ValueError(f"Bilibili API {path} returned invalid JSON")
             document = candidate
@@ -1721,7 +1711,7 @@ def _download_xiaoyuzhou_public_audio_locked(
             last_error = error
             if is_strong_etag(response_etag):
                 if not isinstance(response_etag, str):
-                    raise AssertionError("strong ETag validator accepted a non-string")
+                    raise AssertionError("strong ETag validator accepted a non-string") from None
                 write_partial_checkpoint(
                     partial_path=partial_path,
                     checkpoint_path=checkpoint_path,
@@ -2094,10 +2084,10 @@ def commit_acquired_media_pair(
             suffix=".tmp",
             delete=False,
         ) as stream:
+            metadata_temporary = Path(stream.name)
             stream.write(metadata_text)
             stream.flush()
             os.fsync(stream.fileno())
-            metadata_temporary = Path(stream.name)
         write_json_atomically(
             transaction_path,
             {

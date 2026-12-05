@@ -13,9 +13,14 @@ import re
 import tempfile
 import unicodedata
 from dataclasses import dataclass
-from datetime import datetime, timezone
+from datetime import datetime, UTC
 from pathlib import Path
 from typing import Any
+
+from podwiki_io import (
+    read_json_strict_file as _shared_read_json_strict_file,
+    write_json_atomically as _shared_write_json_atomically,
+)
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -94,9 +99,14 @@ def clean_text(
             count = text.count(rule.match)
             text = text.replace(rule.match, rule.replacement)
         else:
+            def _replace(
+                _match: re.Match[str], replacement: str = rule.replacement
+            ) -> str:
+                return replacement
+
             text, count = re.subn(
                 re.escape(rule.match),
-                lambda _match: rule.replacement,
+                _replace,
                 text,
                 flags=re.IGNORECASE,
             )
@@ -134,7 +144,7 @@ def append_text(left: str, right: str) -> str:
 
 
 def finite_number(value: Any, *, field: str, segment_index: int) -> float:
-    if not isinstance(value, (int, float)) or not math.isfinite(value):
+    if isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(value):
         raise ValueError(
             f"segment {segment_index} has invalid {field}: {value!r}"
         )
@@ -261,6 +271,8 @@ def merge_blocks(refined_segments: list[dict[str, Any]]) -> list[dict[str, Any]]
 def format_timestamp(seconds: float) -> str:
     total_seconds = max(0, math.floor(seconds))
     hours, remainder = divmod(total_seconds, 3600)
+    if hours > 99:
+        raise ValueError(f"timestamp exceeds supported 99:59:59 contract: {seconds!r}")
     minutes, remaining_seconds = divmod(remainder, 60)
     return f"{hours:02d}:{minutes:02d}:{remaining_seconds:02d}"
 
@@ -270,6 +282,8 @@ def render_markdown(
     refined_segments: list[dict[str, Any]],
     title: str,
 ) -> str:
+    if not isinstance(title, str) or not title.strip() or "\n" in title or "\r" in title:
+        raise ValueError(f"transcript title must be a non-empty single line: {title!r}")
     body = "\n".join(
         f'[{format_timestamp(segment["start"])}] {segment["text"]}  '
         for segment in refined_segments
@@ -301,22 +315,7 @@ def sha256_text(text: str) -> str:
 
 
 def read_json_strict(path: Path) -> dict[str, Any]:
-    def reject_constant(value: str) -> None:
-        raise ValueError(f"non-finite JSON number {value} in {path}")
-
-    def reject_duplicates(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
-        document: dict[str, Any] = {}
-        for key, value in pairs:
-            if key in document:
-                raise ValueError(f"duplicate JSON key {key!r} in {path}")
-            document[key] = value
-        return document
-
-    document = json.loads(
-        path.read_text(encoding="utf-8"),
-        parse_constant=reject_constant,
-        object_pairs_hook=reject_duplicates,
-    )
+    document = _shared_read_json_strict_file(path)
     if not isinstance(document, dict):
         raise ValueError(f"JSON root must be an object: {path}")
     return document
@@ -472,28 +471,7 @@ def render_transaction_path(*, refined_path: Path, transcript_path: Path) -> Pat
 
 
 def write_json_atomically(path: Path, document: dict[str, Any]) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    temporary_path: Path | None = None
-    try:
-        with tempfile.NamedTemporaryFile(
-            mode="w",
-            encoding="utf-8",
-            newline="\n",
-            dir=path.parent,
-            prefix=f".{path.name}.",
-            suffix=".tmp",
-            delete=False,
-        ) as stream:
-            json.dump(document, stream, ensure_ascii=False, indent=2, allow_nan=False)
-            stream.write("\n")
-            stream.flush()
-            os.fsync(stream.fileno())
-            temporary_path = Path(stream.name)
-        temporary_path.replace(path)
-        temporary_path = None
-    finally:
-        if temporary_path is not None:
-            temporary_path.unlink(missing_ok=True)
+    _shared_write_json_atomically(path, document)
 
 
 def promote_transaction_artifact(temporary_path: Path, target_path: Path) -> None:
@@ -603,10 +581,10 @@ def write_artifact_pair_atomically(
                 suffix=".tmp",
                 delete=False,
             ) as stream:
+                temporary_paths[label] = Path(stream.name)
                 stream.write(text)
                 stream.flush()
                 os.fsync(stream.fileno())
-                temporary_paths[label] = Path(stream.name)
 
         write_json_atomically(
             transaction_path,
@@ -813,7 +791,7 @@ def main() -> int:
     )
     validate_correction_hits(correction_map, hits=correction_hits)
     blocks = merge_blocks(refined_segments)
-    generated_at = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    generated_at = datetime.now(UTC).isoformat().replace("+00:00", "Z")
     markdown = render_markdown(
         refined_segments=refined_segments,
         title=args.title,

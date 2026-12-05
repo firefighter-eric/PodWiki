@@ -225,14 +225,15 @@ export function AppShell({ shows, recentEpisodes, children }: AppShellProps) {
     return () => window.cancelAnimationFrame(animationFrame);
   }, [allEpisodes, isMobile, mobileOpen, pathname]);
 
+  const shouldLockScroll = searchOpen || (isMobile && mobileOpen);
   useEffect(() => {
-    if (!mobileOpen || !isMobile) return;
+    if (!shouldLockScroll) return;
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     return () => {
       document.body.style.overflow = previousOverflow;
     };
-  }, [isMobile, mobileOpen]);
+  }, [shouldLockScroll]);
 
   const toggleCollapsed = () => {
     writeLocalStorage(sidebarStorageKey, collapsed ? "expanded" : "collapsed");
@@ -318,7 +319,7 @@ export function AppShell({ shows, recentEpisodes, children }: AppShellProps) {
           id="global-sidebar"
           className={`global-sidebar${mobileOpen ? " mobile-open" : ""}`}
           aria-label="节目导航"
-          role={isMobile ? "dialog" : undefined}
+          role={isMobile && mobileOpen ? "dialog" : undefined}
           aria-modal={isMobile && mobileOpen ? true : undefined}
           aria-hidden={isMobile && !mobileOpen ? true : undefined}
           inert={isMobile && !mobileOpen ? true : undefined}

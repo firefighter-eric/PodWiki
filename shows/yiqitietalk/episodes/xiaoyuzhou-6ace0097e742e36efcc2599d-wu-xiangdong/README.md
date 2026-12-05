@@ -39,9 +39,9 @@ sources:
       pid: "6951e312febad13106eb017e"
       media_id: "6951e312febad13106eb017e/llErTsJDkSnVD4aK5hEhSZfD61yp.m4a"
 workflow:
-  metadata: "verified"
-  summary: "draft"
-  transcript: "machine"
+  metadata: verified
+  summary: draft
+  transcript: machine
 summary_basis:
   - "publisher-description"
   - "publisher-chapters"
@@ -104,7 +104,7 @@ asr_artifacts:
     git_ignored: false
     format: "podwiki-raw-asr-json-v1"
   aligned:
-    path: "asr/qwen3-asr/aligned.json"
+    path: "asr/qwen3-asr/aligned.json.gz"
     git_ignored: false
     format: "podwiki-aligned-asr-json-v1"
   refined:
@@ -143,7 +143,7 @@ asr_runs:
     generated_at: "2026-11-08T17:29:29.669642Z"
     artifacts:
       raw: "asr/qwen3-asr/raw.json"
-      aligned: "asr/qwen3-asr/aligned.json"
+      aligned: "asr/qwen3-asr/aligned.json.gz"
       refined: "asr/qwen3-asr/refined.json"
       transcript: "asr/qwen3-asr/transcript.zh-CN.md"
     quality:
@@ -204,7 +204,7 @@ last_verified_at: "2026-11-08"
 | 产物 | SHA-256 |
 | --- | --- |
 | [raw](./asr/qwen3-asr/raw.json) | `1ed1a7cab82f92212aca4123c9c9d9878a26ee70c557d2c6bdd72779f339d931` |
-| [aligned](./asr/qwen3-asr/aligned.json) | `23b1b91b43ef19e83ca5df7b68e154b0dcd47cd38e43762411281a0d92db0c40` |
+| [aligned](./asr/qwen3-asr/aligned.json.gz) | `decaef3d46636e02c6f41c2a4335e3422382bbd754bbebc6b948982b6f6069e6` |
 | [refined](./asr/qwen3-asr/refined.json) | `4fdab372981a589749fbe47265bb3d3114b84f66d137f1ae46b520d15f1bf1c9` |
 | [selected 运行稿](./asr/qwen3-asr/transcript.zh-CN.md) | `b979c8d01ce791606fc9f2dbb1bf4c2c366930ed319b5486be52f24bfcb33470` |
 | [根逐字稿](./transcript.zh-CN.md) | `b979c8d01ce791606fc9f2dbb1bf4c2c366930ed319b5486be52f24bfcb33470` |

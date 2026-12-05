@@ -11,7 +11,7 @@ import re
 import subprocess
 import sys
 from dataclasses import dataclass
-from datetime import datetime, timezone
+from datetime import datetime, UTC
 from pathlib import Path
 from typing import Any
 
@@ -181,7 +181,7 @@ def validate_replacement_scope(
 
 
 def utc_now() -> str:
-    return datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    return datetime.now(UTC).isoformat().replace("+00:00", "Z")
 
 
 def decode_front_matter_scalar(value: str) -> str:
@@ -282,8 +282,7 @@ def run_logged(
         cwd=ROOT,
         env=environment,
         text=True,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
+        capture_output=True,
         check=False,
     )
     log_path.parent.mkdir(parents=True, exist_ok=True)
@@ -389,7 +388,12 @@ def main() -> int:
 
             run_dir = episode_dir / "asr" / "qwen3-asr"
             raw_path = run_dir / "raw.json"
-            aligned_path = run_dir / "aligned.json"
+            existing_plain_aligned = run_dir / "aligned.json"
+            aligned_path = (
+                existing_plain_aligned
+                if existing_plain_aligned.is_file() and not args.realign
+                else run_dir / "aligned.json.gz"
+            )
             refined_path = run_dir / "refined.json"
             transcript_path = run_dir / rendered_transcript_name
             log_path = (

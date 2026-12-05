@@ -11,6 +11,9 @@ const sidebarShowTagLabels: Readonly<Record<string, string>> = {
   moonuncle: "月球大叔",
   whynottv: "WhynotTV",
   yiqitietalk: "一起铁TALK",
+  xuhuazhe: "许华哲",
+  dwarkesh: "Dwarkesh",
+  alanshao: "邵艾伦",
 };
 
 type SidebarShowRoute = {
