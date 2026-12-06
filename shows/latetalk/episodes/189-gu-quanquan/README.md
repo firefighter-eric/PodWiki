@@ -23,8 +23,8 @@ participants:
     aliases: []
     role: guest
     profile:
-      headline: Geodesic Intelligence 创始人、前字节跳动大模型预训练与 AI 制药负责人
-      bio: 据本期自述，曾在字节跳动参与大模型预训练并主导 SeedFold、SeedProteo 等 AI 制药研发，后创立 Geodesic Intelligence。
+      headline: Geodesic Intelligence 创始人、前字节跳动 ByteDance Research 制药团队及预训练优化器/Scaling Law 团队负责人
+      bio: 据本期自述，曾在字节跳动 ByteDance Research 负责 AI 制药团队（主导 SeedFold、SeedProteo），并曾在大模型预训练中负责优化器与 Scaling Law 团队，后创立 Geodesic Intelligence。
       affiliations:
         - organization: Geodesic Intelligence
           title: 创始人

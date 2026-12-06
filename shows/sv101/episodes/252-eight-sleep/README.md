@@ -117,7 +117,7 @@ transcript:
       status: machine
       generated_at: '2026-10-02T15:51:04.769948Z'
       source_sha256: 73c845462c59db0549285076ed177a9bd72aceecc87ff9d8617f6ac90fb2cddc
-      sha256: 3a75b2818cc62c68dc7cdb1cdb6247d66bcd3f478583fec20b359e95e39fa3b2
+      sha256: 292e157b9cb256c98351623719e1337f820ba5b9c416b0ae25fb024fe89661ab
 asr_artifacts:
   raw:
     path: asr/qwen3-asr/raw.json
