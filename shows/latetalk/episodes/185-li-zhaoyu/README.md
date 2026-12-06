@@ -23,6 +23,18 @@ participants:
     aliases:
       - Rob Li
     role: guest
+    profile:
+      headline: Amont Partners 管理合伙人
+      bio: 据本期自述，为二级市场主观多空投资人，曾任职于摩根士丹利、Slate Path 等机构，2023 年创立个人基金。
+      affiliations:
+        - organization: Amont Partners
+          title: 管理合伙人
+          status: current
+        - organization: 摩根士丹利
+          status: former
+        - organization: Slate Path
+          status: former
+      checked_at: '2026-12-06'
 sources:
   - platform: bilibili
     kind: video

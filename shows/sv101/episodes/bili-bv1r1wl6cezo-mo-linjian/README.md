@@ -23,6 +23,14 @@ participants:
     aliases:
       - 林怿
     role: guest
+    profile:
+      headline: 蚂蚁灵光 CTO
+      bio: 据本期节目介绍，负责蚂蚁灵光 1.0 至 2.0 的技术架构与个人助理产品研发。
+      affiliations:
+        - organization: 蚂蚁集团
+          title: 蚂蚁灵光 CTO
+          status: current
+      checked_at: '2026-12-06'
   - id: chen-qian
     name: 陈茜
     aliases: []

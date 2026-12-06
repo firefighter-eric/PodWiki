@@ -78,7 +78,7 @@ transcript:
       status: machine
       generated_at: '2026-10-02T15:45:31.321033Z'
       source_sha256: a146178805b2f77fbb7799ed6483578441c0e53991fda862c78c62b2b9f62421
-      sha256: d7ca74a0a27c263a6374954b39c39f0b579a5bea4e83d67fb1b98431c75834e3
+      sha256: d3b5cb3deee311d9e56dd8760af154532695f8047d21d62d4e84b0db59e7a851
 local_audio_cache: null
 last_verified_at: '2026-10-02'
 asr_artifacts:

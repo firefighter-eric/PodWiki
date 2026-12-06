@@ -22,6 +22,16 @@ participants:
     name: 顾全全
     aliases: []
     role: guest
+    profile:
+      headline: Geodesic Intelligence 创始人、前字节跳动大模型预训练与 AI 制药负责人
+      bio: 据本期自述，曾在字节跳动参与大模型预训练并主导 SeedFold、SeedProteo 等 AI 制药研发，后创立 Geodesic Intelligence。
+      affiliations:
+        - organization: Geodesic Intelligence
+          title: 创始人
+          status: current
+        - organization: 字节跳动
+          status: former
+      checked_at: '2026-12-06'
   - id: cheng-manqi
     name: 程曼祺
     aliases: []

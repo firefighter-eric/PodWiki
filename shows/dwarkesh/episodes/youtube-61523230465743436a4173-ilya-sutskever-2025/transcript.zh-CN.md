@@ -1,62 +1,62 @@
 # Ilya Sutskever – We're moving from the age of scaling to the age of research
 
 [00:00:00] 你知道最疯狂的是什么吗？ 这一切都是真的。 什么意思？  
-[00:00:05] 你不这么认为吗？ All this AI stuff and all this Bay Area… that it's happening. 这难道  
-[00:00:11] 不是科幻小说里的情节吗？ Another thing that's crazy is how  
-[00:00:16] normal the slow takeoff feels. The idea that we'd be investing 1%  
-[00:00:21] of GDP in AI, I feel like it would have felt like a bigger deal, whereas right now it just feels...  
-[00:00:26] We get used to things pretty fast, it turns out. 但它也带有一种抽象的意味。 这是什么  
-[00:00:32] 意思？ It means that you see it in the news, that such and such company announced such  
-[00:00:37] and such dollar amount. 你看到的就只有这些。 目前为止，还没有其他方面的感受。  
+[00:00:05] 你不这么认为吗？所有这些 AI 的事情，还有整个湾区的这一切……真的正在发生。这难道  
+[00:00:11] 不是科幻小说里的情节吗？另一件很疯狂的事是，这种  
+[00:00:16] 缓慢起飞的感觉竟然如此平常。一想到我们将把 GDP 的 1%  
+[00:00:21] 投入到 AI 中，我本以为这会让人觉得是件天大的事，但现在感觉却只是……  
+[00:00:26] 事实证明我们适应事情的速度很快。但它也带有一种抽象的意味。这是什么  
+[00:00:32] 意思？意思是你在新闻上看到，某某公司宣布了  
+[00:00:37] 多少多少亿美元的投资。你看到的就只有这些。目前为止，还没有其他方面的切身感受。  
 [00:00:45] 我们应该从这里开始吗？ 我认为 这是一个很有意思的讨论。  
-[00:00:48] 当然。 I think your point,  
-[00:00:49] about how from the average person's point of view nothing is that different, will continue being  
-[00:00:55] true even into the singularity. 不，我不这么认为。  
-[00:00:58] 好的，有意思。 The thing which I was referring  
-[00:01:01] to not feeling different is, okay, such and such company announced some difficult-to-comprehend  
-[00:01:10] dollar amount of investment. 我觉得没人知道该怎么处理这件事。  
-[00:01:15] But I think the impact of AI is going to be felt. 人工智能将会渗透到经济的各个领域。  
-[00:01:24] There'll be very strong economic forces for this, and I think the impact is  
-[00:01:28] going to be felt very strongly. 你预计何时会产生影响？  
+[00:00:48] 当然。我觉得你的观点——  
+[00:00:49] 也就是从普通人的视角来看一切并没有多大不同——将会一直  
+[00:00:55] 持续下去，哪怕进入奇点也是如此。不，我不这么认为。  
+[00:00:58] 好的，有意思。我刚才提到的  
+[00:01:01] 那种“感觉没什么不同”，是指某某公司宣布了一笔令人难以想象的  
+[00:01:10] 巨额美元投资。我觉得没人知道该怎么消化这件事。  
+[00:01:15] 但我认为 AI 的影响终将被切身感受到。人工智能将会渗透到经济的各个领域。  
+[00:01:24] 背后会有非常强大的经济驱动力，而且我认为这种影响  
+[00:01:28] 将会被非常强烈地感受到。你预计何时会产生影响？  
 [00:01:32] 我认为这些模型看起来比 它们所体现的经济影响要更智能。 是的  
-[00:01:38] 。 This is one of the very confusing things about the models right now.  
-[00:01:44] How to reconcile the fact that they are doing so well on evals?  
+[00:01:38] 是的。这是目前关于这些模型最令人困惑的事情之一。  
+[00:01:44] 如何解释它们在评测（evals）上表现得如此出色这一事实？  
 [00:01:53] 你看了评价后会想：“这些 评价真难啊。” 他们做得  
 [00:01:57] 非常出色。 但经济影响 似乎远未显现。  
-[00:02:07] It's very difficult to make sense of, how can the model, on the one hand,  
-[00:02:12] do these amazing things, and then on the other hand, repeat itself twice in some situation? 举  
+[00:02:07] 这很难理解：一个模型怎么能一方面  
+[00:02:12] 做出这些惊人的事情，另一方面却在某些情况下把同一个错误重复两遍？举  
 [00:02:20] 个例子，假设你 使用 Vibe 编码来做某事。  
-[00:02:24] 你去某个地方，然后就生病了。 Then you tell the model,  
-[00:02:28] "Can you please fix the bug?" And the model says, "Oh my God,  
-[00:02:32] you're so right. I have a bug. Let me go fix that." 而且它还引入了第二个漏洞。  
+[00:02:24] 你写到某个地方遇到了一个 bug，然后你告诉模型，  
+[00:02:28] “你能帮我修一下这个 bug 吗？”然后模型说：“天哪，  
+[00:02:32] 你说得太对了，我确实写了个 bug，让我去修一下。”结果它又引入了第二个 bug。  
 [00:02:36] 然后你告诉它，“你发现了 第二个新 bug”，它会告诉你，  
 [00:02:40] “哦，我的天哪，我怎么会犯这种错误？ 你又说对了”，然后把  
-[00:02:43] 第一个 bug 带回来，你可以在这两个 bug 之间交替使用 。 这怎么可能？ I'm not sure, but it  
-[00:02:52] does suggest that something strange is going on. 我 有两种可能的解释。 更异想天开的  
+[00:02:43] 第一个 bug 又带回来，你可以在这两个 bug 之间来回反复。这怎么可能？我不确定，但这  
+[00:02:52] 确实说明背后发生了一些奇怪的事情。我有两种可能的解释。比较天马行空的  
 [00:03:02] 解释是，强化学习训练可能使 模型变得有点过于单一和  
 [00:03:07] 狭隘，有点缺乏意识，尽管 它也使它们在其他方面变得更有意识。  
-[00:03:17] 正因如此，他们连基本的事情都做不了。 但还有另一种解释。 Back when  
-[00:03:25] people were doing pre-training, the question of what data to train on was  
-[00:03:31] answered, because that answer was everything. 进行预训练时，需要所有数据。  
-[00:03:41] So you don't have to think if it's going to be this data or that data.  
-[00:03:44] But when people do RL training, they do need to think.  
-[00:03:48] They say, "Okay, we want to have this kind of RL training for this thing  
-[00:03:52] and that kind of RL training for that thing." From what I hear, all the companies have teams  
-[00:03:58] that just produce new RL environments and just add it to the training mix.  
+[00:03:17] 正因如此，它们连基本的事情都做不了。但还有另一种解释。早在  
+[00:03:25] 大家做预训练的时候，“该用什么数据训练”这个问题  
+[00:03:31] 是不言自明的，因为答案就是“所有数据”。进行预训练时，需要所有数据。  
+[00:03:41] 所以你根本不用纠结是用这份数据还是那份数据。  
+[00:03:44] 但当人们做强化学习（RL）训练时，他们确实需要思考。  
+[00:03:48] 他们会说：“好，我们要为这件事做这种 RL 训练，  
+[00:03:52] 为那件事做那种 RL 训练。”据我所知，所有公司都有专门的团队  
+[00:03:58] 负责不断制造新的 RL 环境，并把它们加进训练组合里。  
 [00:04:02] 问题是，这些是什么？ 自由度有很多种。  
-[00:04:06] There is such a huge variety of RL environments you could produce.  
-[00:04:12] One thing you could do, and I think this is something that is done inadvertently,  
-[00:04:17] is that people take inspiration from the evals. You say, "Hey, I would love our model to do  
-[00:04:24] really well when we release it. I want the evals to look great.  
-[00:04:28] What would be RL training that could help on this task?"  
+[00:04:06] 你能制造出来的 RL 环境种类极其繁多。  
+[00:04:12] 人们可能会做的一件事——而且我觉得这往往是无意中发生的——  
+[00:04:17] 就是从评测集（evals）中寻找灵感。你会想：“嘿，我希望我们的模型发布时表现  
+[00:04:24] 特别出色，我希望评测成绩看起来很漂亮。  
+[00:04:28] 什么样的 RL 训练能帮上这个任务的忙？”  
 [00:04:33] 我认为这种情况确实会发生，而且 这或许可以解释很多正在发生的事情。  
 [00:04:39] 如果将这一点与 模型本身的不完善性结合起来，  
 [00:04:44] 就有可能解释 我们所看到的很多现象，即  
 [00:04:48] 评估性能与实际现实世界 性能之间的脱节，而我们  
-[00:04:56] 今天甚至还不理解这种脱节的含义。 I like this idea that the real reward hacking  
-[00:05:03] is the human researchers who are too focused on the evals.  
-[00:05:09] I think there are two ways to understand, or to try to think about,  
-[00:05:12] what you have just pointed out. 一是，如果  
+[00:04:56] 今天甚至还不理解这种脱节的含义。我很喜欢这个观点：真正的奖励黑客（reward hacking）  
+[00:05:03] 其实是过于关注评测集的人类研究者自己。  
+[00:05:09] 我认为有两种方式可以理解、或者说试着思考  
+[00:05:12] 你刚才指出的现象。一是，如果  
 [00:05:18] 仅仅因为在编程比赛中表现得像超人一样 ，一个模型并不会自动  
 [00:05:23] 变得更有品味，也不会对 如何改进你的代码库做出更好的判断，那么你  
 [00:05:30] 应该扩展测试环境的范围，而 不仅仅测试它  
@@ -68,20 +68,20 @@
 [00:05:59] ，而是找到一种方法，让 你能够从一个环境中学习，并  
 [00:06:05] 提高你在其他环境中的表现。 我有一个关于人类的比喻，或许会有帮助。  
 [00:06:14] 既然你提到了，我们就以算法竞赛为例吧。 假设你有两个  
-[00:06:18] 学生。 One of them decided they want to be the best competitive programmer, so  
-[00:06:24] they will practice 10,000 hours for that domain. 他们将解决所有问题，记住所有  
+[00:06:18] 学生。其中一个人立志要成为最顶尖的竞赛编程选手，所以  
+[00:06:24] 他会在这个领域苦练 10,000 小时。他们将解决所有问题，记住所有  
 [00:06:31] 证明技巧，并能快速 、正确地实现所有算法。  
 [00:06:40] 这样做，他们就成为了最优秀的队伍之一。 二号学生心想：“哦，  
 [00:06:46] 编程竞赛真酷。” 也许他们练习了100个小时，或者  
 [00:06:50] 更少，但他们也做得非常好。 你认为他们俩谁  
 [00:06:54] 未来在事业上会发展得更好？ 第二个。  
 [00:06:56] 正确的。 我觉得事情基本上就是这样。 这些模型与  
-[00:07:00] 第一个学生更相似，甚至更相似。 Because then we say, the model should  
-[00:07:04] be good at competitive programming so let's get every single competitive programming problem ever.  
+[00:07:00] 第一个学生更相似，甚至有过之而无不及。因为我们接着会说，模型应该  
+[00:07:04] 擅长竞赛编程，所以把历史上每一道竞赛编程题都收集过来吧。  
 [00:07:10] 然后我们进行一些数据增强， 这样我们就有了更具竞争力的  
 [00:07:13] 编程问题，并以此进行训练。 现在你拥有了一位非常优秀的竞技编程选手。  
-[00:07:18] 我觉得用这个比喻更容易理解。 Yeah, okay, if it's so well trained, all the  
-[00:07:27] different algorithms and all the different proof techniques are right at its fingertips.  
+[00:07:18] 我觉得用这个比喻更容易理解。是的，如果它被训练得如此充分，所有  
+[00:07:27] 不同的算法和所有不同的证明技巧都会信手拈来。  
 [00:07:32] 而且，这种 程度的准备并不  
 [00:07:36] 一定能推广到其他事情上，这更符合直觉。 那么，  
 [00:07:42] 第二个学生在进行 100 小时的精细调整之前所做的事情，又该如何类比呢？  
@@ -91,8 +91,8 @@
 [00:08:06] 理解你刚才所说的“预训练 时不必选择数据”的一种方法  
 [00:08:10] 是，将其 与 10,000 小时的练习实际上并没有太大区别。  
 [00:08:15] 只不过，你可以免费获得这 10,000 小时的 练习时间，因为它已经包含  
-[00:08:20] 在预训练资料中了。 But maybe you're suggesting there's actually  
-[00:08:25] not that much generalization from pre-training. 预训练的数据量非常大，但  
+[00:08:20] 在预训练分布中了。但也许你在暗示，其实  
+[00:08:25] 预训练本身并没有带来那么多泛化。预训练的数据量非常大，但  
 [00:08:28] 它的泛化能力并不一定比强化学习更好。 预训练的主要优势  
 [00:08:33] 在于：A，数据量非常大；B， 你不必费心考虑将哪些  
 [00:08:40] 数据放入预训练中。 这是非常自然的数据，  
@@ -110,11 +110,11 @@
 [00:09:54] 不一定有经济生产力， 但他们正在做一些让  
 [00:10:00] 他们更好地了解世界等等的事情。 另一种观点认为，进化是进行了长达  
 [00:10:07] 30亿年的某种探索， 最终产生了人类的一生。  
-[00:10:14] I'm curious if you think either of these are analogous to pre-training.  
+[00:10:14] 我很好奇，你认为这两者中有哪一个可以类比预训练？  
 [00:10:18] 如果不进行预先训练，你认为人类终身学习是什么样的？  
 [00:10:22] 我认为这两者 与预训练有一些相似之处，预训练试图同时  
-[00:10:28] 扮演这两者的角色。 But I think there are some  
-[00:10:32] big differences as well. 预训练数据量非常  
+[00:10:28] 扮演这两者的角色。但我认为这里面也有一些  
+[00:10:32] 很大的区别。预训练数据量非常  
 [00:10:38] 非常惊人。 是的 。  
 [00:10:41] 不知何故，即使经过 15 年的时间，拥有的只是 预训练数据的一小部分  
 [00:10:47] ，人类所知道的仍然少得多。 但无论他们知道什么，  
@@ -282,7 +282,7 @@
 [00:27:04] 似乎非常遥不可及。 你可以说：“哦，是的，运动能力。  
 [00:27:10] 我们所有的祖先都需要 强大的运动能力，比如松鼠。  
 [00:27:15] 所以，有了运动能力，也许我们 拥有一些不可思议的先例。”  
-[00:27:19] 同样的道理也适用于视力问题。 我认为 Yann LeCun 指出，  
+[00:27:19] 同样的道理也适用于视觉领域。我认为 Yann LeCun 指出，  
 [00:27:25] 孩子们经过 10 小时的练习才能学会开车，这是事实。  
 [00:27:30] 但是我们的视力非常好。 至少对我来说，  
 [00:27:35] 我记得自己五岁时的样子。 那时候我对汽车非常着迷。  

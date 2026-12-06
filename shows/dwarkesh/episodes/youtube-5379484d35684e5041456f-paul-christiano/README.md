@@ -22,6 +22,20 @@ participants:
     name: Paul Christiano
     aliases: []
     role: guest
+    profile:
+      headline: Alignment Research Center（ARC）负责人、OpenAI 董事会成员
+      bio: 据本期节目介绍，曾任美国 AI 安全研究所（AISI）负责人及 OpenAI 对齐团队负责人，并参与提出 RLHF。
+      affiliations:
+        - organization: Alignment Research Center
+          title: 负责人
+          status: current
+        - organization: OpenAI
+          title: 董事会成员
+          status: current
+        - organization: 美国 AI 安全研究所（AISI）
+          title: 负责人
+          status: former
+      checked_at: '2026-12-06'
   - id: dwarkesh-patel
     name: Dwarkesh Patel
     aliases: []
@@ -79,7 +93,7 @@ transcript:
       status: machine
       generated_at: '2026-11-21T09:24:58.623894+00:00'
       source_sha256: e58cb37e6a2c45c31c7eba9fa95c1b5b8485455dbbad0f97057b175e0dda094c
-      sha256: 1b382b68f4a94dc718ff91a37e9429dd368b641d39af84792346f4d0472fb17b
+      sha256: bc6a2175f2f57ccd202680f8a6ced1aa04b3ee3778eded6bc38a2b9d9cd9193c
 asr_artifacts:
   raw:
     path: asr/youtube-subtitles/raw.json

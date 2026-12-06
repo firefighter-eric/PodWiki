@@ -20,8 +20,24 @@ language: zh-CN
 participants:
   - id: liang-qiwei
     name: 梁其伟
-    aliases: []
+    aliases:
+      - Soulframe
     role: guest
+    profile:
+      headline: 灵游坊（S-GAME）创始人、《影之刃零》制作人
+      bio: 据本期自述，清华大学建筑学本科、耶鲁大学建筑学研究生，独立创作《雨血》系列后回国创立灵游坊，主导《影之刃》系列及 3A 单机《影之刃零》。
+      affiliations:
+        - organization: 灵游坊（S-GAME）
+          title: 创始人兼制作人
+          status: current
+      education:
+        - institution: 清华大学
+          credential: 本科
+          field: 建筑学
+        - institution: 耶鲁大学
+          credential: 研究生
+          field: 建筑学
+      checked_at: '2026-12-06'
   - id: zhang-xiaojun
     name: 张小珺
     aliases: []

@@ -22,6 +22,19 @@ participants:
     name: 刘君
     aliases: []
     role: guest
+    profile:
+      headline: 7EDU、7EDU Global Academy 与 Leadway School 创始人
+      bio: 据本期自述，曾在新东方工作十年，2014 年创办 7EDU，后在硅谷创办线上私立高中 7EDU Global Academy 与线下小学 Leadway School。
+      affiliations:
+        - organization: 7EDU
+          title: 创始人
+          status: current
+        - organization: Leadway School
+          title: 创始人
+          status: current
+        - organization: 新东方
+          status: former
+      checked_at: '2026-12-06'
   - id: moonuncle
     name: 月球大叔
     aliases: []

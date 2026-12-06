@@ -22,6 +22,18 @@ participants:
     name: 张璐
     aliases: []
     role: guest
+    profile:
+      headline: Fusion Fund 创始人兼管理合伙人
+      bio: 据本期节目介绍，长期在硅谷聚焦企业级 AI、医疗与高监管行业早期科技投资。
+      affiliations:
+        - organization: Fusion Fund
+          title: 创始人兼管理合伙人
+          status: current
+      checked_at: '2026-12-06'
+  - id: cheng-manqi
+    name: 程曼祺
+    aliases: []
+    role: host
 sources:
   - platform: bilibili
     kind: video

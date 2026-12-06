@@ -22,10 +22,22 @@ participants:
     name: 刘伊伦
     aliases: []
     role: guest
+    profile:
+      headline: 《晚点 LatePost》记者
+      bio: 据本期节目介绍，长期一线调研与报道中国算力贸易、云大厂芯片与 AI 基础设施产业链。
+      affiliations:
+        - organization: 晚点 LatePost
+          title: 记者
+          status: current
+      checked_at: '2026-12-06'
   - id: todd
     name: Todd
     aliases: []
     role: guest
+    profile:
+      headline: 美股二级市场科技投资人
+      bio: 据本期节目介绍，长期跟踪北美半导体、AI 基础设施与科技股二级市场研究。
+      checked_at: '2026-12-06'
   - id: cheng-manqi
     name: 程曼祺
     aliases: []

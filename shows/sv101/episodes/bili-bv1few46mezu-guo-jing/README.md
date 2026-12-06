@@ -23,6 +23,14 @@ participants:
     aliases:
       - Joe
     role: guest
+    profile:
+      headline: ACE Studio 创始人、HF0 孵化营校友
+      bio: 据本期自述，创立 AI 音乐产品 ACE Studio，并入选硅谷驻地孵化器 HF0。
+      affiliations:
+        - organization: ACE Studio
+          title: 创始人
+          status: current
+      checked_at: '2026-12-06'
   - id: hongjun
     name: 泓君
     aliases: []

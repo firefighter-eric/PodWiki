@@ -20,8 +20,20 @@ language: zh-CN
 participants:
   - id: cai-wei
     name: 蔡伟
-    aliases: []
+    aliases:
+      - David
     role: guest
+    profile:
+      headline: 蚂蚁灵光产品技术研发负责人
+      bio: 据本期自述，曾在美国工作十年并任 Google 计算机视觉算法研发，2019 年回国后两次创业并从事早期投资，2024 年 1 月加入蚂蚁参与 AI 战略与灵光产品。
+      affiliations:
+        - organization: 蚂蚁集团
+          title: 灵光产品技术研发负责人
+          status: current
+        - organization: Google
+          title: 计算机视觉算法研发
+          status: former
+      checked_at: '2026-12-06'
   - id: zhang-xiaojun
     name: 张小珺
     aliases: []

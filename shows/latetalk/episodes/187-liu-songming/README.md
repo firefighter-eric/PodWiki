@@ -22,6 +22,18 @@ participants:
     name: 刘松铭
     aliases: []
     role: guest
+    profile:
+      headline: LiberAI（将闲科技）创始人、RDT-1B 作者
+      bio: 据本期自述，00 后物理 AI 创业者，清华大学计算机系本科特奖得主，曾于朱军课题组在 2024 年开源 1.2B 具身基础模型 RDT-1B。
+      affiliations:
+        - organization: LiberAI（将闲科技）
+          title: 创始人
+          status: current
+      education:
+        - institution: 清华大学
+          credential: 本科
+          field: 计算机科学与技术
+      checked_at: '2026-12-06'
   - id: cheng-manqi
     name: 程曼祺
     aliases: []
