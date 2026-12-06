@@ -22,6 +22,10 @@ participants:
     name: Robert Caro
     aliases: []
     role: guest
+    profile:
+      headline: 美国传记作家、《权力掮客》与《林登·约翰逊传》作者
+      bio: 据本期节目介绍，五十余年专注研究政治权力运作，著有《权力掮客》（罗伯特·摩西传）及多卷本《林登·约翰逊传》。
+      checked_at: '2026-12-06'
   - id: dwarkesh-patel
     name: Dwarkesh Patel
     aliases: []
@@ -79,7 +83,7 @@ transcript:
       status: machine
       generated_at: '2026-11-21T09:14:12.471394+00:00'
       source_sha256: c3bc019bd9be430036ec47b2014e67b93b8fac5265ad058c8cd10a0763e2f031
-      sha256: 3d6ba2ff3b4b22850a20481169b99689118e6fdebdfd3f6009b78dbc0c0f7de7
+      sha256: 269cc72a4bcb7eba248a3d347dae59433e2bedd691b4c1f6df21e933f0bf7dfe
 asr_artifacts:
   raw:
     path: asr/youtube-subtitles/raw.json

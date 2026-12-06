@@ -22,6 +22,14 @@ participants:
     name: 周默
     aliases: []
     role: guest
+    profile:
+      headline: FundaAI（丰达 AI）创始人
+      bio: 据本期节目介绍，长期跟踪北美科技巨头财报、云计算与 AI 产业链研究。
+      affiliations:
+        - organization: FundaAI
+          title: 创始人
+          status: current
+      checked_at: '2026-12-06'
   - id: cao-qingyun
     name: 曹卿云
     aliases: []

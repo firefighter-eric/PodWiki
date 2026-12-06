@@ -65,11 +65,11 @@ summary:
   path: summary.zh-CN.md
   language: zh-CN
   source_transcript:
-    path: asr/whisper/transcript.zh-CN.md
-    engine: mlx-whisper
-    model: mlx-community/whisper-large-v3-turbo-q4
-    selection_status: superseded
-    sha256: 8f144e97ae70c2e4d8bd754a5cb614ba18fa1cef50bf2ecf3e6deecc89ca657a
+    path: transcript.zh-CN.md
+    engine: mlx-audio
+    model: mlx-community/Qwen3-ASR-1.7B-8bit
+    selection_status: selected
+    sha256: 2df3cbdd093965a76feb917fb82d0d78d122494224fd3a7dcd99663d04e3c7ce
 transcript:
   path: transcript.zh-CN.md
   platform_subtitle_access: no-anonymous-track-login-indicated

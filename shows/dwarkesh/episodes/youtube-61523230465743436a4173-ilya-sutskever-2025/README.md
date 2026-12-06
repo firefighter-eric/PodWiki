@@ -112,7 +112,7 @@ transcript:
       status: machine
       generated_at: "2026-08-18T08:11:33.273995Z"
       source_sha256: dfdad2adcb94aecad3ecd9bf4c5d67093832fb61b28382f57b99f94bb970c19c
-      sha256: f7643ed016a2bdf5a61c2b29ba03f6f1f5e4b3b86147768bf4fd16586c5cd090
+      sha256: 92d8380ac7499de274f1136ca47d4fe16f7cf55ff523e304fb70b4c658f8e4ff
 asr_artifacts:
   raw:
     path: asr/youtube-subtitles/raw.json

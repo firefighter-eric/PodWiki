@@ -22,6 +22,16 @@ participants:
     name: 顾全全
     aliases: []
     role: guest
+    profile:
+      headline: Geodesic Intelligence 创始人、前字节跳动 ByteDance Research 制药团队及预训练优化器/Scaling Law 团队负责人
+      bio: 据本期自述，曾在字节跳动 ByteDance Research 负责 AI 制药团队（主导 SeedFold、SeedProteo），并曾在大模型预训练中负责优化器与 Scaling Law 团队，后创立 Geodesic Intelligence。
+      affiliations:
+        - organization: Geodesic Intelligence
+          title: 创始人
+          status: current
+        - organization: 字节跳动
+          status: former
+      checked_at: '2026-12-06'
   - id: cheng-manqi
     name: 程曼祺
     aliases: []

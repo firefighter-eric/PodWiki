@@ -22,6 +22,10 @@ participants:
     name: 陈晓卿
     aliases: []
     role: guest
+    profile:
+      headline: 纪录片导演、《舌尖上的中国》《风味人间》《我的美食向导》总导演
+      bio: 据本期自述，毕业于北京广播学院摄影专业，90 年代起在央视执导《远在北京的家》《龙脊》《森林之歌》等纪录片，后深耕美食纪录片创作。
+      checked_at: '2026-12-06'
   - id: luo-yonghao
     name: 罗永浩
     aliases: []

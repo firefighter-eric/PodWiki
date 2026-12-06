@@ -1144,7 +1144,7 @@ workflow:`,
       }
     }
     const target = await getEpisode("zhangxiaojun", "145-hong-lide");
-    expect(target?.chapters.some((chapter) => chapter.timestamp === "02:51:16")).toBe(true);
+    expect(target?.chapters.some((chapter) => chapter.timestamp === "02:51:08")).toBe(true);
   });
 
   it("extracts all reader summary sections", async () => {

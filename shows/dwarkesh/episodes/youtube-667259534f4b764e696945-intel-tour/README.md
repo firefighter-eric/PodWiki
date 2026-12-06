@@ -22,10 +22,24 @@ participants:
     name: Chris Auth
     aliases: []
     role: guest
+    profile:
+      headline: 英特尔先进制程技术开发负责人
+      bio: 据本期节目介绍，在英特尔负责先进逻辑制程开发与节点量产推进。
+      affiliations:
+        - organization: Intel
+          status: current
+      checked_at: '2026-12-06'
   - id: pushkar-ranade
     name: Pushkar Ranade
     aliases: []
     role: guest
+    profile:
+      headline: 英特尔晶圆厂技术与产能战略负责人
+      bio: 据本期节目介绍，在英特尔参与先进制造、设备供应链、代工竞争与晶圆厂扩产规划。
+      affiliations:
+        - organization: Intel
+          status: current
+      checked_at: '2026-12-06'
   - id: dwarkesh-patel
     name: Dwarkesh Patel
     aliases: []

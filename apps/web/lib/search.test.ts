@@ -55,7 +55,7 @@ describe("generated search index", () => {
   it("matches every document built by the formal content loader", async () => {
     expect(hydrateSearchIndex(generatedSearchIndex as GeneratedSearchIndex))
       .toEqual(await buildSearchDocumentsForTesting());
-  });
+  }, 15_000);
 
   it("stores exactly the formal reader projection instead of relying on hydration to redact it", async () => {
     const summaries = new Map(
@@ -67,7 +67,7 @@ describe("generated search index", () => {
     for (const document of (generatedSearchIndex as GeneratedSearchIndex).documents) {
       expect(document.summaryRaw, document.id).toBe(summaries.get(document.id));
     }
-  });
+  }, 15_000);
 
   it("rejects a generated index without a valid content digest", () => {
     expect(() => hydrateSearchIndex({

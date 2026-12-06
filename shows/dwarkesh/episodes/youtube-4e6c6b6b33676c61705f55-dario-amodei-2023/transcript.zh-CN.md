@@ -84,17 +84,17 @@
 [00:08:36] 最多熵的因素，而忽略了 真正重要的东西。 所以  
 [00:08:42] 信号可能会被 噪声淹没。 我认为事情不会  
 [00:08:46] 那样发展，原因有很多。 但如果你 告诉我——是的，你已经训练了你的 2024 年模型。  
-[00:08:51] It was much bigger and it just wasn't any better, and you tried every architecture and didn't work,  
-[00:08:56] that's the explanation I would reach for. 是否有其他合适的损失函数？  
+[00:08:51] 它的规模大得多，但表现却没有变好，而且你试遍了各种架构都不奏效，  
+[00:08:56] 那这就是我会首先想到的解释。是否有其他合适的损失函数？  
 [00:09:01] 如果你不得不放弃对下一个代币的预测。 我觉得那你可能需要参加某种  
 [00:09:05] 形式的RL（现实生活）活动。 有很多不同的 种类。 有基于免疫反馈的强化学习，  
-[00:09:09] 有针对特定目标的强化学习，还有像 宪法人工智能之类的东西。 There's things like  
-[00:09:14] amplification and debate. 这些既是 对齐方法，也是训练模型的方法。  
+[00:09:09] 有针对特定目标的强化学习，还有像宪法人工智能之类的东西。还有诸如  
+[00:09:14] 放大（amplification）和辩论（debate）这样的方法。这些既是对齐方法，也是训练模型的方法。  
 [00:09:19] 你需要尝试很多方法，但 重点必须放在我们真正关心  
 [00:09:24] 模型应该做什么上？ 从某种意义上说，我们很 幸运，预测下一个词就能给我们带来我们  
-[00:09:30] 所需的其他一切。 无法保证。 From your worldview it seems there's a multitude  
-[00:09:35] of different loss functions that it's just a matter of what can allow you to just throw a  
-[00:09:39] whole bunch of data at it. 下一个令牌的 预测本身并不重要。  
+[00:09:30] 所需的其他一切。这无法保证。从你的世界观来看，似乎存在大量  
+[00:09:35] 不同的损失函数，问题只在于哪种函数能让你把  
+[00:09:39] 海量数据一股脑塞进去。下一个 token 的预测本身并不重要。  
 [00:09:44] 强化学习的问题在于， 由于需要  
 [00:09:48] 通过某种方法设计损失函数的工作方式，速度会稍微慢一些。 下一个代币预测的好处在于，它就在那里等着你。  
 [00:09:56] 这是世界上最简单的事情。 所以， 我认为如果你  
@@ -151,8 +151,8 @@
 [00:15:04] 但如果我们仔细查看 我们现有的数据，就会发现同样的模式。  
 [00:15:10] 我认为人们当时都非常专注 于解决眼前的问题  
 [00:15:14] 。 很难解释为什么一个 人会这样想，而另一个人会  
-[00:15:17] 那样想。 人们只是 用不同的视角看待问题。 They are looking  
-[00:15:24] vertically instead of horizontally. 他们没有考虑规模化，  
+[00:15:17] 那样想。人们只是用不同的视角看待问题。他们是  
+[00:15:24] 纵向而不是横向地看问题。他们没有考虑规模化，  
 [00:15:27] 他们考虑的是如何解决我的问题？ 而对于机器人技术来说，数据还不够。  
 [00:15:35] 这很容易抽象为—— 由于我们没有数据，所以扩展不起作用。  
 [00:15:41] 不知何故，或许只是偶然， 我当时对那个方向非常着迷。  
@@ -180,15 +180,15 @@
 [00:17:39] 一件事令人困惑，或者说 很难理解——如果你在 2018 年告诉我，  
 [00:17:45] 到 2023 年我们将拥有像 Claude 2 这样的模型，它可以用 莎士比亚的风格写定理，  
 [00:17:50] 无论你想要什么理论，它们都能轻松通过 包含开放式问题的标准化考试，等等等等  
-[00:17:57] ，我 会说——哦，你们有了通用人工智能。 You clearly  
-[00:18:04] have something that is human level intelligence. 虽然这些成就令人印象深刻，但显然  
+[00:17:57] 各种令人惊叹的事情，我会说——哦，你们有了通用人工智能。你显然  
+[00:18:04] 已经做出了人类水平的智能。虽然这些成就令人印象深刻，但显然  
 [00:18:08] 我们还没有达到人类的水平，至少 在当代人中如此，而且在  
 [00:18:12] 未来的几代人中也可能如此。 如何解释  
 [00:18:17] 这些基准测试中令人印象深刻的表现与 你所描述的通用智能之间的差异？  
 [00:18:23] 那确实是我 没有预见到的领域之一，我自己也感到惊讶。  
 [00:18:27] 当我第一次看到 GPT-3 以及 我们在 Anthropic 早期开发的东西时  
 [00:18:33] ，我的总体感觉是， 他们似乎真的掌握了  
-[00:18:41] 语言的本质。 I'm not sure how much we need to scale them up. 或许我们现在更需要的  
+[00:18:41] 语言的本质。我不确定还需要把它们扩大到什么规模。或许我们现在更需要的  
 [00:18:47] 是像现实生活以及其他所有相关的东西。 2020 年，我认为我们可以进一步扩大规模，  
 [00:18:56] 但我现在想知道，是扩大规模更有效， 还是开始添加  
 [00:19:00] 其他目标（例如强化学习）更有效。 我当时想，如果你像 之前训练  
@@ -198,63 +198,63 @@
 [00:19:30] 退后一步。 我之所以对人工智能、  
 [00:19:37] 安全、组织持非常经验主义的态度，其中一个原因是， 你经常会感到惊讶。 我觉得  
 [00:19:44] 我有些事情的判断是对的，但从 这些理论上的设想来看，  
-[00:19:50] 大多数事情我的判断都是错的。 Being right about 10% of the stuff sets you head and shoulders above many people.  
-[00:19:58] If you look back to these diagrams that are like, here's the village idiot, here's Einstein.  
-[00:20:07] 这是智力等级划分。 And the village idiot and Einstein are very close to each other.  
+[00:19:50] 大多数事情我的判断都是错的。只要有 10% 的事情判断对了，就足以让你远超大多数人。  
+[00:19:58] 如果你回头看那些图表，上面画着：这边是乡村傻瓜，那边是爱因斯坦。  
+[00:20:07] 这是智力等级划分。而乡村傻瓜和爱因斯坦在图上离得非常近。  
 [00:20:13] 或许从某种抽象意义上来说，这仍然是正确的， 但这并不是我们所看到的，对吗  
 [00:20:18] ？ 我们发现， 人类的能力范围似乎相当广泛，而且在不同的活动中，我们  
 [00:20:25] 不会在同一地点 或同一时间达到人类的能力范围。  
-[00:20:32] Like, write a sonnet in the style of Cormac McCarthy. 我没什么创造力，所以  
+[00:20:32] 比如，用科马克·麦卡锡（Cormac McCarthy）的风格写一首十四行诗。我没什么创造力，所以  
 [00:20:39] 做不到，但这确实是一项很高的人类 技能。 甚至连模型都开始  
 [00:20:45] 擅长一些限制性写作任务，比如 写一页关于 X 的内容，但不能使用字母 E。  
-[00:20:54] 我认为这些模型可能已经超越了人类，或者至少接近 超人水平。 But when it comes to  
-[00:21:03] proving relatively simple mathematical theorems, they're just starting to do the beginning of it.  
-[00:21:09] They make really dumb mistakes sometimes and they really lack any kind of broad correcting  
-[00:21:18] your errors or doing some extended task. So it turns out that intelligence isn't a  
-[00:21:25] spectrum. There are a bunch of different areas of domain expertise. There are a  
-[00:21:30] bunch of different kinds of skills. 记忆 则不同。 It's all formed in the blob,  
-[00:21:37] it's not complicated. But to the extent it even is on the spectrum, the spectrum is also wide.  
-[00:21:42] If you asked me ten years ago, that's not what I would have expected at all, but I think that's  
-[00:21:47] very much the way it's turned out. 哦，天哪。 I have so many questions  
-[00:21:49] just as a follow up on that. 考虑到  
+[00:20:54] 我认为这些模型可能已经超越了人类，或者至少接近超人水平。但说到  
+[00:21:03] 证明相对简单的数学定理，它们才刚刚开始入门。  
+[00:21:09] 它们有时会犯非常愚蠢的错误，而且它们真的缺乏任何广泛纠错的能力，  
+[00:21:18] 去修正自己的错误或执行某种长程任务。所以事实证明，智能并不是一条单一的  
+[00:21:25] 光谱。它包含许多不同的专业领域，还有  
+[00:21:30] 许多不同类型的技能。记忆则不同。这些都是在一个整体里形成的，  
+[00:21:37] 这并不复杂。但即便智能在某种程度上处于一条光谱上，这条光谱也是非常宽广的。  
+[00:21:42] 如果你十年前问我，这完全不是我会预料到的结果，但我认为事实  
+[00:21:47] 很大程度上就是这样发展的。哦，天哪。我有很多问题  
+[00:21:49] 想顺着这个话题追问。你是否预计，考虑到  
 [00:21:54] 这些模型 从海量互联网数据中获得的训练分布与  
 [00:22:00] 人类从进化中获得的训练分布截然不同，你是否认为它们所 获得的技能库只会略微  
 [00:22:06] 重叠？ 它会像同心圆一样吗？ 你对此有何看法？ 这些重要吗？  
 [00:22:12] 显然，这些模型之间存在大量的 重叠，因为这些模型的很多功能  
 [00:22:17] 都有商业应用，而 它们的许多商业应用都在  
 [00:22:21] 帮助人们更有效地完成 工作。 所以重叠部分相当大。  
-[00:22:29] If you think of all the activity that humans put on the internet in text, that covers a lot of it,  
-[00:22:33] but it probably doesn't cover some things. Like the models learn a physical model of the  
-[00:22:38] world to some extent, but they certainly don't learn how to actually move around in the world.  
-[00:22:42] 也许这很容易进行微调。 So there are some things that the models  
-[00:22:49] don't learn that humans do. 而且这些模型 还能学到人类学不到的东西，例如，  
+[00:22:29] 如果你想想人类在互联网上以文本形式留下的所有活动，那已经涵盖了很大一部分，  
+[00:22:33] 但它可能没有涵盖某些东西。比如模型在某种程度上学到了关于世界的物理模型，  
+[00:22:38] 但它们肯定没有学会如何在现实世界中真正移动。  
+[00:22:42] 当然，也许这很容易进行微调。所以确实有一些人类能学到、但模型  
+[00:22:49] 学不到的东西。而且这些模型还能学到人类学不到的东西，例如，  
 [00:22:54] 流利地说 Base64 编码。我不知道 你们怎么样，反正我从来没学过。  
 [00:22:59] 你认为这些模型 在经济价值高的任务上能够保持超人水平很多年，  
 [00:23:06] 但 在许多其他相关任务上仍然落后于人类，从而阻止  
-[00:23:12] 智能爆炸或其他类似情况发生的可能性有多大？ This kind of stuff is really hard to know  
-[00:23:17] so I'll give that caveat. You can kind of predict the basic scaling laws and then this more granular  
-[00:23:24] stuff, which we really want to know to know how this all is going to go, is much harder to know.  
-[00:23:30] My guess would be the scaling laws are going to continue. 同样，这取决于——  
-[00:23:36] 人们减速是为了安全还是为了遵守法规 ？ But let's just put all that aside and  
-[00:23:43] say we have the economic capability to keep scaling. 如果我们那样做，会发生什么？  
+[00:23:12] 智能爆炸或其他类似情况发生的可能性有多大？这类事情真的很难判断，  
+[00:23:17] 所以我得先加个免责声明。你可以大致预测基本的缩放定律，但这些更细粒度的  
+[00:23:24] 事情——也就是我们真正想知道这一切将如何演变的细节——要难判断得多。  
+[00:23:30] 我的猜测是缩放定律会继续生效。同样，这取决于——  
+[00:23:36] 人们会因为安全还是监管原因放慢脚步？但让我们先把这些都放一边，  
+[00:23:43] 假设我们有经济能力继续扩大规模。如果我们那样做，会发生什么？  
 [00:23:49] 我认为我们会在各个方面不断进步， 我看不出有任何领域的  
-[00:23:54] 模型非常非常弱，或者没有开始 取得进展。 That used to be true of math  
-[00:23:59] and programming, but over the last six months the 2023 generation of models, compared to the  
-[00:24:06] 2022 generation, has started to learn that. 可能还有我们不知道的更微妙的事情。 And so I  
-[00:24:12] kind of suspect, even if it isn't quite even, that the rising tide will lift all the boats.  
-[00:24:18] Does that include the thing you were mentioning earlier where if there's an extended task,  
-[00:24:22] it loses its train of thought or its ability to just execute a series of steps?  
-[00:24:28] That's going to depend on things like RL training to have the model do longer  
-[00:24:34] horizon tasks. 我预计这不需要 大量的额外计算资源。  
+[00:23:54] 模型非常非常弱，或者没有开始取得进展。数学和编程过去也是这样，  
+[00:23:59] 但在过去六个月里，2023 年这一代模型相比于  
+[00:24:06] 2022 年这一代，已经开始学会这些能力了。可能还有我们不知道的更微妙的事情。所以我  
+[00:24:12] 隐约觉得，即使进展并不完全均匀，水涨船高也会带动所有能力一起提升。  
+[00:24:18] 这是否包括你之前提到的情况：遇到长程任务时，  
+[00:24:22] 它会丢失思路，或者失去连续执行一系列步骤的能力？  
+[00:24:28] 这将取决于像强化学习（RL）训练这样的手段，让模型能够完成更长  
+[00:24:34] 时间跨度的任务。我预计这不需要大量的额外计算资源。  
 [00:24:41] 我认为这可能是对强化学习的理解有 误，低估了  
 [00:24:49] 模型自主学习的程度。 我们是否会  
-[00:24:54] 在某些领域拥有超人的能力，而在其他领域则不然？ 我觉得这很 复杂。 I could imagine that we won't  
-[00:25:00] be superhuman in some areas because they involve embodiment in the physical world. 然后会  
+[00:24:54] 在某些领域拥有超人的能力，而在其他领域则不然？我觉得这很复杂。我可以想象我们不会  
+[00:25:00] 在某些领域达到超人水平，因为它们涉及物理世界中的具身交互。然后会  
 [00:25:06] 发生什么？ 人工智能能帮助我们训练出更快的人工智能吗？ 而那些速度更快的AI能否解决  
 [00:25:12] 这个问题呢？ 你不需要物质世界吗？ 这 取决于你的意思。 我们是否担心会发生  
 [00:25:16] 对准灾难？ 我们是否担心滥用， 例如制造大规模杀伤性武器？ 我们是否  
-[00:25:22] 担心人工智能会取代人类进行研究？ Are we worried about it reaching some threshold  
-[00:25:30] of economic productivity where it can do what the average human does? 我认为这些不同的  
+[00:25:22] 担心人工智能会取代人类进行研究？还是担心它达到某个  
+[00:25:30] 经济生产力的门槛，能够完成普通人类所做的工作？我认为这些不同的  
 [00:25:34] 阈值会有不同的答案，尽管我 怀疑它们都会在几年内实现。  
 [00:25:39] 我想问一下这些阈值的情况。 如果克劳德是 Anthropic 的员工，他的薪水是  
 [00:25:45] 多少？ 它是否切实加快了人工智能的发展进程？ 我 觉得他在大多数方面都像个实习生，  
