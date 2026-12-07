@@ -73,9 +73,9 @@ transcript:
       source_path: transcript.en.md
       alignment: segment
       status: machine
-      generated_at: '2026-12-07T12:21:44Z'
+      generated_at: '2026-12-07T18:48:21Z'
       source_sha256: 4ad8be7dae66d7941b66f58f06a7938a8a8a7708d3ccd79c0865db81276c5891
-      sha256: 7151cb12127e461de68497a398d88956c5e74f0ea369d521266af3fd2c0dc727
+      sha256: 3df34bda3dd0a09cd020bcbb869f1ed6c8e1e850d50c9036e5542ceec7f46fc4
       engine: antigravity-subagent
       model: gemini-4-neon-medium
 asr_artifacts:

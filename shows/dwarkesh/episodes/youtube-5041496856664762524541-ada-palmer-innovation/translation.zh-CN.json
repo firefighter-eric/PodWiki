@@ -6,6 +6,23 @@
   "model": "gemini-4-neon-medium",
   "model_revision": null,
   "model_version_visibility": "not-exposed",
+  "revisions": [
+    {
+      "engine": "codex-subagent",
+      "generated_at": "2026-12-07T18:45:59Z",
+      "model": "gpt-6-luna",
+      "model_revision": null,
+      "model_version_visibility": "not-exposed",
+      "source_event_indices": [
+        251,
+        252,
+        385,
+        386,
+        697,
+        698
+      ]
+    }
+  ],
   "schema_version": 1,
   "segments": [
     {
@@ -1518,13 +1535,13 @@
       "end_ms": 883346,
       "source_event_index": 251,
       "start_ms": 878480,
-      "text": "但他目睹了这些战争，也看到像圭多巴尔多·达·蒙特费尔特罗"
+      "text": "但他目睹了这些战争，也看到了像圭多巴尔多"
     },
     {
       "end_ms": 888660,
       "source_event_index": 252,
       "start_ms": 883346,
-      "text": "这样德行高尚的君主——他把美德要求的一切都做到了极致。"
+      "text": "·达·蒙特费尔特罗这样德行高尚的君主，他把美德要求的一切都做到了极致。"
     },
     {
       "end_ms": 891540,
@@ -2322,13 +2339,13 @@
       "end_ms": 1342020,
       "source_event_index": 385,
       "start_ms": 1337700,
-      "text": "你完全可能识字却从未读过一本书，因为如果在1200年或1500年，"
+      "text": "你完全可能识字却从未读过一本书，因为"
     },
     {
       "end_ms": 1347979,
       "source_event_index": 386,
       "start_ms": 1342030,
-      "text": "你长大的整座城市里可能根本就没什么书。"
+      "text": "如果你成长于 1200 年或 1500 年，整座城市里可能几乎一本书都没有。"
     },
     {
       "end_ms": 1353120,
@@ -4194,13 +4211,13 @@
       "end_ms": 2494280,
       "source_event_index": 697,
       "start_ms": 2490350,
-      "text": "毕竟在旧宫（Palazzo Vecchio）门前的长矛上，还插着反抗者"
+      "text": "反抗者被砍下的头颅还在腐烂，"
     },
     {
       "end_ms": 2496539,
       "source_event_index": 698,
       "start_ms": 2494320,
-      "text": "正在腐烂的头颅。"
+      "text": "插在旧宫（Palazzo Vecchio）前的长矛上。"
     },
     {
       "end_ms": 2500060,

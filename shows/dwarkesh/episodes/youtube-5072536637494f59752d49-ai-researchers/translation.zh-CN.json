@@ -6,6 +6,24 @@
   "model": "gemini-4-neon-medium",
   "model_revision": null,
   "model_version_visibility": "not-exposed",
+  "revisions": [
+    {
+      "engine": "codex-subagent",
+      "generated_at": "2026-12-07T18:45:59Z",
+      "model": "gpt-6-luna",
+      "model_revision": null,
+      "model_version_visibility": "not-exposed",
+      "source_event_indices": [
+        499,
+        500,
+        501,
+        840,
+        841,
+        1148,
+        1149
+      ]
+    }
+  ],
   "schema_version": 1,
   "segments": [
     {
@@ -3006,19 +3024,19 @@
       "end_ms": 2467280,
       "source_event_index": 499,
       "start_ms": 2463920,
-      "text": "因为 Jane Street 会出资把最具创意的参赛作品真正流片制造出来，"
+      "text": "Jane Street 会出资将最具新意的参赛作品流片，"
     },
     {
       "end_ms": 2472320,
       "source_event_index": 500,
       "start_ms": 2467280,
-      "text": "并把实体芯片寄给获胜者。竞赛将开放至 2027 年"
+      "text": "并把实体芯片寄给获胜者。竞赛开放至 1 月 18 日，"
     },
     {
       "end_ms": 2479920,
       "source_event_index": 501,
       "start_ms": 2472320,
-      "text": "1 月 18 日，非常鼓励组队参赛。请访问 janestreet.com/dwarkesh 下载"
+      "text": "2027 年；我们非常鼓励组队参赛。访问 janestreet.com/dwarkesh 下载"
     },
     {
       "end_ms": 2483600,
@@ -5052,13 +5070,13 @@
       "end_ms": 3952960,
       "source_event_index": 840,
       "start_ms": 3948320,
-      "text": "再怎么过滤也滤不出来。Common Crawl 里可没有藏着某道"
+      "text": "再怎么过滤也找不到。不存在某个千禧年大奖难题的证明藏在"
     },
     {
       "end_ms": 3955680,
       "source_event_index": 841,
       "start_ms": 3952960,
-      "text": "千禧年大奖难题的证明，等着我们一直过滤就能筛出来。"
+      "text": "Common Crawl 里，等着我们不断过滤直到把它找出来。"
     },
     {
       "end_ms": 3960560,
@@ -6900,13 +6918,13 @@
       "end_ms": 5408800,
       "source_event_index": 1148,
       "start_ms": 5403120,
-      "text": "这种在线学习问题，以及单靠上下文压缩和"
+      "text": "这种在线学习问题，以及能否通过上下文压缩走到 80% 到 90%，"
     },
     {
       "end_ms": 5412720,
       "source_event_index": 1149,
       "start_ms": 5408800,
-      "text": "给自己写笔记文件之类的办法，能不能走到 80% 到 90%。这是我最大的不确定性，我真的不知道。"
+      "text": "并靠给自己写文件之类的方法做到这一点。这是我最大的疑问，我真的不知道。"
     },
     {
       "end_ms": 5417680,

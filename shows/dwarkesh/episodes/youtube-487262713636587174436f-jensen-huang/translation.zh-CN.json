@@ -6,6 +6,20 @@
   "model": "gemini-4-neon-medium",
   "model_revision": null,
   "model_version_visibility": "not-exposed",
+  "revisions": [
+    {
+      "engine": "codex-subagent",
+      "generated_at": "2026-12-07T18:45:59Z",
+      "model": "gpt-6-luna",
+      "model_revision": null,
+      "model_version_visibility": "not-exposed",
+      "source_event_indices": [
+        34,
+        35,
+        36
+      ]
+    }
+  ],
   "schema_version": 1,
   "segments": [
     {
@@ -216,19 +230,19 @@
       "end_ms": 222400,
       "source_event_index": 34,
       "start_ms": 214400,
-      "text": "极有可能迎来井喷。比如 Synopsys Design Compiler 的运行实例数"
+      "text": "所有这些工具的运行实例都极有可能迎来井喷。比如，"
     },
     {
       "end_ms": 229120,
       "source_event_index": 35,
       "start_ms": 222400,
-      "text": "极有可能暴涨，与此同时，使用布局规划工具、版图工具和设计规则检查工具的"
+      "text": "Synopsys Design Compiler 的运行实例数会激增，此外，使用这些工具的智能体数量也会增加，"
     },
     {
       "end_ms": 235200,
       "source_event_index": 36,
       "start_ms": 229680,
-      "text": "Agent 数量也会随之暴涨。"
+      "text": "包括使用布局规划工具、版图工具和设计规则检查工具的智能体。"
     },
     {
       "end_ms": 241600,

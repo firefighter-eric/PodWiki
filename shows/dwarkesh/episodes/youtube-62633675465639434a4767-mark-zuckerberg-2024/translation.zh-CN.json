@@ -6,6 +6,19 @@
   "model": "gemini-4-neon-medium",
   "model_revision": null,
   "model_version_visibility": "not-exposed",
+  "revisions": [
+    {
+      "engine": "codex-subagent",
+      "generated_at": "2026-12-07T18:43:48Z",
+      "model": "gpt-6-luna",
+      "model_revision": null,
+      "model_version_visibility": "not-exposed",
+      "source_event_indices": [
+        223,
+        224
+      ]
+    }
+  ],
   "schema_version": 1,
   "segments": [
     {
@@ -1350,13 +1363,13 @@
       "end_ms": 1477080,
       "source_event_index": 223,
       "start_ms": 1473200,
-      "text": "大多数做这件事的其他公司都要高得多，纯粹是因为我们服务的社区体量太大了。"
+      "text": "高于大多数做这类事情的公司，纯粹是因为"
     },
     {
       "end_ms": 1481720,
       "source_event_index": 224,
       "start_ms": 1477080,
-      "text": "在你们之前分享给我的材料里，"
+      "text": "我们服务的社区规模太大。在你们之前分享给我的材料里，"
     },
     {
       "end_ms": 1485200,

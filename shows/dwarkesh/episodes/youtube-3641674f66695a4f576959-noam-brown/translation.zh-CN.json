@@ -6,6 +6,25 @@
   "model": "gemini-4-neon-medium",
   "model_revision": null,
   "model_version_visibility": "not-exposed",
+  "revisions": [
+    {
+      "engine": "codex-subagent",
+      "generated_at": "2026-12-07T18:45:59Z",
+      "model": "gpt-6-luna",
+      "model_revision": null,
+      "model_version_visibility": "not-exposed",
+      "source_event_indices": [
+        214,
+        215,
+        523,
+        524,
+        879,
+        880,
+        972,
+        973
+      ]
+    }
+  ],
   "schema_version": 1,
   "segments": [
     {
@@ -1296,13 +1315,13 @@
       "end_ms": 1010400,
       "source_event_index": 214,
       "start_ms": 1005920,
-      "text": "这件事，最后再合并回来。我想我们在 Astra 和 5.6 Sol 的多智能体中"
+      "text": "这件事，最后再合并回来。我想我们已经在多智能体里实现了这一点，"
     },
     {
       "end_ms": 1017280,
       "source_event_index": 215,
       "start_ms": 1010400,
-      "text": "就已经实现了这一点，当它们拉起子智能体时，上下文就是直接分叉过去的。"
+      "text": "比如 Astra 和 5.6 Sol：它们启动子智能体时，上下文会直接分叉。"
     },
     {
       "end_ms": 1023680,
@@ -3150,13 +3169,13 @@
       "end_ms": 2500000,
       "source_event_index": 523,
       "start_ms": 2494640,
-      "text": "世界上有数十亿个智能体，它们的未对齐程度和攻击Hugging Face的那些模型一样，"
+      "text": "如果世界上有数十亿个智能体，它们的未对齐程度和攻击那些模型的智能体一样，"
     },
     {
       "end_ms": 2504720,
       "source_event_index": 524,
       "start_ms": 2500000,
-      "text": "那我们极有可能彻底失去对世界的控制，就像当年"
+      "text": "那些模型攻击了 Hugging Face；那么我们很可能会彻底失去对世界的控制，就像当年"
     },
     {
       "end_ms": 2511040,
@@ -5286,13 +5305,13 @@
       "end_ms": 4282400,
       "source_event_index": 879,
       "start_ms": 4280480,
-      "text": "可观测性。关于Astra，外界围绕循环机制（recurrence）"
+      "text": "可观测性。存在一场很大的"
     },
     {
       "end_ms": 4290480,
       "source_event_index": 880,
       "start_ms": 4282400,
-      "text": "和循环Transformer（looped transformers）之类的东西有很多争议，争论思维链到底"
+      "text": "争议围绕 Astra 的循环机制（recurrence）、循环 Transformer 等问题展开，也涉及思维链是否确实"
     },
     {
       "end_ms": 4294000,
@@ -5844,13 +5863,13 @@
       "end_ms": 4709360,
       "source_event_index": 972,
       "start_ms": 4705520,
-      "text": "同样令人担忧的事件，或者发生了像Hugging Face事件那样能帮助世界更好理解"
+      "text": "同样严重或令人担忧的事件，或者发生某件能帮助世界更好理解"
     },
     {
       "end_ms": 4714400,
       "source_event_index": 973,
       "start_ms": 4709360,
-      "text": "未对齐风险的事情，OpenAI会公开报告吗？"
+      "text": "未对齐风险、像 Hugging Face 事件那样的事情，OpenAI 会报告吗？"
     },
     {
       "end_ms": 4718960,

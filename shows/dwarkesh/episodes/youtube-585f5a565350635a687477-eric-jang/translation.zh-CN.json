@@ -6,6 +6,25 @@
   "model": "gemini-4-neon-medium",
   "model_revision": null,
   "model_version_visibility": "not-exposed",
+  "revisions": [
+    {
+      "engine": "codex-subagent",
+      "generated_at": "2026-12-07T18:45:59Z",
+      "model": "gpt-6-luna",
+      "model_revision": null,
+      "model_version_visibility": "not-exposed",
+      "source_event_indices": [
+        594,
+        595,
+        596,
+        1070,
+        1071,
+        1458,
+        1459,
+        1460
+      ]
+    }
+  ],
   "schema_version": 1,
   "segments": [
     {
@@ -3576,19 +3595,19 @@
       "end_ms": 3571520,
       "source_event_index": 594,
       "start_ms": 3568720,
-      "text": "数据中心里确实还是更好。自那六台 Dell 以来，Jane Street 的数据中心"
+      "text": "把这些设备全放在数据中心里确实更好。Jane Street 的数据中心已经有了很大进步"
     },
     {
       "end_ms": 3575920,
       "source_event_index": 595,
       "start_ms": 3571520,
-      "text": "已经走过了很长的路。我有幸和 Ron，以及领导 Jane Street 物理工程团队的"
+      "text": "，自从那六台 Dell 以来。我有机会和 Ron、Dan Pontecorvo 一起参观了他们在德克萨斯州的一座数据中心，"
     },
     {
       "end_ms": 3580400,
       "source_event_index": 596,
       "start_ms": 3575920,
-      "text": "Dan Pontecorvo 一起参观了他们位于德克萨斯州的一座数据中心。你看这些机柜，这些 GB300 机柜，"
+      "text": "Dan 负责 Jane Street 的物理工程团队。你看这些机柜，这些 GB300 机柜，"
     },
     {
       "end_ms": 3585360,
@@ -6432,13 +6451,13 @@
       "end_ms": 6417920,
       "source_event_index": 1070,
       "start_ms": 6410320,
-      "text": "把所有完整轨迹都展开。Google 在 2023 年或 2024 年"
+      "text": "不必把所有这些轨迹都展开。Google 有一些研究是在"
     },
     {
       "end_ms": 6423040,
       "source_event_index": 1071,
       "start_ms": 6417920,
-      "text": "做过一些研究，尝试把树结构引入推理过程。"
+      "text": "2023 年或 2024 年进行的，他们尝试把树结构应用于推理。"
     },
     {
       "end_ms": 6427440,
@@ -8760,19 +8779,19 @@
       "end_ms": 8658960,
       "source_event_index": 1458,
       "start_ms": 8651680,
-      "text": "把困惑度大幅降下来。此外，它现在在执行几乎任何实验方面"
+      "text": "像 LLM 或围棋这样的分类问题上，大幅降低困惑度。此外，它现在也很擅长"
     },
     {
       "end_ms": 8661760,
       "source_event_index": 1459,
       "start_ms": 8658960,
-      "text": "也表现得极其出色。我自己写了一个叫Experiment的"
+      "text": "执行几乎任何实验。我有一个 Claude Skill，"
     },
     {
       "end_ms": 8666880,
       "source_event_index": 1460,
       "start_ms": 8661760,
-      "text": "Claude Skill，只要告诉它我想画什么图就行。"
+      "text": "是我自己写的，叫 Experiment；我只要描述想让它画什么图就行。"
     },
     {
       "end_ms": 8670800,

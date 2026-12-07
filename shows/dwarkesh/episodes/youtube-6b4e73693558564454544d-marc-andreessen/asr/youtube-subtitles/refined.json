@@ -5344,9 +5344,23 @@
     "model_revision": null,
     "model_version_visibility": "not-exposed",
     "payload_path": "shows/dwarkesh/episodes/youtube-6b4e73693558564454544d-marc-andreessen/translation.zh-CN.json",
-    "payload_sha256": "a992630041664bd0476d50711b6501c2785707773963f8a46b7cf61eeb68def8",
+    "payload_sha256": "a0b58cbb98ac324c8dd2c86cfc2b551200efe25ee76306823f01c0ec2fadd992",
     "rendered_path": "shows/dwarkesh/episodes/youtube-6b4e73693558564454544d-marc-andreessen/transcript.zh-CN.md",
-    "rendered_sha256": "b8f5127c7edb652dd887723aebf65d2b6a2cbd8b340af6d13089518970dd34c9",
+    "rendered_sha256": "2baed8b6dfb3af2171202a61959ac77b235493abf9bcd8e2a0135470cd5b4a75",
+    "revisions": [
+      {
+        "engine": "codex-subagent",
+        "generated_at": "2026-12-07T18:46:11Z",
+        "model": "gpt-6-luna",
+        "model_revision": null,
+        "model_version_visibility": "not-exposed",
+        "source_event_indices": [
+          741,
+          742,
+          743
+        ]
+      }
+    ],
     "source_payload_sha256": "62c07423921047a4e41c4ee4d41246da3190c74a512e8090b9a33014b2f0c88a",
     "source_transcript_sha256": "a60dd2cae3d74c629ee1dce6a1b7e801778c79f80462d62d353f55d29cc21166",
     "track_type": "subagent-machine-translation"

@@ -6,6 +6,21 @@
   "model": "gemini-4-neon-medium",
   "model_revision": null,
   "model_version_visibility": "not-exposed",
+  "revisions": [
+    {
+      "engine": "codex-subagent",
+      "generated_at": "2026-12-07T18:47:06Z",
+      "model": "gpt-6-luna",
+      "model_revision": null,
+      "model_version_visibility": "not-exposed",
+      "source_event_indices": [
+        566,
+        567,
+        568,
+        569
+      ]
+    }
+  ],
   "schema_version": 1,
   "segments": [
     {
@@ -3408,25 +3423,25 @@
       "end_ms": 3267200,
       "source_event_index": 566,
       "start_ms": 3262240,
-      "text": "药物本身无效，没有疗效。我在《充满爱意的优雅机器》（Machines of Loving Grace）中就提出过完全相同的观点，"
+      "text": "药物不起作用，没有疗效。我提出过完全相同的观点，见《Machines of"
     },
     {
       "end_ms": 3270160,
       "source_event_index": 567,
       "start_ms": 3267200,
-      "text": "我说临床试验的速度会比我们习惯的快得多，"
+      "text": "Loving Grace》。我说临床试验会快得多，"
     },
     {
       "end_ms": 3275760,
       "source_event_index": 568,
       "start_ms": 3270160,
-      "text": "但不会无限快。好吧，那假设需要一年时间"
+      "text": "比我们习惯的快得多，但不会无限快。好吧，假设还要花一年时间来让"
     },
     {
       "end_ms": 3279040,
       "source_event_index": 569,
       "start_ms": 3275760,
-      "text": "临床试验才能跑出结果，让你从中获得营收并研发更多药物。"
+      "text": "临床试验得出结果，这样你就能从中获得收入并研发更多药物。"
     },
     {
       "end_ms": 3282400,

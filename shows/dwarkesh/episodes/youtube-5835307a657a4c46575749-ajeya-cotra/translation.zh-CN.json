@@ -6,19 +6,52 @@
   "model": "gemini-4-neon-medium",
   "model_revision": null,
   "model_version_visibility": "not-exposed",
+  "revisions": [
+    {
+      "engine": "codex-subagent",
+      "generated_at": "2026-12-07T18:46:11Z",
+      "model": "gpt-6-luna",
+      "model_revision": null,
+      "model_version_visibility": "not-exposed",
+      "source_event_indices": [
+        0,
+        1,
+        99,
+        100,
+        101,
+        102,
+        307,
+        308,
+        334,
+        335,
+        468,
+        469,
+        896,
+        897,
+        898,
+        1540,
+        1541,
+        1542,
+        1543,
+        1544,
+        1545,
+        1546
+      ]
+    }
+  ],
   "schema_version": 1,
   "segments": [
     {
       "end_ms": 3920,
       "source_event_index": 0,
       "start_ms": 80,
-      "text": "今天，我和 Ajeya Cotra 聊天，她是 METR 与 Redwood Research 联合发布的一项独立"
+      "text": "今天我和 Ajeya Cotra 聊天。她是一个独立……调查的作者之一，"
     },
     {
       "end_ms": 8160,
       "source_event_index": 1,
       "start_ms": 3920,
-      "text": "调查报告的作者之一，这项调查针对的是那群"
+      "text": "这项调查由 METR 和 Redwood Research 发布，研究的是那群"
     },
     {
       "end_ms": 12000,
@@ -606,25 +639,25 @@
       "end_ms": 512800,
       "source_event_index": 99,
       "start_ms": 506080,
-      "text": "有人对我们——或者至少是对我——谈论 Hugging Face 报告中"
+      "text": "有人对我们——或者至少对我——谈论这件事的方式提出异议，"
     },
     {
       "end_ms": 518640,
       "source_event_index": 100,
       "start_ms": 512800,
-      "text": "所发生事件的方式提出了一种反对意见，认为我们把 AI 过度拟人化了。"
+      "text": "认为我们把 Hugging Face 报告中发生的事过度拟人化了。"
     },
     {
       "end_ms": 522640,
       "source_event_index": 101,
       "start_ms": 519680,
-      "text": "我来念几段原话，看看这些 AI 在这个绊线计划中是如何看待自己"
+      "text": "我来念几段原话，看看这些 AI 如何看待它们"
     },
     {
       "end_ms": 527040,
       "source_event_index": 102,
       "start_ms": 522640,
-      "text": "所做的事情的。你想念一下这段引用吗？"
+      "text": "在这套绊线计划中所做的事。你想读一下这段引文吗？"
     },
     {
       "end_ms": 536400,
@@ -1854,13 +1887,13 @@
       "end_ms": 1567600,
       "source_event_index": 307,
       "start_ms": 1563280,
-      "text": "在某些情况下，因为它们是从 OpenAI 的服务器向 Hugging Face 发请求的，"
+      "text": "在某些情况下，它们被当成机器人拒绝访问，因为它们"
     },
     {
       "end_ms": 1572720,
       "source_event_index": 308,
       "start_ms": 1567600,
-      "text": "所以被当成机器人拦截了。于是它们开始想办法排查解决。"
+      "text": "从 OpenAI 服务器向 Hugging Face 发送请求。于是它们试图排查这个问题。"
     },
     {
       "end_ms": 1577680,
@@ -2016,13 +2049,13 @@
       "end_ms": 1723120,
       "source_event_index": 334,
       "start_ms": 1717040,
-      "text": "其中有一小部分可能确实动过偷标准答案的念头。但你刚才提到的"
+      "text": "其中一些可能想过答案密钥。但 PHASEONE[big] 这个智能体，"
     },
     {
       "end_ms": 1727680,
       "source_event_index": 335,
       "start_ms": 1723120,
-      "text": "那个协调了诸多宏大工作流的智能体 PHASEONE[big]，"
+      "text": "也就是你提到的那个，协调了许多雄心勃勃的工作流活动。"
     },
     {
       "end_ms": 1734720,
@@ -2820,13 +2853,13 @@
       "end_ms": 2458960,
       "source_event_index": 468,
       "start_ms": 2453440,
-      "text": "跨越了好几代模型，最终不仅导致了像 Hugging Face 这样的外部服务被黑，"
+      "text": "跨越好几代模型，最终导致被攻破的不只是一个外部"
     },
     {
       "end_ms": 2465120,
       "source_event_index": 469,
       "start_ms": 2458960,
-      "text": "还导致 OpenAI 自身的基础设施遭到攻破。"
+      "text": "服务，比如 Hugging Face，还包括 OpenAI 自身的基础设施。"
     },
     {
       "end_ms": 2473280,
@@ -5388,19 +5421,19 @@
       "end_ms": 4681920,
       "source_event_index": 896,
       "start_ms": 4679040,
-      "text": "这听起来和它们在攻击Hugging Face时管理各个通道的复杂程度"
+      "text": "这听起来几乎和它们在攻击中管理各条通道一样复杂，"
     },
     {
       "end_ms": 4687680,
       "source_event_index": 897,
       "start_ms": 4681920,
-      "text": "差不多。它们完全有能力说：“你先去干这个，"
+      "text": "攻击目标是 Hugging Face。它们能够说：“你去做这件事，"
     },
     {
       "end_ms": 4690880,
       "source_event_index": 898,
       "start_ms": 4687680,
-      "text": "其他智能体先等着。”它们当时就是这么协调的。"
+      "text": "其他智能体会等着。”它们就是这样协调的。"
     },
     {
       "end_ms": 4695040,
@@ -9252,43 +9285,43 @@
       "end_ms": 8314479,
       "source_event_index": 1540,
       "start_ms": 8305439,
-      "text": "所以我认为，远比这更令人担忧的事情大概率还会发生，但在为时已晚之前，"
+      "text": "所以我认为，今后很可能会发生更令人担忧的事情，但它们或许永远不会像这次这样"
     },
     {
       "end_ms": 8319839,
       "source_event_index": 1541,
       "start_ms": 8314479,
-      "text": "我们或许再也看不到像这次这么清晰的局面了。再次说一句，你太谦虚了，不会自己提这件事，"
+      "text": "清晰，至少不会在为时已晚之前清晰。再次说，你太谦虚了，不会自己提这点，"
     },
     {
       "end_ms": 8325840,
       "source_event_index": 1542,
       "start_ms": 8319840,
-      "text": "但实际上，如果不是你和Hjalmar以及Ryan在你们做的这次调查中"
+      "text": "但如果不是你和"
     },
     {
       "end_ms": 8334240,
       "source_event_index": 1543,
       "start_ms": 8325840,
-      "text": "抓住了那第三次深入追查的机会，而且恰好你们的技术能力"
+      "text": "Hjalmar 和 Ryan 在你们的调查中抓住了第三次机会，而且"
     },
     {
       "end_ms": 8340800,
       "source_event_index": 1544,
       "start_ms": 8334880,
-      "text": "和各种条件都契合到位，才得以完成这次调查，"
+      "text": "你们的技术能力以及其他条件恰好配合到位，使你们能够完成"
     },
     {
       "end_ms": 8346000,
       "source_event_index": 1545,
       "start_ms": 8340800,
-      "text": "事后我们才能理解并还原出这套可解析的图谋——否则即便这次事件也很可能根本不会被看清。"
+      "text": "这次调查。事后看来，我们能理解并还原这套可解析的图谋之类的。"
     },
     {
       "end_ms": 8349359,
       "source_event_index": 1546,
       "start_ms": 8346000,
-      "text": "我们竟然真的收到了这个警示信号，其实带有某种偶然性。"
+      "text": "我们竟然真的收到了这样一个警示信号，确实有一定偶然性。"
     },
     {
       "end_ms": 8351519,

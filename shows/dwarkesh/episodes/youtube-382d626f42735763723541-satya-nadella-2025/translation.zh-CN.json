@@ -6,6 +6,24 @@
   "model": "gemini-4-neon-medium",
   "model_revision": null,
   "model_version_visibility": "not-exposed",
+  "revisions": [
+    {
+      "engine": "codex-subagent",
+      "generated_at": "2026-12-07T18:44:39Z",
+      "model": "gpt-6-luna",
+      "model_revision": null,
+      "model_version_visibility": "not-exposed",
+      "source_event_indices": [
+        215,
+        216,
+        245,
+        246,
+        475,
+        476,
+        477
+      ]
+    }
+  ],
   "schema_version": 1,
   "segments": [
     {
@@ -1302,13 +1320,13 @@
       "end_ms": 1186080,
       "source_event_index": 215,
       "start_ms": 1182240,
-      "text": "我换个方式来解释。你可以说我们在 VS Code 上份额很高，"
+      "text": "我换个说法。可以说，我们曾有很高的"
     },
     {
       "end_ms": 1192800,
       "source_event_index": 216,
       "start_ms": 1186080,
-      "text": "在 GitHub 代码仓库上份额也很高，那确实是个好市场。"
+      "text": "VS Code 份额；我们在 GitHub 代码仓库中的份额也很高，那是个不错的市场。"
     },
     {
       "end_ms": 1198480,
@@ -1482,13 +1500,13 @@
       "end_ms": 1352480,
       "source_event_index": 245,
       "start_ms": 1346080,
-      "text": "拿信息工作甚至编程来举例。事实上，现在 GitHub Copilot 里我最喜欢的设置之一"
+      "text": "拿信息工作甚至编程来举例。事实上，我最喜欢的设置之一是"
     },
     {
       "end_ms": 1358960,
       "source_event_index": 246,
       "start_ms": 1353520,
-      "text": "就叫“auto（自动）”，它会自动帮你做优化。"
+      "text": "GitHub Copilot 里的“auto（自动）”，它会自行优化。"
     },
     {
       "end_ms": 1364480,
@@ -2862,19 +2880,19 @@
       "end_ms": 2525760,
       "source_event_index": 475,
       "start_ms": 2521280,
-      "text": "我们迎来了 Mustafa，还有 Karen；我们有曾在 Gemini 2.5 主导大量"
+      "text": "Mustafa 即将加入，我们还有 Karen。Amar Subramanya 曾负责大量的"
     },
     {
       "end_ms": 2531200,
       "source_event_index": 476,
       "start_ms": 2525760,
-      "text": "后训练工作的 Amar Subramanya，他现在就在微软；还有曾在 DeepMind 主导大量"
+      "text": "Gemini 2.5 后训练工作，现在他在微软。Nando 曾负责大量多媒体"
     },
     {
       "end_ms": 2535760,
       "source_event_index": 477,
       "start_ms": 2531200,
-      "text": "多媒体研究工作的 Nando，也在我们这里。我们一定会建成一支世界级团队。"
+      "text": "研究工作，也在这里。我们会组建一支世界级团队。"
     },
     {
       "end_ms": 2539200,

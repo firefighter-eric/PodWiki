@@ -6,6 +6,20 @@
   "model": "gemini-4-neon-medium",
   "model_revision": null,
   "model_version_visibility": "not-exposed",
+  "revisions": [
+    {
+      "engine": "codex-subagent",
+      "generated_at": "2026-12-07T18:48:21Z",
+      "model": "gpt-6-luna",
+      "model_revision": null,
+      "model_version_visibility": "not-exposed",
+      "source_event_indices": [
+        749,
+        750,
+        751
+      ]
+    }
+  ],
   "schema_version": 1,
   "segments": [
     {
@@ -4506,19 +4520,19 @@
       "end_ms": 4785040,
       "source_event_index": 749,
       "start_ms": 4777760,
-      "text": "MatX 试图做的事情或许是：采用类似 GPU 的、由 SRAM 环绕的较小脉动阵列结构，"
+      "text": "人们可能会预期 MatX 尝试采用类似 GPU 的、更小的脉动阵列结构，"
     },
     {
       "end_ms": 4795840,
       "source_event_index": 750,
       "start_ms": 4785760,
-      "text": "同时把 SM 里为了兼容 CUDA 架构而不得不保留、"
+      "text": "脉动阵列周围由 SRAM 环绕，同时确保你需要的那些东西"
     },
     {
       "end_ms": 4803200,
       "source_event_index": 751,
       "start_ms": 4795840,
-      "text": "却占去大片面积的那些东西全都舍弃掉。"
+      "text": "放在 SM 中、用来支持 CUDA 架构的——这些东西占去不少面积——都可以舍弃。"
     },
     {
       "end_ms": 4809440,

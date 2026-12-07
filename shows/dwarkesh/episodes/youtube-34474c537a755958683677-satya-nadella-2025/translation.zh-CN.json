@@ -6,6 +6,19 @@
   "model": "gemini-4-neon-medium",
   "model_revision": null,
   "model_version_visibility": "not-exposed",
+  "revisions": [
+    {
+      "engine": "codex-subagent",
+      "generated_at": "2026-12-07T18:44:39Z",
+      "model": "gpt-6-luna",
+      "model_revision": null,
+      "model_version_visibility": "not-exposed",
+      "source_event_indices": [
+        108,
+        109
+      ]
+    }
+  ],
   "schema_version": 1,
   "segments": [
     {
@@ -660,13 +673,13 @@
       "end_ms": 715360,
       "source_event_index": 108,
       "start_ms": 708520,
-      "text": "我喜欢进入潜在市场规模（TAM）巨大、但你不必承担赢家通吃风险的赛道。"
+      "text": "我喜欢进入潜在市场规模（TAM）很大的类别，在这些市场里你不必承担某种风险，"
     },
     {
       "end_ms": 723760,
       "source_event_index": 109,
       "start_ms": 715360,
-      "text": "最理想的状态，是身处一个能容纳好几位赢家的大市场，"
+      "text": "即整个市场赢家通吃的风险。最理想的状态，是身处一个能容纳好几位赢家的大市场，"
     },
     {
       "end_ms": 732120,

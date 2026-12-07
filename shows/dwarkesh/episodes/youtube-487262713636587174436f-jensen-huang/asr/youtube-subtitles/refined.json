@@ -6646,9 +6646,23 @@
     "model_revision": null,
     "model_version_visibility": "not-exposed",
     "payload_path": "shows/dwarkesh/episodes/youtube-487262713636587174436f-jensen-huang/translation.zh-CN.json",
-    "payload_sha256": "72a878dc65ced7015f826bf1eb13fdb3686cc96ce1620cd0ab7f685cf539d0da",
+    "payload_sha256": "78085afc8b01a9328af742af4f9dd1de05f7d38ba090d4793dc443409bdea65c",
     "rendered_path": "shows/dwarkesh/episodes/youtube-487262713636587174436f-jensen-huang/transcript.zh-CN.md",
-    "rendered_sha256": "8c9cb4400c1791066e1e8ec954979b7a0d0c5ccd1ed7b9c149e4501562c6e542",
+    "rendered_sha256": "8264195ce9230067eadd2ba592e6b7c376b589df18384c823c31d878bbce6b12",
+    "revisions": [
+      {
+        "engine": "codex-subagent",
+        "generated_at": "2026-12-07T18:45:59Z",
+        "model": "gpt-6-luna",
+        "model_revision": null,
+        "model_version_visibility": "not-exposed",
+        "source_event_indices": [
+          34,
+          35,
+          36
+        ]
+      }
+    ],
     "source_payload_sha256": "7fe07d6d9b9f8bb75db6de0bd2913c05e494e0cc00e86f501e30d23887081bbb",
     "source_transcript_sha256": "1db6d16308d7766e3e33aa49efd4cdb4462f053f8ab2ea966f49e79435445e7e",
     "track_type": "subagent-machine-translation"

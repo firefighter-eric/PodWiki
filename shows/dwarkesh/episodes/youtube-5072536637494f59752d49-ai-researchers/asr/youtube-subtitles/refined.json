@@ -7420,9 +7420,27 @@
     "model_revision": null,
     "model_version_visibility": "not-exposed",
     "payload_path": "shows/dwarkesh/episodes/youtube-5072536637494f59752d49-ai-researchers/translation.zh-CN.json",
-    "payload_sha256": "7b00a77e92ebdc73a3f9331f2ea412321fa4ef8c2a82da37d8a38a09c5b0f9a2",
+    "payload_sha256": "08ecbcd3898e92a8c08dff7ac736fbe4ff0b0158b46280972cff64e2ead72d9f",
     "rendered_path": "shows/dwarkesh/episodes/youtube-5072536637494f59752d49-ai-researchers/transcript.zh-CN.md",
-    "rendered_sha256": "1844a6a9381e32abbe486f97ca86c97c805f2597f8c6c0449812111d1405a4f6",
+    "rendered_sha256": "55044b6bb13eb8f68947cd288ebcc52562a01f2c1b8f810fac11b67ad267d5fb",
+    "revisions": [
+      {
+        "engine": "codex-subagent",
+        "generated_at": "2026-12-07T18:45:59Z",
+        "model": "gpt-6-luna",
+        "model_revision": null,
+        "model_version_visibility": "not-exposed",
+        "source_event_indices": [
+          499,
+          500,
+          501,
+          840,
+          841,
+          1148,
+          1149
+        ]
+      }
+    ],
     "source_payload_sha256": "164758c0f3c312d493b7fbe601e1683e405ba43db20c69b4d33709326f6bf6a4",
     "source_transcript_sha256": "35d2d6d57e375e0e55a3272c189f4bf6357e0e0e86b58549d5321e3ef30b9e75",
     "track_type": "subagent-machine-translation"

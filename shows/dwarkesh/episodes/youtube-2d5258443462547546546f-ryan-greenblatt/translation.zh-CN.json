@@ -6,6 +6,23 @@
   "model": "gemini-4-neon-medium",
   "model_revision": null,
   "model_version_visibility": "not-exposed",
+  "revisions": [
+    {
+      "engine": "codex-subagent",
+      "generated_at": "2026-12-07T18:46:11Z",
+      "model": "gpt-6-luna",
+      "model_revision": null,
+      "model_version_visibility": "not-exposed",
+      "source_event_indices": [
+        452,
+        453,
+        454,
+        888,
+        889,
+        890
+      ]
+    }
+  ],
   "schema_version": 1,
   "segments": [
     {
@@ -2724,19 +2741,19 @@
       "end_ms": 2125600,
       "source_event_index": 452,
       "start_ms": 2122000,
-      "text": "你指出的是，自 2023 或 2024 年以来，每 token 的价格其实并没有上涨"
+      "text": "你指出的是，每个 token 的价格并没有上涨"
     },
     {
       "end_ms": 2130720,
       "source_event_index": 453,
       "start_ms": 2125600,
-      "text": "太多。GPT-4 当时大概是，我记不清了，"
+      "text": "那么多，自 2024 年或 2023 年以来。GPT-4 的价格我记不清了，"
     },
     {
       "end_ms": 2135040,
       "source_event_index": 454,
       "start_ms": 2130720,
-      "text": "每百万输出 token 30 美元左右？而 Mythos 大概是每百万输出 token 50 美元。"
+      "text": "大概是每百万输出 token 30 美元？Mythos 大约是每百万输出 token 50 美元。"
     },
     {
       "end_ms": 2141120,
@@ -5340,19 +5357,19 @@
       "end_ms": 4167360,
       "source_event_index": 888,
       "start_ms": 4163040,
-      "text": "我不确定在算力和数据保持不变的情况下，你能不能在"
+      "text": "我不确定在算力和数据保持不变的情况下，从 GPT-3 到 Mythos 的跃迁能否在"
     },
     {
       "end_ms": 4172800,
       "source_event_index": 889,
       "start_ms": 4167360,
-      "text": "一年内实现从 GPT-3 到 Mythos 的跨越，但就算只有一半的速度。哪怕我们只是靠 AI 研发维持当前"
+      "text": "一年内实现。但假设只有一半的速度。即便我们能延续目前的"
     },
     {
       "end_ms": 4179760,
       "source_event_index": 890,
       "start_ms": 4172800,
-      "text": "的 AI 进步轨迹，五到十年后的景象也会疯狂得难以想象，"
+      "text": "AI 研发所带来的进步轨迹，五到十年后的景象也会疯狂得难以想象，"
     },
     {
       "end_ms": 4184560,

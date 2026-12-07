@@ -6,6 +6,19 @@
   "model": "gemini-4-neon-medium",
   "model_revision": null,
   "model_version_visibility": "not-exposed",
+  "revisions": [
+    {
+      "engine": "codex-subagent",
+      "generated_at": "2026-12-07T18:43:48Z",
+      "model": "gpt-6-luna",
+      "model_revision": null,
+      "model_version_visibility": "not-exposed",
+      "source_event_indices": [
+        146,
+        147
+      ]
+    }
+  ],
   "schema_version": 1,
   "segments": [
     {
@@ -888,13 +901,13 @@
       "end_ms": 820080,
       "source_event_index": 146,
       "start_ms": 814560,
-      "text": "投稿正如潮水般涌入。现在能用AI生成各种东西固然很棒，"
+      "text": "投稿正大量涌入期刊。现在能生成各种各样的"
     },
     {
       "end_ms": 825680,
       "source_event_index": 147,
       "start_ms": 820080,
-      "text": "但这意味着科学的其他环节必须跟上："
+      "text": "AI 内容固然很好，但这意味着科学的其他环节必须跟上："
     },
     {
       "end_ms": 833840,

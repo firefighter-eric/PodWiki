@@ -6,6 +6,20 @@
   "model": "gemini-4-neon-medium",
   "model_revision": null,
   "model_version_visibility": "not-exposed",
+  "revisions": [
+    {
+      "engine": "codex-subagent",
+      "generated_at": "2026-12-07T18:46:11Z",
+      "model": "gpt-6-luna",
+      "model_revision": null,
+      "model_version_visibility": "not-exposed",
+      "source_event_indices": [
+        741,
+        742,
+        743
+      ]
+    }
+  ],
   "schema_version": 1,
   "segments": [
     {
@@ -4458,19 +4472,19 @@
       "end_ms": 3955440,
       "source_event_index": 741,
       "start_ms": 3949920,
-      "text": "你可能年纪太小了——从社交媒体大约 2001 年诞生，到 2011、2012 年左右基本"
+      "text": "你可能年纪太小，不记得了。从社交媒体刚出现到成为主流之间，"
     },
     {
       "end_ms": 3961080,
       "source_event_index": 742,
       "start_ms": 3955440,
-      "text": "成为主流，这整整十年间，社交媒体一直面临着铺天盖地的批评，"
+      "text": "大约是 2001 年到 2011、2012 年，那十年里一直有一股压倒性的批评声音，"
     },
     {
       "end_ms": 3965100,
       "source_event_index": 743,
       "start_ms": 3961080,
-      "text": "正如我爱调侃的，全是来自“所有聪明人”的铺天盖地的批评。"
+      "text": "正如我常说的，批评几乎都来自“聪明人”。"
     },
     {
       "end_ms": 3972060,
