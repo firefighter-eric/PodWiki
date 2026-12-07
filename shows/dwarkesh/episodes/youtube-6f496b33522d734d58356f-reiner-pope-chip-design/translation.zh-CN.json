@@ -1,0 +1,4552 @@
+{
+  "engine": "antigravity-subagent",
+  "generated_at": "2026-12-07T12:21:44Z",
+  "kind": "podwiki-segment-translation",
+  "language": "zh-CN",
+  "model": "gemini-4-neon-medium",
+  "model_revision": null,
+  "model_version_visibility": "not-exposed",
+  "schema_version": 1,
+  "segments": [
+    {
+      "end_ms": 4880,
+      "source_event_index": 0,
+      "start_ms": 80,
+      "text": "我又和新兴 AI 芯片公司 MatX 的 CEO Reiner Pope 坐在一起了。"
+    },
+    {
+      "end_ms": 7440,
+      "source_event_index": 1,
+      "start_ms": 4880,
+      "text": "上次我们聊的是数据中心内部发生的事情。"
+    },
+    {
+      "end_ms": 10560,
+      "source_event_index": 2,
+      "start_ms": 7440,
+      "text": "今天我想弄明白 AI 芯片内部到底是怎么运作的。"
+    },
+    {
+      "end_ms": 13680,
+      "source_event_index": 3,
+      "start_ms": 10560,
+      "text": "芯片究竟是如何工作的？顺便做个利益披露："
+    },
+    {
+      "end_ms": 19440,
+      "source_event_index": 4,
+      "start_ms": 13680,
+      "text": "我是 MatX 的天使投资人，所以希望你们设计出了一颗好芯片。"
+    },
+    {
+      "end_ms": 25840,
+      "source_event_index": 5,
+      "start_ms": 19440,
+      "text": "我也希望如此。我会从芯片设计最底层的最小基本单元讲起，然后一步步"
+    },
+    {
+      "end_ms": 30880,
+      "source_event_index": 6,
+      "start_ms": 25840,
+      "text": "搭建起一颗真正量产的芯片，讲清楚它由哪些组件构成。"
+    },
+    {
+      "end_ms": 36480,
+      "source_event_index": 7,
+      "start_ms": 30880,
+      "text": "在芯片的最底层，我们打交道的基本原语是逻辑门，"
+    },
+    {
+      "end_ms": 42640,
+      "source_event_index": 8,
+      "start_ms": 37120,
+      "text": "也就是与（AND）、或（OR）、非（NOT）这类非常简单的元件。它们之间通过导线连接，而这些导线必须"
+    },
+    {
+      "end_ms": 50080,
+      "source_event_index": 9,
+      "start_ms": 42640,
+      "text": "以金属走线的形式物理布设在芯片上。AI 芯片最核心的计算任务"
+    },
+    {
+      "end_ms": 54720,
+      "source_event_index": 10,
+      "start_ms": 50080,
+      "text": "是矩阵乘法。而在矩阵乘法内部，最基本的计算原语"
+    },
+    {
+      "end_ms": 61680,
+      "source_event_index": 11,
+      "start_ms": 54720,
+      "text": "是对成对数字执行乘加运算（multiply-accumulate）。我们先手动演示一遍这个计算"
+    },
+    {
+      "end_ms": 67280,
+      "source_event_index": 12,
+      "start_ms": 61680,
+      "text": "是什么样子的，再由此推导出对应的电路应该长什么样。"
+    },
+    {
+      "end_ms": 77360,
+      "source_event_index": 13,
+      "start_ms": 68080,
+      "text": "最容易演示的例子，是用一个 4 位二进制数和另一个 4 位二进制数做乘加运算。"
+    },
+    {
+      "end_ms": 84080,
+      "source_event_index": 14,
+      "start_ms": 80240,
+      "text": "最清晰的底层原语其实是乘加运算。"
+    },
+    {
+      "end_ms": 100000,
+      "source_event_index": 15,
+      "start_ms": 84080,
+      "text": "也就是先把这两项相乘，然后再把结果加上一个 8 位二进制数。"
+    },
+    {
+      "end_ms": 107840,
+      "source_event_index": 16,
+      "start_ms": 100560,
+      "text": "能插一句澄清一下吗？为什么这是计算机内部"
+    },
+    {
+      "end_ms": 113600,
+      "source_event_index": 17,
+      "start_ms": 109280,
+      "text": "各种计算最自然的原语？有几个原因。"
+    },
+    {
+      "end_ms": 120960,
+      "source_event_index": 18,
+      "start_ms": 115280,
+      "text": "它确实更高效一点，但之所以对 AI 芯片格外自然，是因为如果"
+    },
+    {
+      "end_ms": 126400,
+      "source_event_index": 19,
+      "start_ms": 120960,
+      "text": "你看看矩阵乘法里发生了什么……简而言之，矩阵乘法是什么？"
+    },
+    {
+      "end_ms": 141520,
+      "source_event_index": 20,
+      "start_ms": 129200,
+      "text": "它就是对 i、j、k 三重循环，计算 output[i,"
+    },
+    {
+      "end_ms": 156080,
+      "source_event_index": 21,
+      "start_ms": 141520,
+      "text": "k] += input[i, j] × other_input[j, k]。矩阵乘法的每一步都在执行"
+    },
+    {
+      "end_ms": 160640,
+      "source_event_index": 22,
+      "start_ms": 156080,
+      "text": "一次乘加运算。另一个观察是，"
+    },
+    {
+      "end_ms": 165520,
+      "source_event_index": 23,
+      "start_ms": 160640,
+      "text": "累加步骤的精度几乎总是高于乘法步骤的精度。"
+    },
+    {
+      "end_ms": 169840,
+      "source_event_index": 24,
+      "start_ms": 165520,
+      "text": "这是 AI 芯片特有的情况。你相乘的是低精度数字，"
+    },
+    {
+      "end_ms": 174240,
+      "source_event_index": 25,
+      "start_ms": 169840,
+      "text": "但做累加时误差会迅速累积，所以累加环节需要更高的精度。"
+    },
+    {
+      "end_ms": 178240,
+      "source_event_index": 26,
+      "start_ms": 174240,
+      "text": "这就是为什么我们这里选用 4 位二进制乘法搭配 8 位二进制加法。"
+    },
+    {
+      "end_ms": 181440,
+      "source_event_index": 27,
+      "start_ms": 178240,
+      "text": "我确认一下自己理解得对不对。这可以从两个角度理解。"
+    },
+    {
+      "end_ms": 186000,
+      "source_event_index": 28,
+      "start_ms": 181440,
+      "text": "一个是累加出来的数值会比输入值更大。"
+    },
+    {
+      "end_ms": 190800,
+      "source_event_index": 29,
+      "start_ms": 186000,
+      "text": "另一个是，如果换成浮点数的话……"
+    },
+    {
+      "end_ms": 194160,
+      "source_event_index": 30,
+      "start_ms": 190800,
+      "text": "这部分对我来说没那么直观，不过背后的原理是不是一样的？"
+    },
+    {
+      "end_ms": 200400,
+      "source_event_index": 31,
+      "start_ms": 194160,
+      "text": "本质上确实是同一个原理。另外还有一个独立的原因：当你"
+    },
+    {
+      "end_ms": 203680,
+      "source_event_index": 32,
+      "start_ms": 200400,
+      "text": "把这么多数字加在一起时，因为参与求和的项非常多，就会有"
+    },
+    {
+      "end_ms": 208000,
+      "source_event_index": 33,
+      "start_ms": 203680,
+      "text": "大量舍入误差不断累积。而在乘法这一步，整条链路里只有"
+    },
+    {
+      "end_ms": 210560,
+      "source_event_index": 34,
+      "start_ms": 208000,
+      "text": "一次乘法，所以乘法环节并不会积累很多"
+    },
+    {
+      "end_ms": 213920,
+      "source_event_index": 35,
+      "start_ms": 210560,
+      "text": "舍入误差。为什么说是把一大堆数字加在一起？"
+    },
+    {
+      "end_ms": 219280,
+      "source_event_index": 36,
+      "start_ms": 213920,
+      "text": "这里看着只有两个数啊。因为这个求和要沿着 j 维度重复很多次。"
+    },
+    {
+      "end_ms": 224480,
+      "source_event_index": 37,
+      "start_ms": 219280,
+      "text": "任何误差都会不断累积。明白了。那如果手算，我们要怎么算这个式子？"
+    },
+    {
+      "end_ms": 228240,
+      "source_event_index": 38,
+      "start_ms": 225040,
+      "text": "人类手算通常会拆成两步来做，但其实我们可以用竖式长乘法"
+    },
+    {
+      "end_ms": 235760,
+      "source_event_index": 39,
+      "start_ms": 228240,
+      "text": "一步算完。先看乘法项，我们把"
+    },
+    {
+      "end_ms": 243120,
+      "source_event_index": 40,
+      "start_ms": 235760,
+      "text": "这个 4 位二进制数依次去乘另一个 4 位二进制数的每一个比特位。"
+    },
+    {
+      "end_ms": 248720,
+      "source_event_index": 41,
+      "start_ms": 243120,
+      "text": "我们把它写出来。首先，用 1001 乘以这一位。"
+    },
+    {
+      "end_ms": 254800,
+      "source_event_index": 42,
+      "start_ms": 250240,
+      "text": "结果就是它本身。接着左移一位，"
+    },
+    {
+      "end_ms": 260720,
+      "source_event_index": 43,
+      "start_ms": 254800,
+      "text": "乘以 0，得到一个全 0 的数。"
+    },
+    {
+      "end_ms": 268800,
+      "source_event_index": 44,
+      "start_ms": 260720,
+      "text": "再左移一位去乘这个 1，得到 1001。"
+    },
+    {
+      "end_ms": 273440,
+      "source_event_index": 45,
+      "start_ms": 268800,
+      "text": "最后算最高位，同样得到一个全 0 的数。"
+    },
+    {
+      "end_ms": 282960,
+      "source_event_index": 46,
+      "start_ms": 277120,
+      "text": "这样乘法就产生了一组需要相加的项。"
+    },
+    {
+      "end_ms": 290160,
+      "source_event_index": 47,
+      "start_ms": 283920,
+      "text": "既然本来就要做求和，干脆把累加器里原本的那个数也一并加进来。"
+    },
+    {
+      "end_ms": 300000,
+      "source_event_index": 48,
+      "start_ms": 290160,
+      "text": "我们直接把它抄过来。这就是我们要算的总和。"
+    },
+    {
+      "end_ms": 302720,
+      "source_event_index": 49,
+      "start_ms": 300000,
+      "text": "这相当于一个五路求和。"
+    },
+    {
+      "end_ms": 312160,
+      "source_event_index": 50,
+      "start_ms": 307520,
+      "text": "走到这个中间步骤，我们用到了哪些逻辑门？"
+    },
+    {
+      "end_ms": 316960,
+      "source_event_index": 51,
+      "start_ms": 312160,
+      "text": "我们需要生成全部 16 个部分积（partial products）。"
+    },
+    {
+      "end_ms": 323920,
+      "source_event_index": 52,
+      "start_ms": 317920,
+      "text": "怎么生成其中一个部分积？就拿这里的这个 1 举例。"
+    },
+    {
+      "end_ms": 330720,
+      "source_event_index": 53,
+      "start_ms": 326080,
+      "text": "它是用这边的这一位乘以那边的这一位得到的。"
+    },
+    {
+      "end_ms": 335600,
+      "source_event_index": 54,
+      "start_ms": 331440,
+      "text": "用一个与门（AND gate）就能实现。只有当这一位"
+    },
+    {
+      "end_ms": 337920,
+      "source_event_index": 55,
+      "start_ms": 335600,
+      "text": "是 1 且那一位也是 1 时，结果才是 1。只要其中任意一位是 0，"
+    },
+    {
+      "end_ms": 345600,
+      "source_event_index": 56,
+      "start_ms": 337920,
+      "text": "0 乘以任何数都是 0。为了生成所有这些部分积，我们一共"
+    },
+    {
+      "end_ms": 350880,
+      "source_event_index": 57,
+      "start_ms": 345600,
+      "text": "消耗了 16 个与门。推而广之，"
+    },
+    {
+      "end_ms": 366560,
+      "source_event_index": 58,
+      "start_ms": 350880,
+      "text": "如果是 p 位乘以 q 位，就需要 p × q 个与门。"
+    },
+    {
+      "end_ms": 375040,
+      "source_event_index": 59,
+      "start_ms": 370160,
+      "text": "最后把它们加起来。绝大部分工作量都在求和这一步。"
+    },
+    {
+      "end_ms": 380480,
+      "source_event_index": 60,
+      "start_ms": 375680,
+      "text": "我来介绍一下这里用到的另一种逻辑门。"
+    },
+    {
+      "end_ms": 383200,
+      "source_event_index": 61,
+      "start_ms": 380480,
+      "text": "与门几乎是芯片上最简单的逻辑门，"
+    },
+    {
+      "end_ms": 390480,
+      "source_event_index": 62,
+      "start_ms": 383200,
+      "text": "也是体积几乎最小的。而在另一端，你通常会用到的最大逻辑门"
+    },
+    {
+      "end_ms": 399040,
+      "source_event_index": 63,
+      "start_ms": 390480,
+      "text": "叫做全加器（full adder）。如果你是做软件出身的，可能会以为"
+    },
+    {
+      "end_ms": 403680,
+      "source_event_index": 64,
+      "start_ms": 399040,
+      "text": "全加器是把两个 32 位数字加在一起的。但在这里，它只是把三个 1 位"
+    },
+    {
+      "end_ms": 408320,
+      "source_event_index": 65,
+      "start_ms": 403680,
+      "text": "二进制数加在一起，比如把 0、1 和 1 相加。"
+    },
+    {
+      "end_ms": 414320,
+      "source_event_index": 66,
+      "start_ms": 410400,
+      "text": "把它们加起来，结果可能是 0、1、2 或 3，因此用二进制表示"
+    },
+    {
+      "end_ms": 418880,
+      "source_event_index": 67,
+      "start_ms": 414320,
+      "text": "只需要两位。它的输入是 3 位，"
+    },
+    {
+      "end_ms": 424960,
+      "source_event_index": 68,
+      "start_ms": 418880,
+      "text": "输出是 2 位。数字 2 用二进制表示就是 10。"
+    },
+    {
+      "end_ms": 437600,
+      "source_event_index": 69,
+      "start_ms": 426880,
+      "text": "这也被称为 3→2 压缩器（3-to-2 compressor），因为它接收 3 位输入，"
+    },
+    {
+      "end_ms": 439520,
+      "source_event_index": 70,
+      "start_ms": 437600,
+      "text": "输出 2 位结果。我确认一下自己听懂了："
+    },
+    {
+      "end_ms": 445200,
+      "source_event_index": 71,
+      "start_ms": 439520,
+      "text": "输入是 X、Y 两个值，再加上传进来的某个进位……"
+    },
+    {
+      "end_ms": 454320,
+      "source_event_index": 72,
+      "start_ms": 447120,
+      "text": "三个输入全都是同一个比特位上的数字，就像这里同一列里的三个比特。"
+    },
+    {
+      "end_ms": 461360,
+      "source_event_index": 73,
+      "start_ms": 455120,
+      "text": "至于两个输出，我这里画成纵向的，那边画成横向的，是为了对应"
+    },
+    {
+      "end_ms": 465920,
+      "source_event_index": 74,
+      "start_ms": 461360,
+      "text": "纵向和横向的排布。这表明同一列里的数字"
+    },
+    {
+      "end_ms": 470160,
+      "source_event_index": 75,
+      "start_ms": 465920,
+      "text": "处于相同的比特位，而相邻列处于不同的比特位。"
+    },
+    {
+      "end_ms": 476800,
+      "source_event_index": 76,
+      "start_ms": 470160,
+      "text": "这一位是进位输出（carry out），而这一位是本位和（sum）。所以如果全加器的输入是，比如说，"
+    },
+    {
+      "end_ms": 479280,
+      "source_event_index": 77,
+      "start_ms": 476800,
+      "text": "101，那么输出就是 10。如果是 111，输出就是 11。"
+    },
+    {
+      "end_ms": 486800,
+      "source_event_index": 78,
+      "start_ms": 479280,
+      "text": "如果是 000，就是 00。如果是 010，就还是 01。"
+    },
+    {
+      "end_ms": 489440,
+      "source_event_index": 79,
+      "start_ms": 486800,
+      "text": "明白了。对，它本质上就是数一下有几个 1，"
+    },
+    {
+      "end_ms": 497120,
+      "source_event_index": 80,
+      "start_ms": 489440,
+      "text": "然后用二进制写出来。这个电路正好捕捉了人类在按列求和时"
+    },
+    {
+      "end_ms": 504960,
+      "source_event_index": 81,
+      "start_ms": 497120,
+      "text": "自然会做的动作。我来演示一遍用全加器求和的"
+    },
+    {
+      "end_ms": 507840,
+      "source_event_index": 82,
+      "start_ms": 504960,
+      "text": "一次迭代过程。我这里的加法方式对人类来说"
+    },
+    {
+      "end_ms": 511760,
+      "source_event_index": 83,
+      "start_ms": 507840,
+      "text": "可能有点反直觉。人类通常是把一列加完后在脑子里"
+    },
+    {
+      "end_ms": 518160,
+      "source_event_index": 84,
+      "start_ms": 511760,
+      "text": "记住进位，但这里我们不在脑子里记，而是直接把进位明明白白写出来。"
+    },
+    {
+      "end_ms": 522160,
+      "source_event_index": 85,
+      "start_ms": 519120,
+      "text": "我们从最右边那一列往左算。"
+    },
+    {
+      "end_ms": 531360,
+      "source_event_index": 86,
+      "start_ms": 522160,
+      "text": "最右边一列把 1 和 1 相加，本位得到 0，向左产生一个进位 1。"
+    },
+    {
+      "end_ms": 539200,
+      "source_event_index": 87,
+      "start_ms": 531360,
+      "text": "我们对这对比特用了一次全加器电路，输出了一对比特。"
+    },
+    {
+      "end_ms": 544880,
+      "source_event_index": 88,
+      "start_ms": 539200,
+      "text": "现在对下一列做同样的操作。这一列有四个数，所以我们取"
+    },
+    {
+      "end_ms": 551520,
+      "source_event_index": 89,
+      "start_ms": 544880,
+      "text": "前三个放进全加器，输出一个 0 和一个 0。"
+    },
+    {
+      "end_ms": 558720,
+      "source_event_index": 90,
+      "start_ms": 552320,
+      "text": "它们的和是 00。这就是把全加器应用到这些比特上。"
+    },
+    {
+      "end_ms": 565840,
+      "source_event_index": 91,
+      "start_ms": 558720,
+      "text": "用掉的比特我就划掉，表示已经处理过了。"
+    },
+    {
+      "end_ms": 571200,
+      "source_event_index": 92,
+      "start_ms": 565840,
+      "text": "我们再往下算一点。拿这三个数相加，"
+    },
+    {
+      "end_ms": 576880,
+      "source_event_index": 93,
+      "start_ms": 571200,
+      "text": "得到一个 1 和一个 0。这三个数就处理完了。"
+    },
+    {
+      "end_ms": 584160,
+      "source_event_index": 94,
+      "start_ms": 576880,
+      "text": "再拿这三个数相加，得到一个 1 和一个 0，"
+    },
+    {
+      "end_ms": 591840,
+      "source_event_index": 95,
+      "start_ms": 584160,
+      "text": "这几个数也处理完了。可以这样理解：我面前有"
+    },
+    {
+      "end_ms": 597120,
+      "source_event_index": 96,
+      "start_ms": 591840,
+      "text": "一整张网格的数字需要相加。我就不断对里面的比特应用全加器，"
+    },
+    {
+      "end_ms": 603600,
+      "source_event_index": 97,
+      "start_ms": 597120,
+      "text": "每次从某一列消掉三个数，再写出两个数作为输出。"
+    },
+    {
+      "end_ms": 609200,
+      "source_event_index": 98,
+      "start_ms": 603600,
+      "text": "就这么一遍遍重复，直到最后只剩下单独一个数字。"
+    },
+    {
+      "end_ms": 630800,
+      "source_event_index": 99,
+      "start_ms": 616640,
+      "text": "这种方法叫做达达乘法器（Dadda multiplier）。这是用全加器实现"
+    },
+    {
+      "end_ms": 638400,
+      "source_event_index": 100,
+      "start_ms": 631520,
+      "text": "高面积效率乘法器的标准做法。我们来量化一下这个电路的规模，"
+    },
+    {
+      "end_ms": 643440,
+      "source_event_index": 101,
+      "start_ms": 638400,
+      "text": "这样心里有个概念，后面也方便对比。"
+    },
+    {
+      "end_ms": 649360,
+      "source_event_index": 102,
+      "start_ms": 644720,
+      "text": "我一共用了多少个全加器？最开始我有多少个比特？"
+    },
+    {
+      "end_ms": 657200,
+      "source_event_index": 103,
+      "start_ms": 650080,
+      "text": "有 16 个部分积，也就是这两组比特两两相乘得到的，"
+    },
+    {
+      "end_ms": 666480,
+      "source_event_index": 104,
+      "start_ms": 657200,
+      "text": "再加上我要加进来的 8 位累加数，一开始总共有 24 个比特。"
+    },
+    {
+      "end_ms": 674480,
+      "source_event_index": 105,
+      "start_ms": 666480,
+      "text": "最后我输出了 8 个比特。每一步我都划掉 3 个数，"
+    },
+    {
+      "end_ms": 680080,
+      "source_event_index": 106,
+      "start_ms": 674480,
+      "text": "再写出 2 个数作为结果。也就是说，每用一次全加器，"
+    },
+    {
+      "end_ms": 683840,
+      "source_event_index": 107,
+      "start_ms": 680080,
+      "text": "就能消掉 1 个比特。那一共用了多少个全加器？"
+    },
+    {
+      "end_ms": 688800,
+      "source_event_index": 108,
+      "start_ms": 683840,
+      "text": "必然是 24 减 8，所以这个电路里共有 16 个全加器。"
+    },
+    {
+      "end_ms": 694000,
+      "source_event_index": 109,
+      "start_ms": 690000,
+      "text": "这在一般情形下同样成立。整个电路里总共会有 p × q 个"
+    },
+    {
+      "end_ms": 698400,
+      "source_event_index": 110,
+      "start_ms": 694000,
+      "text": "全加器。我确认一下这个推导逻辑。"
+    },
+    {
+      "end_ms": 702407,
+      "source_event_index": 111,
+      "start_ms": 699520,
+      "text": "输入的 24 个比特是 p × q 加上 p + q。输出比特数正好是 p + q。"
+    },
+    {
+      "end_ms": 720080,
+      "source_event_index": 112,
+      "start_ms": 702407,
+      "text": "所以 (p × q + p + q) - (p + q) = p × q。没错。我觉得这也就解释了，"
+    },
+    {
+      "end_ms": 726400,
+      "source_event_index": 113,
+      "start_ms": 720720,
+      "text": "或者至少暗示了，我们选择乘加运算的第二个原因。"
+    },
+    {
+      "end_ms": 730960,
+      "source_event_index": 114,
+      "start_ms": 726400,
+      "text": "第一个原因是它正好出现在矩阵乘法中。"
+    },
+    {
+      "end_ms": 736080,
+      "source_event_index": 115,
+      "start_ms": 730960,
+      "text": "第二个原因是它得出了这么漂亮简洁的 p × q，代数关系非常干净。"
+    },
+    {
+      "end_ms": 742480,
+      "source_event_index": 116,
+      "start_ms": 737600,
+      "text": "我们已经把整个流程讲完了。我刚才走的每一个原子步骤"
+    },
+    {
+      "end_ms": 746640,
+      "source_event_index": 117,
+      "start_ms": 742480,
+      "text": "都会变成一个逻辑门，然后由导线连接起来。"
+    },
+    {
+      "end_ms": 751840,
+      "source_event_index": 118,
+      "start_ms": 746640,
+      "text": "比如我刚才用这三个输入算出这两个输出，如果把它映射到"
+    },
+    {
+      "end_ms": 758560,
+      "source_event_index": 119,
+      "start_ms": 751840,
+      "text": "物理器件上，就是会有导线把这三个信号连到同一个"
+    },
+    {
+      "end_ms": 766720,
+      "source_event_index": 120,
+      "start_ms": 758560,
+      "text": "逻辑门里，由它产生这两个输出。这就是 AI 芯片内部不同位宽下的"
+    },
+    {
+      "end_ms": 774000,
+      "source_event_index": 121,
+      "start_ms": 766720,
+      "text": "核心基本原语。接下来我们以此为基础往上搭建，"
+    },
+    {
+      "end_ms": 778000,
+      "source_event_index": 122,
+      "start_ms": 774000,
+      "text": "看看怎么用它来执行你可能需要的各种其他运算。"
+    },
+    {
+      "end_ms": 782800,
+      "source_event_index": 123,
+      "start_ms": 778000,
+      "text": "现在问这个可能有点早，不过每当英伟达公布某颗芯片"
+    },
+    {
+      "end_ms": 791120,
+      "source_event_index": 124,
+      "start_ms": 782800,
+      "text": "能做 X 个 FP4 运算，或者一半数量的 FP8 运算时，听起来好像这些电路是可以互换复用的，"
+    },
+    {
+      "end_ms": 797760,
+      "source_event_index": 125,
+      "start_ms": 791680,
+      "text": "并没有专门的 FP4 和 FP8 电路。但照你刚才画出来的样子，似乎"
+    },
+    {
+      "end_ms": 807440,
+      "source_event_index": 126,
+      "start_ms": 797760,
+      "text": "一旦映射到逻辑门里，你就必须有一套专门的 FP4 乘加电路，"
+    },
+    {
+      "end_ms": 813040,
+      "source_event_index": 127,
+      "start_ms": 807440,
+      "text": "再有一套专门的 FP8 累加电路。它们之间能“复用”吗？"
+    },
+    {
+      "end_ms": 817920,
+      "source_event_index": 128,
+      "start_ms": 813040,
+      "text": "按我刚才画的电路，它们其实不太容易复用。这实际上是设计芯片时"
+    },
+    {
+      "end_ms": 822560,
+      "source_event_index": 129,
+      "start_ms": 817920,
+      "text": "必须做出的核心权衡之一：FP4 和 FP8 各自要配多少？"
+    },
+    {
+      "end_ms": 827760,
+      "source_event_index": 130,
+      "start_ms": 822560,
+      "text": "有时我会从客户需求的角度来做这个决定。"
+    },
+    {
+      "end_ms": 835280,
+      "source_event_index": 131,
+      "start_ms": 827760,
+      "text": "另一个角度是让 FP4 和 FP8 的功耗预算保持一致。"
+    },
+    {
+      "end_ms": 842000,
+      "source_event_index": 132,
+      "start_ms": 835280,
+      "text": "当他们公布这些数字，恰好 FP4 算力是 FP8 的 2 倍时，"
+    },
+    {
+      "end_ms": 848320,
+      "source_event_index": 133,
+      "start_ms": 842000,
+      "text": "是因为他们给各种浮点格式分配了相等的芯片面积，"
+    },
+    {
+      "end_ms": 852160,
+      "source_event_index": 134,
+      "start_ms": 848320,
+      "text": "结果才刚好变成……？为什么比例正好是 2 倍？"
+    },
+    {
+      "end_ms": 858480,
+      "source_event_index": 135,
+      "start_ms": 853680,
+      "text": "一部分原因在于，它肯定不会严格等于芯片面积之比。"
+    },
+    {
+      "end_ms": 863520,
+      "source_event_index": 136,
+      "start_ms": 860400,
+      "text": "这背后还有数据搬运的原因。等我们聊到数据如何"
+    },
+    {
+      "end_ms": 868800,
+      "source_event_index": 137,
+      "start_ms": 864080,
+      "text": "进出存储器时，可以再回到这一点。从软件层面来看，有一点非常舒服，"
+    },
+    {
+      "end_ms": 872080,
+      "source_event_index": 138,
+      "start_ms": 868800,
+      "text": "那就是我可以把两个 4 位二进制数打包塞进"
+    },
+    {
+      "end_ms": 874640,
+      "source_event_index": 139,
+      "start_ms": 872080,
+      "text": "同一个 8 位二进制数的存储空间里。当我把它存回内存时，"
+    },
+    {
+      "end_ms": 884960,
+      "source_event_index": 140,
+      "start_ms": 876960,
+      "text": "芯片内部布线的总线宽度刚好能非常整齐地匹配这一点。"
+    },
+    {
+      "end_ms": 892160,
+      "source_event_index": 141,
+      "start_ms": 884960,
+      "text": "仔细一想，其实不止 2 倍。它占用的芯片面积听起来"
+    },
+    {
+      "end_ms": 900240,
+      "source_event_index": 142,
+      "start_ms": 894160,
+      "text": "是随位宽呈平方级增长的。所以更低的精度带来的收益"
+    },
+    {
+      "end_ms": 902960,
+      "source_event_index": 143,
+      "start_ms": 900240,
+      "text": "比你直觉上以为的还要大得多。这确实是一个非常关键的原因。"
+    },
+    {
+      "end_ms": 910640,
+      "source_event_index": 144,
+      "start_ms": 904160,
+      "text": "事实上，英伟达最近也做了调整。历史上，直到 B100 或"
+    },
+    {
+      "end_ms": 916400,
+      "source_event_index": 145,
+      "start_ms": 910640,
+      "text": "B200 为止，每把比特精度减半，FLOP 算力就翻一倍。"
+    },
+    {
+      "end_ms": 921680,
+      "source_event_index": 146,
+      "start_ms": 918160,
+      "text": "但正如你所说，由于这种平方级缩放关系，这个比例其实有点偏保守。"
+    },
+    {
+      "end_ms": 926480,
+      "source_event_index": 147,
+      "start_ms": 921680,
+      "text": "你本应获得比直觉中更大的加速比。"
+    },
+    {
+      "end_ms": 934960,
+      "source_event_index": 148,
+      "start_ms": 928080,
+      "text": "英伟达在 B300 及以后的产品规格中也开始正视这一点了，FP4 的算力达到了"
+    },
+    {
+      "end_ms": 938560,
+      "source_event_index": 149,
+      "start_ms": 934960,
+      "text": "FP8 的 3 倍。不过理论上其实应该是 4 倍。"
+    },
+    {
+      "end_ms": 942160,
+      "source_event_index": 150,
+      "start_ms": 938560,
+      "text": "是的。我刚才演示的是最简单的整数乘法。"
+    },
+    {
+      "end_ms": 948480,
+      "source_event_index": 151,
+      "start_ms": 942880,
+      "text": "但在处理像 FP4 和 FP8 这样的浮点数时，还多了一个"
+    },
+    {
+      "end_ms": 954880,
+      "source_event_index": 152,
+      "start_ms": 949520,
+      "text": "指数项（exponent），它会让计算变复杂。从这里我们已经能看出什么？"
+    },
+    {
+      "end_ms": 958560,
+      "source_event_index": 153,
+      "start_ms": 954880,
+      "text": "我觉得你刚才点出的核心洞察是面积随位宽呈平方级缩放，"
+    },
+    {
+      "end_ms": 964640,
+      "source_event_index": 154,
+      "start_ms": 960000,
+      "text": "这一点威力巨大，也是低精度算术在神经网络中"
+    },
+    {
+      "end_ms": 971280,
+      "source_event_index": 155,
+      "start_ms": 964640,
+      "text": "如此奏效的根本原因。接下来我们要做的另一件事，是比较"
+    },
+    {
+      "end_ms": 977360,
+      "source_event_index": 156,
+      "start_ms": 971280,
+      "text": "花在乘法本身上的芯片面积和它周围所有外围电路所占的面积。"
+    },
+    {
+      "end_ms": 987760,
+      "source_event_index": 157,
+      "start_ms": 980800,
+      "text": "我们先把时间稍微往回拨一点，看看在 Tensor Core 出现之前的 GPU 是怎么工作的，"
+    },
+    {
+      "end_ms": 994560,
+      "source_event_index": 158,
+      "start_ms": 988320,
+      "text": "其实那和 CPU 的工作方式是一样的。我们要把这个乘加单元放到哪里去呢？"
+    },
+    {
+      "end_ms": 1007840,
+      "source_event_index": 159,
+      "start_ms": 997120,
+      "text": "我笼统地描述一下 CUDA core 或 CPU 的结构。里面会有一个寄存器堆，用来存放一定"
+    },
+    {
+      "end_ms": 1018480,
+      "source_event_index": 160,
+      "start_ms": 1007840,
+      "text": "数量的条目，比如 8 个条目，在这个例子里是 4 位二进制数，不过通常是 32 位二进制数。"
+    },
+    {
+      "end_ms": 1026800,
+      "source_event_index": 161,
+      "start_ms": 1023440,
+      "text": "在 CUDA core 内部，会有一个一定深度的寄存器堆，"
+    },
+    {
+      "end_ms": 1038000,
+      "source_event_index": 162,
+      "start_ms": 1026800,
+      "text": "旁边就是我的乘加电路。它的工作方式是从寄存器堆里任取三个"
+    },
+    {
+      "end_ms": 1041280,
+      "source_event_index": 163,
+      "start_ms": 1038000,
+      "text": "寄存器，执行乘加运算，"
+    },
+    {
+      "end_ms": 1045920,
+      "source_event_index": 164,
+      "start_ms": 1041280,
+      "text": "然后再把结果写回寄存器堆。比如写回这一个，"
+    },
+    {
+      "end_ms": 1051440,
+      "source_event_index": 165,
+      "start_ms": 1045920,
+      "text": "而它刚才读取的可以是这一个、那一个，以及另外任意一个。"
+    },
+    {
+      "end_ms": 1059920,
+      "source_event_index": 166,
+      "start_ms": 1051440,
+      "text": "它会像这样接收三个输入。这就是许多处理器的核心数据通路。"
+    },
+    {
+      "end_ms": 1062640,
+      "source_event_index": 167,
+      "start_ms": 1059920,
+      "text": "大多数处理器都长这样：有一组寄存器，"
+    },
+    {
+      "end_ms": 1070800,
+      "source_event_index": 168,
+      "start_ms": 1062640,
+      "text": "还有一组逻辑单元，也就是 ALU。我们想分析把数据从寄存器堆搬运到"
+    },
+    {
+      "end_ms": 1078320,
+      "source_event_index": 169,
+      "start_ms": 1070800,
+      "text": "ALU 再搬回来的开销。归根结底，必须有某种"
+    },
+    {
+      "end_ms": 1081040,
+      "source_event_index": 170,
+      "start_ms": 1078320,
+      "text": "电路来实现：“我并不总是只选这一个寄存器，"
+    },
+    {
+      "end_ms": 1084480,
+      "source_event_index": 171,
+      "start_ms": 1081040,
+      "text": "我在任何时刻都可能选中其中任意一个寄存器。”"
+    },
+    {
+      "end_ms": 1091920,
+      "source_event_index": 172,
+      "start_ms": 1084480,
+      "text": "第一个问题是：怎么搭建这样的电路？我要找的这种电路叫做多路复用器（mux）。"
+    },
+    {
+      "end_ms": 1097680,
+      "source_event_index": 173,
+      "start_ms": 1093040,
+      "text": "在这个例子里，它有 8 个输入，分别来自寄存器堆的每一项，"
+    },
+    {
+      "end_ms": 1105120,
+      "source_event_index": 174,
+      "start_ms": 1097680,
+      "text": "还有 1 个输出，用来送出真正被选中的那个数据。"
+    },
+    {
+      "end_ms": 1112960,
+      "source_event_index": 175,
+      "start_ms": 1106080,
+      "text": "这个元件的开销有多大？我们手头只有与门和或门来搭它。"
+    },
+    {
+      "end_ms": 1117680,
+      "source_event_index": 176,
+      "start_ms": 1112960,
+      "text": "怎么搭？用最笨、最直接的办法就行。"
+    },
+    {
+      "end_ms": 1124640,
+      "source_event_index": 177,
+      "start_ms": 1117680,
+      "text": "构造一个掩码。当我们要读第 3 个条目时，就把每一个条目"
+    },
+    {
+      "end_ms": 1128000,
+      "source_event_index": 178,
+      "start_ms": 1124640,
+      "text": "根据它是不是我们要读的那一项，分别和 1 或 0 做与运算，"
+    },
+    {
+      "end_ms": 1132240,
+      "source_event_index": 179,
+      "start_ms": 1128000,
+      "text": "然后把所有结果做或运算合并起来。我确认一下最基础的概念。"
+    },
+    {
+      "end_ms": 1139360,
+      "source_event_index": 180,
+      "start_ms": 1132240,
+      "text": "多路复用器做的事情就只是选出一个输入吗？对，就只是选择，而且对软件层完全透明。"
+    },
+    {
+      "end_ms": 1142240,
+      "source_event_index": 181,
+      "start_ms": 1139360,
+      "text": "你只要说“我要 3 号输入”，硬件里就对应着这里有一个多路复用器。"
+    },
+    {
+      "end_ms": 1146080,
+      "source_event_index": 182,
+      "start_ms": 1142240,
+      "text": "那么这个多路复用器的开销是多少？一个处理 p 位数据的"
+    },
+    {
+      "end_ms": 1161120,
+      "source_event_index": 183,
+      "start_ms": 1150640,
+      "text": "n 输入多路复用器，共有 n 行，这里就是 8"
+    },
+    {
+      "end_ms": 1165600,
+      "source_event_index": 184,
+      "start_ms": 1161120,
+      "text": "行，每行宽 p 比特。我必须对每一个比特做与运算，"
+    },
+    {
+      "end_ms": 1172320,
+      "source_event_index": 185,
+      "start_ms": 1165600,
+      "text": "所以需要 n × p 个与门。对于每一个输入，我都要决定"
+    },
+    {
+      "end_ms": 1177680,
+      "source_event_index": 186,
+      "start_ms": 1172320,
+      "text": "要不要用掩码把它屏蔽掉。接着再把它们全部做或运算。"
+    },
+    {
+      "end_ms": 1187040,
+      "source_event_index": 187,
+      "start_ms": 1178960,
+      "text": "这需要 (n - 1) × p 个或门。我手上有这么多项，"
+    },
+    {
+      "end_ms": 1193600,
+      "source_event_index": 188,
+      "start_ms": 1187040,
+      "text": "其中几乎全是 0，但我得把这 8 个候选归并成 1 个结果。"
+    },
+    {
+      "end_ms": 1198560,
+      "source_event_index": 189,
+      "start_ms": 1194640,
+      "text": "每一步都要把一行通过或运算并入已有行。"
+    },
+    {
+      "end_ms": 1204240,
+      "source_event_index": 190,
+      "start_ms": 1199440,
+      "text": "挺有意思的，平时不从硬件层面思考的时候，"
+    },
+    {
+      "end_ms": 1209760,
+      "source_event_index": 191,
+      "start_ms": 1204240,
+      "text": "你会觉得“不就是选一下第 3 个元素嘛”，结果这么简单的一件事"
+    },
+    {
+      "end_ms": 1215280,
+      "source_event_index": 192,
+      "start_ms": 1211440,
+      "text": "本身就已经是相当复杂的电路了。这正是各种隐性数据搬运开销"
+    },
+    {
+      "end_ms": 1222480,
+      "source_event_index": 193,
+      "start_ms": 1215280,
+      "text": "浮出水面的第一步。我们来直接对比一下。"
+    },
+    {
+      "end_ms": 1226080,
+      "source_event_index": 194,
+      "start_ms": 1223200,
+      "text": "我必须支付这笔开销。这里有一个多路复用器，实际上"
+    },
+    {
+      "end_ms": 1230960,
+      "source_event_index": 195,
+      "start_ms": 1226080,
+      "text": "因为我的乘加运算有三个输入，这样的多路复用器还得再复制两份。"
+    },
+    {
+      "end_ms": 1242640,
+      "source_event_index": 196,
+      "start_ms": 1230960,
+      "text": "所以单是这一边就有 3 × n × p 个与门的开销，而真正做我关心的计算的"
+    },
+    {
+      "end_ms": 1248640,
+      "source_event_index": 197,
+      "start_ms": 1242640,
+      "text": "电路只有 p × q 个门。如果代入具体数字，n 取"
+    },
+    {
+      "end_ms": 1260560,
+      "source_event_index": 198,
+      "start_ms": 1249760,
+      "text": "8，那么光是数据搬运就要消耗 24 × p 个逻辑门，而如果 q 是 4，乘加器本身"
+    },
+    {
+      "end_ms": 1265520,
+      "source_event_index": 199,
+      "start_ms": 1260560,
+      "text": "只需要 4 × p 个逻辑门。这个 3 是从哪儿来的？"
+    },
+    {
+      "end_ms": 1274720,
+      "source_event_index": 200,
+      "start_ms": 1265520,
+      "text": "来自这里的三个不同输入。我真正想点明的是，所有这些工作——"
+    },
+    {
+      "end_ms": 1278640,
+      "source_event_index": 201,
+      "start_ms": 1274720,
+      "text": "它们随寄存器堆的大小线性增长，而且这还只是一个非常小的寄存器堆——"
+    },
+    {
+      "end_ms": 1286080,
+      "source_event_index": 202,
+      "start_ms": 1278640,
+      "text": "光是把数据从寄存器堆搬到逻辑单元的开销，就比逻辑单元本身"
+    },
+    {
+      "end_ms": 1291040,
+      "source_event_index": 203,
+      "start_ms": 1286080,
+      "text": "贵上好多好多倍。在最新的 ClusterMAX 报告中，SemiAnalysis"
+    },
+    {
+      "end_ms": 1296480,
+      "source_event_index": 204,
+      "start_ms": 1291040,
+      "text": "对近 100 家 GPU 云服务商进行了排名，Crusoe 是仅有的五家跻身金牌梯队的厂商之一。"
+    },
+    {
+      "end_ms": 1301120,
+      "source_event_index": 205,
+      "start_ms": 1296480,
+      "text": "SemiAnalysis 发现，像 Crusoe 这样的金牌梯队服务商，其总拥有成本（TCO）"
+    },
+    {
+      "end_ms": 1306160,
+      "source_event_index": 206,
+      "start_ms": 1301120,
+      "text": "比银牌梯队低 5% 到 15%，即便两者的 GPU 标价完全相同。"
+    },
+    {
+      "end_ms": 1310480,
+      "source_event_index": 207,
+      "start_ms": 1306160,
+      "text": "这很合理，因为总拥有成本取决于许多不会直接体现在标价里的因素，"
+    },
+    {
+      "end_ms": 1314480,
+      "source_event_index": 208,
+      "start_ms": 1310480,
+      "text": "而 Crusoe 正是在这些方面做了深度优化。"
+    },
+    {
+      "end_ms": 1318400,
+      "source_event_index": 209,
+      "start_ms": 1314480,
+      "text": "比如故障检测有多精准，以及替换故障节点的速度有多快。"
+    },
+    {
+      "end_ms": 1324080,
+      "source_event_index": 210,
+      "start_ms": 1318400,
+      "text": "例如，Crusoe 是最早采用英伟达自家 GPU 监控与自愈软件 NVSentinel 的云厂商之一，"
+    },
+    {
+      "end_ms": 1329440,
+      "source_event_index": 211,
+      "start_ms": 1324080,
+      "text": "用于提升 GPU 的在线率、利用率和可靠性。"
+    },
+    {
+      "end_ms": 1334240,
+      "source_event_index": 212,
+      "start_ms": 1329440,
+      "text": "这让 Crusoe 能够利用英伟达在所有不同集群和部署中积累的芯片故障经验，"
+    },
+    {
+      "end_ms": 1338880,
+      "source_event_index": 213,
+      "start_ms": 1334240,
+      "text": "从而在更早的阶段发现异常。"
+    },
+    {
+      "end_ms": 1343760,
+      "source_event_index": 214,
+      "start_ms": 1338880,
+      "text": "一旦识别出故障，Crusoe 可以在 10 分钟内切入一台健康节点。"
+    },
+    {
+      "end_ms": 1347200,
+      "source_event_index": 215,
+      "start_ms": 1343760,
+      "text": "因为他们不是直接跑裸金属，Crusoe 不必花时间重装操作系统"
+    },
+    {
+      "end_ms": 1351120,
+      "source_event_index": 216,
+      "start_ms": 1347200,
+      "text": "或配置驱动，而是可以直接在一台已经运行且预先验证通过的宿主机上"
+    },
+    {
+      "end_ms": 1354800,
+      "source_event_index": 217,
+      "start_ms": 1351120,
+      "text": "拉起新的虚拟机。如果你想了解更多相关细节，或者"
+    },
+    {
+      "end_ms": 1361840,
+      "source_event_index": 218,
+      "start_ms": 1354800,
+      "text": "Crusoe 获评金牌梯队的其他原因，可以访问 crusoe.ai/dwarkesh。"
+    },
+    {
+      "end_ms": 1364480,
+      "source_event_index": 219,
+      "start_ms": 1361840,
+      "text": "直接看看多路复用器长什么样可能会更有帮助，"
+    },
+    {
+      "end_ms": 1373600,
+      "source_event_index": 220,
+      "start_ms": 1364480,
+      "text": "比如一个 2 位或 4 位的多路复用器。我们就画一个二选一的多路复用器吧。"
+    },
+    {
+      "end_ms": 1380560,
+      "source_event_index": 221,
+      "start_ms": 1373600,
+      "text": "我们有两个不同的数字，也就是这两个输入。"
+    },
+    {
+      "end_ms": 1396240,
+      "source_event_index": 222,
+      "start_ms": 1383120,
+      "text": "这是供选择的两个输入，而选择信号要么表示“我要"
+    },
+    {
+      "end_ms": 1404080,
+      "source_event_index": 223,
+      "start_ms": 1396240,
+      "text": "这一个”，要么表示“我要另一个”。这是一种独热编码（one-hot encoding）。"
+    },
+    {
+      "end_ms": 1414160,
+      "source_event_index": 224,
+      "start_ms": 1404800,
+      "text": "这就是我们的起点。我们先聚焦在这一种情况上。"
+    },
+    {
+      "end_ms": 1420480,
+      "source_event_index": 225,
+      "start_ms": 1414160,
+      "text": "这是实际收到的输入，我们希望把这一个作为结果输出。"
+    },
+    {
+      "end_ms": 1427840,
+      "source_event_index": 226,
+      "start_ms": 1422560,
+      "text": "按部就班地来做，我们把这个选择比特与这一行的每一位做与运算。"
+    },
+    {
+      "end_ms": 1435200,
+      "source_event_index": 227,
+      "start_ms": 1430240,
+      "text": "这就得到了该比特与这一行做与运算的结果。同样，把另一个选择比特与那一行做与运算，"
+    },
+    {
+      "end_ms": 1447360,
+      "source_event_index": 228,
+      "start_ms": 1435200,
+      "text": "得到全 0。这里一共用了 4 个与门。最后，"
+    },
+    {
+      "end_ms": 1449440,
+      "source_event_index": 229,
+      "start_ms": 1447360,
+      "text": "把这两位做或运算，得到 1；把这两位做或运算，得到 1；"
+    },
+    {
+      "end_ms": 1455120,
+      "source_event_index": 230,
+      "start_ms": 1449440,
+      "text": "把这两位做或运算，得到 0；把这两位做或运算，得到 1。"
+    },
+    {
+      "end_ms": 1462560,
+      "source_event_index": 231,
+      "start_ms": 1455680,
+      "text": "这就是 4 个或门。这样一看，它其实"
+    },
+    {
+      "end_ms": 1467280,
+      "source_event_index": 232,
+      "start_ms": 1462560,
+      "text": "长得有点像加法。我们做了完全一样的一组与运算，"
+    },
+    {
+      "end_ms": 1474080,
+      "source_event_index": 233,
+      "start_ms": 1468640,
+      "text": "把这些项都做完与运算之后，只不过不是用全加器电路"
+    },
+    {
+      "end_ms": 1478560,
+      "source_event_index": 234,
+      "start_ms": 1474080,
+      "text": "来归约，而是非常直接地用或门把它们合并起来。"
+    },
+    {
+      "end_ms": 1486480,
+      "source_event_index": 235,
+      "start_ms": 1478560,
+      "text": "但这看起来不像 n × p 啊？因为这个例子里 n = 2，只有两个输入。"
+    },
+    {
+      "end_ms": 1503920,
+      "source_event_index": 236,
+      "start_ms": 1488320,
+      "text": "在一般情况下，我们有 n 行，每行有 p 个比特。"
+    },
+    {
+      "end_ms": 1511680,
+      "source_event_index": 237,
+      "start_ms": 1503920,
+      "text": "这样就给出了 n × p 个与门。在我刚才描述的这个电路里，几乎所有的"
+    },
+    {
+      "end_ms": 1519440,
+      "source_event_index": 238,
+      "start_ms": 1511680,
+      "text": "开销——整整八分之七的开销——都花在读写寄存器堆上，只有微乎其微的一小部分"
+    },
+    {
+      "end_ms": 1523280,
+      "source_event_index": 239,
+      "start_ms": 1519440,
+      "text": "开销花在逻辑单元本身。这就是我们要解决的问题。"
+    },
+    {
+      "end_ms": 1531760,
+      "source_event_index": 240,
+      "start_ms": 1524720,
+      "text": "这基本上就是英伟达 Volta 架构之前的 GPU 所处的状态。"
+    },
+    {
+      "end_ms": 1536720,
+      "source_event_index": 241,
+      "start_ms": 1531760,
+      "text": "CUDA core 内部大致就是这种结构。"
+    },
+    {
+      "end_ms": 1541760,
+      "source_event_index": 242,
+      "start_ms": 1537360,
+      "text": "正是这个问题催生了 Tensor Core 的引入，"
+    },
+    {
+      "end_ms": 1546240,
+      "source_event_index": 243,
+      "start_ms": 1541760,
+      "text": "更通用的叫法是脉动阵列（systolic array）。想想我们要怎么解决这个问题。"
+    },
+    {
+      "end_ms": 1548480,
+      "source_event_index": 244,
+      "start_ms": 1546240,
+      "text": "我们把几乎所有的电路面积都花在了一些我们其实"
+    },
+    {
+      "end_ms": 1552080,
+      "source_event_index": 245,
+      "start_ms": 1548480,
+      "text": "并不关心、对软件程序员也完全不可见的东西上，而我们真正"
+    },
+    {
+      "end_ms": 1557520,
+      "source_event_index": 246,
+      "start_ms": 1552080,
+      "text": "关心的计算部分只占了很少的面积。想办法把计算部分做大，同时让"
+    },
+    {
+      "end_ms": 1559440,
+      "source_event_index": 247,
+      "start_ms": 1557520,
+      "text": "数据搬运部分保持同样大小——这就是目标。"
+    },
+    {
+      "end_ms": 1566320,
+      "source_event_index": 248,
+      "start_ms": 1561360,
+      "text": "演进的过程是这样的：在这个阶段，我们只把这么一小块固化进了硬件。"
+    },
+    {
+      "end_ms": 1571280,
+      "source_event_index": 249,
+      "start_ms": 1566320,
+      "text": "这单单一行的乘加运算，就是当时固化进硬件的全部内容。"
+    },
+    {
+      "end_ms": 1577920,
+      "source_event_index": 250,
+      "start_ms": 1571840,
+      "text": "脉动阵列的思路，是往上提两层循环，把外面这"
+    },
+    {
+      "end_ms": 1582480,
+      "source_event_index": 251,
+      "start_ms": 1577920,
+      "text": "整段循环直接固化进硬件里。想法是：如果我们有一块"
+    },
+    {
+      "end_ms": 1587280,
+      "source_event_index": 252,
+      "start_ms": 1582480,
+      "text": "粒度大得多的固定功能逻辑电路，也许我们在输入输出上"
+    },
+    {
+      "end_ms": 1590400,
+      "source_event_index": 253,
+      "start_ms": 1587280,
+      "text": "缴纳的“税”就会小得多。有意思。听起来你的意思是，"
+    },
+    {
+      "end_ms": 1601520,
+      "source_event_index": 254,
+      "start_ms": 1590400,
+      "text": "如果在矩阵乘法循环里往上走一层，就能把天平"
+    },
+    {
+      "end_ms": 1606080,
+      "source_event_index": 255,
+      "start_ms": 1601520,
+      "text": "更多地向计算而非通信倾斜。没错。这里我们利用了"
+    },
+    {
+      "end_ms": 1609280,
+      "source_event_index": 256,
+      "start_ms": 1606080,
+      "text": "两个效应。一个是每次往返寄存器堆，"
+    },
+    {
+      "end_ms": 1618640,
+      "source_event_index": 257,
+      "start_ms": 1609840,
+      "text": "我们能完成更多的计算。另一个是在这部分循环中，"
+    },
+    {
+      "end_ms": 1627040,
+      "source_event_index": 258,
+      "start_ms": 1618640,
+      "text": "我们可以利用某些数据保持不变的特性。我们直观地来看一下这个"
+    },
+    {
+      "end_ms": 1629840,
+      "source_event_index": 259,
+      "start_ms": 1627040,
+      "text": "矩阵乘法。这一部分循环"
+    },
+    {
+      "end_ms": 1640240,
+      "source_event_index": 260,
+      "start_ms": 1629840,
+      "text": "对应着一次矩阵-向量乘法。我们拿一个矩阵去乘以一个向量。"
+    },
+    {
+      "end_ms": 1643760,
+      "source_event_index": 261,
+      "start_ms": 1641600,
+      "text": "怎么算呢？矩阵的每一列都要"
+    },
+    {
+      "end_ms": 1647840,
+      "source_event_index": 262,
+      "start_ms": 1643760,
+      "text": "和这个向量相乘，然后再求和。我们沿着列的方向求和。"
+    },
+    {
+      "end_ms": 1652960,
+      "source_event_index": 263,
+      "start_ms": 1648560,
+      "text": "这边的 0 和 3 要和 3、7 相乘并求和，然后 1 和 2"
+    },
+    {
+      "end_ms": 1658880,
+      "source_event_index": 264,
+      "start_ms": 1652960,
+      "text": "也要和 3、7 相乘并求和。矩阵里的每一个元素都对应着"
+    },
+    {
+      "end_ms": 1667200,
+      "source_event_index": 265,
+      "start_ms": 1658880,
+      "text": "一次乘加运算。我们把这四个乘加单元画出来。"
+    },
+    {
+      "end_ms": 1681600,
+      "source_event_index": 266,
+      "start_ms": 1673840,
+      "text": "我确认一下为什么是四个乘加运算：输出向量中"
+    },
+    {
+      "end_ms": 1689360,
+      "source_event_index": 267,
+      "start_ms": 1681600,
+      "text": "对应每一列的那个元素都是一个点积，而在这个例子里，"
+    },
+    {
+      "end_ms": 1696240,
+      "source_event_index": 268,
+      "start_ms": 1689360,
+      "text": "它包含两次乘法，再把这两次乘法的结果加起来。"
+    },
+    {
+      "end_ms": 1700240,
+      "source_event_index": 269,
+      "start_ms": 1696240,
+      "text": "你在不断累加……其实每个点积只需要一次加法，"
+    },
+    {
+      "end_ms": 1703760,
+      "source_event_index": 270,
+      "start_ms": 1700240,
+      "text": "但我们习惯从 0 开始累加。所以也把从 0 初始化的那一步算进去了。"
+    },
+    {
+      "end_ms": 1710240,
+      "source_event_index": 271,
+      "start_ms": 1703760,
+      "text": "是的。我们希望计算量呈平方级增长，"
+    },
+    {
+      "end_ms": 1719120,
+      "source_event_index": 272,
+      "start_ms": 1710240,
+      "text": "现在我们的计算量达到了原来的 x × y 倍。"
+    },
+    {
+      "end_ms": 1730800,
+      "source_event_index": 273,
+      "start_ms": 1721360,
+      "text": "但我们的目标是让通信量只增长到原来的 x 倍。"
+    },
+    {
+      "end_ms": 1737600,
+      "source_event_index": 274,
+      "start_ms": 1732000,
+      "text": "意图就是拿到一个随 y 增长的优势因子。"
+    },
+    {
+      "end_ms": 1746080,
+      "source_event_index": 275,
+      "start_ms": 1737600,
+      "text": "乘法单元都已经摆好了。我们需要输入一个长度为 2 的向量，"
+    },
+    {
+      "end_ms": 1751920,
+      "source_event_index": 276,
+      "start_ms": 1746080,
+      "text": "这已经符合我们按列控制通信量的目标了，没问题。但我们还需要处理"
+    },
+    {
+      "end_ms": 1756640,
+      "source_event_index": 277,
+      "start_ms": 1751920,
+      "text": "这个矩阵本身的通信开销，它超出了我们 x 的预算。"
+    },
+    {
+      "end_ms": 1766080,
+      "source_event_index": 278,
+      "start_ms": 1758480,
+      "text": "关键在于，在 AI 的场景下，这个矩阵会在很长一段时间内保持不变。"
+    },
+    {
+      "end_ms": 1776480,
+      "source_event_index": 279,
+      "start_ms": 1769760,
+      "text": "我们这边放着一些寄存器堆。从寄存器堆里送出来的数据量……"
+    },
+    {
+      "end_ms": 1781920,
+      "source_event_index": 280,
+      "start_ms": 1776480,
+      "text": "从某种意义上说，这就是我们希望只按 x 规模增长的那一项。"
+    },
+    {
+      "end_ms": 1787360,
+      "source_event_index": 281,
+      "start_ms": 1783920,
+      "text": "我们不想每个时钟周期都把整个矩阵从寄存器堆里搬过来，"
+    },
+    {
+      "end_ms": 1792320,
+      "source_event_index": 282,
+      "start_ms": 1787360,
+      "text": "因为从寄存器堆拉线的布线代价实在太高了。"
+    },
+    {
+      "end_ms": 1800720,
+      "source_event_index": 283,
+      "start_ms": 1795200,
+      "text": "我们的核心技巧，是把这个矩阵直接存在脉动阵列的本地。"
+    },
+    {
+      "end_ms": 1815280,
+      "source_event_index": 284,
+      "start_ms": 1804080,
+      "text": "我们把 0、1、2、3 这些数字存进一种叫做寄存器的电路单元里，由它物理地"
+    },
+    {
+      "end_ms": 1819040,
+      "source_event_index": 285,
+      "start_ms": 1815280,
+      "text": "保存这些数字，然后针对大量不同的输入向量，"
+    },
+    {
+      "end_ms": 1823840,
+      "source_event_index": 286,
+      "start_ms": 1819040,
+      "text": "一遍又一遍地复用它们。所以这里的优化在于，矩阵乘法的本质"
+    },
+    {
+      "end_ms": 1835280,
+      "source_event_index": 287,
+      "start_ms": 1823840,
+      "text": "让你能把这个二维平方规模的矩阵直接存在计算逻辑所在的地方，"
+    },
+    {
+      "end_ms": 1845520,
+      "source_event_index": 288,
+      "start_ms": 1835280,
+      "text": "比起那些不断换进换出的输入向量，它多出了一个维度。"
+    },
+    {
+      "end_ms": 1846800,
+      "source_event_index": 289,
+      "start_ms": 1845520,
+      "text": "没错。这就是矩阵乘法的本质。"
+    },
+    {
+      "end_ms": 1852080,
+      "source_event_index": 290,
+      "start_ms": 1846800,
+      "text": "你要做很多次乘法，"
+    },
+    {
+      "end_ms": 1855280,
+      "source_event_index": 291,
+      "start_ms": 1852080,
+      "text": "才换来一个输出值。一个点积就是"
+    },
+    {
+      "end_ms": 1859760,
+      "source_event_index": 292,
+      "start_ms": 1855280,
+      "text": "大量乘法汇总的结果。所以这种优化意味着你可以"
+    },
+    {
+      "end_ms": 1863040,
+      "source_event_index": 293,
+      "start_ms": 1859760,
+      "text": "在吐出一个结果之前，往里面塞进大量的乘法运算。"
+    },
+    {
+      "end_ms": 1867280,
+      "source_event_index": 294,
+      "start_ms": 1863040,
+      "text": "没错。为了把具体画面补充完整："
+    },
+    {
+      "end_ms": 1877440,
+      "source_event_index": 295,
+      "start_ms": 1869360,
+      "text": "我把这里的 3 和 2 调换了一下位置。就像这边的 0 和 3 要"
+    },
+    {
+      "end_ms": 1885120,
+      "source_event_index": 296,
+      "start_ms": 1877440,
+      "text": "和 3、7 相乘一样，我们要沿着这里的列来计算点积。"
+    },
+    {
+      "end_ms": 1895200,
+      "source_event_index": 297,
+      "start_ms": 1886480,
+      "text": "我们从这里送入 3 和 7。这个数会送进这边的乘法单元，同时也会"
+    },
+    {
+      "end_ms": 1899360,
+      "source_event_index": 298,
+      "start_ms": 1895200,
+      "text": "送进那边的乘法单元。同样地，3 会送进"
+    },
+    {
+      "end_ms": 1908400,
+      "source_event_index": 299,
+      "start_ms": 1899360,
+      "text": "这里，也会送进那里。然后我们沿着这个方向求和。"
+    },
+    {
+      "end_ms": 1913680,
+      "source_event_index": 300,
+      "start_ms": 1909120,
+      "text": "从每一列的顶端送入 0，然后在底部就能得到计算结果。"
+    },
+    {
+      "end_ms": 1923120,
+      "source_event_index": 301,
+      "start_ms": 1915840,
+      "text": "直观来看，矩阵里按列执行的点积，正好一一映射到"
+    },
+    {
+      "end_ms": 1929040,
+      "source_event_index": 302,
+      "start_ms": 1923120,
+      "text": "脉动阵列在空间上的排布。这是一个竖向求和的点积，"
+    },
+    {
+      "end_ms": 1932560,
+      "source_event_index": 303,
+      "start_ms": 1929040,
+      "text": "那是第二个同样竖向求和的点积。"
+    },
+    {
+      "end_ms": 1937040,
+      "source_event_index": 304,
+      "start_ms": 1933600,
+      "text": "那么需要进出寄存器堆的数据有哪些？"
+    },
+    {
+      "end_ms": 1943680,
+      "source_event_index": 305,
+      "start_ms": 1937040,
+      "text": "输出端有规模为 x 的数据出来，输入端也有"
+    },
+    {
+      "end_ms": 1953840,
+      "source_event_index": 306,
+      "start_ms": 1943680,
+      "text": "规模为 x 的数据进去。至少就输入向量和输出向量而言，"
+    },
+    {
+      "end_ms": 1964720,
+      "source_event_index": 307,
+      "start_ms": 1953840,
+      "text": "我们已经达成了目标：进出寄存器堆的数据量只有 x。"
+    },
+    {
+      "end_ms": 1971120,
+      "source_event_index": 308,
+      "start_ms": 1964720,
+      "text": "这就留下了一个问题：我刚才说权重矩阵是本地存在脉动阵列里的，"
+    },
+    {
+      "end_ms": 1976800,
+      "source_event_index": 309,
+      "start_ms": 1971120,
+      "text": "那它最开始是怎么放进去的？芯片总得在某个时候启动并"
+    },
+    {
+      "end_ms": 1982240,
+      "source_event_index": 310,
+      "start_ms": 1976800,
+      "text": "把这些数据填进去吧，数据从哪来？诀窍就是：我们慢慢填进去。"
+    },
+    {
+      "end_ms": 1985760,
+      "source_event_index": 311,
+      "start_ms": 1982240,
+      "text": "我们非常缓慢地把权重一点点送进脉动阵列里。"
+    },
+    {
+      "end_ms": 1993280,
+      "source_event_index": 312,
+      "start_ms": 1987200,
+      "text": "最简单的策略是走菊花链（daisy chain）：从这里送入一个数，"
+    },
+    {
+      "end_ms": 1998000,
+      "source_event_index": 313,
+      "start_ms": 1993280,
+      "text": "在下一个时钟周期，它就会向下移动到脉动阵列的下一格。"
+    },
+    {
+      "end_ms": 2006320,
+      "source_event_index": 314,
+      "start_ms": 1998000,
+      "text": "每一列都可以并行这么做，这一列也是从这里送进来，"
+    },
+    {
+      "end_ms": 2012160,
+      "source_event_index": 315,
+      "start_ms": 2006320,
+      "text": "这样就又只需要大约 x 单位的输入带宽。"
+    },
+    {
+      "end_ms": 2014960,
+      "source_event_index": 316,
+      "start_ms": 2012720,
+      "text": "能把刚才那句话再重复一遍吗？"
+    },
+    {
+      "end_ms": 2020720,
+      "source_event_index": 317,
+      "start_ms": 2016960,
+      "text": "我们知道，往矩阵里载入新数字的频率非常低。"
+    },
+    {
+      "end_ms": 2027520,
+      "source_event_index": 318,
+      "start_ms": 2023200,
+      "text": "我们只需要想出任意一种构造方式，使得跨越脉动阵列边界的"
+    },
+    {
+      "end_ms": 2036720,
+      "source_event_index": 319,
+      "start_ms": 2028960,
+      "text": "布线量被限制在 x 的量级，而不是按 xy 增长。"
+    },
+    {
+      "end_ms": 2043440,
+      "source_event_index": 320,
+      "start_ms": 2036720,
+      "text": "一个特别简单的策略是，在一个时钟周期内只往脉动阵列的"
+    },
+    {
+      "end_ms": 2051840,
+      "source_event_index": 321,
+      "start_ms": 2043440,
+      "text": "顶行送入一组数。然后连续经过 y 个时钟周期，"
+    },
+    {
+      "end_ms": 2056800,
+      "source_event_index": 322,
+      "start_ms": 2051840,
+      "text": "每个周期往顶行送新数，同时把其余各行整体下移一行。"
+    },
+    {
+      "end_ms": 2062080,
+      "source_event_index": 323,
+      "start_ms": 2056800,
+      "text": "这样一来，需要从昂贵的寄存器堆拉过来的布线量"
+    },
+    {
+      "end_ms": 2067360,
+      "source_event_index": 324,
+      "start_ms": 2062080,
+      "text": "就始终压在 x 的量级，而不是 xy。明白了。从通信的角度看，"
+    },
+    {
+      "end_ms": 2073280,
+      "source_event_index": 325,
+      "start_ms": 2067360,
+      "text": "其实有两个问题：通信时间和通信带宽。"
+    },
+    {
+      "end_ms": 2079280,
+      "source_event_index": 326,
+      "start_ms": 2073840,
+      "text": "你的意思是，既然我们只加载一次，那就尽量压低带宽，"
+    },
+    {
+      "end_ms": 2085760,
+      "source_event_index": 327,
+      "start_ms": 2079280,
+      "text": "因为带宽就等于芯片面积。我们通过更窄的通道慢慢加载进来，"
+    },
+    {
+      "end_ms": 2088640,
+      "source_event_index": 328,
+      "start_ms": 2085760,
+      "text": "因为这些数值放进去之后会一直留在里面用很久。"
+    },
+    {
+      "end_ms": 2092160,
+      "source_event_index": 329,
+      "start_ms": 2088640,
+      "text": "完全正确。我觉得很有意思的一点是，我们上次聊"
+    },
+    {
+      "end_ms": 2098240,
+      "source_event_index": 330,
+      "start_ms": 2092160,
+      "text": "跨多颗芯片做推理时，宏观上最核心的优化目标"
+    },
+    {
+      "end_ms": 2103760,
+      "source_event_index": 331,
+      "start_ms": 2098240,
+      "text": "就是提高单位内存带宽——也就是单位通信量——对应的计算量。"
+    },
+    {
+      "end_ms": 2108640,
+      "source_event_index": 332,
+      "start_ms": 2103760,
+      "text": "而在这里，我们同样是在提高实际乘法和加法运算量"
+    },
+    {
+      "end_ms": 2116400,
+      "source_event_index": 333,
+      "start_ms": 2108640,
+      "text": "相对于把数据从寄存器搬运到逻辑单元的通信量的比值。"
+    },
+    {
+      "end_ms": 2119680,
+      "source_event_index": 334,
+      "start_ms": 2116400,
+      "text": "两种情况下，你都是在努力最大化计算与通信之比。"
+    },
+    {
+      "end_ms": 2127840,
+      "source_event_index": 335,
+      "start_ms": 2120480,
+      "text": "这种规律贯穿了整个技术栈的每一层。现在我们讲的已经很接近底层逻辑门了。"
+    },
+    {
+      "end_ms": 2134640,
+      "source_event_index": 336,
+      "start_ms": 2128400,
+      "text": "甚至在更贴近逻辑门的层面——也就是你选用的数值格式精度上——"
+    },
+    {
+      "end_ms": 2139040,
+      "source_event_index": 337,
+      "start_ms": 2134640,
+      "text": "我们也看到了完全相同的效应。"
+    },
+    {
+      "end_ms": 2147280,
+      "source_event_index": 338,
+      "start_ms": 2139040,
+      "text": "无论是在 ALU 的数值精度上，还是在矩阵的尺寸上，"
+    },
+    {
+      "end_ms": 2155440,
+      "source_event_index": 339,
+      "start_ms": 2147280,
+      "text": "都存在着平方项与线性项的博弈。这个单元就是上一层级的更大模块。"
+    },
+    {
+      "end_ms": 2161840,
+      "source_event_index": 340,
+      "start_ms": 2155440,
+      "text": "刚才我们有了乘法电路，在此之上我们又搭建了相当庞大的脉动阵列。"
+    },
+    {
+      "end_ms": 2171040,
+      "source_event_index": 341,
+      "start_ms": 2161840,
+      "text": "我画的是 2×2，但早期 TPU 公开的规模就是 128×128 个这样的电路单元。"
+    },
+    {
+      "end_ms": 2180400,
+      "source_event_index": 342,
+      "start_ms": 2172240,
+      "text": "最终，这成了已知实现矩阵乘法最高效的电路结构。"
+    },
+    {
+      "end_ms": 2186080,
+      "source_event_index": 343,
+      "start_ms": 2181360,
+      "text": "我们刚才谈到，最大化计算相对通信的比值听起来显而易见。"
+    },
+    {
+      "end_ms": 2191120,
+      "source_event_index": 344,
+      "start_ms": 2186080,
+      "text": "那有哪些并不显而易见、让你夜不能寐的权衡？"
+    },
+    {
+      "end_ms": 2199520,
+      "source_event_index": 345,
+      "start_ms": 2195040,
+      "text": "就是那种到底该选 X 还是选 Y，答案并不明显的问题？"
+    },
+    {
+      "end_ms": 2206800,
+      "source_event_index": 346,
+      "start_ms": 2201360,
+      "text": "芯片设计中绝大多数决策都是规模配比（sizing）决策。"
+    },
+    {
+      "end_ms": 2216560,
+      "source_event_index": 347,
+      "start_ms": 2208640,
+      "text": "光看我们目前画出来的这部分……所有 AI 芯片里都有这套电路。"
+    },
+    {
+      "end_ms": 2222240,
+      "source_event_index": 348,
+      "start_ms": 2216560,
+      "text": "它们都有一个脉动阵列，旁边某个位置配着一个负责提供输入输出的寄存器堆。"
+    },
+    {
+      "end_ms": 2231120,
+      "source_event_index": 349,
+      "start_ms": 2226400,
+      "text": "哪怕只在这个范围内，你面对的配比问题就已经是：脉动阵列该做多大，"
+    },
+    {
+      "end_ms": 2243200,
+      "source_event_index": 350,
+      "start_ms": 2231120,
+      "text": "寄存器堆又该做多大？而且这两个问题是相互耦合的。"
+    },
+    {
+      "end_ms": 2252800,
+      "source_event_index": 351,
+      "start_ms": 2245280,
+      "text": "一种思考方式是先定一个预算：你想把芯片面积的百分之多少"
+    },
+    {
+      "end_ms": 2256960,
+      "source_event_index": 352,
+      "start_ms": 2252800,
+      "text": "花在数据搬运上。比如我说，我希望数据搬运占 10%，"
+    },
+    {
+      "end_ms": 2262640,
+      "source_event_index": 353,
+      "start_ms": 2256960,
+      "text": "脉动阵列占 90%。然后再据此确定寄存器堆的大小。"
+    },
+    {
+      "end_ms": 2267520,
+      "source_event_index": 354,
+      "start_ms": 2262640,
+      "text": "更大的寄存器堆更灵活，能让我榨取出更高的应用层性能，"
+    },
+    {
+      "end_ms": 2274160,
+      "source_event_index": 355,
+      "start_ms": 2267520,
+      "text": "但它会挤占原本可以分给脉动阵列的芯片面积。"
+    },
+    {
+      "end_ms": 2279520,
+      "source_event_index": 356,
+      "start_ms": 2275040,
+      "text": "我最近办了一场征文比赛，请大家就我认为关于 AI 的一些"
+    },
+    {
+      "end_ms": 2283040,
+      "source_event_index": 357,
+      "start_ms": 2279520,
+      "text": "最重大的开放性问题撰文。投稿窗口上周刚刚关闭，"
+    },
+    {
+      "end_ms": 2287680,
+      "source_event_index": 358,
+      "start_ms": 2283040,
+      "text": "所以我用 Cursor 做了几个不同的界面来帮我评审稿件。"
+    },
+    {
+      "end_ms": 2290800,
+      "source_event_index": 359,
+      "start_ms": 2287680,
+      "text": "其中一个界面会对投稿进行匿名处理，隐藏必要的个人信息，"
+    },
+    {
+      "end_ms": 2294640,
+      "source_event_index": 360,
+      "start_ms": 2290800,
+      "text": "让我能按题目分组查看回答、添加批注并记录评分。"
+    },
+    {
+      "end_ms": 2297760,
+      "source_event_index": 361,
+      "start_ms": 2294640,
+      "text": "另一个界面则帮我筛选那些同时也希望申请我这边在招的"
+    },
+    {
+      "end_ms": 2301920,
+      "source_event_index": 362,
+      "start_ms": 2297760,
+      "text": "研究员岗位的参赛者。这个 UI 会把申请者的文章直接放在"
+    },
+    {
+      "end_ms": 2305680,
+      "source_event_index": 363,
+      "start_ms": 2301920,
+      "text": "他们的简历和个人网站旁边，方便我一目了然地查看全部信息。"
+    },
+    {
+      "end_ms": 2309600,
+      "source_event_index": 364,
+      "start_ms": 2305680,
+      "text": "Cursor 的运行框架非常擅长帮助模型观察并改进自己生成的 UI。"
+    },
+    {
+      "end_ms": 2313840,
+      "source_event_index": 365,
+      "start_ms": 2309600,
+      "text": "我亲眼看着它在内置浏览器里渲染这些界面、截屏、"
+    },
+    {
+      "end_ms": 2316800,
+      "source_event_index": 366,
+      "start_ms": 2313840,
+      "text": "逐个点击不同板块，然后持续迭代。到现在，"
+    },
+    {
+      "end_ms": 2320320,
+      "source_event_index": 367,
+      "start_ms": 2316800,
+      "text": "我绝大部分工作都是在 Cursor 里完成的。无论是阅读和可视化一大堆"
+    },
+    {
+      "end_ms": 2325360,
+      "source_event_index": 368,
+      "start_ms": 2320320,
+      "text": "研究论文，还是写个界面评审申请材料，抑或是为我的黑板课制作闪卡，"
+    },
+    {
+      "end_ms": 2330480,
+      "source_event_index": 369,
+      "start_ms": 2325360,
+      "text": "Cursor 都能非常轻松地让 AI 看到我正在看的一切内容，"
+    },
+    {
+      "end_ms": 2334720,
+      "source_event_index": 370,
+      "start_ms": 2330480,
+      "text": "帮我理解并与我协作。所以无论你在做什么项目，"
+    },
+    {
+      "end_ms": 2340720,
+      "source_event_index": 371,
+      "start_ms": 2334720,
+      "text": "都应该试试在 Cursor 里完成。欢迎访问 cursor.com/dwarkesh。"
+    },
+    {
+      "end_ms": 2348000,
+      "source_event_index": 372,
+      "start_ms": 2340720,
+      "text": "芯片的时钟周期是在哪里发挥作用的？是什么决定了时钟周期？"
+    },
+    {
+      "end_ms": 2352480,
+      "source_event_index": 373,
+      "start_ms": 2348000,
+      "text": "芯片的时钟周期到底是什么？首先值得指出的是，"
+    },
+    {
+      "end_ms": 2356880,
+      "source_event_index": 374,
+      "start_ms": 2352480,
+      "text": "芯片具有极其惊人的并行度。一颗芯片里有上千亿个晶体管。"
+    },
+    {
+      "end_ms": 2361200,
+      "source_event_index": 375,
+      "start_ms": 2356880,
+      "text": "只要有大规模并行，你就必须解决一个核心问题：在各个并行单元之间"
+    },
+    {
+      "end_ms": 2367360,
+      "source_event_index": 376,
+      "start_ms": 2361200,
+      "text": "做同步。在软件世界里，你通常要用互斥锁（mutex）这类开销很大的"
+    },
+    {
+      "end_ms": 2371520,
+      "source_event_index": 377,
+      "start_ms": 2367360,
+      "text": "同步机制：一个线程干完手头的活，"
+    },
+    {
+      "end_ms": 2378640,
+      "source_event_index": 378,
+      "start_ms": 2374560,
+      "text": "去抢占内存中某个位置的锁，然后通知另一个线程自己做完了。"
+    },
+    {
+      "end_ms": 2390080,
+      "source_event_index": 379,
+      "start_ms": 2379600,
+      "text": "而在芯片上，我们采用一种截然不同的方式：大约每隔一纳秒，芯片上的所有电路"
+    },
+    {
+      "end_ms": 2397360,
+      "source_event_index": 380,
+      "start_ms": 2390080,
+      "text": "都会停顿一下并完成同步。这就是时钟周期。"
+    },
+    {
+      "end_ms": 2406000,
+      "source_event_index": 381,
+      "start_ms": 2398240,
+      "text": "整颗芯片通常会步调一致地、一次性齐步迈入下一个操作。"
+    },
+    {
+      "end_ms": 2417840,
+      "source_event_index": 382,
+      "start_ms": 2406000,
+      "text": "落到具体电路上，时钟是由寄存器来协调的，也就是我们前面画过的"
+    },
+    {
+      "end_ms": 2423840,
+      "source_event_index": 383,
+      "start_ms": 2417840,
+      "text": "那些存储器件。可以这样理解：我有一块存储单元"
+    },
+    {
+      "end_ms": 2429280,
+      "source_event_index": 384,
+      "start_ms": 2424400,
+      "text": "保存着一个可能是 0 或 1 的比特，后面跟着一片组合逻辑电路，"
+    },
+    {
+      "end_ms": 2442480,
+      "source_event_index": 385,
+      "start_ms": 2429280,
+      "text": "比如刚才的脉动阵列或乘法器。一组输入送进这片组合逻辑电路，"
+    },
+    {
+      "end_ms": 2448640,
+      "source_event_index": 386,
+      "start_ms": 2442480,
+      "text": "最后由它把结果写入某个输出寄存器。"
+    },
+    {
+      "end_ms": 2455040,
+      "source_event_index": 387,
+      "start_ms": 2448640,
+      "text": "有一个全局时钟信号在统一驱动所有这些寄存器。"
+    },
+    {
+      "end_ms": 2465120,
+      "source_event_index": 388,
+      "start_ms": 2457120,
+      "text": "在某个特定时刻，当每个时钟周期到来时，那一瞬间导线上的值是什么，"
+    },
+    {
+      "end_ms": 2475280,
+      "source_event_index": 389,
+      "start_ms": 2465120,
+      "text": "寄存器就会把那个值存下来。难点在于，我希望自己的时钟频率"
+    },
+    {
+      "end_ms": 2479680,
+      "source_event_index": 390,
+      "start_ms": 2475280,
+      "text": "跑得越快越好。如果我跑到 2 GHz，每秒能完成的运算次数"
+    },
+    {
+      "end_ms": 2483760,
+      "source_event_index": 391,
+      "start_ms": 2479680,
+      "text": "就是跑 1 GHz 时的两倍。"
+    },
+    {
+      "end_ms": 2490400,
+      "source_event_index": 392,
+      "start_ms": 2484960,
+      "text": "但这带来的结果就是，我对信号穿过这片组合逻辑电路的延迟极其敏感，"
+    },
+    {
+      "end_ms": 2497280,
+      "source_event_index": 393,
+      "start_ms": 2490400,
+      "text": "因为里面的所有计算都必须在下一个时钟周期到来之前完成。"
+    },
+    {
+      "end_ms": 2513200,
+      "source_event_index": 394,
+      "start_ms": 2500880,
+      "text": "因此，任何芯片设计的一大优化重点，就是把这个延迟压缩得越短越好。"
+    },
+    {
+      "end_ms": 2522800,
+      "source_event_index": 395,
+      "start_ms": 2513200,
+      "text": "有意思。这里的约束听起来是：如果你塞了太多逻辑，"
+    },
+    {
+      "end_ms": 2527760,
+      "source_event_index": 396,
+      "start_ms": 2522800,
+      "text": "就有可能赶不上时钟周期；但如果你塞得太少，"
+    },
+    {
+      "end_ms": 2535840,
+      "source_event_index": 397,
+      "start_ms": 2527760,
+      "text": "又浪费了潜在的算力。有没有可能出现某种情况，你们会按概率"
+    },
+    {
+      "end_ms": 2543440,
+      "source_event_index": 398,
+      "start_ms": 2535840,
+      "text": "去赌一次计算能不能按时完成？还是严格的非此即彼——要么在时钟周期内"
+    },
+    {
+      "end_ms": 2548720,
+      "source_event_index": 399,
+      "start_ms": 2543440,
+      "text": "算完，要么算不完？在标准芯片设计中，你会留足设计裕量（margin），"
+    },
+    {
+      "end_ms": 2554640,
+      "source_event_index": 400,
+      "start_ms": 2548720,
+      "text": "从理论上讲确实存在失效概率，但那是在很多个标准差之外了。"
+    },
+    {
+      "end_ms": 2558880,
+      "source_event_index": 401,
+      "start_ms": 2554640,
+      "text": "在实际意义上，它就是可靠的器件，永远能赶上时钟。"
+    },
+    {
+      "end_ms": 2565760,
+      "source_event_index": 402,
+      "start_ms": 2560720,
+      "text": "也有一些特殊的例外，比如从一个时钟域切到另一个时钟域的跨时钟域（clock domain crossings），"
+    },
+    {
+      "end_ms": 2567600,
+      "source_event_index": 403,
+      "start_ms": 2565760,
+      "text": "那时你就真的需要去推演这个概率。"
+    },
+    {
+      "end_ms": 2575760,
+      "source_event_index": 404,
+      "start_ms": 2567600,
+      "text": "但在主数据通路上，你会留出裕量，让信号提前 25% 的时钟周期到达，"
+    },
+    {
+      "end_ms": 2587520,
+      "source_event_index": 405,
+      "start_ms": 2575760,
+      "text": "从而让错过时钟变得几乎不可能。那时钟在哪里同步、寄存器放在哪里，"
+    },
+    {
+      "end_ms": 2591360,
+      "source_event_index": 406,
+      "start_ms": 2587520,
+      "text": "是由你这个芯片设计师亲手决定的吗？"
+    },
+    {
+      "end_ms": 2598960,
+      "source_event_index": 407,
+      "start_ms": 2591360,
+      "text": "还是说你只需要写出想要的逻辑序列，然后用来把 Verilog 转换成"
+    },
+    {
+      "end_ms": 2605120,
+      "source_event_index": 408,
+      "start_ms": 2598960,
+      "text": "发给台积电的版图的软件会自动判断：为了跑通，"
+    },
+    {
+      "end_ms": 2613440,
+      "source_event_index": 409,
+      "start_ms": 2605120,
+      "text": "必须在这里、这里和这里插上寄存器，确保没有任何单一步骤把"
+    },
+    {
+      "end_ms": 2618240,
+      "source_event_index": 410,
+      "start_ms": 2613440,
+      "text": "整颗芯片的时钟周期拉得过长？插入这些寄存器其实是芯片设计中"
+    },
+    {
+      "end_ms": 2622560,
+      "source_event_index": 411,
+      "start_ms": 2618240,
+      "text": "非常庞大的工作量，它是通过人工和自动化工具"
+    },
+    {
+      "end_ms": 2628960,
+      "source_event_index": 412,
+      "start_ms": 2622560,
+      "text": "相结合来完成的。举个最直白的例子，"
+    },
+    {
+      "end_ms": 2632080,
+      "source_event_index": 413,
+      "start_ms": 2628960,
+      "text": "你可以把这片逻辑从中间一分为二。"
+    },
+    {
+      "end_ms": 2642400,
+      "source_event_index": 414,
+      "start_ms": 2633680,
+      "text": "不用一大片组合逻辑电路，而是拆成两片较小的组合逻辑电路来完成同样的事，"
+    },
+    {
+      "end_ms": 2653120,
+      "source_event_index": 415,
+      "start_ms": 2642400,
+      "text": "中间用一个寄存器隔开。如果你从正中间切开，"
+    },
+    {
+      "end_ms": 2657120,
+      "source_event_index": 416,
+      "start_ms": 2653120,
+      "text": "时钟频率就能翻倍。这很棒，性能直接翻番，"
+    },
+    {
+      "end_ms": 2662080,
+      "source_event_index": 417,
+      "start_ms": 2657120,
+      "text": "代价则是多了一个寄存器，意味着需要更多存储面积。"
+    },
+    {
+      "end_ms": 2664560,
+      "source_event_index": 418,
+      "start_ms": 2662080,
+      "text": "退一步讲，为什么我们非要同步整颗芯片不可？"
+    },
+    {
+      "end_ms": 2668949,
+      "source_event_index": 419,
+      "start_ms": 2665360,
+      "text": "想想玩《异星工厂》（Factorio）之类的游戏，里面并没有全局时钟周期。"
+    },
+    {
+      "end_ms": 2671760,
+      "source_event_index": 420,
+      "start_ms": 2668949,
+      "text": "东西做好了就做好了，铁板就在传送带上，你要用"
+    },
+    {
+      "end_ms": 2676640,
+      "source_event_index": 421,
+      "start_ms": 2671760,
+      "text": "直接拿走就行。顺着你这个类比，"
+    },
+    {
+      "end_ms": 2681840,
+      "source_event_index": 422,
+      "start_ms": 2676640,
+      "text": "你必须留意的是：如果信号穿过逻辑时有两条不同的路径，"
+    },
+    {
+      "end_ms": 2687520,
+      "source_event_index": 423,
+      "start_ms": 2681840,
+      "text": "假设这边做计算 f，那边做计算 g，"
+    },
+    {
+      "end_ms": 2698400,
+      "source_event_index": 424,
+      "start_ms": 2687520,
+      "text": "两者要汇合起来做计算 h。由于芯片存在制造工艺偏差，"
+    },
+    {
+      "end_ms": 2703920,
+      "source_event_index": 425,
+      "start_ms": 2699440,
+      "text": "有些芯片上 f 慢一点，另一些芯片上 g 慢一点。"
+    },
+    {
+      "end_ms": 2710640,
+      "source_event_index": 426,
+      "start_ms": 2703920,
+      "text": "如果信号一路传播过去，f 和 g 的结果要在 h 处汇合，"
+    },
+    {
+      "end_ms": 2716640,
+      "source_event_index": 427,
+      "start_ms": 2712400,
+      "text": "就可能出岔子：f 提前到了，结果配上了 g 的上一个值，"
+    },
+    {
+      "end_ms": 2720640,
+      "source_event_index": 428,
+      "start_ms": 2716640,
+      "text": "或者 g 的下一个值。啊，而且 h 还得知道什么时候开始，"
+    },
+    {
+      "end_ms": 2724320,
+      "source_event_index": 429,
+      "start_ms": 2721440,
+      "text": "下一轮迭代什么时候……完全正确。"
+    },
+    {
+      "end_ms": 2730240,
+      "source_event_index": 430,
+      "start_ms": 2724320,
+      "text": "这就解释了为什么同样工艺节点、同样采用台积电技术制造的不同芯片，"
+    },
+    {
+      "end_ms": 2738480,
+      "source_event_index": 431,
+      "start_ms": 2732080,
+      "text": "时钟周期却可能不一样。两颗同为 3 纳米的芯片，时钟周期可能不同，"
+    },
+    {
+      "end_ms": 2747520,
+      "source_event_index": 432,
+      "start_ms": 2738480,
+      "text": "取决于设计师能不能优化到没有任何一条关键路径长到"
+    },
+    {
+      "end_ms": 2753600,
+      "source_event_index": 433,
+      "start_ms": 2748800,
+      "text": "拖慢整颗芯片的时钟周期。没错。我刚才演示的这种优化"
+    },
+    {
+      "end_ms": 2759040,
+      "source_event_index": 434,
+      "start_ms": 2753600,
+      "text": "叫做流水线寄存器插入（pipeline register insertion）。我们在流水线中间"
+    },
+    {
+      "end_ms": 2762400,
+      "source_event_index": 435,
+      "start_ms": 2759040,
+      "text": "插了一个寄存器。这纯粹是时钟频率和芯片面积之间的"
+    },
+    {
+      "end_ms": 2768000,
+      "source_event_index": 436,
+      "start_ms": 2762400,
+      "text": "权衡。这还属于简单的情况。"
+    },
+    {
+      "end_ms": 2774320,
+      "source_event_index": 437,
+      "start_ms": 2768000,
+      "text": "还有更棘手的情况。刚才我画的是一条直通的逻辑流水线，"
+    },
+    {
+      "end_ms": 2781360,
+      "source_event_index": 438,
+      "start_ms": 2774320,
+      "text": "但在另一些场景里，某项计算的输出会直接反馈回它自己。"
+    },
+    {
+      "end_ms": 2786320,
+      "source_event_index": 439,
+      "start_ms": 2782240,
+      "text": "它执行某个函数 f，然后写回自己。"
+    },
+    {
+      "end_ms": 2802400,
+      "source_event_index": 440,
+      "start_ms": 2787760,
+      "text": "比如，这可能是一个每个时钟周期都要加上一个新数的加法器。"
+    },
+    {
+      "end_ms": 2809920,
+      "source_event_index": 441,
+      "start_ms": 2803200,
+      "text": "这个小电路本质上是在把不同时钟周期送进来的所有数字累加起来。"
+    },
+    {
+      "end_ms": 2814320,
+      "source_event_index": 442,
+      "start_ms": 2809920,
+      "text": "难点在于：如果这个加法本身耗时太长，我该怎么办？"
+    },
+    {
+      "end_ms": 2822160,
+      "source_event_index": 443,
+      "start_ms": 2814320,
+      "text": "如果我试着在它正中间插一个流水线寄存器，"
+    },
+    {
+      "end_ms": 2828800,
+      "source_event_index": 444,
+      "start_ms": 2825600,
+      "text": "就会彻底改变它执行的计算逻辑。它不再是把所有进来的数"
+    },
+    {
+      "end_ms": 2832880,
+      "source_event_index": 445,
+      "start_ms": 2828800,
+      "text": "求一个连续总和，而是会变成两个独立的连续总和："
+    },
+    {
+      "end_ms": 2837760,
+      "source_event_index": 446,
+      "start_ms": 2832880,
+      "text": "我会得到一个偶数拍输入的累加和，以及一个奇数拍输入的累加和。"
+    },
+    {
+      "end_ms": 2845760,
+      "source_event_index": 447,
+      "start_ms": 2838640,
+      "text": "这种逻辑里存在反馈环路的约束——每颗芯片总会在某些地方遇到——是最难"
+    },
+    {
+      "end_ms": 2849280,
+      "source_event_index": 448,
+      "start_ms": 2845760,
+      "text": "处理的，也往往最终决定了芯片的时钟周期。我不太明白为什么在那里插寄存器"
+    },
+    {
+      "end_ms": 2850960,
+      "source_event_index": 449,
+      "start_ms": 2849280,
+      "text": "会有问题。我甚至不太清楚在加法里插寄存器"
+    },
+    {
+      "end_ms": 2856000,
+      "source_event_index": 450,
+      "start_ms": 2850960,
+      "text": "是什么意思。加法难道不是某种原子操作吗？"
+    },
+    {
+      "end_ms": 2861040,
+      "source_event_index": 451,
+      "start_ms": 2856560,
+      "text": "其实加法并不是原子的，就像你刚才演示的那样。"
+    },
+    {
+      "end_ms": 2865200,
+      "source_event_index": 452,
+      "start_ms": 2861040,
+      "text": "做一次求和需要干一大堆活。你可以把前半段工作做完，"
+    },
+    {
+      "end_ms": 2868320,
+      "source_event_index": 453,
+      "start_ms": 2865840,
+      "text": "在中间塞个寄存器，然后再做后半段工作。"
+    },
+    {
+      "end_ms": 2877040,
+      "source_event_index": 454,
+      "start_ms": 2868320,
+      "text": "好。台积电提供了一套 PDK（工艺设计套件），规定了他们在芯片上能提供给你的"
+    },
+    {
+      "end_ms": 2883920,
+      "source_event_index": 455,
+      "start_ms": 2878400,
+      "text": "逻辑原语。由台积电来保证没有任何一个原语"
+    },
+    {
+      "end_ms": 2890240,
+      "source_event_index": 456,
+      "start_ms": 2883920,
+      "text": "比该工艺节点目标的时钟周期还慢。"
+    },
+    {
+      "end_ms": 2899280,
+      "source_event_index": 457,
+      "start_ms": 2890240,
+      "text": "但除此之外，你难道不能拿台积电给的所有原语，在它们之间按需不断插寄存器，"
+    },
+    {
+      "end_ms": 2904160,
+      "source_event_index": 458,
+      "start_ms": 2899280,
+      "text": "直到达到你想要的时钟周期吗？"
+    },
+    {
+      "end_ms": 2907520,
+      "source_event_index": 459,
+      "start_ms": 2904160,
+      "text": "作为逻辑设计师，时钟周期是由芯片架构师来定的。"
+    },
+    {
+      "end_ms": 2915600,
+      "source_event_index": 460,
+      "start_ms": 2908240,
+      "text": "举个例子，台积电提供给你的原语大致是与门或全加器这个量级。"
+    },
+    {
+      "end_ms": 2926720,
+      "source_event_index": 461,
+      "start_ms": 2916800,
+      "text": "这很大程度上取决于电压和你选用的标准单元库，但通常一个时钟周期内可以串联大约 10、20"
+    },
+    {
+      "end_ms": 2931760,
+      "source_event_index": 462,
+      "start_ms": 2926720,
+      "text": "甚至 30 个这样的原语。这些原语本身非常快，"
+    },
+    {
+      "end_ms": 2937840,
+      "source_event_index": 463,
+      "start_ms": 2931760,
+      "text": "可能只有 10 皮秒左右。作为逻辑设计师，从原理上讲，"
+    },
+    {
+      "end_ms": 2947200,
+      "source_event_index": 464,
+      "start_ms": 2937840,
+      "text": "如果你在环路里只放一个寄存器和一个与门，就能跑出高得离谱的时钟频率，"
+    },
+    {
+      "end_ms": 2956720,
+      "source_event_index": 465,
+      "start_ms": 2947200,
+      "text": "超过 4、5 甚至 6 GHz。但如果你看看这个极简电路"
+    },
+    {
+      "end_ms": 2963920,
+      "source_event_index": 466,
+      "start_ms": 2956720,
+      "text": "所消耗的芯片面积……这个与门被称为 1 个等效门（gate equivalent）"
+    },
+    {
+      "end_ms": 2968400,
+      "source_event_index": 467,
+      "start_ms": 2963920,
+      "text": "的大小，面积算作 1 个单位；而这个寄存器大概占 8 个单位面积。"
+    },
+    {
+      "end_ms": 2974400,
+      "source_event_index": 468,
+      "start_ms": 2971520,
+      "text": "于是又回到老问题了：与真正的计算逻辑相比，你几乎所有的开销都变成了同步"
+    },
+    {
+      "end_ms": 2980800,
+      "source_event_index": 469,
+      "start_ms": 2974400,
+      "text": "或通信成本。这就是走得过头的情况："
+    },
+    {
+      "end_ms": 2983840,
+      "source_event_index": 470,
+      "start_ms": 2980800,
+      "text": "你把时钟频率拉得极高，代价却是把几乎所有芯片面积"
+    },
+    {
+      "end_ms": 2990480,
+      "source_event_index": 471,
+      "start_ms": 2983840,
+      "text": "都花在了流水线寄存器上。有意思。所以你暗示了一种动态权衡："
+    },
+    {
+      "end_ms": 2994720,
+      "source_event_index": 472,
+      "start_ms": 2990480,
+      "text": "你可以拥有极高的时钟频率，但实际完成的工作量并不多。"
+    },
+    {
+      "end_ms": 3004560,
+      "source_event_index": 473,
+      "start_ms": 2996480,
+      "text": "你可以做到低延迟，但吞吐量却很低。事实上这会损害吞吐量，因为"
+    },
+    {
+      "end_ms": 3011680,
+      "source_event_index": 474,
+      "start_ms": 3005760,
+      "text": "芯片的吞吐量等于每个时钟周期完成的工作量——这取决于"
+    },
+    {
+      "end_ms": 3015440,
+      "source_event_index": 475,
+      "start_ms": 3011680,
+      "text": "面积效率——乘以每秒的时钟周期数。"
+    },
+    {
+      "end_ms": 3020720,
+      "source_event_index": 476,
+      "start_ms": 3015440,
+      "text": "这和我们上次聊的 batch size（批大小）简直太像了："
+    },
+    {
+      "end_ms": 3028960,
+      "source_event_index": 477,
+      "start_ms": 3021680,
+      "text": "如果批大小很小，单个用户能非常快地收到下一个 token，"
+    },
+    {
+      "end_ms": 3034800,
+      "source_event_index": 478,
+      "start_ms": 3028960,
+      "text": "但比如说一小时内总共处理的 token 数量就会低于原本能达到的上限。"
+    },
+    {
+      "end_ms": 3039280,
+      "source_event_index": 479,
+      "start_ms": 3034800,
+      "text": "完全正确。如果把时钟频率拉得极高，你能得到的并行度就会下降。"
+    },
+    {
+      "end_ms": 3042640,
+      "source_event_index": 480,
+      "start_ms": 3039280,
+      "text": "语言模型正在开始与最顶尖的人类预测者同台竞技。"
+    },
+    {
+      "end_ms": 3048240,
+      "source_event_index": 481,
+      "start_ms": 3042640,
+      "text": "我与 Jane Street 的两位资深人士 Ron Minsky 和 Dan Pontecorvo 坐下来聊了聊，问他们："
+    },
+    {
+      "end_ms": 3052160,
+      "source_event_index": 482,
+      "start_ms": 3048240,
+      "text": "到了某个时候，AI 会不会直接把 Jane Street 做的事情全干了？有一种未来我们必须认真对待，"
+    },
+    {
+      "end_ms": 3056720,
+      "source_event_index": 483,
+      "start_ms": 3052160,
+      "text": "那就是我们将造出大语言模型或其他 AI 系统，"
+    },
+    {
+      "end_ms": 3062240,
+      "source_event_index": 484,
+      "start_ms": 3056720,
+      "text": "它们在所有认知任务上都严格比地球上所有人类更聪明、能力更强。"
+    },
+    {
+      "end_ms": 3068160,
+      "source_event_index": 485,
+      "start_ms": 3062240,
+      "text": "交易在我看来尤其像某种“AGI 完全”问题，有点像 NP 完全问题，"
+    },
+    {
+      "end_ms": 3075120,
+      "source_event_index": 486,
+      "start_ms": 3068160,
+      "text": "因为归根结底，交易涉及判断事物值多少钱，这也就意味着"
+    },
+    {
+      "end_ms": 3078480,
+      "source_event_index": 487,
+      "start_ms": 3075120,
+      "text": "要对未来做出预测。Jane Street 并没有押注 AI 会失败，"
+    },
+    {
+      "end_ms": 3080560,
+      "source_event_index": 488,
+      "start_ms": 3078480,
+      "text": "他们刚刚签下了一份 60 亿美元的算力协议。"
+    },
+    {
+      "end_ms": 3085360,
+      "source_event_index": 489,
+      "start_ms": 3080560,
+      "text": "但 Ron 的观点是，竞争优势的边界在不断前移。我从未像今天这样迫切地想要招聘更多"
+    },
+    {
+      "end_ms": 3089040,
+      "source_event_index": 490,
+      "start_ms": 3085360,
+      "text": "工程师和交易员。你懂的，总会有那些"
+    },
+    {
+      "end_ms": 3091440,
+      "source_event_index": 491,
+      "start_ms": 3089040,
+      "text": "我们还不知道怎么自动化的棘手环节，"
+    },
+    {
+      "end_ms": 3094160,
+      "source_event_index": 492,
+      "start_ms": 3091440,
+      "text": "而竞争优势最终就落在那些地方。"
+    },
+    {
+      "end_ms": 3101360,
+      "source_event_index": 493,
+      "start_ms": 3094160,
+      "text": "你可以在 janestreet.com/dwarkesh 查看这些开放职位并观看完整访谈。"
+    },
+    {
+      "end_ms": 3108400,
+      "source_event_index": 494,
+      "start_ms": 3101360,
+      "text": "我记得曾和 Jane Street 的一位 FPGA 工程师 Clark 聊过，他帮我筹备了"
+    },
+    {
+      "end_ms": 3112640,
+      "source_event_index": 495,
+      "start_ms": 3108400,
+      "text": "咱们上次一起做的那期访谈。他当时给我解释了为什么他们要用 FPGA。"
+    },
+    {
+      "end_ms": 3121280,
+      "source_event_index": 496,
+      "start_ms": 3115200,
+      "text": "我想在高频交易里，吞吐量不如延迟重要，"
+    },
+    {
+      "end_ms": 3123360,
+      "source_event_index": 497,
+      "start_ms": 3121280,
+      "text": "所以以确定性的方式极其精准地控制时钟周期"
+    },
+    {
+      "end_ms": 3126480,
+      "source_event_index": 498,
+      "start_ms": 3123360,
+      "text": "才是最关键的。"
+    },
+    {
+      "end_ms": 3134240,
+      "source_event_index": 499,
+      "start_ms": 3128000,
+      "text": "也许可以聊聊为什么不能直接用 ASIC 实现这一点，"
+    },
+    {
+      "end_ms": 3143680,
+      "source_event_index": 500,
+      "start_ms": 3134240,
+      "text": "或者为什么高频交易会用 FPGA 来获得确定性的时钟周期。"
+    },
+    {
+      "end_ms": 3148960,
+      "source_event_index": 501,
+      "start_ms": 3145920,
+      "text": "我们来对比一下 FPGA 和 ASIC 的商业考量。"
+    },
+    {
+      "end_ms": 3156960,
+      "source_event_index": 502,
+      "start_ms": 3151200,
+      "text": "FPGA 和 ASIC 在概念模型上基本一致："
+    },
+    {
+      "end_ms": 3168000,
+      "source_event_index": 503,
+      "start_ms": 3156960,
+      "text": "都是由与门、或门、异或门这类小原语搭出的一系列逻辑门，通过导线连在一起，"
+    },
+    {
+      "end_ms": 3173120,
+      "source_event_index": 504,
+      "start_ms": 3168000,
+      "text": "在固定的时钟周期下运行。凡是能在 FPGA 里表达的电路，"
+    },
+    {
+      "end_ms": 3175600,
+      "source_event_index": 505,
+      "start_ms": 3173120,
+      "text": "同样都能在 ASIC 里表达，而且做成 ASIC 会便宜大约一个数量级，"
+    },
+    {
+      "end_ms": 3181120,
+      "source_event_index": 506,
+      "start_ms": 3175600,
+      "text": "能效也比 FPGA 更高。"
+    },
+    {
+      "end_ms": 3188640,
+      "source_event_index": 507,
+      "start_ms": 3181760,
+      "text": "权衡点在于：买第一块 FPGA 只要 1 万美元，而造第一颗 ASIC 得花 3000 万"
+    },
+    {
+      "end_ms": 3196240,
+      "source_event_index": 508,
+      "start_ms": 3188640,
+      "text": "美元，因为需要经历一整套流片（tape-out）流程。FPGA 的商业适用场景在于：你需要"
+    },
+    {
+      "end_ms": 3201760,
+      "source_event_index": 509,
+      "start_ms": 3196240,
+      "text": "极强确定性的延迟、极快的运行速度和高并行度，"
+    },
+    {
+      "end_ms": 3209760,
+      "source_event_index": 510,
+      "start_ms": 3205680,
+      "text": "但你的工作负载变动非常频繁，可能每个月都要改一次，"
+    },
+    {
+      "end_ms": 3214240,
+      "source_event_index": 511,
+      "start_ms": 3209760,
+      "text": "你不可能每次变动都花一笔流片费。"
+    },
+    {
+      "end_ms": 3222320,
+      "source_event_index": 512,
+      "start_ms": 3214240,
+      "text": "那 FPGA 究竟是怎么在固定硬件上模拟出 ASIC 编程模型的？"
+    },
+    {
+      "end_ms": 3234480,
+      "source_event_index": 513,
+      "start_ms": 3222320,
+      "text": "核心上，它包含我们刚才讲过的两个组件："
+    },
+    {
+      "end_ms": 3243200,
+      "source_event_index": 514,
+      "start_ms": 3234480,
+      "text": "作为存储器件的寄存器，以及提供所有逻辑门功能的"
+    },
+    {
+      "end_ms": 3251200,
+      "source_event_index": 515,
+      "start_ms": 3243200,
+      "text": "查找表（LUT）。此外还有第三个组件。"
+    },
+    {
+      "end_ms": 3270880,
+      "source_event_index": 516,
+      "start_ms": 3251200,
+      "text": "我们有密密麻麻一大群这样的寄存器和 LUT，它们通过一大堆多路复用器连接在一起。"
+    },
+    {
+      "end_ms": 3279520,
+      "source_event_index": 517,
+      "start_ms": 3270880,
+      "text": "在每一个这样的元件前面，都有一个多路复用器，负责从周围其他地方挑选输入信号。"
+    },
+    {
+      "end_ms": 3291040,
+      "source_event_index": 518,
+      "start_ms": 3284240,
+      "text": "有一大堆不同的候选信号分别连进这些多路复用器。"
+    },
+    {
+      "end_ms": 3301200,
+      "source_event_index": 519,
+      "start_ms": 3294320,
+      "text": "这带来的效果本质上是：当我对 FPGA 编程时，我可以利用所有这些现成元件，"
+    },
+    {
+      "end_ms": 3310080,
+      "source_event_index": 520,
+      "start_ms": 3301200,
+      "text": "在上面叠加出一条特定的走线——先经过这个 LUT，送进另一个"
+    },
+    {
+      "end_ms": 3314720,
+      "source_event_index": 521,
+      "start_ms": 3310080,
+      "text": "LUT，传到这个寄存器，再送进下一个 LUT，诸如此类。"
+    },
+    {
+      "end_ms": 3322560,
+      "source_event_index": 522,
+      "start_ms": 3316080,
+      "text": "我用橙笔画出来的就是……FPGA 的全称是现场可编程门阵列（Field-Programmable Gate Array）。"
+    },
+    {
+      "end_ms": 3326080,
+      "source_event_index": 523,
+      "start_ms": 3322560,
+      "text": "橙色部分是在“现场”编程配置出来的通路，而白色部分则是"
+    },
+    {
+      "end_ms": 3330560,
+      "source_event_index": 524,
+      "start_ms": 3326080,
+      "text": "制造这颗 FPGA 时芯片内部就必须预先铺好的所有物理导线。"
+    },
+    {
+      "end_ms": 3334800,
+      "source_event_index": 525,
+      "start_ms": 3330560,
+      "text": "“在现场编程”是什么意思？“在现场编程”是指器件已经"
+    },
+    {
+      "end_ms": 3336560,
+      "source_event_index": 526,
+      "start_ms": 3334800,
+      "text": "部署到数据中心里、放到真实运行环境中之后，"
+    },
+    {
+      "end_ms": 3339680,
+      "source_event_index": 527,
+      "start_ms": 3336560,
+      "text": "你依然可以随时对它进行编程。啊，不是“电场”那种场（field），"
+    },
+    {
+      "end_ms": 3348800,
+      "source_event_index": 528,
+      "start_ms": 3339680,
+      "text": "而是“现场、实地”的意思，明白了。如果看现场编程里信号从第一个查找表出来"
+    },
+    {
+      "end_ms": 3356960,
+      "source_event_index": 529,
+      "start_ms": 3348800,
+      "text": "进入第二个查找表的过程，那具体是怎么运作的？"
+    },
+    {
+      "end_ms": 3363040,
+      "source_event_index": 530,
+      "start_ms": 3357680,
+      "text": "实现这一连接的导线在哪儿？我画图时稍微偷了点懒，没把它们全画出来。"
+    },
+    {
+      "end_ms": 3371120,
+      "source_event_index": 531,
+      "start_ms": 3363040,
+      "text": "这里的每一个器件前面都坐着一个多路复用器，它可以从周围所有可用的"
+    },
+    {
+      "end_ms": 3379760,
+      "source_event_index": 532,
+      "start_ms": 3371120,
+      "text": "邻近电路中挑选信号。对 FPGA 的实际配置，"
+    },
+    {
+      "end_ms": 3388240,
+      "source_event_index": 533,
+      "start_ms": 3379760,
+      "text": "归根结底就是配置这些多路复用器的控制信号。在这个多路复用器里，有数据输入，"
+    },
+    {
+      "end_ms": 3394320,
+      "source_event_index": 534,
+      "start_ms": 3388240,
+      "text": "也有决定选哪一路的控制端。每一个多路复用器旁边都配着一个小小的存储单元，"
+    },
+    {
+      "end_ms": 3402080,
+      "source_event_index": 535,
+      "start_ms": 3394320,
+      "text": "用来记录：“你的输入信号要从这个地方取。”"
+    },
+    {
+      "end_ms": 3407600,
+      "source_event_index": 536,
+      "start_ms": 3403920,
+      "text": "给 FPGA 编程，就是把每一个多路复用器都配置一遍。"
+    },
+    {
+      "end_ms": 3409840,
+      "source_event_index": 537,
+      "start_ms": 3407600,
+      "text": "这说得通。那查找表内部又发生了什么？"
+    },
+    {
+      "end_ms": 3416160,
+      "source_event_index": 538,
+      "start_ms": 3411840,
+      "text": "查找表同样配有一点控制位，告诉它该干什么。"
+    },
+    {
+      "end_ms": 3423360,
+      "source_event_index": 539,
+      "start_ms": 3416160,
+      "text": "它的作用是通过配置来充当与门、"
+    },
+    {
+      "end_ms": 3429520,
+      "source_event_index": 540,
+      "start_ms": 3423360,
+      "text": "或门、异或门，或者任何其他逻辑门。实现方式可以有很多种。"
+    },
+    {
+      "end_ms": 3445920,
+      "source_event_index": 541,
+      "start_ms": 3430880,
+      "text": "在传统 FPGA 里的做法是……一个查找表有 4 位"
+    },
+    {
+      "end_ms": 3451440,
+      "source_event_index": 542,
+      "start_ms": 3445920,
+      "text": "输入和 1 位输出。从 4 位输入到 1 位输出，"
+    },
+    {
+      "end_ms": 3454880,
+      "source_event_index": 543,
+      "start_ms": 3451440,
+      "text": "一共有多少种可能的输入组合？有 16 种不同的组合。"
+    },
+    {
+      "end_ms": 3469280,
+      "source_event_index": 544,
+      "start_ms": 3457200,
+      "text": "你可以把它列成一张包含 16 个数的表，比如 0111001……一共 16 项。"
+    },
+    {
+      "end_ms": 3475520,
+      "source_event_index": 545,
+      "start_ms": 3472080,
+      "text": "这张表就存在这些蓝色的配置比特里。"
+    },
+    {
+      "end_ms": 3488080,
+      "source_event_index": 546,
+      "start_ms": 3480000,
+      "text": "它把输入的 4 个比特当成一个二进制索引，查出表中对应的那一行，然后把那一比特输出出去。"
+    },
+    {
+      "end_ms": 3490640,
+      "source_event_index": 547,
+      "start_ms": 3488080,
+      "text": "这本质上就是把查找表看作一张真值表。"
+    },
+    {
+      "end_ms": 3498640,
+      "source_event_index": 548,
+      "start_ms": 3491360,
+      "text": "好，所以像与门、或门、或非门、异或门，它们接收的输入……"
+    },
+    {
+      "end_ms": 3505200,
+      "source_event_index": 549,
+      "start_ms": 3498640,
+      "text": "那些都是二输入函数。有时候我们会有三输入函数，比如三路异或，"
+    },
+    {
+      "end_ms": 3507440,
+      "source_event_index": 550,
+      "start_ms": 3505200,
+      "text": "或者四路异或。那在这种情况下，"
+    },
+    {
+      "end_ms": 3512880,
+      "source_event_index": 551,
+      "start_ms": 3507440,
+      "text": "是不是就看查找表本身做得多大？LUT 的典型规格是 4 输入。"
+    },
+    {
+      "end_ms": 3517840,
+      "source_event_index": 552,
+      "start_ms": 3512880,
+      "text": "这算是一个甜点区。这里又出现了计算与通信之间的"
+    },
+    {
+      "end_ms": 3519840,
+      "source_event_index": 553,
+      "start_ms": 3517840,
+      "text": "权衡。如果输入太少，"
+    },
+    {
+      "end_ms": 3525760,
+      "source_event_index": 554,
+      "start_ms": 3519840,
+      "text": "你就需要动用更多个 LUT。总之查找表基本上就是一张真值表。"
+    },
+    {
+      "end_ms": 3529520,
+      "source_event_index": 555,
+      "start_ms": 3527440,
+      "text": "有了真值表，你就能编程实现任何想要的逻辑门。"
+    },
+    {
+      "end_ms": 3533920,
+      "source_event_index": 556,
+      "start_ms": 3530800,
+      "text": "所以与其叫它查找表，不如直接把它理解成可编程逻辑门。"
+    },
+    {
+      "end_ms": 3539520,
+      "source_event_index": 557,
+      "start_ms": 3533920,
+      "text": "没错。顺着这个你还可以一眼看出那条经验法则——"
+    },
+    {
+      "end_ms": 3544000,
+      "source_event_index": 558,
+      "start_ms": 3539520,
+      "text": "“FPGA 比 ASIC 贵一个数量级”——究竟是从哪儿来的。"
+    },
+    {
+      "end_ms": 3547440,
+      "source_event_index": 559,
+      "start_ms": 3544000,
+      "text": "数一数这个查找表内部得用掉多少个逻辑门就知道了。"
+    },
+    {
+      "end_ms": 3553600,
+      "source_event_index": 560,
+      "start_ms": 3550240,
+      "text": "我们本质上可以把这个查找表看成前面讲过的多路复用器之一。"
+    },
+    {
+      "end_ms": 3558800,
+      "source_event_index": 561,
+      "start_ms": 3554240,
+      "text": "它要在 16 个不同的值里选一个，"
+    },
+    {
+      "end_ms": 3577600,
+      "source_event_index": 562,
+      "start_ms": 3559920,
+      "text": "所以它就是一个 n = 16、位宽 p = 1 的多路复用器。正如我们前面算过的，这个电路"
+    },
+    {
+      "end_ms": 3585360,
+      "source_event_index": 563,
+      "start_ms": 3577600,
+      "text": "需要 n × p 个逻辑门，也就是 16 个"
+    },
+    {
+      "end_ms": 3592080,
+      "source_event_index": 564,
+      "start_ms": 3585360,
+      "text": "与门，外加大约 16 个或门。你说的“这个电路”是指多路复用器？"
+    },
+    {
+      "end_ms": 3595520,
+      "source_event_index": 565,
+      "start_ms": 3592080,
+      "text": "对，就是多路复用器。是连进查找表的那个多路复用器吗？"
+    },
+    {
+      "end_ms": 3602240,
+      "source_event_index": 566,
+      "start_ms": 3596240,
+      "text": "查找表本身就可以看作一个大型多路复用器，从全部 16 行里"
+    },
+    {
+      "end_ms": 3605520,
+      "source_event_index": 567,
+      "start_ms": 3602240,
+      "text": "选出 1 个输出。这就是查找表。"
+    },
+    {
+      "end_ms": 3608720,
+      "source_event_index": 568,
+      "start_ms": 3605520,
+      "text": "但照你刚才画的，前面有一个多路复用器，后面才接查找表。"
+    },
+    {
+      "end_ms": 3612720,
+      "source_event_index": 569,
+      "start_ms": 3608720,
+      "text": "一路到底全是多路复用器。查找表里面还有第二个多路复用器。"
+    },
+    {
+      "end_ms": 3618880,
+      "source_event_index": 570,
+      "start_ms": 3612720,
+      "text": "这个多路复用器对应着那个多路复用器。而外面那个多路复用器负责决定……"
+    },
+    {
+      "end_ms": 3623600,
+      "source_event_index": 571,
+      "start_ms": 3618880,
+      "text": "输入信号是从这一团逻辑门里的哪儿来的。对，然后第二个多路复用器就说：“好，"
+    },
+    {
+      "end_ms": 3629840,
+      "source_event_index": 572,
+      "start_ms": 3623600,
+      "text": "现在你拿到一个值了，但这个值还是个 4 位二进制数。”"
+    },
+    {
+      "end_ms": 3635440,
+      "source_event_index": 573,
+      "start_ms": 3629840,
+      "text": "对，我先从周围这锅“大杂烩”里挑出 4 个比特，再用这 4 个比特去选"
+    },
+    {
+      "end_ms": 3645200,
+      "source_event_index": 574,
+      "start_ms": 3635440,
+      "text": "我要用查找表里的哪一条目。假设第一个多路复用器是从"
+    },
+    {
+      "end_ms": 3652080,
+      "source_event_index": 575,
+      "start_ms": 3645200,
+      "text": "附近的 8 个寄存器取输入，那总共就是 32 个比特进来，"
+    },
+    {
+      "end_ms": 3658640,
+      "source_event_index": 576,
+      "start_ms": 3653440,
+      "text": "从中选出 4 个比特，再把这 4 个比特送进位于查找表内部的"
+    },
+    {
+      "end_ms": 3662720,
+      "source_event_index": 577,
+      "start_ms": 3658640,
+      "text": "第二个多路复用器。在这个例子里，这些寄存器"
+    },
+    {
+      "end_ms": 3666400,
+      "source_event_index": 578,
+      "start_ms": 3662720,
+      "text": "都是 1 位寄存器。如果附近有 8 个"
+    },
+    {
+      "end_ms": 3671440,
+      "source_event_index": 579,
+      "start_ms": 3666400,
+      "text": "寄存器和查找表，那么附近总共就有 8 个比特送过来，"
+    },
+    {
+      "end_ms": 3681760,
+      "source_event_index": 580,
+      "start_ms": 3671440,
+      "text": "我从这 8 个里选出 4 个值。实际上这里有 4 个独立的小多路复用器，"
+    },
+    {
+      "end_ms": 3686400,
+      "source_event_index": 581,
+      "start_ms": 3681760,
+      "text": "分别对应这 4 个输入比特，每个小多路复用器都执行一次八选一。"
+    },
+    {
+      "end_ms": 3690400,
+      "source_event_index": 582,
+      "start_ms": 3686400,
+      "text": "那 8 个信号从哪来？来自附近的寄存器和其他 LUT。"
+    },
+    {
+      "end_ms": 3692320,
+      "source_event_index": 583,
+      "start_ms": 3690400,
+      "text": "每个寄存器存 1 个比特。是的。"
+    },
+    {
+      "end_ms": 3700720,
+      "source_event_index": 584,
+      "start_ms": 3693360,
+      "text": "我猜 AMD 或其他制造 FPGA 的厂商，依然必须对哪些寄存器连向哪些寄存器"
+    },
+    {
+      "end_ms": 3707680,
+      "source_event_index": 585,
+      "start_ms": 3702000,
+      "text": "有所取舍。虽然你可以编程配置具体的逻辑门，"
+    },
+    {
+      "end_ms": 3712080,
+      "source_event_index": 586,
+      "start_ms": 3707680,
+      "text": "但互连的导线——也就是通信拓扑——是他们预先铺好的，对吧？"
+    },
+    {
+      "end_ms": 3720000,
+      "source_event_index": 587,
+      "start_ms": 3713760,
+      "text": "你在局部粒度上享有灵活性，可以从紧邻的区域里自由挑选；"
+    },
+    {
+      "end_ms": 3726160,
+      "source_event_index": 588,
+      "start_ms": 3720000,
+      "text": "但对于更粗粒度、长距离的连接，厂商确实需要预先做出架构取舍。"
+    },
+    {
+      "end_ms": 3731360,
+      "source_event_index": 589,
+      "start_ms": 3726160,
+      "text": "那为什么它要慢上 10 倍呢？看看搭建这个查找表的成本："
+    },
+    {
+      "end_ms": 3737120,
+      "source_event_index": 590,
+      "start_ms": 3731360,
+      "text": "它要消耗 32 个逻辑门。用它我能实现一个——"
+    },
+    {
+      "end_ms": 3741280,
+      "source_event_index": 591,
+      "start_ms": 3737120,
+      "text": "举个有意思的例子——四输入与门。"
+    },
+    {
+      "end_ms": 3755440,
+      "source_event_index": 592,
+      "start_ms": 3746960,
+      "text": "四输入与门就是两个与门，再把它们的输出接进第三个与门。"
+    },
+    {
+      "end_ms": 3760720,
+      "source_event_index": 593,
+      "start_ms": 3756400,
+      "text": "如果在 ASIC 里，我直接用 3 个与门就能实现这个电路。"
+    },
+    {
+      "end_ms": 3766640,
+      "source_event_index": 594,
+      "start_ms": 3761520,
+      "text": "用 LUT 也能实现，但它要花掉 32 个逻辑门，而不是 3 个。"
+    },
+    {
+      "end_ms": 3778560,
+      "source_event_index": 595,
+      "start_ms": 3767200,
+      "text": "所以这个额外开销的根源在于：比起把所有可能的输入组合"
+    },
+    {
+      "end_ms": 3785440,
+      "source_event_index": 596,
+      "start_ms": 3778560,
+      "text": "全部列成真值表，其实有简洁得多的方式来描述一个逻辑功能，"
+    },
+    {
+      "end_ms": 3791360,
+      "source_event_index": 597,
+      "start_ms": 3786400,
+      "text": "那就是直接把逻辑门造出来。没错，直接把多晶硅"
+    },
+    {
+      "end_ms": 3795120,
+      "source_event_index": 598,
+      "start_ms": 3791360,
+      "text": "和金属导线铺上去。有意思。你之前跟我提过一个很重要的点："
+    },
+    {
+      "end_ms": 3801600,
+      "source_event_index": 599,
+      "start_ms": 3795120,
+      "text": "高频交易公司之所以更青睐 FPGA 而不是 CPU，是因为 FPGA 能提供确定性的时钟周期，"
+    },
+    {
+      "end_ms": 3808720,
+      "source_event_index": 600,
+      "start_ms": 3801600,
+      "text": "他们精确知道一个数据包何时进来、何时出去。为什么 CPU 没法保证这一点？"
+    },
+    {
+      "end_ms": 3812400,
+      "source_event_index": 601,
+      "start_ms": 3808720,
+      "text": "其实你完全可以设计出一颗具有确定性延迟的 CPU。"
+    },
+    {
+      "end_ms": 3820480,
+      "source_event_index": 602,
+      "start_ms": 3814640,
+      "text": "事实上，许多 AI 芯片内部的处理器核心也具备确定性延迟。"
+    },
+    {
+      "end_ms": 3823120,
+      "source_event_index": 603,
+      "start_ms": 3820480,
+      "text": "Groq 就以此作为卖点，TPU 的核心同样具备这个特性。"
+    },
+    {
+      "end_ms": 3830400,
+      "source_event_index": 604,
+      "start_ms": 3826080,
+      "text": "难点在于同时兼顾确定性延迟和极高的运行速度。"
+    },
+    {
+      "end_ms": 3841520,
+      "source_event_index": 605,
+      "start_ms": 3833280,
+      "text": "CPU 的非确定性延迟，源于它里面一些特定的设计取舍。"
+    },
+    {
+      "end_ms": 3848640,
+      "source_event_index": 606,
+      "start_ms": 3843520,
+      "text": "把那些设计去掉、造出一颗确定性延迟的 CPU 是完全可行的，"
+    },
+    {
+      "end_ms": 3853760,
+      "source_event_index": 607,
+      "start_ms": 3848640,
+      "text": "只是这种 CPU 在市场上没什么吸引力，所以没人再造了。"
+    },
+    {
+      "end_ms": 3864960,
+      "source_event_index": 608,
+      "start_ms": 3856960,
+      "text": "从某种意义上讲，确定性延迟才是更简单的起点，是一些芯片设计师后来往里"
+    },
+    {
+      "end_ms": 3873440,
+      "source_event_index": 609,
+      "start_ms": 3864960,
+      "text": "加了各种机制才让它变得非确定性。举个具体的例子，CPU 上最主要的"
+    },
+    {
+      "end_ms": 3879280,
+      "source_event_index": 610,
+      "start_ms": 3873440,
+      "text": "非确定性来源，恐怕就是 CPU 缓存（cache）本身。"
+    },
+    {
+      "end_ms": 3890640,
+      "source_event_index": 611,
+      "start_ms": 3883920,
+      "text": "在 CPU 系统中，这边是 CPU 芯片裸片本身，旁边则挂着 DDR 内存。"
+    },
+    {
+      "end_ms": 3907120,
+      "source_event_index": 612,
+      "start_ms": 3894400,
+      "text": "芯片内部有一套缓存系统，用来记住并保存最近对 DDR 的访问数据。"
+    },
+    {
+      "end_ms": 3911600,
+      "source_event_index": 613,
+      "start_ms": 3909200,
+      "text": "当我依次执行 CPU 指令时，每当"
+    },
+    {
+      "end_ms": 3917600,
+      "source_event_index": 614,
+      "start_ms": 3912240,
+      "text": "遇到一条访存指令，它会先检查数据是不是已经存在缓存里。"
+    },
+    {
+      "end_ms": 3923840,
+      "source_event_index": 615,
+      "start_ms": 3917600,
+      "text": "如果不在，就去 DDR 里取。这是一项巨大的优化。"
+    },
+    {
+      "end_ms": 3927200,
+      "source_event_index": 616,
+      "start_ms": 3923840,
+      "text": "缓存的速度比 DDR 快整整两个数量级。"
+    },
+    {
+      "end_ms": 3933600,
+      "source_event_index": 617,
+      "start_ms": 3927200,
+      "text": "如果完全不用缓存，基本上所有程序都会慢上 100 倍。"
+    },
+    {
+      "end_ms": 3938240,
+      "source_event_index": 618,
+      "start_ms": 3934160,
+      "text": "对于 CPU 以合理速度运行而言，缓存的存在绝对不可或缺。"
+    },
+    {
+      "end_ms": 3945760,
+      "source_event_index": 619,
+      "start_ms": 3939360,
+      "text": "但你能不能命中缓存，取决于 CPU 当下的周围运行环境："
+    },
+    {
+      "end_ms": 3948880,
+      "source_event_index": 620,
+      "start_ms": 3945760,
+      "text": "有哪些其他程序在跑、最近刚跑过什么，以及缓存系统内部的"
+    },
+    {
+      "end_ms": 3953200,
+      "source_event_index": 621,
+      "start_ms": 3948880,
+      "text": "随机数生成器在干什么。这就是 CPU 运行时间产生非确定性的"
+    },
+    {
+      "end_ms": 3958800,
+      "source_event_index": 622,
+      "start_ms": 3953200,
+      "text": "一大根源。这就是 CPU 的存储体系。"
+    },
+    {
+      "end_ms": 3966320,
+      "source_event_index": 623,
+      "start_ms": 3961600,
+      "text": "你可以采取一种截然不同的做法：不再是软件只说"
+    },
+    {
+      "end_ms": 3970720,
+      "source_event_index": 624,
+      "start_ms": 3966320,
+      "text": "“我要读内存”，然后由硬件来决定数据要不要从缓存里拿，"
+    },
+    {
+      "end_ms": 3978560,
+      "source_event_index": 625,
+      "start_ms": 3971280,
+      "text": "而是把这个决策直接交给软件来做——这是一种不同的设计哲学。"
+    },
+    {
+      "end_ms": 3988640,
+      "source_event_index": 626,
+      "start_ms": 3982480,
+      "text": "比如在 TPU 上就能看到这种做法。我画一张类似的图，"
+    },
+    {
+      "end_ms": 3996240,
+      "source_event_index": 627,
+      "start_ms": 3988640,
+      "text": "但这里我管它叫暂存存储器（scratchpad）。主要区别在于……这是一颗 TPU，"
+    },
+    {
+      "end_ms": 4001680,
+      "source_event_index": 628,
+      "start_ms": 3996240,
+      "text": "外接的是 HBM 而不是 DDR，但它本质上仍然是片外内存。"
+    },
+    {
+      "end_ms": 4008480,
+      "source_event_index": 629,
+      "start_ms": 4003280,
+      "text": "这里不再由软件说“访问内存”再让硬件做决定，"
+    },
+    {
+      "end_ms": 4013280,
+      "source_event_index": 630,
+      "start_ms": 4008480,
+      "text": "而是有一种指令专门访问暂存存储器，另一种截然不同的指令"
+    },
+    {
+      "end_ms": 4018160,
+      "source_event_index": 631,
+      "start_ms": 4013280,
+      "text": "专门访问 HBM。这种架构风格统称为"
+    },
+    {
+      "end_ms": 4024160,
+      "source_event_index": 632,
+      "start_ms": 4018160,
+      "text": "暂存存储器（scratchpad），而不是缓存（cache）。核心区别在于，"
+    },
+    {
+      "end_ms": 4028480,
+      "source_event_index": 633,
+      "start_ms": 4024160,
+      "text": "一种指令明确表示“读写暂存存储器”，而另一种完全不同的指令"
+    },
+    {
+      "end_ms": 4032880,
+      "source_event_index": 634,
+      "start_ms": 4028480,
+      "text": "明确表示“读写 HBM”。所以暂存存储器就相当于原来缓存的位置。"
+    },
+    {
+      "end_ms": 4040000,
+      "source_event_index": 635,
+      "start_ms": 4032880,
+      "text": "对，图里这块就是暂存存储器。把镜头拉远一点：人们常说计算机采用的是"
+    },
+    {
+      "end_ms": 4048240,
+      "source_event_index": 636,
+      "start_ms": 4042320,
+      "text": "“冯·诺依曼架构”，按串行方式处理信息。"
+    },
+    {
+      "end_ms": 4050400,
+      "source_event_index": 637,
+      "start_ms": 4048240,
+      "text": "也许只是因为我们一直在聊并行加速器，"
+    },
+    {
+      "end_ms": 4060720,
+      "source_event_index": 638,
+      "start_ms": 4050400,
+      "text": "但 FPGA 高度并行，AI 加速器、TPU 也高度并行，"
+    },
+    {
+      "end_ms": 4064960,
+      "source_event_index": 639,
+      "start_ms": 4061280,
+      "text": "哪怕是 CPU，考虑到它里面有那么多核心，也是高度并行的。"
+    },
+    {
+      "end_ms": 4070080,
+      "source_event_index": 640,
+      "start_ms": 4066800,
+      "text": "现代硬件究竟在什么意义上还算是冯·诺依曼架构？"
+    },
+    {
+      "end_ms": 4072560,
+      "source_event_index": 641,
+      "start_ms": 4070080,
+      "text": "用这个词来形容现代硬件真的准确吗？"
+    },
+    {
+      "end_ms": 4078480,
+      "source_event_index": 642,
+      "start_ms": 4072560,
+      "text": "我觉得用来形容 CPU 还是挺贴切的。一颗 CPU 能提供的并行度"
+    },
+    {
+      "end_ms": 4085680,
+      "source_event_index": 643,
+      "start_ms": 4078480,
+      "text": "大约是 100 个核心乘以 16 路向量单元，总共也就约 1000 路并行。"
+    },
+    {
+      "end_ms": 4095280,
+      "source_event_index": 644,
+      "start_ms": 4086800,
+      "text": "问个问题：CPU 占了一整块芯片面积，既然它的线程数相对较少，"
+    },
+    {
+      "end_ms": 4102400,
+      "source_event_index": 645,
+      "start_ms": 4095280,
+      "text": "仅从晶体管电压开关的角度来看，是不是说芯片上真的只有"
+    },
+    {
+      "end_ms": 4106240,
+      "source_event_index": 646,
+      "start_ms": 4102400,
+      "text": "一条控制流——也就是芯片的一小块区域——在不断地开关电压？"
+    },
+    {
+      "end_ms": 4115600,
+      "source_event_index": 647,
+      "start_ms": 4108240,
+      "text": "CPU 的芯片面积到底是怎么被占满的……既然核心数这么少，"
+    },
+    {
+      "end_ms": 4117360,
+      "source_event_index": 648,
+      "start_ms": 4115600,
+      "text": "整块芯片的面积都花在哪儿了？对，里面到底发生了什么？"
+    },
+    {
+      "end_ms": 4119840,
+      "source_event_index": 649,
+      "start_ms": 4117360,
+      "text": "只是因为 CPU 的单个核心要大得多，也复杂得多。"
+    },
+    {
+      "end_ms": 4130640,
+      "source_event_index": 650,
+      "start_ms": 4124240,
+      "text": "我们可以拿占芯片面积百分之一的单个 CPU 核心，和一个 LUT 对比一下。"
+    },
+    {
+      "end_ms": 4134720,
+      "source_event_index": 651,
+      "start_ms": 4130640,
+      "text": "一个 LUT 只有 16 个逻辑门，所以显而易见，"
+    },
+    {
+      "end_ms": 4144320,
+      "source_event_index": 652,
+      "start_ms": 4134720,
+      "text": "FPGA 里的 LUT 数量会比 CPU 的核心数多得多。但为什么，比如说，"
+    },
+    {
+      "end_ms": 4150000,
+      "source_event_index": 653,
+      "start_ms": 4144320,
+      "text": "CUDA core 的数量也比 CPU 核心多？CPU 和 GPU 的区别究竟在哪？"
+    },
+    {
+      "end_ms": 4162720,
+      "source_event_index": 654,
+      "start_ms": 4153600,
+      "text": "在 CPU 内部，一大块面积都用在了缓存上。"
+    },
+    {
+      "end_ms": 4168240,
+      "source_event_index": 655,
+      "start_ms": 4163760,
+      "text": "真正分给 ALU 的面积少之又少，绝大部分是这些寄存器堆"
+    },
+    {
+      "end_ms": 4176320,
+      "source_event_index": 656,
+      "start_ms": 4168240,
+      "text": "而不是逻辑运算单元。不过这两者在 GPU 里也有对应物，"
+    },
+    {
+      "end_ms": 4179040,
+      "source_event_index": 657,
+      "start_ms": 4176320,
+      "text": "所以它们还算不上最核心的差异。真正让 GPU 和 CPU 拉开差距、"
+    },
+    {
+      "end_ms": 4187200,
+      "source_event_index": 658,
+      "start_ms": 4179040,
+      "text": "在 GPU 里没有对应物的东西，是分支预测器（branch predictor）。CPU 里有一整大片区域"
+    },
+    {
+      "end_ms": 4198320,
+      "source_event_index": 659,
+      "start_ms": 4189120,
+      "text": "全都是各种预测器，用来猜测下一个分支会在哪儿出现、分支跳转的目标地址是什么。"
+    },
+    {
+      "end_ms": 4203680,
+      "source_event_index": 660,
+      "start_ms": 4198320,
+      "text": "把这些东西大量砍掉，同时把寄存器堆做得更紧凑，"
+    },
+    {
+      "end_ms": 4210160,
+      "source_event_index": 661,
+      "start_ms": 4206400,
+      "text": "这就是 GPU 相比 CPU 获得巨大算力优势的重要原因。分支预测器的作用是什么？"
+    },
+    {
+      "end_ms": 4213440,
+      "source_event_index": 662,
+      "start_ms": 4210160,
+      "text": "是同时执行两条分支吗，还是它在干什么？"
+    },
+    {
+      "end_ms": 4222000,
+      "source_event_index": 663,
+      "start_ms": 4213440,
+      "text": "问题在于，当我执行一连串指令并遇到一条分支指令时，"
+    },
+    {
+      "end_ms": 4232880,
+      "source_event_index": 664,
+      "start_ms": 4227920,
+      "text": "实际处理完这条指令需要花很长时间，"
+    },
+    {
+      "end_ms": 4239840,
+      "source_event_index": 665,
+      "start_ms": 4232880,
+      "text": "可能要花 5 纳秒。从识别出这是一条分支指令、"
+    },
+    {
+      "end_ms": 4249920,
+      "source_event_index": 666,
+      "start_ms": 4243760,
+      "text": "计算布尔条件是真是假、把程序计数器更新到新的跳转目标，"
+    },
+    {
+      "end_ms": 4256960,
+      "source_event_index": 667,
+      "start_ms": 4249920,
+      "text": "再到从指令存储器中读取下一条指令，整个过程可能需要 5 纳秒才能完成。"
+    },
+    {
+      "end_ms": 4259680,
+      "source_event_index": 668,
+      "start_ms": 4256960,
+      "text": "所以实际上，这条分支可能要到下面这个时间点才算完。"
+    },
+    {
+      "end_ms": 4267120,
+      "source_event_index": 669,
+      "start_ms": 4263600,
+      "text": "而我希望时钟频率远高于 5 纳秒所允许的上限。"
+    },
+    {
+      "end_ms": 4272240,
+      "source_event_index": 670,
+      "start_ms": 4267920,
+      "text": "5 纳秒对应的时钟频率只有 200 MHz，但我希望跑到 1 GHz 或 2 GHz。"
+    },
+    {
+      "end_ms": 4280240,
+      "source_event_index": 671,
+      "start_ms": 4273200,
+      "text": "因此在分支条件还在求值的时候，我就必须先执行其他指令。"
+    },
+    {
+      "end_ms": 4286880,
+      "source_event_index": 672,
+      "start_ms": 4281360,
+      "text": "我只能先顺着往下执行紧跟在后面的指令。"
+    },
+    {
+      "end_ms": 4290480,
+      "source_event_index": 673,
+      "start_ms": 4287680,
+      "text": "但那样可能猜错了。如果最终分支确实发生了跳转，"
+    },
+    {
+      "end_ms": 4294560,
+      "source_event_index": 674,
+      "start_ms": 4290480,
+      "text": "我就得知道：不该执行后面这些指令，而应该跳到目标地址"
+    },
+    {
+      "end_ms": 4302080,
+      "source_event_index": 675,
+      "start_ms": 4294560,
+      "text": "去执行那边的指令。分支预测器的作用，就是提前 5 个时钟周期、"
+    },
+    {
+      "end_ms": 4308720,
+      "source_event_index": 676,
+      "start_ms": 4302080,
+      "text": "在还没真正执行到那条指令之前，就预测出即将发生分支跳转。"
+    },
+    {
+      "end_ms": 4312480,
+      "source_event_index": 677,
+      "start_ms": 4309520,
+      "text": "如果拿大脑的工作方式和你刚才描述的芯片做个对比，"
+    },
+    {
+      "end_ms": 4319760,
+      "source_event_index": 678,
+      "start_ms": 4312480,
+      "text": "在宏观层面上，一个区别可能是：虽然在这些加速器上你可以利用结构化稀疏"
+    },
+    {
+      "end_ms": 4327840,
+      "source_event_index": 679,
+      "start_ms": 4319760,
+      "text": "省下一些原本要分配给逻辑门的面积，"
+    },
+    {
+      "end_ms": 4332800,
+      "source_event_index": 680,
+      "start_ms": 4327840,
+      "text": "但大脑里是非结构化稀疏。任意一个神经元都可以连向任意另一个神经元，"
+    },
+    {
+      "end_ms": 4338800,
+      "source_event_index": 681,
+      "start_ms": 4332800,
+      "text": "并不要求按列对齐。还有一点就是存储和计算"
+    },
+    {
+      "end_ms": 4342000,
+      "source_event_index": 682,
+      "start_ms": 4338800,
+      "text": "在空间上是融合在一起的。不过这么说来，在某种意义上，"
+    },
+    {
+      "end_ms": 4345360,
+      "source_event_index": 683,
+      "start_ms": 4342000,
+      "text": "这些芯片上存储和计算其实也是紧挨在一起的。对，从某种意义上讲，这正是"
+    },
+    {
+      "end_ms": 4350400,
+      "source_event_index": 684,
+      "start_ms": 4345360,
+      "text": "存储与计算的共置（co-location）。所以这或许算不上很大区别。"
+    },
+    {
+      "end_ms": 4360720,
+      "source_event_index": 685,
+      "start_ms": 4350400,
+      "text": "另一个巨大差异是，大脑的“时钟周期”比计算机慢得多。"
+    },
+    {
+      "end_ms": 4367600,
+      "source_event_index": 686,
+      "start_ms": 4360720,
+      "text": "部分原因是为了节能，因为时钟周期越快，为了让信号迅速稳定并"
+    },
+    {
+      "end_ms": 4374880,
+      "source_event_index": 687,
+      "start_ms": 4367600,
+      "text": "辨别晶体管所处的状态，所需的电压就越高。"
+    },
+    {
+      "end_ms": 4376160,
+      "source_event_index": 688,
+      "start_ms": 4374880,
+      "text": "没错。不知道对于大脑的运作方式"
+    },
+    {
+      "end_ms": 4385440,
+      "source_event_index": 689,
+      "start_ms": 4376160,
+      "text": "和这些芯片的运作方式，你有什么看法？"
+    },
+    {
+      "end_ms": 4396560,
+      "source_event_index": 690,
+      "start_ms": 4386720,
+      "text": "先说时钟频率这一点。芯片之所以把时钟频率拉得这么高，"
+    },
+    {
+      "end_ms": 4406000,
+      "source_event_index": 691,
+      "start_ms": 4396560,
+      "text": "是为了驱动更高的吞吐量。当我们看一颗 GPU 跑某个任务时，"
+    },
+    {
+      "end_ms": 4409440,
+      "source_event_index": 692,
+      "start_ms": 4406000,
+      "text": "它跑的批大小（batch size）是 1000。而大脑并不是在跑"
+    },
+    {
+      "end_ms": 4415760,
+      "source_event_index": 693,
+      "start_ms": 4409440,
+      "text": "1000 的批大小——我就只有我自己一个人。你可以设想一下：“把一颗 GPU"
+    },
+    {
+      "end_ms": 4419360,
+      "source_event_index": 694,
+      "start_ms": 4415760,
+      "text": "从 1 GHz 降频到 1 MHz 来跑”，这样它看起来就会"
+    },
+    {
+      "end_ms": 4425600,
+      "source_event_index": 695,
+      "start_ms": 4419360,
+      "text": "更接近你刚才说的大脑里的情况。"
+    },
+    {
+      "end_ms": 4436720,
+      "source_event_index": 696,
+      "start_ms": 4425600,
+      "text": "但按照硅芯片的物理机制，这并不会给你带来 1000 倍的能效优势。"
+    },
+    {
+      "end_ms": 4447840,
+      "source_event_index": 697,
+      "start_ms": 4438480,
+      "text": "实际发生的事情只是：电路运行一次直到状态稳定，"
+    },
+    {
+      "end_ms": 4450720,
+      "source_event_index": 698,
+      "start_ms": 4447840,
+      "text": "然后就在那里长时间空闲等着。"
+    },
+    {
+      "end_ms": 4452720,
+      "source_event_index": 699,
+      "start_ms": 4450720,
+      "text": "它在空闲时并不会消耗太多能量，"
+    },
+    {
+      "end_ms": 4458720,
+      "source_event_index": 700,
+      "start_ms": 4452720,
+      "text": "因为绝大部分能耗都发生在比特在 0 和 1 之间来回翻转的瞬间。"
+    },
+    {
+      "end_ms": 4466560,
+      "source_event_index": 701,
+      "start_ms": 4462640,
+      "text": "我们来聊聊这类电路的能耗原理。"
+    },
+    {
+      "end_ms": 4472560,
+      "source_event_index": 702,
+      "start_ms": 4466560,
+      "text": "理解一个比特如何被存储的方式，是想象你在芯片内部某个隐含的电容里"
+    },
+    {
+      "end_ms": 4478640,
+      "source_event_index": 703,
+      "start_ms": 4472560,
+      "text": "存入了一些电荷。当比特变成 1 时，电容充电；"
+    },
+    {
+      "end_ms": 4481920,
+      "source_event_index": 704,
+      "start_ms": 4478640,
+      "text": "当它下一次变成 0 时，电容放电。"
+    },
+    {
+      "end_ms": 4485120,
+      "source_event_index": 705,
+      "start_ms": 4481920,
+      "text": "这个给电容充电、再把电荷泄放到地的循环，"
+    },
+    {
+      "end_ms": 4489920,
+      "source_event_index": 706,
+      "start_ms": 4485120,
+      "text": "就是能量消耗发生的地方。这叫做动态功耗或开关功耗，"
+    },
+    {
+      "end_ms": 4494160,
+      "source_event_index": 707,
+      "start_ms": 4489920,
+      "text": "它占据了芯片绝大部分的能耗。当然还有一小部分能耗来自"
+    },
+    {
+      "end_ms": 4500880,
+      "source_event_index": 708,
+      "start_ms": 4494160,
+      "text": "绝缘体并非完美（漏电），这里我们先忽略它。"
+    },
+    {
+      "end_ms": 4507120,
+      "source_event_index": 709,
+      "start_ms": 4500880,
+      "text": "绝大部分能耗都源于信号从 0 翻到 1、再从 1 翻回 0。"
+    },
+    {
+      "end_ms": 4512080,
+      "source_event_index": 710,
+      "start_ms": 4508640,
+      "text": "如果你把芯片跑慢 1000 倍，每 1000 个时钟周期才驱动一次，"
+    },
+    {
+      "end_ms": 4516240,
+      "source_event_index": 711,
+      "start_ms": 4512720,
+      "text": "翻转次数就会减少 1000 倍，功率消耗确实大约降低"
+    },
+    {
+      "end_ms": 4520960,
+      "source_event_index": 712,
+      "start_ms": 4516240,
+      "text": "1000 倍，但这并不是什么实质性的"
+    },
+    {
+      "end_ms": 4525040,
+      "source_event_index": 713,
+      "start_ms": 4520960,
+      "text": "能效（每单位计算能耗）优势。好，刚才你从宏观上讲了 TPU"
+    },
+    {
+      "end_ms": 4529040,
+      "source_event_index": 714,
+      "start_ms": 4525040,
+      "text": "是如何工作的。那么在宏观层面上，"
+    },
+    {
+      "end_ms": 4537200,
+      "source_event_index": 715,
+      "start_ms": 4529040,
+      "text": "GPU 和 TPU 的工作方式有什么区别？首先它们在顶层组织原则上"
+    },
+    {
+      "end_ms": 4541920,
+      "source_event_index": 716,
+      "start_ms": 4537200,
+      "text": "就不同，其次在核心内部也有差异。"
+    },
+    {
+      "end_ms": 4549680,
+      "source_event_index": 717,
+      "start_ms": 4541920,
+      "text": "先从顶层看，我们拿一颗 GPU 和一颗 TPU 来对比一下"
+    },
+    {
+      "end_ms": 4555040,
+      "source_event_index": 718,
+      "start_ms": 4550320,
+      "text": "它们的顶层模块结构。把这两个大方框分别看作整颗芯片，"
+    },
+    {
+      "end_ms": 4563200,
+      "source_event_index": 719,
+      "start_ms": 4555040,
+      "text": "GPU 的组织方式主要是排满了一大堆"
+    },
+    {
+      "end_ms": 4572080,
+      "source_event_index": 720,
+      "start_ms": 4563200,
+      "text": "几乎一模一样的单元，也就是 SM（流多处理器）。中间有一块 L2 缓存，"
+    },
+    {
+      "end_ms": 4581520,
+      "source_event_index": 721,
+      "start_ms": 4572080,
+      "text": "下方则是另外一大堆 SM。所以它呈现为一个相当规整的核心网格。"
+    },
+    {
+      "end_ms": 4593600,
+      "source_event_index": 722,
+      "start_ms": 4584000,
+      "text": "相比之下，看一颗 TPU，你会看到粒度粗得多的逻辑模块。"
+    },
+    {
+      "end_ms": 4608400,
+      "source_event_index": 723,
+      "start_ms": 4594160,
+      "text": "里面只有寥寥几个矩阵单元，也就是大型脉动阵列。"
+    },
+    {
+      "end_ms": 4615920,
+      "source_event_index": 724,
+      "start_ms": 4608400,
+      "text": "中间是一个向量单元，底部是另外几个矩阵单元。"
+    },
+    {
+      "end_ms": 4626240,
+      "source_event_index": 725,
+      "start_ms": 4620640,
+      "text": "这几个矩阵单元加上中间的向量单元，就构成了整颗 TPU 芯片。"
+    },
+    {
+      "end_ms": 4630480,
+      "source_event_index": 726,
+      "start_ms": 4626240,
+      "text": "你可以想象把这个结构微缩成一个极小的单元——配上一个"
+    },
+    {
+      "end_ms": 4635760,
+      "source_event_index": 727,
+      "start_ms": 4630480,
+      "text": "更小的矩阵单元和一个更小的向量单元——那大致就是一个 SM。"
+    },
+    {
+      "end_ms": 4644400,
+      "source_event_index": 728,
+      "start_ms": 4636400,
+      "text": "从非常宏观的视角来看，GPU 就像是把许多微缩版 TPU 平铺在整颗芯片上。"
+    },
+    {
+      "end_ms": 4651200,
+      "source_event_index": 729,
+      "start_ms": 4644400,
+      "text": "哦，有意思。你的意思是，SM（流多处理器）里的 Tensor Core 就类比于 TPU 的 MXU（矩阵乘法单元）？"
+    },
+    {
+      "end_ms": 4658480,
+      "source_event_index": 730,
+      "start_ms": 4651200,
+      "text": "对，非常相似。明白了。如果你的计算任务结构性没那么强，"
+    },
+    {
+      "end_ms": 4664080,
+      "source_event_index": 731,
+      "start_ms": 4658480,
+      "text": "有一大堆微缩版 TPU 会非常合理。而如果你只需要做超大规模的矩阵乘法，"
+    },
+    {
+      "end_ms": 4674400,
+      "source_event_index": 732,
+      "start_ms": 4664080,
+      "text": "你可能就想省掉每个独立 SM 各自维护自己一套"
+    },
+    {
+      "end_ms": 4678400,
+      "source_event_index": 733,
+      "start_ms": 4674400,
+      "text": "寄存器和 warp 调度器的开销。为什么不干脆造一个庞然大物，"
+    },
+    {
+      "end_ms": 4684320,
+      "source_event_index": 734,
+      "start_ms": 4678400,
+      "text": "把这些开销摊薄到整体上去呢？这一点就体现在你能把规模做多大。"
+    },
+    {
+      "end_ms": 4688240,
+      "source_event_index": 735,
+      "start_ms": 4684320,
+      "text": "我们一路上反复看到这个主题，尤其是在脉动阵列上：更大的脉动阵列"
+    },
+    {
+      "end_ms": 4694480,
+      "source_event_index": 736,
+      "start_ms": 4688240,
+      "text": "能更好地摊薄寄存器堆的成本。TPU 的设计允许你造出更大的脉动阵列，"
+    },
+    {
+      "end_ms": 4700400,
+      "source_event_index": 737,
+      "start_ms": 4694480,
+      "text": "而 GPU 的设计则限制你把所有模块都拆成小单元。"
+    },
+    {
+      "end_ms": 4709520,
+      "source_event_index": 738,
+      "start_ms": 4701600,
+      "text": "不过这里也有权衡。由于这种粗粒度的模块划分，"
+    },
+    {
+      "end_ms": 4714400,
+      "source_event_index": 739,
+      "start_ms": 4709520,
+      "text": "你必须把海量数据从向量单元搬运到矩阵单元，"
+    },
+    {
+      "end_ms": 4726320,
+      "source_event_index": 740,
+      "start_ms": 4717200,
+      "text": "而且全都要挤过这里仅仅两条边界线。看看 GPU 里对应的情况："
+    },
+    {
+      "end_ms": 4730480,
+      "source_event_index": 741,
+      "start_ms": 4726320,
+      "text": "向量单元遍布芯片各处，你可以通过许许多多条边界线来搬运数据。"
+    },
+    {
+      "end_ms": 4740240,
+      "source_event_index": 742,
+      "start_ms": 4735520,
+      "text": "因此，向量单元和矩阵单元之间的数据搬运带宽，在 GPU 上其实"
+    },
+    {
+      "end_ms": 4748960,
+      "source_event_index": 743,
+      "start_ms": 4740240,
+      "text": "比在 TPU 上高得多。不必把所有数据都硬塞进"
+    },
+    {
+      "end_ms": 4756720,
+      "source_event_index": 744,
+      "start_ms": 4748960,
+      "text": "区区两条边，在 GPU 上你可以通过 16 条布线边界来搬运。"
+    },
+    {
+      "end_ms": 4761200,
+      "source_event_index": 745,
+      "start_ms": 4756720,
+      "text": "没错，而且数据搬运跨越的芯片距离也更短。"
+    },
+    {
+      "end_ms": 4767920,
+      "source_event_index": 746,
+      "start_ms": 4761200,
+      "text": "这同样能省电。所以如果你能完全在一个 SM 内部完成运算，"
+    },
+    {
+      "end_ms": 4773760,
+      "source_event_index": 747,
+      "start_ms": 4767920,
+      "text": "数据搬运的代价会小得多；但一旦需要跨 SM 协同，"
+    },
+    {
+      "end_ms": 4777760,
+      "source_event_index": 748,
+      "start_ms": 4773760,
+      "text": "事情就会立刻变得更复杂、更昂贵。你可以不评论，但人们可能会猜，"
+    },
+    {
+      "end_ms": 4785040,
+      "source_event_index": 749,
+      "start_ms": 4777760,
+      "text": "MatX 试图做的事情或许是：采用类似 GPU 的、由 SRAM 环绕的较小脉动阵列结构，"
+    },
+    {
+      "end_ms": 4795840,
+      "source_event_index": 750,
+      "start_ms": 4785760,
+      "text": "同时把 SM 里为了兼容 CUDA 架构而不得不保留、"
+    },
+    {
+      "end_ms": 4803200,
+      "source_event_index": 751,
+      "start_ms": 4795840,
+      "text": "却占去大片面积的那些东西全都舍弃掉。"
+    },
+    {
+      "end_ms": 4809440,
+      "source_event_index": 752,
+      "start_ms": 4805280,
+      "text": "我们公开介绍过一种我们称之为“可拆分脉动阵列（splittable systolic array）”的技术，"
+    },
+    {
+      "end_ms": 4813600,
+      "source_event_index": 753,
+      "start_ms": 4809440,
+      "text": "从某种意义上你可以把它理解成：既能当大型脉动阵列用，也能拆成小型脉动阵列用。"
+    },
+    {
+      "end_ms": 4816640,
+      "source_event_index": 754,
+      "start_ms": 4813600,
+      "text": "很酷。好的，我觉得停在这里非常合适。"
+    },
+    {
+      "end_ms": 4818960,
+      "source_event_index": 755,
+      "start_ms": 4816640,
+      "text": "Reiner，非常感谢你。谢谢你，Dwarkesh。"
+    }
+  ],
+  "source_language": "en",
+  "source_payload_sha256": "e3af3fc453e7def481cfd3ad33e9ba187e08356d9a9aa37074d983ed70691394",
+  "source_transcript_sha256": "4ad8be7dae66d7941b66f58f06a7938a8a8a7708d3ccd79c0865db81276c5891",
+  "status": "machine"
+}

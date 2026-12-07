@@ -7070,12 +7070,19 @@
     "raw_sha256": "002257649646009d39aaea3511b6730a5b08bfc4265672b47c52b1ef84263ee8"
   },
   "translation": {
+    "engine": "antigravity-subagent",
     "event_count": 1176,
+    "generated_at": "2026-12-07T12:07:57Z",
     "language": "zh-CN",
-    "payload_sha256": "a33a18d266eee82b1712fc6cce251eb05b897f9b38de8ebabfe8dc622bee4b62",
+    "model": "gemini-4-neon-medium",
+    "model_revision": null,
+    "model_version_visibility": "not-exposed",
+    "payload_path": "shows/dwarkesh/episodes/youtube-546679507368674d627567-grant-sanderson/translation.zh-CN.json",
+    "payload_sha256": "0e195ff6621f7c70b89139ddfcbc28a67f858a2c6c2f3648166ae066a92ae560",
     "rendered_path": "shows/dwarkesh/episodes/youtube-546679507368674d627567-grant-sanderson/transcript.zh-CN.md",
-    "rendered_sha256": "63361eff563d255e2fe65902993b82ca085e284dd96d25c7597ef34f57683636",
-    "source_track": "zh-Hans-en",
-    "track_type": "youtube-auto-translate"
+    "rendered_sha256": "b3f963a5f8c8ed22a944903bd484eaa4b48717ee197633690388d7f1cee61df4",
+    "source_payload_sha256": "afe5361c7c88b3b66fcbb9c13c9ac1dfe202b12bf61f532e81934f77770b188c",
+    "source_transcript_sha256": "c03bb5e7c58bf362e0c1ae7ea696811f2c60ec7fb9ef1720a10d1779bab09354",
+    "track_type": "subagent-machine-translation"
   }
 }

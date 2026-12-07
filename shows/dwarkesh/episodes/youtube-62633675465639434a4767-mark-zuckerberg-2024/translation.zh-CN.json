@@ -1,0 +1,4108 @@
+{
+  "engine": "antigravity-subagent",
+  "generated_at": "2026-12-07T12:09:13Z",
+  "kind": "podwiki-segment-translation",
+  "language": "zh-CN",
+  "model": "gemini-4-neon-medium",
+  "model_revision": null,
+  "model_version_visibility": "not-exposed",
+  "schema_version": 1,
+  "segments": [
+    {
+      "end_ms": 3440,
+      "source_event_index": 0,
+      "start_ms": 40,
+      "text": "对我来说这甚至不是一个问题——我们要不要去大胆尝试打造"
+    },
+    {
+      "end_ms": 8600,
+      "source_event_index": 1,
+      "start_ms": 3440,
+      "text": "下一个大东西。我根本做不到不去这么做。有很多次我们想"
+    },
+    {
+      "end_ms": 12960,
+      "source_event_index": 2,
+      "start_ms": 8600,
+      "text": "推出一些功能，然后苹果直接说：“不行，你们不能上线这个。”我当时就觉得，"
+    },
+    {
+      "end_ms": 19160,
+      "source_event_index": 3,
+      "start_ms": 12960,
+      "text": "这太糟糕了。那在 AI 领域，我们是不是又要面临这种局面：由少数几家公司"
+    },
+    {
+      "end_ms": 22920,
+      "source_event_index": 4,
+      "start_ms": 19160,
+      "text": "运行这些闭源模型，掌控着 API，从而能够"
+    },
+    {
+      "end_ms": 27840,
+      "source_event_index": 5,
+      "start_ms": 22920,
+      "text": "决定你能做什么、不能做什么？另外，当你开始建造规模达到"
+    },
+    {
+      "end_ms": 33520,
+      "source_event_index": 6,
+      "start_ms": 27840,
+      "text": "300 兆瓦、500 兆瓦甚至 1 吉瓦的数据中心时——目前还没有人建过单个 1 吉瓦的"
+    },
+    {
+      "end_ms": 37440,
+      "source_event_index": 7,
+      "start_ms": 33520,
+      "text": "数据中心。无论你站在什么立场上，总会有某个你不信任的行为体——如果"
+    },
+    {
+      "end_ms": 43960,
+      "source_event_index": 8,
+      "start_ms": 37440,
+      "text": "是他们掌握了极其强大的 AI，我认为这潜在的风险要大得多。"
+    },
+    {
+      "end_ms": 47480,
+      "source_event_index": 9,
+      "start_ms": 43960,
+      "text": "Mark，欢迎来到播客。谢谢邀请。我是你播客的忠实听众。"
+    },
+    {
+      "end_ms": 52880,
+      "source_event_index": 10,
+      "start_ms": 47480,
+      "text": "谢谢你，你这么说真是太客气了。我们先从这次访谈播出时"
+    },
+    {
+      "end_ms": 57400,
+      "source_event_index": 11,
+      "start_ms": 52880,
+      "text": "同步发布的新东西聊起吧。能介绍一下这些模型以及"
+    },
+    {
+      "end_ms": 62480,
+      "source_event_index": 12,
+      "start_ms": 57400,
+      "text": "Meta AI 吗？有哪些令人兴奋的新变化？我觉得全世界大多数人"
+    },
+    {
+      "end_ms": 68480,
+      "source_event_index": 13,
+      "start_ms": 62480,
+      "text": "最先看到的会是新版 Meta AI。我们做的最重要的一件事"
+    },
+    {
+      "end_ms": 72440,
+      "source_event_index": 14,
+      "start_ms": 68480,
+      "text": "就是模型升级。我们正在推出 Llama-3。我们既会把它"
+    },
+    {
+      "end_ms": 79360,
+      "source_event_index": 15,
+      "start_ms": 72440,
+      "text": "开源给开发者社区，同时它现在也将为 Meta AI 提供底层支持。关于 Llama-3"
+    },
+    {
+      "end_ms": 83400,
+      "source_event_index": 16,
+      "start_ms": 79360,
+      "text": "我们一会儿肯定会深入聊很多，但核心结论是，"
+    },
+    {
+      "end_ms": 89040,
+      "source_event_index": 17,
+      "start_ms": 84280,
+      "text": "我们认为现在的 Meta AI 是人们能够免费使用的最智能的 AI 助手。"
+    },
+    {
+      "end_ms": 94560,
+      "source_event_index": 18,
+      "start_ms": 90840,
+      "text": "我们还集成了 Google 和 Bing 来提供实时知识。"
+    },
+    {
+      "end_ms": 102880,
+      "source_event_index": 19,
+      "start_ms": 94560,
+      "text": "我们会把它放到我们旗下应用的更显眼位置。在 Facebook 和 Messenger 的顶部，"
+    },
+    {
+      "end_ms": 108880,
+      "source_event_index": 20,
+      "start_ms": 102880,
+      "text": "你可以直接在搜索框里提出任何问题。我们还加入了一批新的"
+    },
+    {
+      "end_ms": 113640,
+      "source_event_index": 21,
+      "start_ms": 108880,
+      "text": "创作功能，我觉得挺酷的，大家应该会喜欢。"
+    },
+    {
+      "end_ms": 119480,
+      "source_event_index": 22,
+      "start_ms": 114680,
+      "text": "比如动画功能就很不错，你基本上可以把任何图片直接变成动画。"
+    },
+    {
+      "end_ms": 127000,
+      "source_event_index": 23,
+      "start_ms": 120280,
+      "text": "还有一个大家会觉得相当惊艳的功能，就是它现在生成高质量图片的速度"
+    },
+    {
+      "end_ms": 132960,
+      "source_event_index": 24,
+      "start_ms": 127000,
+      "text": "快到你一边打字，它就能一边生成并实时更新画面。"
+    },
+    {
+      "end_ms": 141960,
+      "source_event_index": 25,
+      "start_ms": 132960,
+      "text": "所以你一边输入提示词，画面就在不断细化。比如“给我画一头牛，在"
+    },
+    {
+      "end_ms": 149120,
+      "source_event_index": 26,
+      "start_ms": 141960,
+      "text": "田野里，背景是群山，一边吃夏威夷果，一边喝啤酒”，它就会实时更新"
+    },
+    {
+      "end_ms": 155040,
+      "source_event_index": 27,
+      "start_ms": 149120,
+      "text": "这张图片。这挺疯狂的，我觉得大家会很喜欢。所以我认为"
+    },
+    {
+      "end_ms": 159440,
+      "source_event_index": 28,
+      "start_ms": 155040,
+      "text": "这就是全世界大多数人会看到的新变化。我们目前还不是全球同步上线，"
+    },
+    {
+      "end_ms": 165080,
+      "source_event_index": 29,
+      "start_ms": 159440,
+      "text": "而是先在几个国家推出，接下来几周和几个月会逐步扩展到更多地区。"
+    },
+    {
+      "end_ms": 170360,
+      "source_event_index": 30,
+      "start_ms": 166320,
+      "text": "我觉得这会是一件大事，我非常兴奋能把它交到用户"
+    },
+    {
+      "end_ms": 177480,
+      "source_event_index": 31,
+      "start_ms": 170360,
+      "text": "手中。这是 Meta AI 迈出的一大步。不过如果你想深入了解底层技术"
+    },
+    {
+      "end_ms": 185640,
+      "source_event_index": 32,
+      "start_ms": 177480,
+      "text": "的话，Llama-3 显然在技术上最有意思。我们正在训练三个"
+    },
+    {
+      "end_ms": 191880,
+      "source_event_index": 33,
+      "start_ms": 185640,
+      "text": "版本：一个 80 亿参数模型和一个 700 亿参数模型，这两个我们今天就会发布；还有一个 4050 亿"
+    },
+    {
+      "end_ms": 200960,
+      "source_event_index": 34,
+      "start_ms": 191880,
+      "text": "参数的稠密模型，目前还在训练中。所以我们今天不会发布它，但我对"
+    },
+    {
+      "end_ms": 211240,
+      "source_event_index": 35,
+      "start_ms": 200960,
+      "text": "8B 和 70B 的最终表现非常兴奋。它们在各自的参数规模上都处于领先水平。我们会发布一篇"
+    },
+    {
+      "end_ms": 214960,
+      "source_event_index": 36,
+      "start_ms": 211240,
+      "text": "包含所有基准测试结果的博客文章，大家可以亲自去查看。而且它显然是开源的，"
+    },
+    {
+      "end_ms": 221160,
+      "source_event_index": 37,
+      "start_ms": 214960,
+      "text": "所以大家都有机会亲自上手体验。我们接下来还有一系列新版本的路线图，"
+    },
+    {
+      "end_ms": 226440,
+      "source_event_index": 38,
+      "start_ms": 221160,
+      "text": "会引入多模态能力、更强的多语言支持，以及更大的上下文"
+    },
+    {
+      "end_ms": 239840,
+      "source_event_index": 39,
+      "start_ms": 226440,
+      "text": "窗口。希望在今年晚些时候我们能推出 405B 版本。就它目前"
+    },
+    {
+      "end_ms": 249720,
+      "source_event_index": 40,
+      "start_ms": 239840,
+      "text": "在训练中的表现来看，MMLU 分数已经达到了 85 左右，而且我们预计它"
+    },
+    {
+      "end_ms": 254920,
+      "source_event_index": 41,
+      "start_ms": 249720,
+      "text": "会在多项基准测试中取得领先成绩。我对这一切都非常期待。"
+    },
+    {
+      "end_ms": 262040,
+      "source_event_index": 42,
+      "start_ms": 254920,
+      "text": "700 亿参数版本也很出色，我们今天就会发布。它的 MMLU 在 82 左右，并且在数学和推理方面"
+    },
+    {
+      "end_ms": 266640,
+      "source_event_index": 43,
+      "start_ms": 262040,
+      "text": "拿到了领先分数。我觉得光是把这个模型交到大家手里就会非常震撼。"
+    },
+    {
+      "end_ms": 270200,
+      "source_event_index": 44,
+      "start_ms": 266640,
+      "text": "哦，有意思。这是我第一次听说它的基准成绩，非常惊人。"
+    },
+    {
+      "end_ms": 278280,
+      "source_event_index": 45,
+      "start_ms": 270200,
+      "text": "80 亿参数版本几乎和我们之前发布的 Llama-2 最大版本一样强大。"
+    },
+    {
+      "end_ms": 283880,
+      "source_event_index": 46,
+      "start_ms": 278280,
+      "text": "也就是说，最小的 Llama-3 基本上和最大的 Llama-2 一样强。"
+    },
+    {
+      "end_ms": 289720,
+      "source_event_index": 47,
+      "start_ms": 283880,
+      "text": "在深入聊这些模型之前，我想把时间倒回一下。我猜你大概是在 2022 年"
+    },
+    {
+      "end_ms": 296680,
+      "source_event_index": 48,
+      "start_ms": 289720,
+      "text": "开始采购这些 H100 的，或者你可以告诉我具体时间。当时股价暴跌，大家"
+    },
+    {
+      "end_ms": 299640,
+      "source_event_index": 49,
+      "start_ms": 296680,
+      "text": "都在质疑你们花这么多资本开支到底在干嘛，市场并不买元宇宙的账。"
+    },
+    {
+      "end_ms": 304480,
+      "source_event_index": 50,
+      "start_ms": 300200,
+      "text": "大概你就是拿那笔资本开支去买这些 H100 了。你当时是怎么知道要买"
+    },
+    {
+      "end_ms": 310240,
+      "source_event_index": 51,
+      "start_ms": 304480,
+      "text": "H100 的？你怎么知道以后会需要这么多 GPU？我觉得是因为当时我们在做 Reels。"
+    },
+    {
+      "end_ms": 323120,
+      "source_event_index": 52,
+      "start_ms": 314800,
+      "text": "我们一直希望手里有足够的算力储备，用来打造那些眼前还看不清的新东西。"
+    },
+    {
+      "end_ms": 331600,
+      "source_event_index": 53,
+      "start_ms": 323120,
+      "text": "在做 Reels 的时候，我们遇到一个局面，就是需要更多 GPU 来训练模型。这对我们的服务来说是一次"
+    },
+    {
+      "end_ms": 340040,
+      "source_event_index": 54,
+      "start_ms": 331600,
+      "text": "重大演进。过去我们只是对你关注的人或主页的内容进行排序，"
+    },
+    {
+      "end_ms": 349600,
+      "source_event_index": 55,
+      "start_ms": 341120,
+      "text": "后来我们大力推进推荐所谓的“非关联内容”，也就是来自你并没有关注的人"
+    },
+    {
+      "end_ms": 356000,
+      "source_event_index": 56,
+      "start_ms": 349600,
+      "text": "或主页的内容。这样一来，我们可能展示给你的候选内容库"
+    },
+    {
+      "end_ms": 361160,
+      "source_event_index": 57,
+      "start_ms": 356000,
+      "text": "就从几千条的量级暴增到了"
+    },
+    {
+      "end_ms": 368120,
+      "source_event_index": 58,
+      "start_ms": 361160,
+      "text": "几亿条的量级。这需要一套完全不同的基础设施。我们开始着手"
+    },
+    {
+      "end_ms": 374880,
+      "source_event_index": 59,
+      "start_ms": 368120,
+      "text": "做这件事，但在追赶 TikTok 的过程中，我们受限于基础设施，"
+    },
+    {
+      "end_ms": 379960,
+      "source_event_index": 60,
+      "start_ms": 374880,
+      "text": "没能像我们希望的那样迅速赶上。我看到这个情况后就想：“嘿，"
+    },
+    {
+      "end_ms": 385720,
+      "source_event_index": 61,
+      "start_ms": 379960,
+      "text": "我们必须确保以后再也不会陷入这种境地。所以我们就订购足够多的 GPU，"
+    },
+    {
+      "end_ms": 391440,
+      "source_event_index": 62,
+      "start_ms": 385720,
+      "text": "来满足 Reels、内容排序和信息流的需求，然后再把这个数量翻倍。”同样地，"
+    },
+    {
+      "end_ms": 395120,
+      "source_event_index": 63,
+      "start_ms": 391440,
+      "text": "我们一贯的原则是，前方总会出现一些我们现在还看不见的新事物。"
+    },
+    {
+      "end_ms": 400520,
+      "source_event_index": 64,
+      "start_ms": 395120,
+      "text": "你当时知道那会是 AI 吗？我们当时觉得它应该会和"
+    },
+    {
+      "end_ms": 404760,
+      "source_event_index": 65,
+      "start_ms": 400520,
+      "text": "训练大模型有关。那时我以为它大概会是某种"
+    },
+    {
+      "end_ms": 412760,
+      "source_event_index": 66,
+      "start_ms": 404760,
+      "text": "和内容相关的东西。这就是经营公司总结出来的规律，总会有"
+    },
+    {
+      "end_ms": 420320,
+      "source_event_index": 67,
+      "start_ms": 412760,
+      "text": "下一个浪潮。当时我一门心思扑在让 Reels 和其他内容的推荐系统跑起来上。"
+    },
+    {
+      "end_ms": 425360,
+      "source_event_index": 68,
+      "start_ms": 420320,
+      "text": "这件事现在成了 Instagram 和 Facebook 的巨大增长引擎，能够"
+    },
+    {
+      "end_ms": 429960,
+      "source_event_index": 69,
+      "start_ms": 425360,
+      "text": "把用户甚至没关注的人所创作的有趣内容推荐给他们。"
+    },
+    {
+      "end_ms": 438920,
+      "source_event_index": 70,
+      "start_ms": 429960,
+      "text": "但事后看来，那成了一个非常英明的决定。而且它源于我们曾经落后。"
+    },
+    {
+      "end_ms": 445120,
+      "source_event_index": 71,
+      "start_ms": 438920,
+      "text": "并不是说“哦，我当时多有远见”。其实很多时候，我们做出一个"
+    },
+    {
+      "end_ms": 449240,
+      "source_event_index": 72,
+      "start_ms": 445120,
+      "text": "后来显得很明智的决定，都是因为之前把事情搞砸过，"
+    },
+    {
+      "end_ms": 452840,
+      "source_event_index": 73,
+      "start_ms": 449240,
+      "text": "只是不想重蹈覆辙而已。稍微跑个题，趁着聊到这里我想问一下，"
+    },
+    {
+      "end_ms": 457520,
+      "source_event_index": 74,
+      "start_ms": 452840,
+      "text": "我们马上会回到 AI。2006 年你没有以 10 亿美元把公司卖掉，"
+    },
+    {
+      "end_ms": 461520,
+      "source_event_index": 75,
+      "start_ms": 457520,
+      "text": "但想必总有一个价格你是愿意卖的，对吧？你当时心里有没有算过一笔账，"
+    },
+    {
+      "end_ms": 465800,
+      "source_event_index": 76,
+      "start_ms": 461520,
+      "text": "比如“我觉得 Facebook 当时的实际估值是这么多，他们给出的"
+    },
+    {
+      "end_ms": 468720,
+      "source_event_index": 77,
+      "start_ms": 465800,
+      "text": "估值不对”？如果他们当时开价 5 万亿美元，你肯定就"
+    },
+    {
+      "end_ms": 476760,
+      "source_event_index": 78,
+      "start_ms": 468720,
+      "text": "卖了。那你当时是怎么思考那个选择的？我觉得有些事情纯粹是个人化的。"
+    },
+    {
+      "end_ms": 483240,
+      "source_event_index": 79,
+      "start_ms": 478600,
+      "text": "我不知道自己当时有没有足够老练去做那种分析。我身边所有人都"
+    },
+    {
+      "end_ms": 490600,
+      "source_event_index": 80,
+      "start_ms": 483240,
+      "text": "在极力论证 10 亿美元有多划算，说什么“要值这个价我们需要做到多少营收、"
+    },
+    {
+      "end_ms": 496000,
+      "source_event_index": 81,
+      "start_ms": 490600,
+      "text": "公司得多大规模，那显然是很多年以后的事了”。那个报价"
+    },
+    {
+      "end_ms": 503040,
+      "source_event_index": 82,
+      "start_ms": 496000,
+      "text": "远远超出了我们当时的体量。我当时其实并不具备足够的金融素养"
+    },
+    {
+      "end_ms": 510960,
+      "source_event_index": 83,
+      "start_ms": 503040,
+      "text": "去真正参与那种辩论。在内心深处，我相信我们在做的事情。"
+    },
+    {
+      "end_ms": 520960,
+      "source_event_index": 84,
+      "start_ms": 510960,
+      "text": "我也做过一点思考，比如“如果我不做这个，我会去做什么？嗯，我真的很喜欢创造"
+    },
+    {
+      "end_ms": 526720,
+      "source_event_index": 85,
+      "start_ms": 520960,
+      "text": "东西，喜欢帮助人们沟通，喜欢理解人与人之间正在发生的事情以及"
+    },
+    {
+      "end_ms": 531560,
+      "source_event_index": 86,
+      "start_ms": 526720,
+      "text": "人际互动的规律。所以如果我把这家公司卖了，我大概只会再去创办另一家"
+    },
+    {
+      "end_ms": 543560,
+      "source_event_index": 87,
+      "start_ms": 531560,
+      "text": "像这样的公司，而我其实挺喜欢我现在这家公司的。那何必呢？”我觉得人们做出的许多最大胆的押注，"
+    },
+    {
+      "end_ms": 552120,
+      "source_event_index": 88,
+      "start_ms": 543560,
+      "text": "往往都只是基于信念和价值观。想要通过分析去把未来的点提前连成线，"
+    },
+    {
+      "end_ms": 558000,
+      "source_event_index": 89,
+      "start_ms": 552120,
+      "text": "通常是非常困难的。你们很早就成立了 Facebook AI Research（FAIR）。"
+    },
+    {
+      "end_ms": 566600,
+      "source_event_index": 90,
+      "start_ms": 558000,
+      "text": "而现在它似乎成了你们公司的核心。是在什么时候，打造 AGI，"
+    },
+    {
+      "end_ms": 573360,
+      "source_event_index": 91,
+      "start_ms": 566600,
+      "text": "或者无论你怎么称呼这个使命，成为了 Meta 的首要任务？"
+    },
+    {
+      "end_ms": 581680,
+      "source_event_index": 92,
+      "start_ms": 573360,
+      "text": "这件事其实已经很重要很久了。我们大概在 10 年前成立了 FAIR。当时的想法是，"
+    },
+    {
+      "end_ms": 588080,
+      "source_event_index": 93,
+      "start_ms": 581680,
+      "text": "在通往通用智能——或者无论你怎么叫它——的道路上，会涌现出各种"
+    },
+    {
+      "end_ms": 592760,
+      "source_event_index": 94,
+      "start_ms": 588080,
+      "text": "不同的创新，而这些创新会全面提升我们所做的一切。所以我们当时"
+    },
+    {
+      "end_ms": 600880,
+      "source_event_index": 95,
+      "start_ms": 592760,
+      "text": "并没有把它构想成一个产品，它更像是一个研究团队。过去 10 年里，"
+    },
+    {
+      "end_ms": 607280,
+      "source_event_index": 96,
+      "start_ms": 600880,
+      "text": "它创造了许多不同的成果，改进了我们所有的产品。它还"
+    },
+    {
+      "end_ms": 611160,
+      "source_event_index": 97,
+      "start_ms": 607280,
+      "text": "推动了整个领域的发展，让业内其他人也创造出了同样能改进我们产品的东西。"
+    },
+    {
+      "end_ms": 617800,
+      "source_event_index": 98,
+      "start_ms": 611160,
+      "text": "我觉得这非常棒。不过最近几年显然发生了巨大的变化，"
+    },
+    {
+      "end_ms": 623520,
+      "source_event_index": 99,
+      "start_ms": 617800,
+      "text": "随着 ChatGPT 以及图像生成领域的扩散模型相继问世。"
+    },
+    {
+      "end_ms": 629680,
+      "source_event_index": 100,
+      "start_ms": 624320,
+      "text": "这些技术相当惊人，而且非常明确地将会改变人们与"
+    },
+    {
+      "end_ms": 640560,
+      "source_event_index": 101,
+      "start_ms": 629680,
+      "text": "市面上每一款应用的交互方式。在那个节点上，我们组建了第二个团队，也就是生成式 AI（GenAI）团队，"
+    },
+    {
+      "end_ms": 646600,
+      "source_event_index": 102,
+      "start_ms": 640560,
+      "text": "目标是把这些技术带入我们的产品，并打造领先的基础模型"
+    },
+    {
+      "end_ms": 654720,
+      "source_event_index": 103,
+      "start_ms": 646600,
+      "text": "来驱动所有这些不同的产品。刚开始做这件事时，我们最初的判断"
+    },
+    {
+      "end_ms": 661240,
+      "source_event_index": 104,
+      "start_ms": 654720,
+      "text": "是，我们做的很多东西都偏向社交属性。比如帮助人们与创作者互动、"
+    },
+    {
+      "end_ms": 667120,
+      "source_event_index": 105,
+      "start_ms": 661240,
+      "text": "帮助人们与商家互动、帮助商家销售商品或者"
+    },
+    {
+      "end_ms": 673920,
+      "source_event_index": 106,
+      "start_ms": 667120,
+      "text": "做客户支持。还有基础的助手功能，无论是用在我们的应用里，还是"
+    },
+    {
+      "end_ms": 684760,
+      "source_event_index": 107,
+      "start_ms": 673920,
+      "text": "智能眼镜或 VR 上。所以一开始并不完全清楚，为了支撑这些场景，你是不是需要完整的"
+    },
+    {
+      "end_ms": 689640,
+      "source_event_index": 108,
+      "start_ms": 684760,
+      "text": "AGI。但在实际推进的过程中，通过各种微妙的细节，"
+    },
+    {
+      "end_ms": 697920,
+      "source_event_index": 109,
+      "start_ms": 689640,
+      "text": "我觉得现在其实已经很清楚了：你确实需要。举个例子，当初做 Llama-2 的时候，"
+    },
+    {
+      "end_ms": 702360,
+      "source_event_index": 110,
+      "start_ms": 697920,
+      "text": "我们并没有把编程作为重点，因为人们不会在 WhatsApp 里向 Meta AI 问很多编程"
+    },
+    {
+      "end_ms": 704640,
+      "source_event_index": 111,
+      "start_ms": 702360,
+      "text": "问题。现在他们会问了吧？"
+    },
+    {
+      "end_ms": 707400,
+      "source_event_index": 112,
+      "start_ms": 704640,
+      "text": "我不好说。我不确定 WhatsApp、Facebook 或 Instagram 会不会是人们"
+    },
+    {
+      "end_ms": 719040,
+      "source_event_index": 113,
+      "start_ms": 707400,
+      "text": "用来问大量编程问题的界面。也许我们正在推出的网站 meta.ai 会是。但是，"
+    },
+    {
+      "end_ms": 728640,
+      "source_event_index": 114,
+      "start_ms": 720160,
+      "text": "过去 18 个月里一个有些令人意外的发现是，事实证明"
+    },
+    {
+      "end_ms": 734080,
+      "source_event_index": 115,
+      "start_ms": 728640,
+      "text": "编程能力对很多领域都很重要，不仅仅是编程本身。即使人们并不问"
+    },
+    {
+      "end_ms": 741000,
+      "source_event_index": 116,
+      "start_ms": 734080,
+      "text": "编程问题，用代码来训练模型也能让它们在回答问题时更加严谨，"
+    },
+    {
+      "end_ms": 746240,
+      "source_event_index": 117,
+      "start_ms": 741000,
+      "text": "并帮助它们在各种不同领域进行推理。这就是一个例子："
+    },
+    {
+      "end_ms": 750640,
+      "source_event_index": 118,
+      "start_ms": 746240,
+      "text": "在 Llama-3 上，我们重点用大量代码数据进行了训练，因为即使人们"
+    },
+    {
+      "end_ms": 756120,
+      "source_event_index": 119,
+      "start_ms": 750640,
+      "text": "主要问的不是编程问题，这也能让模型在所有这些任务上表现得更好。"
+    },
+    {
+      "end_ms": 763080,
+      "source_event_index": 120,
+      "start_ms": 756120,
+      "text": "推理是另一个例子。也许你想和一位创作者聊天，或者你是一个商家，"
+    },
+    {
+      "end_ms": 767320,
+      "source_event_index": 121,
+      "start_ms": 763080,
+      "text": "正试图与顾客互动。这种互动并不是简单地“好，"
+    },
+    {
+      "end_ms": 773160,
+      "source_event_index": 122,
+      "start_ms": 767320,
+      "text": "对方发来一条消息，你回复一下”就完了。它是一个多步骤的互动过程，"
+    },
+    {
+      "end_ms": 777840,
+      "source_event_index": 123,
+      "start_ms": 773160,
+      "text": "你需要思考“我该如何帮对方实现目标？”很多时候"
+    },
+    {
+      "end_ms": 781800,
+      "source_event_index": 124,
+      "start_ms": 777840,
+      "text": "顾客来找你时，他们自己也未必清楚究竟想要什么，或者不知道该怎么"
+    },
+    {
+      "end_ms": 786760,
+      "source_event_index": 125,
+      "start_ms": 781800,
+      "text": "提问。所以 AI 的职责并不只是机械地回答问题。"
+    },
+    {
+      "end_ms": 789360,
+      "source_event_index": 126,
+      "start_ms": 786760,
+      "text": "你需要更全面、系统地思考。这就真正变成了一个"
+    },
+    {
+      "end_ms": 794240,
+      "source_event_index": 127,
+      "start_ms": 789360,
+      "text": "推理问题。所以如果别人在推理上取得了突破或很大进展，"
+    },
+    {
+      "end_ms": 799240,
+      "source_event_index": 128,
+      "start_ms": 794240,
+      "text": "而我们还停留在基础聊天机器人的水平，那我们的产品跟别人做的比起来就太逊了。"
+    },
+    {
+      "end_ms": 806640,
+      "source_event_index": 129,
+      "start_ms": 799240,
+      "text": "归根结底，我们基本意识到我们必须攻克通用"
+    },
+    {
+      "end_ms": 812640,
+      "source_event_index": 130,
+      "start_ms": 806640,
+      "text": "智能，于是我们就加大了筹码和投入，以确保我们能够做到这一点。"
+    },
+    {
+      "end_ms": 821520,
+      "source_event_index": 131,
+      "start_ms": 812640,
+      "text": "那么，能够为用户解决所有这些场景的那个版本的 Llama，会不会"
+    },
+    {
+      "end_ms": 826840,
+      "source_event_index": 132,
+      "start_ms": 821520,
+      "text": "强大到足以取代你这栋楼里的程序员？"
+    },
+    {
+      "end_ms": 829800,
+      "source_event_index": 133,
+      "start_ms": 826840,
+      "text": "我只是觉得这一切都会随着时间循序渐进地发生。"
+    },
+    {
+      "end_ms": 835840,
+      "source_event_index": 134,
+      "start_ms": 829800,
+      "text": "但说到终局，比如 Llama-10。我觉得你这个问题里隐含了"
+    },
+    {
+      "end_ms": 840520,
+      "source_event_index": 135,
+      "start_ms": 835840,
+      "text": "很多预设。我不确定我们是在取代人，还是在给人们提供"
+    },
+    {
+      "end_ms": 843080,
+      "source_event_index": 136,
+      "start_ms": 840520,
+      "text": "工具，让他们能做更多事情。那在 Llama-10 之后，这栋楼里的程序员"
+    },
+    {
+      "end_ms": 849160,
+      "source_event_index": 137,
+      "start_ms": 843080,
+      "text": "工作效率会提高 10 倍吗？我希望不止 10 倍。我不认为"
+    },
+    {
+      "end_ms": 854640,
+      "source_event_index": 138,
+      "start_ms": 849160,
+      "text": "人类智能存在一个单一的门槛，因为每个人有不同的技能。"
+    },
+    {
+      "end_ms": 861720,
+      "source_event_index": 139,
+      "start_ms": 854640,
+      "text": "我觉得在某个时间点，AI 可能会在大多数这类事情上超越人类，这取决于"
+    },
+    {
+      "end_ms": 868520,
+      "source_event_index": 140,
+      "start_ms": 861720,
+      "text": "模型到底有多强大。但我认为这是一个渐进的过程，而且我不觉得 AGI 是单一的某样东西。"
+    },
+    {
+      "end_ms": 874760,
+      "source_event_index": 141,
+      "start_ms": 869120,
+      "text": "你本质上是在不断叠加不同的能力。多模态是我们现在重点关注的一个方向，"
+    },
+    {
+      "end_ms": 880520,
+      "source_event_index": 142,
+      "start_ms": 874760,
+      "text": "最初是照片、图像和文本，最终会扩展到视频。因为我们非常关注"
+    },
+    {
+      "end_ms": 886960,
+      "source_event_index": 143,
+      "start_ms": 880520,
+      "text": "元宇宙，所以 3D 这类内容也很重要。还有一个我非常关注、"
+    },
+    {
+      "end_ms": 894600,
+      "source_event_index": 144,
+      "start_ms": 886960,
+      "text": "但业内似乎没那么多人专注的模态，就是情感理解。人类大脑中"
+    },
+    {
+      "end_ms": 900960,
+      "source_event_index": 145,
+      "start_ms": 894600,
+      "text": "有很大一部分专门用来理解他人、理解"
+    },
+    {
+      "end_ms": 906040,
+      "source_event_index": 146,
+      "start_ms": 900960,
+      "text": "表情和情绪。我觉得这本身就是一整个独立的模态，对吧？你可以"
+    },
+    {
+      "end_ms": 910960,
+      "source_event_index": 147,
+      "start_ms": 906040,
+      "text": "说它也许只是视频或图像，但它显然是这两者中一个高度专业化的分支。"
+    },
+    {
+      "end_ms": 917000,
+      "source_event_index": 148,
+      "start_ms": 910960,
+      "text": "所以有所有这些不同的能力，你需要训练模型去专注攻克，"
+    },
+    {
+      "end_ms": 922920,
+      "source_event_index": 149,
+      "start_ms": 917000,
+      "text": "此外还要在推理和记忆方面大幅提升——记忆本身也是一整个"
+    },
+    {
+      "end_ms": 929240,
+      "source_event_index": 150,
+      "start_ms": 922920,
+      "text": "大课题。我不认为未来我们还会主要靠把所有东西都塞进查询的上下文"
+    },
+    {
+      "end_ms": 935760,
+      "source_event_index": 151,
+      "start_ms": 929240,
+      "text": "窗口里来问更复杂的问题。未来会有不同的记忆存储机制，或者针对个人"
+    },
+    {
+      "end_ms": 942880,
+      "source_event_index": 152,
+      "start_ms": 935760,
+      "text": "更加个性化的定制模型。这些都只是不同的能力维度。"
+    },
+    {
+      "end_ms": 947600,
+      "source_event_index": 153,
+      "start_ms": 942880,
+      "text": "当然还有把模型做大以及做小，这两者我们都很看重。如果你运行的是"
+    },
+    {
+      "end_ms": 955280,
+      "source_event_index": 154,
+      "start_ms": 947600,
+      "text": "Meta AI 这样的服务，它主要跑在服务器端。但我们也希望它能运行在智能眼镜上，而智能眼镜里"
+    },
+    {
+      "end_ms": 961920,
+      "source_event_index": 155,
+      "start_ms": 955280,
+      "text": "没有多少空间，所以你需要非常高效的轻量级模型来适配它。"
+    },
+    {
+      "end_ms": 965360,
+      "source_event_index": 156,
+      "start_ms": 961920,
+      "text": "如果你在进行价值数百亿美元甚至最终数千亿美元的推理计算，"
+    },
+    {
+      "end_ms": 971360,
+      "source_event_index": 157,
+      "start_ms": 966520,
+      "text": "以工业级规模来使用智能，那具体的应用场景是什么？是模拟仿真吗？"
+    },
+    {
+      "end_ms": 976720,
+      "source_event_index": 158,
+      "start_ms": 971360,
+      "text": "是元宇宙里的各种 AI 吗？我们建这么多数据中心到底是用来干什么的？"
+    },
+    {
+      "end_ms": 984840,
+      "source_event_index": 159,
+      "start_ms": 979640,
+      "text": "我们的押注是，它基本上会改变所有的产品。我觉得首先会有"
+    },
+    {
+      "end_ms": 992280,
+      "source_event_index": 160,
+      "start_ms": 984840,
+      "text": "像 Meta AI 这样的通用助手产品。我认为它会从"
+    },
+    {
+      "end_ms": 997480,
+      "source_event_index": 161,
+      "start_ms": 992280,
+      "text": "一种更像聊天机器人的形态——你问一个问题，它组织一个答案——"
+    },
+    {
+      "end_ms": 1003280,
+      "source_event_index": 162,
+      "start_ms": 997480,
+      "text": "演变成你交给它更复杂的任务，然后它自己去后台完成。这"
+    },
+    {
+      "end_ms": 1007080,
+      "source_event_index": 163,
+      "start_ms": 1003280,
+      "text": "将会消耗大量推理算力，也会在其他方面消耗大量计算资源。"
+    },
+    {
+      "end_ms": 1016793,
+      "source_event_index": 164,
+      "start_ms": 1008080,
+      "text": "其次，我认为与其他人的智能体（agent）互动会成为我们业务中很大的一部分，"
+    },
+    {
+      "end_ms": 1022720,
+      "source_event_index": 165,
+      "start_ms": 1016793,
+      "text": "无论是面向商家还是创作者。我对此的一个核心观点是，未来不会"
+    },
+    {
+      "end_ms": 1029280,
+      "source_event_index": 166,
+      "start_ms": 1022720,
+      "text": "只有一个单一的 AI 与你交互。每家企业都会想要一个"
+    },
+    {
+      "end_ms": 1033760,
+      "source_event_index": 167,
+      "start_ms": 1029280,
+      "text": "代表自身利益的 AI。他们不会愿意主要通过一个"
+    },
+    {
+      "end_ms": 1045800,
+      "source_event_index": 168,
+      "start_ms": 1033760,
+      "text": "可能会推销竞争对手产品的 AI 来和你沟通。我觉得创作者也会是一个很大的场景。"
+    },
+    {
+      "end_ms": 1051880,
+      "source_event_index": 169,
+      "start_ms": 1045800,
+      "text": "我们平台上有大约 2 亿名创作者。他们几乎都有同一个痛点："
+    },
+    {
+      "end_ms": 1055880,
+      "source_event_index": 170,
+      "start_ms": 1051880,
+      "text": "他们想和自己的粉丝社区互动，但受限于一天只有 24 小时。而他们的粉丝通常"
+    },
+    {
+      "end_ms": 1060440,
+      "source_event_index": 171,
+      "start_ms": 1055880,
+      "text": "很想和他们互动，却并不在意他们一天只有 24 小时。如果"
+    },
+    {
+      "end_ms": 1067720,
+      "source_event_index": 172,
+      "start_ms": 1060440,
+      "text": "你能打造一种机制，让创作者自己拥有一个 AI，按他们想要的方式去训练它，"
+    },
+    {
+      "end_ms": 1075400,
+      "source_event_index": 173,
+      "start_ms": 1067720,
+      "text": "并用它来和社区互动，我觉得这会非常强大。在所有这些场景中，"
+    },
+    {
+      "end_ms": 1084560,
+      "source_event_index": 174,
+      "start_ms": 1075400,
+      "text": "都会产生海量的互动。而这些还只是面向消费者的场景。我和我妻子"
+    },
+    {
+      "end_ms": 1092520,
+      "source_event_index": 175,
+      "start_ms": 1084560,
+      "text": "运营着我们的基金会——陈-扎克伯格倡议（Chan Zuckerberg Initiative）。我们在科学领域做了很多工作，"
+    },
+    {
+      "end_ms": 1097280,
+      "source_event_index": 176,
+      "start_ms": 1092520,
+      "text": "显然有大量 AI 研究将会推动科学、医疗健康等各个领域的发展。"
+    },
+    {
+      "end_ms": 1105880,
+      "source_event_index": 177,
+      "start_ms": 1097280,
+      "text": "所以它最终基本上会影响到产品和经济的方方面面。"
+    },
+    {
+      "end_ms": 1110560,
+      "source_event_index": 178,
+      "start_ms": 1105880,
+      "text": "你提到了能够自己去执行多步骤任务的 AI。那需要一个"
+    },
+    {
+      "end_ms": 1116840,
+      "source_event_index": 179,
+      "start_ms": 1110560,
+      "text": "更大的模型吗？比如到 Llama-4 的时候，会不会仍然有一个 70B 版本，只要"
+    },
+    {
+      "end_ms": 1120960,
+      "source_event_index": 180,
+      "start_ms": 1116840,
+      "text": "用合适的数据去训练它，它就会变得超级强大？这种演进路线"
+    },
+    {
+      "end_ms": 1126800,
+      "source_event_index": 181,
+      "start_ms": 1120960,
+      "text": "是什么样的？是靠扩大规模，还是保持同样大小但加上你刚才说的不同记忆库？"
+    },
+    {
+      "end_ms": 1136840,
+      "source_event_index": 182,
+      "start_ms": 1129480,
+      "text": "我不确定我们现在知道这个问题的答案。但我觉得有一个规律似乎已经显现："
+    },
+    {
+      "end_ms": 1146520,
+      "source_event_index": 183,
+      "start_ms": 1136840,
+      "text": "你先有一个 Llama 模型，然后围绕它编写一些特定于应用的代码。"
+    },
+    {
+      "end_ms": 1153640,
+      "source_event_index": 184,
+      "start_ms": 1146520,
+      "text": "其中一部分是针对具体场景的微调，另一部分则是例如规定"
+    },
+    {
+      "end_ms": 1161120,
+      "source_event_index": 185,
+      "start_ms": 1154880,
+      "text": "Meta AI 如何调用 Google 或 Bing 等工具来引入实时知识的逻辑。这并不属于"
+    },
+    {
+      "end_ms": 1169560,
+      "source_event_index": 186,
+      "start_ms": 1161120,
+      "text": "基础 Llama 模型本身。在 Llama-2 时，我们做了一些这类功能，但当时更多是人工编写规则实现的。"
+    },
+    {
+      "end_ms": 1176360,
+      "source_event_index": 187,
+      "start_ms": 1170200,
+      "text": "我们在 Llama-3 中的部分目标，就是把更多这类能力内化到模型本身。对于 Llama-3，"
+    },
+    {
+      "end_ms": 1181400,
+      "source_event_index": 188,
+      "start_ms": 1176360,
+      "text": "随着我们开始涉足更多类似智能体（agent）的行为，我觉得其中一部分最初会"
+    },
+    {
+      "end_ms": 1186880,
+      "source_event_index": 189,
+      "start_ms": 1181400,
+      "text": "更多依靠人工工程来实现。而我们对 Llama-4 的目标，就是把更多这类能力内化到模型里。"
+    },
+    {
+      "end_ms": 1194160,
+      "source_event_index": 190,
+      "start_ms": 1188680,
+      "text": "每走一步，你都会对前方即将成为可能的事情有所感知。你会"
+    },
+    {
+      "end_ms": 1199800,
+      "source_event_index": 191,
+      "start_ms": 1194160,
+      "text": "开始折腾它、围绕它做各种实验。我觉得这会帮助你打磨直觉，"
+    },
+    {
+      "end_ms": 1204640,
+      "source_event_index": 192,
+      "start_ms": 1199800,
+      "text": "搞清楚下一代模型本身应该训练进哪些能力。这会让它更加"
+    },
+    {
+      "end_ms": 1210480,
+      "source_event_index": 193,
+      "start_ms": 1204640,
+      "text": "通用，因为显然任何靠手写代码实现的东西虽然能解锁一些场景，但"
+    },
+    {
+      "end_ms": 1281440,
+      "source_event_index": 194,
+      "start_ms": 1210480,
+      "text": "本质上是脆弱且不通用的。当你说“内化到模型本身”时，意思是你把想要的能力"
+    },
+    {
+      "end_ms": 1286080,
+      "source_event_index": 195,
+      "start_ms": 1281440,
+      "text": "直接训练进模型里？你说的“内化到模型本身”具体指什么？"
+    },
+    {
+      "end_ms": 1301560,
+      "source_event_index": 196,
+      "start_ms": 1293000,
+      "text": "在 Llama-2 中，工具调用非常局限，而 Llama-3 的工具调用能力强得多。我们"
+    },
+    {
+      "end_ms": 1309600,
+      "source_event_index": 197,
+      "start_ms": 1301560,
+      "text": "不需要再手写一大堆逻辑去让它调用 Google 做搜索了，它自己就能做到。"
+    },
+    {
+      "end_ms": 1320320,
+      "source_event_index": 198,
+      "start_ms": 1309600,
+      "text": "写代码、运行代码以及很多类似的事情也是如此。一旦你获得了"
+    },
+    {
+      "end_ms": 1326160,
+      "source_event_index": 199,
+      "start_ms": 1320320,
+      "text": "这种能力，你就能窥见下一步可以做什么。我们不一定非要"
+    },
+    {
+      "end_ms": 1330440,
+      "source_event_index": 200,
+      "start_ms": 1326160,
+      "text": "等到 Llama-4 出来才开始打造那些能力，我们可以先围绕现有模型做各种尝试。"
+    },
+    {
+      "end_ms": 1336000,
+      "source_event_index": 201,
+      "start_ms": 1330440,
+      "text": "你先通过大量手写代码让产品变得更好，哪怕只是过渡方案，"
+    },
+    {
+      "end_ms": 1341440,
+      "source_event_index": 202,
+      "start_ms": 1336000,
+      "text": "而这反过来会指明方向，告诉我们下一代模型本身该内置什么能力。"
+    },
+    {
+      "end_ms": 1345160,
+      "source_event_index": 203,
+      "start_ms": 1341440,
+      "text": "你最期待社区基于 Llama-3 做出什么样的微调版本？也许不是"
+    },
+    {
+      "end_ms": 1348520,
+      "source_event_index": 204,
+      "start_ms": 1345160,
+      "text": "对你最实用的那种，而是你最想拿来玩一玩的那种。"
+    },
+    {
+      "end_ms": 1352680,
+      "source_event_index": 205,
+      "start_ms": 1349760,
+      "text": "比如他们用古代典籍去微调它，然后你就可以直接和维吉尔对话"
+    },
+    {
+      "end_ms": 1359880,
+      "source_event_index": 206,
+      "start_ms": 1352680,
+      "text": "之类的。你最期待什么？我觉得开源的魅力就在于你会"
+    },
+    {
+      "end_ms": 1373560,
+      "source_event_index": 207,
+      "start_ms": 1359880,
+      "text": "收获意想不到的惊喜。任何我具体能想到有价值的东西，我们自己大概就已经在做了。我"
+    },
+    {
+      "end_ms": 1378600,
+      "source_event_index": 208,
+      "start_ms": 1373560,
+      "text": "觉得社区会做出蒸馏版本，会做出更小的版本。有一点是，"
+    },
+    {
+      "end_ms": 1387000,
+      "source_event_index": 209,
+      "start_ms": 1378600,
+      "text": "我觉得 8B 对很多场景来说还是不够小。随着时间推移，我"
+    },
+    {
+      "end_ms": 1395720,
+      "source_event_index": 210,
+      "start_ms": 1387000,
+      "text": "很希望能看到 10 亿到 20 亿参数、甚至 5 亿参数的模型，看看那样能做出什么。"
+    },
+    {
+      "end_ms": 1403560,
+      "source_event_index": 211,
+      "start_ms": 1398400,
+      "text": "如果 8B 参数的模型就已经几乎和最大的 Llama-2 模型一样强，"
+    },
+    {
+      "end_ms": 1408720,
+      "source_event_index": 212,
+      "start_ms": 1403560,
+      "text": "那么 10 亿参数应该也能做出很有意思的东西，而且速度更快。"
+    },
+    {
+      "end_ms": 1415920,
+      "source_event_index": 213,
+      "start_ms": 1408720,
+      "text": "它会很适合做分类，或者在理解用户查询意图、将其交给最强模型之前"
+    },
+    {
+      "end_ms": 1421560,
+      "source_event_index": 214,
+      "start_ms": 1415920,
+      "text": "需要做的很多基础预处理工作，用来精准确定"
+    },
+    {
+      "end_ms": 1426560,
+      "source_event_index": 215,
+      "start_ms": 1421560,
+      "text": "提示词应该怎么构造。我觉得这是社区可以帮忙补齐的一个方向。"
+    },
+    {
+      "end_ms": 1432920,
+      "source_event_index": 216,
+      "start_ms": 1426560,
+      "text": "我们自己也在考虑抽空蒸馏一些小模型，但目前"
+    },
+    {
+      "end_ms": 1440480,
+      "source_event_index": 217,
+      "start_ms": 1432920,
+      "text": "GPU 全都满负荷在训练 405B。说到这，你们有这么多 GPU，我记得你"
+    },
+    {
+      "end_ms": 1446520,
+      "source_event_index": 218,
+      "start_ms": 1440480,
+      "text": "说过年底前会有 35 万块。那是整个集群的总量。我们建了两个"
+    },
+    {
+      "end_ms": 1453160,
+      "source_event_index": 219,
+      "start_ms": 1446520,
+      "text": "大概 2.2 万或 2.4 万卡的单体集群，专门用来训练大模型，"
+    },
+    {
+      "end_ms": 1458120,
+      "source_event_index": 220,
+      "start_ms": 1453160,
+      "text": "当然我们的算力也分布在很多其他业务上。很大一部分算力用于训练"
+    },
+    {
+      "end_ms": 1464200,
+      "source_event_index": 221,
+      "start_ms": 1458120,
+      "text": "Reels 模型以及 Facebook 动态消息和 Instagram 信息流。推理对我们来说也是一块巨大的开销，因为我们"
+    },
+    {
+      "end_ms": 1473200,
+      "source_event_index": 222,
+      "start_ms": 1464200,
+      "text": "服务的用户规模极其庞大。我们所需的推理算力与训练算力的比例，可能比"
+    },
+    {
+      "end_ms": 1477080,
+      "source_event_index": 223,
+      "start_ms": 1473200,
+      "text": "大多数做这件事的其他公司都要高得多，纯粹是因为我们服务的社区体量太大了。"
+    },
+    {
+      "end_ms": 1481720,
+      "source_event_index": 224,
+      "start_ms": 1477080,
+      "text": "在你们之前分享给我的材料里，"
+    },
+    {
+      "end_ms": 1485200,
+      "source_event_index": 225,
+      "start_ms": 1481720,
+      "text": "有一点非常有意思：你们用于训练的数据量远远超过了单纯从训练角度来看的计算最优规模。"
+    },
+    {
+      "end_ms": 1489440,
+      "source_event_index": 226,
+      "start_ms": 1485200,
+      "text": "因为推理对你们以及对整个社区都太重要了，"
+    },
+    {
+      "end_ms": 1493000,
+      "source_event_index": 227,
+      "start_ms": 1489440,
+      "text": "所以把数万亿个 token 喂进这个规模的模型里就显得非常合理。"
+    },
+    {
+      "end_ms": 1497360,
+      "source_event_index": 228,
+      "start_ms": 1493600,
+      "text": "不过其中很有意思的一点是，即便是 70B 模型，"
+    },
+    {
+      "end_ms": 1506000,
+      "source_event_index": 229,
+      "start_ms": 1497360,
+      "text": "我们原本以为它会更早趋于饱和。我们大概用 15 万亿个 token 训练了它。我记得"
+    },
+    {
+      "end_ms": 1512800,
+      "source_event_index": 230,
+      "start_ms": 1506000,
+      "text": "我们一开始预测它会更明显地趋近性能上限，但直到训练结束时它"
+    },
+    {
+      "end_ms": 1519440,
+      "source_event_index": 231,
+      "start_ms": 1512800,
+      "text": "依然在持续学习。我们本来还可以继续喂更多 token，它还会变得更好一些。"
+    },
+    {
+      "end_ms": 1524960,
+      "source_event_index": 232,
+      "start_ms": 1519440,
+      "text": "但在经营公司时，到某个节点你必须做这些更高层面的权衡：我是"
+    },
+    {
+      "end_ms": 1531760,
+      "source_event_index": 233,
+      "start_ms": 1524960,
+      "text": "继续把 GPU 花在进一步训练 70B 模型上，还是见好就收，以便我们能够"
+    },
+    {
+      "end_ms": 1539040,
+      "source_event_index": 234,
+      "start_ms": 1531760,
+      "text": "开始为 Llama-4 验证各种假设？我们必须做出这个决定，而且我觉得我们在这个版本的 70B 上"
+    },
+    {
+      "end_ms": 1545840,
+      "source_event_index": 235,
+      "start_ms": 1539040,
+      "text": "取得了合理的平衡。未来还会有其他版本，比如多模态的 70B 模型，"
+    },
+    {
+      "end_ms": 1553480,
+      "source_event_index": 236,
+      "start_ms": 1545840,
+      "text": "会在接下来一段时间陆续推出。但令人着迷的是，如今的模型架构"
+    },
+    {
+      "end_ms": 1557160,
+      "source_event_index": 237,
+      "start_ms": 1553480,
+      "text": "居然能够吸收如此海量的数据。这真的很有意思。这对未来的模型"
+    },
+    {
+      "end_ms": 1563800,
+      "source_event_index": 238,
+      "start_ms": 1557160,
+      "text": "意味着什么？你刚才提到 Llama-3 8B 比 Llama-2 70B 更强。"
+    },
+    {
+      "end_ms": 1566440,
+      "source_event_index": 239,
+      "start_ms": 1563800,
+      "text": "不不，是几乎一样好，我不想夸大"
+    },
+    {
+      "end_ms": 1570000,
+      "source_event_index": 240,
+      "start_ms": 1566440,
+      "text": "这一点，它们处于相近的量级。那这是否意味着 Llama-4 70B 会"
+    },
+    {
+      "end_ms": 1574000,
+      "source_event_index": 241,
+      "start_ms": 1570000,
+      "text": "和 Llama-3 405B 一样强？未来会是什么样子？"
+    },
+    {
+      "end_ms": 1582320,
+      "source_event_index": 242,
+      "start_ms": 1574000,
+      "text": "这是最核心的问题之一，对吧？我觉得没人知道。世界上最难围绕它做规划的东西之一"
+    },
+    {
+      "end_ms": 1587320,
+      "source_event_index": 243,
+      "start_ms": 1582320,
+      "text": "就是指数曲线。它还能持续多久？"
+    },
+    {
+      "end_ms": 1596720,
+      "source_event_index": 244,
+      "start_ms": 1589160,
+      "text": "我觉得它继续延伸的可能性足够大，因此值得投入数百亿甚至上千亿美元"
+    },
+    {
+      "end_ms": 1603560,
+      "source_event_index": 245,
+      "start_ms": 1597640,
+      "text": "去建设基础设施，并假设如果趋势延续，你就能得到非常"
+    },
+    {
+      "end_ms": 1609720,
+      "source_event_index": 246,
+      "start_ms": 1603560,
+      "text": "惊人的成果，从而打造出惊人的产品。我觉得业内没有任何人"
+    },
+    {
+      "end_ms": 1616840,
+      "source_event_index": 247,
+      "start_ms": 1609720,
+      "text": "敢打包票说它一定会以同样的速率继续扩展。纵观历史，"
+    },
+    {
+      "end_ms": 1621640,
+      "source_event_index": 248,
+      "start_ms": 1616840,
+      "text": "你在某些节点上总会撞上瓶颈。当然现在大家投入了如此多的精力，"
+    },
+    {
+      "end_ms": 1628200,
+      "source_event_index": 249,
+      "start_ms": 1621640,
+      "text": "也许这些瓶颈很快就会被攻破。我觉得这是个很有意思的问题。"
+    },
+    {
+      "end_ms": 1633720,
+      "source_event_index": 250,
+      "start_ms": 1628200,
+      "text": "如果不存在这些瓶颈，世界会变成什么样？假设进步就按现在这个速度持续下去——"
+    },
+    {
+      "end_ms": 1638914,
+      "source_event_index": 251,
+      "start_ms": 1633720,
+      "text": "这看起来是完全可能的。把视角拉远，先忘掉 Llama 系列……"
+    },
+    {
+      "end_ms": 1648360,
+      "source_event_index": 252,
+      "start_ms": 1638914,
+      "text": "嗯，总会有不同的瓶颈出现。过去几年里，我们面临的是"
+    },
+    {
+      "end_ms": 1659560,
+      "source_event_index": 253,
+      "start_ms": 1648360,
+      "text": "GPU 产能问题。哪怕公司有钱买 GPU，也不一定能"
+    },
+    {
+      "end_ms": 1664520,
+      "source_event_index": 254,
+      "start_ms": 1659560,
+      "text": "买到想要的数量，因为存在各种供应限制。现在我觉得这方面的限制"
+    },
+    {
+      "end_ms": 1672280,
+      "source_event_index": 255,
+      "start_ms": 1664520,
+      "text": "正在有所缓解。所以你会看到很多公司现在都在考虑投入巨额资金"
+    },
+    {
+      "end_ms": 1678000,
+      "source_event_index": 256,
+      "start_ms": 1672280,
+      "text": "来建设这些设施。我觉得这种局面还会持续一段时间。"
+    },
+    {
+      "end_ms": 1686920,
+      "source_event_index": 257,
+      "start_ms": 1680280,
+      "text": "还有一个资本问题：到了什么节点，继续投入资本就不再划算了？"
+    },
+    {
+      "end_ms": 1694400,
+      "source_event_index": 258,
+      "start_ms": 1686920,
+      "text": "其实我觉得在撞上资本上限之前，你会先撞上能源瓶颈。我"
+    },
+    {
+      "end_ms": 1701920,
+      "source_event_index": 259,
+      "start_ms": 1694400,
+      "text": "不认为目前有任何人建过 1 吉瓦的单体训练集群。你会遇到那些在现实世界里"
+    },
+    {
+      "end_ms": 1710400,
+      "source_event_index": 260,
+      "start_ms": 1701920,
+      "text": "天然进展缓慢的环节。能源审批是一项受到政府高度监管的职能。"
+    },
+    {
+      "end_ms": 1717880,
+      "source_event_index": 261,
+      "start_ms": 1710400,
+      "text": "你正在从软件领域跨出去——软件虽然也受一定监管，而且我认为它受到的监管"
+    },
+    {
+      "end_ms": 1722640,
+      "source_event_index": 262,
+      "start_ms": 1717880,
+      "text": "比科技圈许多人感觉的要多得多。当然如果你只是创办一家小公司，"
+    },
+    {
+      "end_ms": 1727960,
+      "source_event_index": 263,
+      "start_ms": 1722640,
+      "text": "可能体会没那么深。我们和世界各地的政府及监管机构打交道，"
+    },
+    {
+      "end_ms": 1733960,
+      "source_event_index": 264,
+      "start_ms": 1727960,
+      "text": "有很多规则需要遵守，并且必须确保我们在全球范围内"
+    },
+    {
+      "end_ms": 1739000,
+      "source_event_index": 265,
+      "start_ms": 1733960,
+      "text": "都做到位。但能源领域毫无疑问监管要重得多。"
+    },
+    {
+      "end_ms": 1744200,
+      "source_event_index": 266,
+      "start_ms": 1739000,
+      "text": "如果你要建大型新电厂或大规模电力设施，还要"
+    },
+    {
+      "end_ms": 1751080,
+      "source_event_index": 267,
+      "start_ms": 1744200,
+      "text": "架设跨越私人或公共土地的输电线路，那是受到严格监管的。"
+    },
+    {
+      "end_ms": 1757240,
+      "source_event_index": 268,
+      "start_ms": 1751080,
+      "text": "这涉及长达数年的前置周期。如果我们想建一座"
+    },
+    {
+      "end_ms": 1771440,
+      "source_event_index": 269,
+      "start_ms": 1757240,
+      "text": "超大规模的设施，给它供电就是一个非常长期的工程。大家肯定会去做，但我"
+    },
+    {
+      "end_ms": 1776880,
+      "source_event_index": 270,
+      "start_ms": 1771440,
+      "text": "不认为这件事会像魔法一样——只要把 AI 做到某个水平，"
+    },
+    {
+      "end_ms": 1780920,
+      "source_event_index": 271,
+      "start_ms": 1776880,
+      "text": "拿一大笔资金砸进去，然后突然之间模型就……"
+    },
+    {
+      "end_ms": 1787320,
+      "source_event_index": 272,
+      "start_ms": 1782080,
+      "text": "你沿途确实会撞上各种不同的瓶颈。有没有某个项目——可能是 AI 相关的，"
+    },
+    {
+      "end_ms": 1791920,
+      "source_event_index": 273,
+      "start_ms": 1787320,
+      "text": "也可能不是——是连 Meta 这样的公司目前都没有足够资源去做的？比如如果你的"
+    },
+    {
+      "end_ms": 1796000,
+      "source_event_index": 274,
+      "start_ms": 1791920,
+      "text": "研发预算或资本开支预算是现在的 10 倍，你就会去推进它？那种一直"
+    },
+    {
+      "end_ms": 1801720,
+      "source_event_index": 275,
+      "start_ms": 1796000,
+      "text": "盘旋在你脑海里，但以 Meta 今天的体量连发股发债都做不到的事情？"
+    },
+    {
+      "end_ms": 1807040,
+      "source_event_index": 276,
+      "start_ms": 1801720,
+      "text": "规模比你们现在预算大 10 倍？我觉得能源算是一块。如果能拿到足够的电力，"
+    },
+    {
+      "end_ms": 1816000,
+      "source_event_index": 277,
+      "start_ms": 1807040,
+      "text": "我们很可能会建比现在更大规模的集群。"
+    },
+    {
+      "end_ms": 1823240,
+      "source_event_index": 278,
+      "start_ms": 1818640,
+      "text": "那归根结底在极限情况下还是受限于钱吗？如果你有 1 万亿美元……"
+    },
+    {
+      "end_ms": 1836360,
+      "source_event_index": 279,
+      "start_ms": 1823240,
+      "text": "我觉得是受限于时间。这取决于指数曲线会延续多远。目前很多"
+    },
+    {
+      "end_ms": 1842480,
+      "source_event_index": 280,
+      "start_ms": 1836360,
+      "text": "数据中心的规模大概在 50 兆瓦或 100 兆瓦，大型的可能有 150 兆瓦。把一整座"
+    },
+    {
+      "end_ms": 1846560,
+      "source_event_index": 281,
+      "start_ms": 1842480,
+      "text": "数据中心塞满训练所需的所有设备，搭出"
+    },
+    {
+      "end_ms": 1852520,
+      "source_event_index": 282,
+      "start_ms": 1846560,
+      "text": "你能建的最大集群——我觉得不少公司都在按这个量级运转。"
+    },
+    {
+      "end_ms": 1862840,
+      "source_event_index": 283,
+      "start_ms": 1853400,
+      "text": "但当你开始着手建造 300 兆瓦、500 兆瓦甚至 1 吉瓦的数据中心时，"
+    },
+    {
+      "end_ms": 1869040,
+      "source_event_index": 284,
+      "start_ms": 1864320,
+      "text": "目前还没有人建过 1 吉瓦的数据中心。我觉得它终究会发生，这只是时间问题，但"
+    },
+    {
+      "end_ms": 1878680,
+      "source_event_index": 285,
+      "start_ms": 1869040,
+      "text": "不会是明年。其中一些设施需要好几年才能建成。"
+    },
+    {
+      "end_ms": 1891720,
+      "source_event_index": 286,
+      "start_ms": 1878680,
+      "text": "为了让大家有概念，1 吉瓦差不多相当于一座颇具规模的核电站的全部发电量，"
+    },
+    {
+      "end_ms": 1898000,
+      "source_event_index": 287,
+      "start_ms": 1891720,
+      "text": "只用来训练一个模型。亚马逊不是干了类似的事吗？他们买了个 950 兆瓦的——"
+    },
+    {
+      "end_ms": 1904000,
+      "source_event_index": 288,
+      "start_ms": 1899400,
+      "text": "我不太清楚他们具体做了什么，你得去问他们。"
+    },
+    {
+      "end_ms": 1905880,
+      "source_event_index": 289,
+      "start_ms": 1904000,
+      "text": "但算力也不一定非要在同一个地方，对吧？如果分布式"
+    },
+    {
+      "end_ms": 1909440,
+      "source_event_index": 290,
+      "start_ms": 1905880,
+      "text": "训练行得通，它就可以分散开来。嗯，我觉得这是个大问题，"
+    },
+    {
+      "end_ms": 1916760,
+      "source_event_index": 291,
+      "start_ms": 1909440,
+      "text": "具体会怎么运作。未来很有可能，我们称之为大模型训练的很大一部分工作，"
+    },
+    {
+      "end_ms": 1925480,
+      "source_event_index": 292,
+      "start_ms": 1916760,
+      "text": "实际上更接近于通过推理来生成合成数据，然后再把这些数据"
+    },
+    {
+      "end_ms": 1931840,
+      "source_event_index": 293,
+      "start_ms": 1925480,
+      "text": "喂回给模型。我不知道这个比例最终会是多少，但就今天而言，我认为生成"
+    },
+    {
+      "end_ms": 1936080,
+      "source_event_index": 294,
+      "start_ms": 1931840,
+      "text": "合成数据更像是推理而不是训练。当然，如果你这么做是为了"
+    },
+    {
+      "end_ms": 1943520,
+      "source_event_index": 295,
+      "start_ms": 1936080,
+      "text": "训练模型，那它也属于广义训练流程的一部分。所以这还是个开放性问题，"
+    },
+    {
+      "end_ms": 1950400,
+      "source_event_index": 296,
+      "start_ms": 1944920,
+      "text": "两者的比例以及未来会如何演进。那这种情况在 Llama-3、"
+    },
+    {
+      "end_ms": 1956000,
+      "source_event_index": 297,
+      "start_ms": 1950400,
+      "text": "以及从 Llama-4 开始的后续模型上也会出现吗？也就是说，你们把模型放出去之后，如果有人手里有海量算力，"
+    },
+    {
+      "end_ms": 1957000,
+      "source_event_index": 298,
+      "start_ms": 1956000,
+      "text": "他们就能利用你们发布的模型，不断把模型变得任意聪明？"
+    },
+    {
+      "end_ms": 1963160,
+      "source_event_index": 299,
+      "start_ms": 1957000,
+      "text": "比方说某个国家，比如科威特或者阿联酋，"
+    },
+    {
+      "end_ms": 1970840,
+      "source_event_index": 300,
+      "start_ms": 1963160,
+      "text": "拥有海量算力，他们其实可以直接拿 Llama-4 造出一个聪明得多的模型。"
+    },
+    {
+      "end_ms": 1977120,
+      "source_event_index": 301,
+      "start_ms": 1972880,
+      "text": "我确实认为会出现这类动态，但我同时也认为"
+    },
+    {
+      "end_ms": 1993160,
+      "source_event_index": 302,
+      "start_ms": 1979360,
+      "text": "模型架构本身存在根本性的上限。我觉得像我们用 Llama-3 架构训练出的"
+    },
+    {
+      "end_ms": 1998320,
+      "source_event_index": 303,
+      "start_ms": 1993160,
+      "text": "70B 模型还可以变得更好，可以继续提升。正如我刚才说的，"
+    },
+    {
+      "end_ms": 2004200,
+      "source_event_index": 304,
+      "start_ms": 1998320,
+      "text": "我们觉得如果继续给它喂更多数据，或者把高价值的 token 再多轮训几遍，"
+    },
+    {
+      "end_ms": 2011160,
+      "source_event_index": 305,
+      "start_ms": 2004200,
+      "text": "它就会继续变好。我们也看到世界各地不少公司"
+    },
+    {
+      "end_ms": 2021640,
+      "source_event_index": 306,
+      "start_ms": 2011160,
+      "text": "直接拿 Llama-2 70B 的模型架构去训练出新模型。但事实依然是，"
+    },
+    {
+      "end_ms": 2026160,
+      "source_event_index": 307,
+      "start_ms": 2021640,
+      "text": "当你做出像 Llama-3 70B 或 Llama-3 405B 这样跨代级的跃升时，"
+    },
+    {
+      "end_ms": 2034200,
+      "source_event_index": 308,
+      "start_ms": 2026160,
+      "text": "目前开源界还没有任何与之相当的东西。我觉得这是一次巨大的"
+    },
+    {
+      "end_ms": 2039400,
+      "source_event_index": 309,
+      "start_ms": 2034200,
+      "text": "阶跃式跨越。人们在它基础上构建的东西，我觉得不可能由此无限拔高。"
+    },
+    {
+      "end_ms": 2044960,
+      "source_event_index": 310,
+      "start_ms": 2039400,
+      "text": "在迎来下一次阶跃式跨越之前，确实可以做一定程度的优化。"
+    },
+    {
+      "end_ms": 2051560,
+      "source_event_index": 311,
+      "start_ms": 2045880,
+      "text": "我们从具体模型以及能源审批需要好几年这类细节中"
+    },
+    {
+      "end_ms": 2055000,
+      "source_event_index": 312,
+      "start_ms": 2051560,
+      "text": "稍微抽离出来。从宏观来看，未来二三十年 AI 会发生什么？"
+    },
+    {
+      "end_ms": 2061000,
+      "source_event_index": 313,
+      "start_ms": 2055000,
+      "text": "它感觉像是元宇宙或社交网络这样的又一项技术，"
+    },
+    {
+      "end_ms": 2067400,
+      "source_event_index": 314,
+      "start_ms": 2061000,
+      "text": "还是说在人类历史进程中，它感觉像是某种根本不同的事物？"
+    },
+    {
+      "end_ms": 2074560,
+      "source_event_index": 315,
+      "start_ms": 2069320,
+      "text": "我觉得它会是非常根本性的变革。我觉得它更像是当年计算机的诞生。"
+    },
+    {
+      "end_ms": 2084520,
+      "source_event_index": 316,
+      "start_ms": 2074560,
+      "text": "你会看到各种全新应用的涌现，就像当年互联网出现"
+    },
+    {
+      "end_ms": 2090880,
+      "source_event_index": 317,
+      "start_ms": 2084520,
+      "text": "或智能手机普及一样。随着许多过去不可能的事情变为可能，人们基本重塑了所有体验。"
+    },
+    {
+      "end_ms": 2096400,
+      "source_event_index": 318,
+      "start_ms": 2090880,
+      "text": "所以我觉得这肯定会发生，但它是一次"
+    },
+    {
+      "end_ms": 2101040,
+      "source_event_index": 319,
+      "start_ms": 2096400,
+      "text": "底层得多的创新。我的感觉是，它更像是人类从"
+    },
+    {
+      "end_ms": 2116720,
+      "source_event_index": 320,
+      "start_ms": 2101040,
+      "text": "没有计算机跨越到拥有计算机。很难准确推演这一切具体会如何发展。"
+    },
+    {
+      "end_ms": 2125880,
+      "source_event_index": 321,
+      "start_ms": 2116720,
+      "text": "放在宇宙时间尺度上，它显然发生得很快，大概就几十年左右。"
+    },
+    {
+      "end_ms": 2133960,
+      "source_event_index": 322,
+      "start_ms": 2127240,
+      "text": "有一部分人担心它会彻底失控，在一夜之间从“有点智能”"
+    },
+    {
+      "end_ms": 2137440,
+      "source_event_index": 323,
+      "start_ms": 2133960,
+      "text": "跃升到“极其智能”。我只是觉得现实中存在所有这些物理"
+    },
+    {
+      "end_ms": 2145800,
+      "source_event_index": 324,
+      "start_ms": 2137440,
+      "text": "约束，让那种情况不太可能发生。我真的不认为会那样演进。我觉得"
+    },
+    {
+      "end_ms": 2151680,
+      "source_event_index": 325,
+      "start_ms": 2145800,
+      "text": "我们会有一定时间去适应。但它确实会彻底改变我们的工作方式，为人们提供"
+    },
+    {
+      "end_ms": 2160120,
+      "source_event_index": 326,
+      "start_ms": 2151680,
+      "text": "各种富有创造力的工具去做不同的事。我觉得它会极大赋能人们去"
+    },
+    {
+      "end_ms": 2165960,
+      "source_event_index": 327,
+      "start_ms": 2160120,
+      "text": "做自己想做的事情。好，也许不是一夜之间，但你的观点是不是认为，"
+    },
+    {
+      "end_ms": 2169800,
+      "source_event_index": 328,
+      "start_ms": 2165960,
+      "text": "在宇宙尺度上我们可以这样划分里程碑：人类演化出来，"
+    },
+    {
+      "end_ms": 2175280,
+      "source_event_index": 329,
+      "start_ms": 2169800,
+      "text": "然后 AI 诞生了，接着走向星辰大海？也许这需要几十年，"
+    },
+    {
+      "end_ms": 2182800,
+      "source_event_index": 330,
+      "start_ms": 2175280,
+      "text": "也许需要一个世纪，但这就是当下历史正在上演的宏大叙事吗？"
+    },
+    {
+      "end_ms": 2185120,
+      "source_event_index": 331,
+      "start_ms": 2182800,
+      "text": "不好意思，你是指哪种意义上的？意思是说，历史上曾有过"
+    },
+    {
+      "end_ms": 2189320,
+      "source_event_index": 332,
+      "start_ms": 2185120,
+      "text": "其他技术，比如计算机甚至火的使用，但 AI 本身的发展"
+    },
+    {
+      "end_ms": 2199840,
+      "source_event_index": 333,
+      "start_ms": 2189320,
+      "text": "其重要程度堪比人类最初的演化。我觉得这个问题很微妙。人类的历史"
+    },
+    {
+      "end_ms": 2210880,
+      "source_event_index": 334,
+      "start_ms": 2199840,
+      "text": "本质上就是人们不断以为人类的某些特质在各方面都是独一无二的，"
+    },
+    {
+      "end_ms": 2217840,
+      "source_event_index": 335,
+      "start_ms": 2210880,
+      "text": "随后逐渐接受事实并非如此，但同时也发现人类其实"
+    },
+    {
+      "end_ms": 2226080,
+      "source_event_index": 336,
+      "start_ms": 2217840,
+      "text": "依然无比特别。我们曾以为地球是宇宙的中心，后来发现不是，"
+    },
+    {
+      "end_ms": 2232600,
+      "source_event_index": 337,
+      "start_ms": 2226080,
+      "text": "但人类依然很了不起、很独特，对吧？"
+    },
+    {
+      "end_ms": 2237360,
+      "source_event_index": 338,
+      "start_ms": 2232600,
+      "text": "我觉得人们往往存在的另一个思维定式，是认为智能"
+    },
+    {
+      "end_ms": 2252440,
+      "source_event_index": 339,
+      "start_ms": 2237360,
+      "text": "在某种根本层面上与生命密不可分。但其实并不清楚是不是这样。我"
+    },
+    {
+      "end_ms": 2260080,
+      "source_event_index": 340,
+      "start_ms": 2252440,
+      "text": "不确定我们对“意识”或“生命”是否有足够清晰的定义来彻底探讨这个问题。"
+    },
+    {
+      "end_ms": 2267200,
+      "source_event_index": 341,
+      "start_ms": 2262160,
+      "text": "有很多科幻作品描绘创造出智能后，它开始展现出各种"
+    },
+    {
+      "end_ms": 2274560,
+      "source_event_index": 342,
+      "start_ms": 2267200,
+      "text": "类人的行为之类的。但目前这一波 AI 技术的演进形态给人的感觉是，"
+    },
+    {
+      "end_ms": 2279000,
+      "source_event_index": 343,
+      "start_ms": 2274560,
+      "text": "智能完全可以与意识、"
+    },
+    {
+      "end_ms": 2285160,
+      "source_event_index": 344,
+      "start_ms": 2279600,
+      "text": "自主能动性（agency）之类的东西相当彻底地分离开来，我觉得这恰恰让它成了一种极其宝贵的工具。"
+    },
+    {
+      "end_ms": 2290440,
+      "source_event_index": 345,
+      "start_ms": 2286320,
+      "text": "当然，很难预测这项技术随着时间推移会走向何方，"
+    },
+    {
+      "end_ms": 2296520,
+      "source_event_index": 346,
+      "start_ms": 2290440,
+      "text": "所以我认为任何人都不应该教条地框死自己的开发计划"
+    },
+    {
+      "end_ms": 2300640,
+      "source_event_index": 347,
+      "start_ms": 2296520,
+      "text": "或未来打算怎么做。你需要在每一次发布时重新审视。我们显然"
+    },
+    {
+      "end_ms": 2305040,
+      "source_event_index": 348,
+      "start_ms": 2300640,
+      "text": "非常支持开源，但我并没有承诺把我们做的每一件东西都开源。"
+    },
+    {
+      "end_ms": 2312200,
+      "source_event_index": 349,
+      "start_ms": 2307640,
+      "text": "我基本上非常倾向于认为，开源对社区是有利的，"
+    },
+    {
+      "end_ms": 2318920,
+      "source_event_index": 350,
+      "start_ms": 2312200,
+      "text": "对我们自己也是有利的，因为我们会受益于社区的创新。但如果在某个时间点，"
+    },
+    {
+      "end_ms": 2323640,
+      "source_event_index": 351,
+      "start_ms": 2318920,
+      "text": "模型的能力出现了某种质变，而我们觉得把它开源"
+    },
+    {
+      "end_ms": 2331200,
+      "source_event_index": 352,
+      "start_ms": 2323640,
+      "text": "是不负责任的，那我们就不会开源。这一切都非常难以预测。"
+    },
+    {
+      "end_ms": 2337280,
+      "source_event_index": 353,
+      "start_ms": 2332280,
+      "text": "具体来说，在训练 Llama-5 或 Llama-4 时，如果出现什么样的质变，"
+    },
+    {
+      "end_ms": 2341960,
+      "source_event_index": 354,
+      "start_ms": 2337280,
+      "text": "会让你觉得“嗯，我不太确定该不该把它开源了”？"
+    },
+    {
+      "end_ms": 2349600,
+      "source_event_index": 355,
+      "start_ms": 2345760,
+      "text": "抽象地回答这个问题有点难，因为任何产品都可能表现出"
+    },
+    {
+      "end_ms": 2355120,
+      "source_event_index": 356,
+      "start_ms": 2349600,
+      "text": "一些负面行为，只要你能够有效缓解它们，"
+    },
+    {
+      "end_ms": 2363440,
+      "source_event_index": 357,
+      "start_ms": 2355120,
+      "text": "那就没问题。社交媒体也有负面问题，我们一直在努力缓解。Llama-2 也有"
+    },
+    {
+      "end_ms": 2368440,
+      "source_event_index": 358,
+      "start_ms": 2363440,
+      "text": "负面问题，我们花了很多时间确保它不会帮助别人"
+    },
+    {
+      "end_ms": 2374640,
+      "source_event_index": 359,
+      "start_ms": 2368440,
+      "text": "实施暴力行为或干类似的事。但这并不意味着它就是某种自主的"
+    },
+    {
+      "end_ms": 2378840,
+      "source_event_index": 360,
+      "start_ms": 2374640,
+      "text": "智能体。它只是学到了大量关于世界的知识，能够回答一系列"
+    },
+    {
+      "end_ms": 2389040,
+      "source_event_index": 361,
+      "start_ms": 2378840,
+      "text": "我们认为它不该回答的问题。所以我认为核心问题并不在于它"
+    },
+    {
+      "end_ms": 2395520,
+      "source_event_index": 362,
+      "start_ms": 2389040,
+      "text": "会表现出什么行为，而在于它表现出这些行为之后，哪些是我们无法缓解的。"
+    },
+    {
+      "end_ms": 2403920,
+      "source_event_index": 363,
+      "start_ms": 2399240,
+      "text": "我觉得一件事可能产生好处或坏处的方式实在太多了，很难"
+    },
+    {
+      "end_ms": 2410600,
+      "source_event_index": 364,
+      "start_ms": 2403920,
+      "text": "提前把它们全部枚举出来。看看我们在社交媒体领域必须应对的"
+    },
+    {
+      "end_ms": 2415960,
+      "source_event_index": 365,
+      "start_ms": 2410600,
+      "text": "各种危害类型。我们基本上梳理出了 18 或 19 类有害"
+    },
+    {
+      "end_ms": 2423120,
+      "source_event_index": 366,
+      "start_ms": 2415960,
+      "text": "行为，并且构建了 AI 系统来识别这些内容，"
+    },
+    {
+      "end_ms": 2429160,
+      "source_event_index": 367,
+      "start_ms": 2423120,
+      "text": "尽可能确保它们不会出现在我们的平台上。随着时间推移，我觉得我们也会"
+    },
+    {
+      "end_ms": 2434920,
+      "source_event_index": 368,
+      "start_ms": 2429160,
+      "text": "把大模型风险拆解成一套更清晰的分类体系。这也是"
+    },
+    {
+      "end_ms": 2438600,
+      "source_event_index": 369,
+      "start_ms": 2434920,
+      "text": "我们投入时间去研究的方向，因为我们希望确保真正理解它。"
+    },
+    {
+      "end_ms": 2510560,
+      "source_event_index": 370,
+      "start_ms": 2506680,
+      "text": "在我看来，开源确实是个好主意。如果未来的 AI 系统"
+    },
+    {
+      "end_ms": 2515040,
+      "source_event_index": 371,
+      "start_ms": 2510560,
+      "text": "没有得到广泛部署、不是每个人都能用上，我会非常失望。但与此同时，"
+    },
+    {
+      "end_ms": 2520760,
+      "source_event_index": 372,
+      "start_ms": 2515040,
+      "text": "我想更深入地理解这些缓解措施。如果缓解手段靠的是微调，"
+    },
+    {
+      "end_ms": 2526280,
+      "source_event_index": 373,
+      "start_ms": 2520760,
+      "text": "那么开放权重的特点恰恰在于别人可以轻易去掉这层微调，而它往往只是"
+    },
+    {
+      "end_ms": 2532560,
+      "source_event_index": 374,
+      "start_ms": 2526280,
+      "text": "覆在底层能力上的薄薄一层。如果它就像在 Slack 上和一位生物学研究员聊天一样……"
+    },
+    {
+      "end_ms": 2537080,
+      "source_event_index": 375,
+      "start_ms": 2532560,
+      "text": "我觉得现在的模型离那种程度还远着呢，目前它们更像是 Google 搜索。但如果我能"
+    },
+    {
+      "end_ms": 2542680,
+      "source_event_index": 376,
+      "start_ms": 2537080,
+      "text": "给它看我的培养皿，它能解释为什么我的天花样本没长出来以及该怎么调整，"
+    },
+    {
+      "end_ms": 2547120,
+      "source_event_index": 377,
+      "start_ms": 2543640,
+      "text": "你该怎么缓解这种风险？因为别人完全可以通过微调把这项能力再训出来，对吧？"
+    },
+    {
+      "end_ms": 2555760,
+      "source_event_index": 378,
+      "start_ms": 2549800,
+      "text": "没错。我觉得大多数人会直接使用现成的官方模型，而一些"
+    },
+    {
+      "end_ms": 2561000,
+      "source_event_index": 379,
+      "start_ms": 2555760,
+      "text": "心怀不轨的人确实会试图剥离安全限制。所以我承认"
+    },
+    {
+      "end_ms": 2572240,
+      "source_event_index": 380,
+      "start_ms": 2561000,
+      "text": "这确实是个问题。但从另一面来看，我之所以在理念上如此支持开源，原因之一"
+    },
+    {
+      "end_ms": 2582480,
+      "source_event_index": 381,
+      "start_ms": 2572240,
+      "text": "是我认为未来 AI 的高度集中，其潜在危险性并不亚于"
+    },
+    {
+      "end_ms": 2588480,
+      "source_event_index": 382,
+      "start_ms": 2582480,
+      "text": "AI 的广泛扩散。很多人都在思考“如果我们能做出这种东西，"
+    },
+    {
+      "end_ms": 2595920,
+      "source_event_index": 383,
+      "start_ms": 2588480,
+      "text": "把它放到野外让所有人随便获取是不是很糟糕？”但我觉得这个问题的另一面是，"
+    },
+    {
+      "end_ms": 2605240,
+      "source_event_index": 384,
+      "start_ms": 2595920,
+      "text": "如果只有某一家机构掌握着远比其他所有人都强大的 AI，"
+    },
+    {
+      "end_ms": 2611520,
+      "source_event_index": 385,
+      "start_ms": 2605240,
+      "text": "那同样可能非常糟糕。我常想到一个网络安全领域的类比。"
+    },
+    {
+      "end_ms": 2622840,
+      "source_event_index": 386,
+      "start_ms": 2611520,
+      "text": "各种系统里都存在大量安全漏洞。如果你能穿越回"
+    },
+    {
+      "end_ms": 2630960,
+      "source_event_index": 387,
+      "start_ms": 2622840,
+      "text": "一两年前，假设你只比当时的人多掌握一两年的安全漏洞知识，"
+    },
+    {
+      "end_ms": 2635760,
+      "source_event_index": 388,
+      "start_ms": 2630960,
+      "text": "你几乎可以黑进任何系统。这甚至还不需要 AI。所以不难想象，"
+    },
+    {
+      "end_ms": 2643400,
+      "source_event_index": 389,
+      "start_ms": 2635760,
+      "text": "一个极其聪明的 AI 很可能会发现一些漏洞，基本上"
+    },
+    {
+      "end_ms": 2647520,
+      "source_event_index": 390,
+      "start_ms": 2643400,
+      "text": "就像一个穿越回一两年前的人类一样，攻破所有这些系统。"
+    },
+    {
+      "end_ms": 2653480,
+      "source_event_index": 391,
+      "start_ms": 2647520,
+      "text": "那我们作为整个社会是怎么应对这个问题的呢？很大一部分靠的是开源软件，"
+    },
+    {
+      "end_ms": 2658120,
+      "source_event_index": 392,
+      "start_ms": 2653480,
+      "text": "它使得软件一旦有了安全改进，不会只被锁在某一家"
+    },
+    {
+      "end_ms": 2664240,
+      "source_event_index": 393,
+      "start_ms": 2658120,
+      "text": "公司的产品里，而是能够广泛部署到各种不同的系统中，无论是银行、"
+    },
+    {
+      "end_ms": 2671400,
+      "source_event_index": 394,
+      "start_ms": 2664240,
+      "text": "医院还是政府机构。随着软件不断加固——这正是因为更多人"
+    },
+    {
+      "end_ms": 2677600,
+      "source_event_index": 395,
+      "start_ms": 2671400,
+      "text": "能看到源码、更多人能对它进行压力测试——行业会形成统一的标准，整个世界"
+    },
+    {
+      "end_ms": 2684640,
+      "source_event_index": 396,
+      "start_ms": 2677600,
+      "text": "就能相当迅速地同步升级。我觉得在一个 AI 被广泛部署、"
+    },
+    {
+      "end_ms": 2692320,
+      "source_event_index": 397,
+      "start_ms": 2684640,
+      "text": "并且在演进过程中不断被加固的世界里，各个不同的系统"
+    },
+    {
+      "end_ms": 2698520,
+      "source_event_index": 398,
+      "start_ms": 2692320,
+      "text": "会在某种程度上形成相互制衡。在我看来，这从根本上比高度集中的世界"
+    },
+    {
+      "end_ms": 2705320,
+      "source_event_index": 399,
+      "start_ms": 2698520,
+      "text": "更健康。所以两边都有风险，但这是一个"
+    },
+    {
+      "end_ms": 2713080,
+      "source_event_index": 400,
+      "start_ms": 2705320,
+      "text": "我听别人讨论得没那么多的风险。一方面是 AI 系统本身作恶的风险，"
+    },
+    {
+      "end_ms": 2727160,
+      "source_event_index": 401,
+      "start_ms": 2713080,
+      "text": "但让我夜不能寐、更担心的，是一个不可信的行为体掌握了"
+    },
+    {
+      "end_ms": 2739120,
+      "source_event_index": 402,
+      "start_ms": 2727160,
+      "text": "超级强大的 AI，不管它是一个敌对政府、一家不可信的公司还是其他什么实体。我觉得"
+    },
+    {
+      "end_ms": 2747760,
+      "source_event_index": 403,
+      "start_ms": 2739120,
+      "text": "这潜在的风险要大得多。你是说，他们可能会因为拥有一种"
+    },
+    {
+      "end_ms": 2755720,
+      "source_event_index": 404,
+      "start_ms": 2747760,
+      "text": "别人都没有的武器而推翻我们的政府？或者只是制造巨大的混乱。我的"
+    },
+    {
+      "end_ms": 2761960,
+      "source_event_index": 405,
+      "start_ms": 2755720,
+      "text": "直觉是，这项技术最终无论是在经济上、安全上还是其他方面"
+    },
+    {
+      "end_ms": 2770360,
+      "source_event_index": 406,
+      "start_ms": 2761960,
+      "text": "都会变得极其重要且极有价值。如果你不信任的对象或对手"
+    },
+    {
+      "end_ms": 2776400,
+      "source_event_index": 407,
+      "start_ms": 2771000,
+      "text": "获得了更强大的东西，那就会成为大麻烦。而缓解这种风险最好的办法，"
+    },
+    {
+      "end_ms": 2784360,
+      "source_event_index": 408,
+      "start_ms": 2776400,
+      "text": "大概就是拥有优秀的开源 AI，让它成为行业标准，并在许多方面"
+    },
+    {
+      "end_ms": 2793480,
+      "source_event_index": 409,
+      "start_ms": 2784360,
+      "text": "成为领先者。这能确保整个竞争格局更加均衡、更加平衡。"
+    },
+    {
+      "end_ms": 2798960,
+      "source_event_index": 410,
+      "start_ms": 2793480,
+      "text": "这听起来很有道理。如果真能这样发展，那也是我更向往的未来。但我想从"
+    },
+    {
+      "end_ms": 2807560,
+      "source_event_index": 411,
+      "start_ms": 2798960,
+      "text": "机制上搞清楚，世界上存在开源 AI 系统这一事实，具体是如何"
+    },
+    {
+      "end_ms": 2810200,
+      "source_event_index": 412,
+      "start_ms": 2807560,
+      "text": "阻止某个人利用他的 AI 系统制造混乱的？以生物武器为例，如果有人"
+    },
+    {
+      "end_ms": 2815320,
+      "source_event_index": 413,
+      "start_ms": 2810200,
+      "text": "搞出生物武器，是不是靠世界其他地方做大量研发，"
+    },
+    {
+      "end_ms": 2819800,
+      "source_event_index": 414,
+      "start_ms": 2815320,
+      "text": "极快地造出疫苗？具体机制是什么？以我刚才提到的网络安全为例，"
+    },
+    {
+      "end_ms": 2823480,
+      "source_event_index": 415,
+      "start_ms": 2819800,
+      "text": "我觉得一个手握较弱 AI 的攻击者，试图攻破一个"
+    },
+    {
+      "end_ms": 2832000,
+      "source_event_index": 416,
+      "start_ms": 2823480,
+      "text": "由更强 AI 保护的系统时，成功率会低得多。就软件安全而言——"
+    },
+    {
+      "end_ms": 2836440,
+      "source_event_index": 417,
+      "start_ms": 2832000,
+      "text": "我们怎么知道世界上所有领域都是攻防对称的？如果生物武器不是这样呢？"
+    },
+    {
+      "end_ms": 2845840,
+      "source_event_index": 418,
+      "start_ms": 2836440,
+      "text": "我的意思是，我并不确定世界上所有领域都是这样。生物武器确实是"
+    },
+    {
+      "end_ms": 2853480,
+      "source_event_index": 419,
+      "start_ms": 2845840,
+      "text": "最担心 AI 风险的人们重点关注的领域之一，而且我觉得这很有道理。"
+    },
+    {
+      "end_ms": 2862400,
+      "source_event_index": 420,
+      "start_ms": 2853480,
+      "text": "确实有一些缓解手段，比如你可以尽量不把某些特定知识训练进"
+    },
+    {
+      "end_ms": 2871640,
+      "source_event_index": 421,
+      "start_ms": 2862400,
+      "text": "模型里。办法有好几种，但从某种层面来说，如果出现一个足够恶劣的攻击者，"
+    },
+    {
+      "end_ms": 2878640,
+      "source_event_index": 422,
+      "start_ms": 2871640,
+      "text": "而你手里没有其他 AI 来制衡他们、理解威胁所在，"
+    },
+    {
+      "end_ms": 2884720,
+      "source_event_index": 423,
+      "start_ms": 2880080,
+      "text": "那确实会构成风险。这是我们必须保持警惕的地方之一。"
+    },
+    {
+      "end_ms": 2892280,
+      "source_event_index": 424,
+      "start_ms": 2885400,
+      "text": "在这些系统的部署过程中，有没有可能出现这样的情况：你在训练 Llama-4 时，"
+    },
+    {
+      "end_ms": 2896600,
+      "source_event_index": 425,
+      "start_ms": 2892280,
+      "text": "它以为你没注意到，于是对你撒谎了，然后你惊呼：“哇，"
+    },
+    {
+      "end_ms": 2902280,
+      "source_event_index": 426,
+      "start_ms": 2897120,
+      "text": "这是怎么回事？”在 Llama-4 这个级别的模型上大概还不太可能，但"
+    },
+    {
+      "end_ms": 2907240,
+      "source_event_index": 427,
+      "start_ms": 2902280,
+      "text": "你能不能想象类似的场景，让你对模型的欺骗性以及"
+    },
+    {
+      "end_ms": 2917760,
+      "source_event_index": 428,
+      "start_ms": 2907240,
+      "text": "数十亿份副本流落在外感到真正担忧？我是说，目前我们看到的主要是大量幻觉，"
+    },
+    {
+      "end_ms": 2923840,
+      "source_event_index": 429,
+      "start_ms": 2917760,
+      "text": "更多是那个层面的问题。不过这是个很有意思的问题：你如何区分"
+    },
+    {
+      "end_ms": 2936600,
+      "source_event_index": 430,
+      "start_ms": 2923840,
+      "text": "幻觉和刻意欺骗？需要思考的风险和问题有很多。至少在经营公司时，"
+    },
+    {
+      "end_ms": 2947720,
+      "source_event_index": 431,
+      "start_ms": 2937480,
+      "text": "我尽量在那些长期的理论风险与"
+    },
+    {
+      "end_ms": 2954440,
+      "source_event_index": 432,
+      "start_ms": 2947720,
+      "text": "当下实实在在存在的现实风险之间取得平衡。所以说到欺骗，"
+    },
+    {
+      "end_ms": 2958680,
+      "source_event_index": 433,
+      "start_ms": 2954440,
+      "text": "我目前最担心的形式是有人用 AI 生成虚假信息，"
+    },
+    {
+      "end_ms": 2966960,
+      "source_event_index": 434,
+      "start_ms": 2958680,
+      "text": "然后通过我们的网络或其他平台大量传播。我们一直用来对抗这类"
+    },
+    {
+      "end_ms": 2972400,
+      "source_event_index": 435,
+      "start_ms": 2966960,
+      "text": "有害内容的方法，就是打造比攻击方更聪明的 AI 系统。"
+    },
+    {
+      "end_ms": 2978640,
+      "source_event_index": 436,
+      "start_ms": 2973280,
+      "text": "这也构成了我在这方面看法的一部分。如果你看人们在社交网络上"
+    },
+    {
+      "end_ms": 2988840,
+      "source_event_index": 437,
+      "start_ms": 2978640,
+      "text": "制造或试图制造的各类危害，有些并不是很具对抗性的。举个例子，"
+    },
+    {
+      "end_ms": 2999320,
+      "source_event_index": 438,
+      "start_ms": 2990480,
+      "text": "仇恨言论就不是高度对抗性的，因为人们并不会在搞种族歧视这件事上不断“技术升级”。"
+    },
+    {
+      "end_ms": 3008600,
+      "source_event_index": 439,
+      "start_ms": 3003080,
+      "text": "在这类问题上，AI 变得精密的速度总体上远快于人类。"
+    },
+    {
+      "end_ms": 3015000,
+      "source_event_index": 440,
+      "start_ms": 3008600,
+      "text": "而且我们面临两方面的问题：一方面确实有人干坏事，比如"
+    },
+    {
+      "end_ms": 3020800,
+      "source_event_index": 441,
+      "start_ms": 3015000,
+      "text": "煽动暴力之类的；但另一方面我们也有很多误杀，把本不该删的内容"
+    },
+    {
+      "end_ms": 3025360,
+      "source_event_index": 442,
+      "start_ms": 3020800,
+      "text": "给审查掉了，这让很多人感到恼火，完全可以理解。"
+    },
+    {
+      "end_ms": 3030640,
+      "source_event_index": 443,
+      "start_ms": 3025360,
+      "text": "所以随着时间推移，拥有越来越精准的 AI 在这方面会大有裨益。"
+    },
+    {
+      "end_ms": 3035160,
+      "source_event_index": 444,
+      "start_ms": 3030640,
+      "text": "但我再给你举另一个例子：主权国家试图干预选举。这就是"
+    },
+    {
+      "end_ms": 3041640,
+      "source_event_index": 445,
+      "start_ms": 3035160,
+      "text": "一个绝对拥有尖端技术、并且每年都在不断精进的对手。"
+    },
+    {
+      "end_ms": 3046880,
+      "source_event_index": 446,
+      "start_ms": 3041640,
+      "text": "我们封堵了某种手法，他们就会研究我们的做法，然后换一种手法卷土重来。这"
+    },
+    {
+      "end_ms": 3056200,
+      "source_event_index": 447,
+      "start_ms": 3046880,
+      "text": "不像普通人在网上说难听的话，他们有明确目标、手法老练，而且掌握"
+    },
+    {
+      "end_ms": 3064200,
+      "source_event_index": 448,
+      "start_ms": 3056200,
+      "text": "大量技术。在这种情况下，我依然看重我们的 AI 系统能否以"
+    },
+    {
+      "end_ms": 3069600,
+      "source_event_index": 449,
+      "start_ms": 3064200,
+      "text": "比对手更快的速度进化。这是一场军备竞赛，但至少目前来看"
+    },
+    {
+      "end_ms": 3076720,
+      "source_event_index": 450,
+      "start_ms": 3069600,
+      "text": "我们在这场军备竞赛中处于领先。这些都是我花很多时间思考的事情。"
+    },
+    {
+      "end_ms": 3086680,
+      "source_event_index": 451,
+      "start_ms": 3078400,
+      "text": "是的，无论是 Llama-4 还是 Llama-6，我们都需要评估我们观察到了哪些行为，"
+    },
+    {
+      "end_ms": 3089600,
+      "source_event_index": 452,
+      "start_ms": 3086680,
+      "text": "而且不只是我们自己。把模型开源的部分原因就是有大量外部研究者"
+    },
+    {
+      "end_ms": 3095560,
+      "source_event_index": 453,
+      "start_ms": 3089600,
+      "text": "也在一起研究。所以我们想看看别人观察到了什么、我们观察到了什么、"
+    },
+    {
+      "end_ms": 3100920,
+      "source_event_index": 454,
+      "start_ms": 3095560,
+      "text": "哪些风险可以缓解，然后再评估是否能够把它"
+    },
+    {
+      "end_ms": 3109080,
+      "source_event_index": 455,
+      "start_ms": 3100920,
+      "text": "开源。在可预见的未来，我乐观地认为我们能够继续开源。而在短期内，"
+    },
+    {
+      "end_ms": 3113160,
+      "source_event_index": 456,
+      "start_ms": 3109080,
+      "text": "我不想分散注意力，忽视当下人们正在用模型干的"
+    },
+    {
+      "end_ms": 3116520,
+      "source_event_index": 457,
+      "start_ms": 3113160,
+      "text": "实实在在的坏事。即便它们不是毁灭性的生存风险，但也是我们在运营服务时"
+    },
+    {
+      "end_ms": 3125480,
+      "source_event_index": 458,
+      "start_ms": 3118040,
+      "text": "非常熟悉的、相当恶劣的日常危害。这其实也是"
+    },
+    {
+      "end_ms": 3132240,
+      "source_event_index": 459,
+      "start_ms": 3125480,
+      "text": "我们必须投入大量精力的地方。我对刚才提到的合成数据非常好奇。"
+    },
+    {
+      "end_ms": 3139880,
+      "source_event_index": 460,
+      "start_ms": 3134520,
+      "text": "对于目前的模型，可以理解为什么反复使用合成数据可能会遇到上限。"
+    },
+    {
+      "end_ms": 3143040,
+      "source_event_index": 461,
+      "start_ms": 3139880,
+      "text": "但假设模型变得更聪明，并且你使用那些技术——就像你们在今天随访谈发布的"
+    },
+    {
+      "end_ms": 3149080,
+      "source_event_index": 462,
+      "start_ms": 3143040,
+      "text": "论文或博客里提到的那样——让模型挑选出最正确的"
+    },
+    {
+      "end_ms": 3156120,
+      "source_event_index": 463,
+      "start_ms": 3149080,
+      "text": "思维链。为什么你觉得这不会形成一个正反馈循环："
+    },
+    {
+      "end_ms": 3156920,
+      "source_event_index": 464,
+      "start_ms": 3156120,
+      "text": "模型变聪明，产出更好的数据，再变得更聪明，如此往复？当然不会是"
+    },
+    {
+      "end_ms": 3160360,
+      "source_event_index": 465,
+      "start_ms": 3156920,
+      "text": "一夜之间，但可能在更聪明模型的几个月或几年训练中发生。"
+    },
+    {
+      "end_ms": 3169920,
+      "source_event_index": 466,
+      "start_ms": 3165520,
+      "text": "我觉得在现有模型架构的参数范围内，这是有可能的。只是"
+    },
+    {
+      "end_ms": 3184160,
+      "source_event_index": 467,
+      "start_ms": 3169920,
+      "text": "以今天的 8B 参数模型来说，我不认为你能单靠这种方式让它达到"
+    },
+    {
+      "end_ms": 3188000,
+      "source_event_index": 468,
+      "start_ms": 3184160,
+      "text": "那些融合了最新架构研究成果的、数千亿参数前沿模型的水平。"
+    },
+    {
+      "end_ms": 3195000,
+      "source_event_index": 469,
+      "start_ms": 3188000,
+      "text": "但那些前沿模型以后也会开源的，对吧？"
+    },
+    {
+      "end_ms": 3203360,
+      "source_event_index": 470,
+      "start_ms": 3195000,
+      "text": "嗯，是的，前提是满足我们刚才讨论的所有安全考量，但总体上是这样。我们希望"
+    },
+    {
+      "end_ms": 3209840,
+      "source_event_index": 471,
+      "start_ms": 3203360,
+      "text": "会是那样。但我觉得在每一个阶段，当你开发软件时，"
+    },
+    {
+      "end_ms": 3214800,
+      "source_event_index": 472,
+      "start_ms": 3209840,
+      "text": "软件层面固然能做很多事，但到了某个层级，你终究会受限于"
+    },
+    {
+      "end_ms": 3222960,
+      "source_event_index": 473,
+      "start_ms": 3214800,
+      "text": "它所运行的芯片。所以总会存在各种物理约束。模型能做多大，"
+    },
+    {
+      "end_ms": 3229480,
+      "source_event_index": 474,
+      "start_ms": 3222960,
+      "text": "最终要受限于你能获取多少能源以及能用多少能源来做"
+    },
+    {
+      "end_ms": 3239120,
+      "source_event_index": 475,
+      "start_ms": 3229480,
+      "text": "推理。我对这项技术继续快速发展非常乐观，"
+    },
+    {
+      "end_ms": 3251800,
+      "source_event_index": 476,
+      "start_ms": 3239120,
+      "text": "同时我也比一些人更克制、更审慎。我不认为"
+    },
+    {
+      "end_ms": 3257960,
+      "source_event_index": 477,
+      "start_ms": 3251800,
+      "text": "失控暴走（runaway）的情形特别可能发生。保留选择余地"
+    },
+    {
+      "end_ms": 3262440,
+      "source_event_index": 478,
+      "start_ms": 3257960,
+      "text": "是有道理的，毕竟未知数太多了。存在一种情况，保持力量平衡至关重要，"
+    },
+    {
+      "end_ms": 3266880,
+      "source_event_index": 479,
+      "start_ms": 3262440,
+      "text": "这样才不会有人成为极权独裁者；但也存在另一种情况，你不想"
+    },
+    {
+      "end_ms": 3272680,
+      "source_event_index": 480,
+      "start_ms": 3266880,
+      "text": "开源模型架构，因为中国可能会借此追上美国的 AI，然后发生"
+    },
+    {
+      "end_ms": 3278640,
+      "source_event_index": 481,
+      "start_ms": 3272680,
+      "text": "智能爆炸并赢得竞争。很多可能性都存在，综合考虑所有情况、保留选择权"
+    },
+    {
+      "end_ms": 3281560,
+      "source_event_index": 482,
+      "start_ms": 3278640,
+      "text": "看起来是合理的。是的。"
+    },
+    {
+      "end_ms": 3288960,
+      "source_event_index": 483,
+      "start_ms": 3282560,
+      "text": "我们聊点别的话题吧。元宇宙。人类历史上哪个时期是你"
+    },
+    {
+      "end_ms": 3293580,
+      "source_event_index": 484,
+      "start_ms": 3288960,
+      "text": "最想身临其境去体验的？从公元前 10 万年到现在，就是想亲眼看看那时候是什么样？"
+    },
+    {
+      "end_ms": 3296320,
+      "source_event_index": 485,
+      "start_ms": 3293580,
+      "text": "必须是过去吗？哦对，必须是过去。"
+    },
+    {
+      "end_ms": 3310560,
+      "source_event_index": 486,
+      "start_ms": 3304640,
+      "text": "我对美国历史和古典历史非常感兴趣。我也对"
+    },
+    {
+      "end_ms": 3319480,
+      "source_event_index": 487,
+      "start_ms": 3310560,
+      "text": "科学史非常感兴趣。我其实觉得，亲眼目睹并更深入地理解一些"
+    },
+    {
+      "end_ms": 3324960,
+      "source_event_index": 488,
+      "start_ms": 3319480,
+      "text": "重大科学突破是如何诞生的，会非常有意思。关于其中不少事，我们留存下来的"
+    },
+    {
+      "end_ms": 3329800,
+      "source_event_index": 489,
+      "start_ms": 3324960,
+      "text": "文字记载都很有限。不过我不确定元宇宙能让你做到这一点，因为对于"
+    },
+    {
+      "end_ms": 3338240,
+      "source_event_index": 490,
+      "start_ms": 3329800,
+      "text": "没有历史记录的事情，很难还原回去。其实我也不觉得"
+    },
+    {
+      "end_ms": 3342280,
+      "source_event_index": 491,
+      "start_ms": 3338240,
+      "text": "“回到过去”会是一个多么核心的场景。我觉得拿来上历史课之类的"
+    },
+    {
+      "end_ms": 3347360,
+      "source_event_index": 492,
+      "start_ms": 3342280,
+      "text": "会挺酷，但那大概不是我整体上对元宇宙"
+    },
+    {
+      "end_ms": 3353440,
+      "source_event_index": 493,
+      "start_ms": 3347360,
+      "text": "最兴奋的应用场景。最核心的，还是无论身在何处都能感受到"
+    },
+    {
+      "end_ms": 3360920,
+      "source_event_index": 494,
+      "start_ms": 3353440,
+      "text": "与他人共处一室的临场感。我觉得那才是杀手级体验。在我们刚才关于 AI 的"
+    },
+    {
+      "end_ms": 3368400,
+      "source_event_index": 495,
+      "start_ms": 3360920,
+      "text": "讨论里，很大一部分都在聊背后的物理约束。"
+    },
+    {
+      "end_ms": 3374720,
+      "source_event_index": 496,
+      "start_ms": 3368400,
+      "text": "我觉得科技发展的一条规律是，你总希望尽可能把事物从物理约束的范畴"
+    },
+    {
+      "end_ms": 3380640,
+      "source_event_index": 497,
+      "start_ms": 3374720,
+      "text": "转移到软件范畴里，因为软件要容易构建和演进得多。"
+    },
+    {
+      "end_ms": 3386000,
+      "source_event_index": 498,
+      "start_ms": 3380640,
+      "text": "你也能更好地普及它，因为不是每个人都能拥有一座数据中心，但"
+    },
+    {
+      "end_ms": 3393920,
+      "source_event_index": 499,
+      "start_ms": 3386840,
+      "text": "很多人都可以写代码，或者拿开源代码来修改。而在元宇宙这边，"
+    },
+    {
+      "end_ms": 3403200,
+      "source_event_index": 500,
+      "start_ms": 3393920,
+      "text": "对应的就是实现逼真的数字临场感。这会带来翻天覆地的变化，"
+    },
+    {
+      "end_ms": 3411680,
+      "source_event_index": 501,
+      "start_ms": 3403200,
+      "text": "让人们不必在那么多事情上都非得肉身聚在一起。"
+    },
+    {
+      "end_ms": 3417320,
+      "source_event_index": 502,
+      "start_ms": 3411680,
+      "text": "当然，线下见面肯定依然有它独特的优势，"
+    },
+    {
+      "end_ms": 3421120,
+      "source_event_index": 503,
+      "start_ms": 3417320,
+      "text": "这并不是非此即彼的，不是说“好了，以后再也不用线下见面了”。"
+    },
+    {
+      "end_ms": 3431320,
+      "source_event_index": 504,
+      "start_ms": 3421120,
+      "text": "但总体而言，我觉得它在社交、拉近人与人的联结、"
+    },
+    {
+      "end_ms": 3440240,
+      "source_event_index": 505,
+      "start_ms": 3431320,
+      "text": "工作、部分工业领域、医疗等许许多多方面都会非常强大。"
+    },
+    {
+      "end_ms": 3443880,
+      "source_event_index": 506,
+      "start_ms": 3440240,
+      "text": "我想回到你谈话开头说的一件事。你当年没有以 10 亿美元卖掉"
+    },
+    {
+      "end_ms": 3446440,
+      "source_event_index": 507,
+      "start_ms": 3443880,
+      "text": "公司；而在元宇宙这件事上，即便市场一直在猛烈抨击你，你依然笃定要"
+    },
+    {
+      "end_ms": 3451800,
+      "source_event_index": 508,
+      "start_ms": 3446440,
+      "text": "这么做。我很好奇，这种独特优势的源头是什么？"
+    },
+    {
+      "end_ms": 3457520,
+      "source_event_index": 509,
+      "start_ms": 3451800,
+      "text": "你刚才说“哦，价值观、我有这种直觉”，但每个人都会这么说。如果"
+    },
+    {
+      "end_ms": 3461880,
+      "source_event_index": 510,
+      "start_ms": 3457520,
+      "text": "要你说出你身上特有的东西，你会怎么形容它？为什么"
+    },
+    {
+      "end_ms": 3471520,
+      "source_event_index": 511,
+      "start_ms": 3461880,
+      "text": "你对元宇宙如此笃定？我觉得这其实是两个不同的问题。"
+    },
+    {
+      "end_ms": 3482200,
+      "source_event_index": 512,
+      "start_ms": 3472840,
+      "text": "是什么在驱动着我？我们已经聊了不少主题。我就是"
+    },
+    {
+      "end_ms": 3489720,
+      "source_event_index": 513,
+      "start_ms": 3482200,
+      "text": "打心底里喜欢创造东西，尤其喜欢围绕人们如何沟通、"
+    },
+    {
+      "end_ms": 3493760,
+      "source_event_index": 514,
+      "start_ms": 3490320,
+      "text": "理解人们如何表达自我以及人际运作规律来打造产品。我上大学时"
+    },
+    {
+      "end_ms": 3498120,
+      "source_event_index": 515,
+      "start_ms": 3493760,
+      "text": "学的是计算机科学和心理学。我觉得业内很多人"
+    },
+    {
+      "end_ms": 3505320,
+      "source_event_index": 516,
+      "start_ms": 3498120,
+      "text": "都学过计算机科学，而对我来说，核心一直是这两者的交汇点。"
+    },
+    {
+      "end_ms": 3515120,
+      "source_event_index": 517,
+      "start_ms": 3507480,
+      "text": "同时我也怀有一种非常深层的内驱力。我说不清该怎么解释，但我就是"
+    },
+    {
+      "end_ms": 3530640,
+      "source_event_index": 518,
+      "start_ms": 3516160,
+      "text": "从骨子里觉得，如果我不在打造某种新东西，那就是做错了什么。哪怕在我们"
+    },
+    {
+      "end_ms": 3538960,
+      "source_event_index": 519,
+      "start_ms": 3530640,
+      "text": "为 AI 投入上千亿美元、或为元宇宙投入巨资做商业论证时，"
+    },
+    {
+      "end_ms": 3543840,
+      "source_event_index": 520,
+      "start_ms": 3538960,
+      "text": "我们确实有清晰的规划，证明只要我们的东西做成了，"
+    },
+    {
+      "end_ms": 3550960,
+      "source_event_index": 521,
+      "start_ms": 3543840,
+      "text": "就会是一笔非常划算的投资。但你不可能在一开始就百分百确定。周围总会有各种"
+    },
+    {
+      "end_ms": 3559320,
+      "source_event_index": 522,
+      "start_ms": 3550960,
+      "text": "争论，来自顾问或者不同的人，他们会问：“你哪来的"
+    },
+    {
+      "end_ms": 3566400,
+      "source_event_index": 523,
+      "start_ms": 3559320,
+      "text": "自信敢这么干？”嗯，哪天我不再尝试打造新东西了，我也就到头了，我就会"
+    },
+    {
+      "end_ms": 3577320,
+      "source_event_index": 524,
+      "start_ms": 3566400,
+      "text": "去别的地方打造新东西。无论是在经营公司还是在个人生活中，我都从根本上无法忍受"
+    },
+    {
+      "end_ms": 3583720,
+      "source_event_index": 525,
+      "start_ms": 3577320,
+      "text": "不去尝试创造我觉得有趣的新事物。所以对我来说，这甚至不是"
+    },
+    {
+      "end_ms": 3591160,
+      "source_event_index": 526,
+      "start_ms": 3583720,
+      "text": "一个问题——我们要不要去大胆尝试打造下一个大东西。我"
+    },
+    {
+      "end_ms": 3601040,
+      "source_event_index": 527,
+      "start_ms": 3591160,
+      "text": "根本做不到不去这么做。我也不知道，我在生活的方方面面好像都是这样。"
+    },
+    {
+      "end_ms": 3614320,
+      "source_event_index": 528,
+      "start_ms": 3601040,
+      "text": "我们家在考艾岛建了一座牧场，我亲自参与设计了所有建筑。我们"
+    },
+    {
+      "end_ms": 3619440,
+      "source_event_index": 529,
+      "start_ms": 3614320,
+      "text": "开始养牛，我就想：“好吧，我想养出全世界最好的牛，那我们该"
+    },
+    {
+      "end_ms": 3624240,
+      "source_event_index": 530,
+      "start_ms": 3619440,
+      "text": "怎么规划架构，好把这件事研究透，并把实现这个目标所需的一切都搭建起来？”"
+    },
+    {
+      "end_ms": 3632200,
+      "source_event_index": 531,
+      "start_ms": 3624240,
+      "text": "我也不知道，我就是这样的人。你刚才问题的另一半是什么来着？"
+    },
+    {
+      "end_ms": 3702760,
+      "source_event_index": 532,
+      "start_ms": 3697360,
+      "text": "我记不清了，但我其实对另一件事很好奇。19 岁的"
+    },
+    {
+      "end_ms": 3708040,
+      "source_event_index": 533,
+      "start_ms": 3702760,
+      "text": "Mark 在高中和大学里读了大量古代史和古典学著作。"
+    },
+    {
+      "end_ms": 3710680,
+      "source_event_index": 534,
+      "start_ms": 3708040,
+      "text": "你从中学到的最重要的教训是什么？不只是你觉得有趣的事，"
+    },
+    {
+      "end_ms": 3715120,
+      "source_event_index": 535,
+      "start_ms": 3710680,
+      "text": "而是人到 19 岁之前摄入的“token”总共也没多少，而你其中很大一部分都花在了"
+    },
+    {
+      "end_ms": 3726200,
+      "source_event_index": 536,
+      "start_ms": 3715120,
+      "text": "古典学上。这显然在某种程度上非常重要。“摄入的 token 总共也没多少……”"
+    },
+    {
+      "end_ms": 3739160,
+      "source_event_index": 537,
+      "start_ms": 3726200,
+      "text": "这是个好问题。我觉得其中非常迷人的一点是：奥古斯都成为"
+    },
+    {
+      "end_ms": 3750080,
+      "source_event_index": 538,
+      "start_ms": 3739160,
+      "text": "皇帝后，致力于建立和平。而在那个时代，人们其实并没有真正意义上的“和平”概念。"
+    },
+    {
+      "end_ms": 3756480,
+      "source_event_index": 539,
+      "start_ms": 3750080,
+      "text": "当时人们对和平的理解，只是在敌人不可避免再次攻打过来之前的"
+    },
+    {
+      "end_ms": 3764600,
+      "source_event_index": 540,
+      "start_ms": 3756480,
+      "text": "短暂间歇，让你喘口气而已。但他提出了一种愿景，要把整个经济"
+    },
+    {
+      "end_ms": 3773880,
+      "source_event_index": 541,
+      "start_ms": 3764600,
+      "text": "从雇佣兵式的、穷兵黩武的零和博弈，转变成一种真正的正和博弈。"
+    },
+    {
+      "end_ms": 3785760,
+      "source_event_index": 542,
+      "start_ms": 3773880,
+      "text": "这在当时是一个极其新颖的理念。而这背后揭示了一个非常根本的道理："
+    },
+    {
+      "end_ms": 3793880,
+      "source_event_index": 543,
+      "start_ms": 3787360,
+      "text": "人们在某个时代所能想象的“合理运作方式”是有边界的。"
+    },
+    {
+      "end_ms": 3802640,
+      "source_event_index": 544,
+      "start_ms": 3797600,
+      "text": "这一点既适用于元宇宙，也适用于 AI。很多投资人和其他人"
+    },
+    {
+      "end_ms": 3809840,
+      "source_event_index": 545,
+      "start_ms": 3802640,
+      "text": "都想不明白我们为什么要把模型开源。他们会说：“我不理解，这是"
+    },
+    {
+      "end_ms": 3814840,
+      "source_event_index": 546,
+      "start_ms": 3809840,
+      "text": "开源啊。这肯定只是你们在转向闭源之前的权宜之计，"
+    },
+    {
+      "end_ms": 3826440,
+      "source_event_index": 547,
+      "start_ms": 3814840,
+      "text": "对吧？”但我觉得科技界一个非常深刻的地方在于，开源实际上能造就许多赢家。"
+    },
+    {
+      "end_ms": 3835040,
+      "source_event_index": 548,
+      "start_ms": 3829440,
+      "text": "我不想把这个类比扯得太远，但我确实认为，很多时候"
+    },
+    {
+      "end_ms": 3846640,
+      "source_event_index": 549,
+      "start_ms": 3836000,
+      "text": "存在一些人们当下甚至无法理解的做事模式，"
+    },
+    {
+      "end_ms": 3851000,
+      "source_event_index": 550,
+      "start_ms": 3846640,
+      "text": "他们看不出这么做为什么有价值，或者这怎么能成为一种"
+    },
+    {
+      "end_ms": 3860240,
+      "source_event_index": 551,
+      "start_ms": 3851000,
+      "text": "合理的世界状态。其实合理的选择比人们以为的要多得多。"
+    },
+    {
+      "end_ms": 3864600,
+      "source_event_index": 552,
+      "start_ms": 3860240,
+      "text": "这太有意思了。我能说说我原本以为你从古典学中"
+    },
+    {
+      "end_ms": 3869480,
+      "source_event_index": 553,
+      "start_ms": 3864600,
+      "text": "学到了什么吗？我猜的可能完全跑偏，但我觉得是那些在帝国中身居要职的人"
+    },
+    {
+      "end_ms": 3873360,
+      "source_event_index": 554,
+      "start_ms": 3869480,
+      "text": "竟是如此年轻。比如凯撒·奥古斯都，"
+    },
+    {
+      "end_ms": 3879080,
+      "source_event_index": 555,
+      "start_ms": 3873880,
+      "text": "年仅 19 岁就已经是罗马政坛最重要的人物之一了，他率军"
+    },
+    {
+      "end_ms": 3882960,
+      "source_event_index": 556,
+      "start_ms": 3879080,
+      "text": "作战、缔结后三头同盟。我在想，19 岁的你是不是也曾想过：“我"
+    },
+    {
+      "end_ms": 3888760,
+      "source_event_index": 557,
+      "start_ms": 3882960,
+      "text": "也能做到，因为凯撒·奥古斯都就做到了。”这是个很有意思的例子，无论在世界史"
+    },
+    {
+      "end_ms": 3896640,
+      "source_event_index": 558,
+      "start_ms": 3888760,
+      "text": "还是美国历史上都是如此。我最喜欢的名言之一来自毕加索：每个"
+    },
+    {
+      "end_ms": 3902880,
+      "source_event_index": 559,
+      "start_ms": 3896640,
+      "text": "孩子都是艺术家，难的是长大后如何继续保持艺术家的本色。当你"
+    },
+    {
+      "end_ms": 3914440,
+      "source_event_index": 560,
+      "start_ms": 3902880,
+      "text": "年轻的时候，就是更容易冒出天马行空的想法。“创新者的窘境”"
+    },
+    {
+      "end_ms": 3920920,
+      "source_event_index": 561,
+      "start_ms": 3914440,
+      "text": "不仅存在于你的公司或你打造的事业中，也同样存在于你的人生里。你在"
+    },
+    {
+      "end_ms": 3926040,
+      "source_event_index": 562,
+      "start_ms": 3920920,
+      "text": "人生轨迹的早期，更容易转向、更容易接纳新想法，而不用担心打破"
+    },
+    {
+      "end_ms": 3933560,
+      "source_event_index": 563,
+      "start_ms": 3926040,
+      "text": "对其他事情的既有承诺。我觉得这也是经营一家公司"
+    },
+    {
+      "end_ms": 3941480,
+      "source_event_index": 564,
+      "start_ms": 3933560,
+      "text": "很有意思的课题：如何保持活力？让我们回到投资人和开源的话题。"
+    },
+    {
+      "end_ms": 3947320,
+      "source_event_index": 565,
+      "start_ms": 3941480,
+      "text": "假设那个耗资 100 亿美元的模型完全安全——你们做完了所有评估，而且不像现在这样，"
+    },
+    {
+      "end_ms": 3952760,
+      "source_event_index": 566,
+      "start_ms": 3947320,
+      "text": "评估人员还可以对模型进行微调（希望未来的模型能做到这一点）。你还会"
+    },
+    {
+      "end_ms": 3957440,
+      "source_event_index": 567,
+      "start_ms": 3952760,
+      "text": "把这个 100 亿美元的模型开源吗？只要它对我们有帮助，就会。"
+    },
+    {
+      "end_ms": 3960640,
+      "source_event_index": 568,
+      "start_ms": 3957440,
+      "text": "但它真的会有帮助吗？100 亿美元的研发投入，结果直接开源了。"
+    },
+    {
+      "end_ms": 3971440,
+      "source_event_index": 569,
+      "start_ms": 3961280,
+      "text": "这也是随着时间推移我们必须不断评估的问题。我们在开源软件方面"
+    },
+    {
+      "end_ms": 3978400,
+      "source_event_index": 570,
+      "start_ms": 3971440,
+      "text": "有着悠久的历史。我们通常不会开源最终产品，比如我们不会把"
+    },
+    {
+      "end_ms": 3984080,
+      "source_event_index": 571,
+      "start_ms": 3978400,
+      "text": "Instagram 的代码开源。我们开源的是大量底层基础设施。"
+    },
+    {
+      "end_ms": 3989600,
+      "source_event_index": 572,
+      "start_ms": 3984080,
+      "text": "我们历史上最大的一个项目大概就是开放计算项目（Open Compute Project），"
+    },
+    {
+      "end_ms": 3996640,
+      "source_event_index": 573,
+      "start_ms": 3989600,
+      "text": "我们把所有服务器、网络交换机和数据中心的设计方案全都"
+    },
+    {
+      "end_ms": 4002080,
+      "source_event_index": 574,
+      "start_ms": 3996640,
+      "text": "开源了，结果证明这极其有用。虽然很多人都会设计服务器，但"
+    },
+    {
+      "end_ms": 4006800,
+      "source_event_index": 575,
+      "start_ms": 4002080,
+      "text": "整个行业随后围绕我们的设计实现了标准化，这意味着整条供应链都"
+    },
+    {
+      "end_ms": 4010320,
+      "source_event_index": 576,
+      "start_ms": 4006800,
+      "text": "围绕我们的设计建立起来了。产量上去了，所有人的成本都降下来了，还为我们"
+    },
+    {
+      "end_ms": 4016480,
+      "source_event_index": 577,
+      "start_ms": 4010320,
+      "text": "省下了数十亿美元，这太棒了。所以开源在多个方面"
+    },
+    {
+      "end_ms": 4021840,
+      "source_event_index": 578,
+      "start_ms": 4016480,
+      "text": "都能帮到我们。其一是如果社区研究出如何以更低成本运行这些模型。随着时间推移，我们"
+    },
+    {
+      "end_ms": 4028000,
+      "source_event_index": 579,
+      "start_ms": 4021840,
+      "text": "会在这上面花掉几百亿、上千亿美元甚至更多。所以"
+    },
+    {
+      "end_ms": 4032920,
+      "source_event_index": 580,
+      "start_ms": 4028000,
+      "text": "哪怕效率只提高 10%，我们就能省下数十亿甚至上百亿美元。"
+    },
+    {
+      "end_ms": 4037880,
+      "source_event_index": 581,
+      "start_ms": 4032920,
+      "text": "光是这一点本身可能就值回票价了。尤其是市面上还有其他极具竞争力的模型，"
+    },
+    {
+      "end_ms": 4042800,
+      "source_event_index": 582,
+      "start_ms": 4037880,
+      "text": "所以我们开源并不是白白送出什么独一无二的疯狂优势。"
+    },
+    {
+      "end_ms": 4045520,
+      "source_event_index": 583,
+      "start_ms": 4042800,
+      "text": "所以你的观点是，模型训练最终会商品化（走向同质化和低价化）？"
+    },
+    {
+      "end_ms": 4059200,
+      "source_event_index": 584,
+      "start_ms": 4049120,
+      "text": "我觉得事情有很多种演进可能，这是其中之一。“商品化”意味着"
+    },
+    {
+      "end_ms": 4064080,
+      "source_event_index": 585,
+      "start_ms": 4059200,
+      "text": "因为选择很多，它会变得非常便宜。而另一个可能演进的方向是"
+    },
+    {
+      "end_ms": 4071480,
+      "source_event_index": 586,
+      "start_ms": 4064080,
+      "text": "质的提升。你刚才提到了微调。目前你能对市面上其他主流模型做的微调"
+    },
+    {
+      "end_ms": 4076560,
+      "source_event_index": 587,
+      "start_ms": 4071480,
+      "text": "非常有限，虽然有一些选项，"
+    },
+    {
+      "end_ms": 4085880,
+      "source_event_index": 588,
+      "start_ms": 4076560,
+      "text": "但通常不适用于最大的旗舰模型。而开源能让你做到这一点，做各种面向特定应用"
+    },
+    {
+      "end_ms": 4091480,
+      "source_event_index": 589,
+      "start_ms": 4085880,
+      "text": "或特定场景的定制，或者把模型深度集成进特定工具链。我觉得这"
+    },
+    {
+      "end_ms": 4098720,
+      "source_event_index": 590,
+      "start_ms": 4091480,
+      "text": "不仅能带来更高效的开发，还可能催生出本质上截然不同的新事物。"
+    },
+    {
+      "end_ms": 4107920,
+      "source_event_index": 591,
+      "start_ms": 4098720,
+      "text": "我打个比方。我觉得移动生态总体上非常糟糕的一点在于，"
+    },
+    {
+      "end_ms": 4112840,
+      "source_event_index": 592,
+      "start_ms": 4107920,
+      "text": "存在苹果和谷歌这两家“守门人”公司，他们可以决定你被允许做什么。"
+    },
+    {
+      "end_ms": 4118680,
+      "source_event_index": 593,
+      "start_ms": 4112840,
+      "text": "这在经济层面上表现为我们辛辛苦苦做出产品，他们直接"
+    },
+    {
+      "end_ms": 4125240,
+      "source_event_index": 594,
+      "start_ms": 4118680,
+      "text": "抽走一大笔钱。但还有质量与体验层面的限制，而这其实更让我"
+    },
+    {
+      "end_ms": 4131440,
+      "source_event_index": 595,
+      "start_ms": 4125240,
+      "text": "恼火。有很多次我们推出了或者想推出一些功能，苹果直接"
+    },
+    {
+      "end_ms": 4141120,
+      "source_event_index": 596,
+      "start_ms": 4131440,
+      "text": "说：“不行，你们不能上线这个。”这太糟糕了，对吧？所以问题在于，在 AI 领域，"
+    },
+    {
+      "end_ms": 4148400,
+      "source_event_index": 597,
+      "start_ms": 4141120,
+      "text": "我们是不是又要陷入这样的世界？由少数几家公司运行这些闭源"
+    },
+    {
+      "end_ms": 4153320,
+      "source_event_index": 598,
+      "start_ms": 4148400,
+      "text": "模型，掌控着 API，从而能够决定你能做什么、不能做什么？"
+    },
+    {
+      "end_ms": 4159800,
+      "source_event_index": 599,
+      "start_ms": 4153840,
+      "text": "对我们来说，我可以肯定地说，自己去打造一个模型是完全值得的，以确保我们不会"
+    },
+    {
+      "end_ms": 4165160,
+      "source_event_index": 600,
+      "start_ms": 4159800,
+      "text": "落入那种境地。我不希望任何其他公司来对我们能做什么指手画脚。"
+    },
+    {
+      "end_ms": 4170320,
+      "source_event_index": 601,
+      "start_ms": 4166800,
+      "text": "从开源的角度看，我觉得很多开发者也不希望那些公司对他们"
+    },
+    {
+      "end_ms": 4176720,
+      "source_event_index": 602,
+      "start_ms": 4170320,
+      "text": "能做什么指手画脚。那么问题就在于，围绕开源会生长出什么样的生态？"
+    },
+    {
+      "end_ms": 4183160,
+      "source_event_index": 603,
+      "start_ms": 4176720,
+      "text": "会涌现出哪些有趣的新东西？这些又能多大程度地提升我们的产品？我觉得在"
+    },
+    {
+      "end_ms": 4190800,
+      "source_event_index": 604,
+      "start_ms": 4183160,
+      "text": "很多情况下，如果大模型最终像我们的数据库、缓存系统或底层架构一样，"
+    },
+    {
+      "end_ms": 4194360,
+      "source_event_index": 605,
+      "start_ms": 4190800,
+      "text": "我们就会从社区获得宝贵的贡献，让我们的东西变得更好。"
+    },
+    {
+      "end_ms": 4199240,
+      "source_event_index": 606,
+      "start_ms": 4194360,
+      "text": "而我们在应用层做的差异化工作依然足够独特，所以底层开源并不会削弱我们。"
+    },
+    {
+      "end_ms": 4203880,
+      "source_event_index": 607,
+      "start_ms": 4200080,
+      "text": "我们照样做我们的产品，我们从中受益，而且所有系统——无论是我们的还是社区的——"
+    },
+    {
+      "end_ms": 4210240,
+      "source_event_index": 608,
+      "start_ms": 4203880,
+      "text": "都会因为开源而变得更好。当然，也存在另一种可能的世界，"
+    },
+    {
+      "end_ms": 4216240,
+      "source_event_index": 609,
+      "start_ms": 4210240,
+      "text": "情况并非如此：也许模型本身最终会更直接地等同于产品本身。到那时，"
+    },
+    {
+      "end_ms": 4222720,
+      "source_event_index": 610,
+      "start_ms": 4216240,
+      "text": "要不要开源在经济账上就会棘手得多，因为你等于在很大程度上"
+    },
+    {
+      "end_ms": 4226600,
+      "source_event_index": 611,
+      "start_ms": 4222720,
+      "text": "把自己的核心优势商品化了。但就我目前看到的趋势，我们似乎并不处在那种境地。"
+    },
+    {
+      "end_ms": 4230160,
+      "source_event_index": 612,
+      "start_ms": 4226600,
+      "text": "你们预计会通过向云服务商授权模型来赚取可观的收入吗？"
+    },
+    {
+      "end_ms": 4233320,
+      "source_event_index": 613,
+      "start_ms": 4230160,
+      "text": "也就是他们必须向你们付费，才能在云上托管和提供这些模型。"
+    },
+    {
+      "end_ms": 4242880,
+      "source_event_index": 614,
+      "start_ms": 4236520,
+      "text": "我们确实希望有这样的安排，但我不知道这笔收入会有多可观。这"
+    },
+    {
+      "end_ms": 4251000,
+      "source_event_index": 615,
+      "start_ms": 4242880,
+      "text": "基本上就是我们 Llama 许可证的设计初衷。它在很多方面是一份非常宽松的开源协议，唯一的例外"
+    },
+    {
+      "end_ms": 4256840,
+      "source_event_index": 616,
+      "start_ms": 4251000,
+      "text": "是我们对超大型公司的使用设了限制。我们之所以加这条限制，"
+    },
+    {
+      "end_ms": 4260600,
+      "source_event_index": 617,
+      "start_ms": 4256840,
+      "text": "并不是想阻止他们使用，只是希望如果他们打算直接拿我们打造的东西"
+    },
+    {
+      "end_ms": 4267880,
+      "source_event_index": 618,
+      "start_ms": 4260600,
+      "text": "去转售盈利，能先来找我们谈一谈。比如微软"
+    },
+    {
+      "end_ms": 4272520,
+      "source_event_index": 619,
+      "start_ms": 4267880,
+      "text": "Azure 或亚马逊，如果你们要转售这个模型，那我们理应从中获得一定的收入分成。"
+    },
+    {
+      "end_ms": 4275840,
+      "source_event_index": 620,
+      "start_ms": 4272520,
+      "text": "所以在动手之前先来找我们聊一下。事情也确实是这么发展的。"
+    },
+    {
+      "end_ms": 4283560,
+      "source_event_index": 621,
+      "start_ms": 4275840,
+      "text": "对于 Llama-2，我们基本上和所有主流云厂商都签了协议，Llama-2 也"
+    },
+    {
+      "end_ms": 4290600,
+      "source_event_index": 622,
+      "start_ms": 4283560,
+      "text": "作为托管服务上线了所有这些云平台。我预计随着我们发布越来越大的模型，"
+    },
+    {
+      "end_ms": 4293560,
+      "source_event_index": 623,
+      "start_ms": 4290600,
+      "text": "这块的体量会越来越大。这并不是我们的主营业务，"
+    },
+    {
+      "end_ms": 4297520,
+      "source_event_index": 624,
+      "start_ms": 4293560,
+      "text": "但我觉得既然这些公司要卖我们的模型，我们以某种方式"
+    },
+    {
+      "end_ms": 4302680,
+      "source_event_index": 625,
+      "start_ms": 4297520,
+      "text": "共享这部分收益是合情合理的。关于开源的其他潜在风险，"
+    },
+    {
+      "end_ms": 4308200,
+      "source_event_index": 626,
+      "start_ms": 4302680,
+      "text": "我觉得你关于力量平衡以及随着对齐技术进步可以消除部分危害的观点，"
+    },
+    {
+      "end_ms": 4312760,
+      "source_event_index": 627,
+      "start_ms": 4308200,
+      "text": "确实言之有理。但我还是希望 Meta 能有一套成文的框架。"
+    },
+    {
+      "end_ms": 4317440,
+      "source_event_index": 628,
+      "start_ms": 4312760,
+      "text": "其他实验室都有类似做法，明确规定“如果我们观察到某个"
+    },
+    {
+      "end_ms": 4323560,
+      "source_event_index": 629,
+      "start_ms": 4317440,
+      "text": "具体的现象，那就绝对不能开源，甚至不能部署”。"
+    },
+    {
+      "end_ms": 4329160,
+      "source_event_index": 630,
+      "start_ms": 4323560,
+      "text": "把它白纸黑字写下来，让公司提前做好准备，也让外界有明确的预期等等。"
+    },
+    {
+      "end_ms": 4334520,
+      "source_event_index": 631,
+      "start_ms": 4329720,
+      "text": "从生存风险的角度来看，你这个建议很有道理。目前我们更聚焦于"
+    },
+    {
+      "end_ms": 4344760,
+      "source_event_index": 632,
+      "start_ms": 4334520,
+      "text": "当下看到的各类风险，也就是偏内容层面的风险。我们不希望模型去"
+    },
+    {
+      "end_ms": 4350080,
+      "source_event_index": 633,
+      "start_ms": 4344760,
+      "text": "帮助人们实施暴力、诈骗，或者以各种方式伤害他人。"
+    },
+    {
+      "end_ms": 4350350,
+      "source_event_index": 634,
+      "start_ms": 4350080,
+      "text": "虽然讨论生存风险在智识上或许更有意思，"
+    },
+    {
+      "end_ms": 4351324,
+      "source_event_index": 635,
+      "start_ms": 4350350,
+      "text": "但我其实认为，真正需要投入更多精力去缓解的现实危害，是有人"
+    },
+    {
+      "end_ms": 4355280,
+      "source_event_index": 636,
+      "start_ms": 4351324,
+      "text": "拿着模型去伤害某个具体的人。在实际情况中，对于当前的模型，"
+    },
+    {
+      "end_ms": 4360440,
+      "source_event_index": 637,
+      "start_ms": 4355280,
+      "text": "我猜对于下一代乃至再下一代模型，"
+    },
+    {
+      "end_ms": 4387720,
+      "source_event_index": 638,
+      "start_ms": 4362560,
+      "text": "我们今天看到的更多都是这类更日常的危害，比如人们互相实施诈骗"
+    },
+    {
+      "end_ms": 4395280,
+      "source_event_index": 639,
+      "start_ms": 4387720,
+      "text": "之类的。我只是不想忽视这部分工作，我觉得我们有责任"
+    },
+    {
+      "end_ms": 4399000,
+      "source_event_index": 640,
+      "start_ms": 4395280,
+      "text": "确保把这块做好。Meta 是一家大公司，你们完全可以两边兼顾。"
+    },
+    {
+      "end_ms": 4405480,
+      "source_event_index": 641,
+      "start_ms": 4402080,
+      "text": "说到开源，我其实很好奇：你觉得你们开源项目的整体影响力——"
+    },
+    {
+      "end_ms": 4410040,
+      "source_event_index": 642,
+      "start_ms": 4405480,
+      "text": "包括 PyTorch、React、Open Compute 等等——对世界的影响是不是甚至超过了"
+    },
+    {
+      "end_ms": 4413600,
+      "source_event_index": 643,
+      "start_ms": 4410040,
+      "text": "Meta 的社交媒体业务？我跟一些使用这些技术的人聊过，"
+    },
+    {
+      "end_ms": 4417480,
+      "source_event_index": 644,
+      "start_ms": 4413600,
+      "text": "他们觉得这完全有可能，因为互联网很大一部分都跑在这些东西上面。"
+    },
+    {
+      "end_ms": 4426520,
+      "source_event_index": 645,
+      "start_ms": 4419360,
+      "text": "这是个有意思的问题。毕竟全世界将近一半的人都在用我们的消费级产品，所以"
+    },
+    {
+      "end_ms": 4436440,
+      "source_event_index": 646,
+      "start_ms": 4428080,
+      "text": "那个影响力很难被超越。但我认为开源作为一种全新的构建方式，确实极其强大。"
+    },
+    {
+      "end_ms": 4448720,
+      "source_event_index": 647,
+      "start_ms": 4436440,
+      "text": "我的意思是，这有可能。它也许就像当年的贝尔实验室，"
+    },
+    {
+      "end_ms": 4457040,
+      "source_event_index": 648,
+      "start_ms": 4448720,
+      "text": "他们当时研发晶体管，是因为想实现长途电话通信。他们"
+    },
+    {
+      "end_ms": 4460880,
+      "source_event_index": 649,
+      "start_ms": 4457040,
+      "text": "做到了，而且靠长途电话赚得盆满钵满。"
+    },
+    {
+      "end_ms": 4469040,
+      "source_event_index": 650,
+      "start_ms": 4460880,
+      "text": "在那之后的 5 到 10 年里，如果你问他们发明的最有用的东西是什么，"
+    },
+    {
+      "end_ms": 4472120,
+      "source_event_index": 651,
+      "start_ms": 4469040,
+      "text": "他们会说：“好吧，我们实现了长途通话，现在这么多人都在"
+    },
+    {
+      "end_ms": 4475840,
+      "source_event_index": 652,
+      "start_ms": 4472120,
+      "text": "打长途电话。”但如果一百年后再问这个问题，答案可能就完全不同了。"
+    },
+    {
+      "end_ms": 4484240,
+      "source_event_index": 653,
+      "start_ms": 4478880,
+      "text": "我觉得我们正在打造的很多东西都是如此：Reality Labs、部分 AI"
+    },
+    {
+      "end_ms": 4490520,
+      "source_event_index": 654,
+      "start_ms": 4484240,
+      "text": "工作、部分开源项目。具体的产品会不断演进，在一定程度上潮起潮落，"
+    },
+    {
+      "end_ms": 4498240,
+      "source_event_index": 655,
+      "start_ms": 4490520,
+      "text": "但为人类带来的技术进步会永存，这就是我们这份事业最酷的地方。"
+    },
+    {
+      "end_ms": 4506520,
+      "source_event_index": 656,
+      "start_ms": 4498240,
+      "text": "什么时候 Llama 模型会用上你们自己定制的芯片来训练？"
+    },
+    {
+      "end_ms": 4516120,
+      "source_event_index": 657,
+      "start_ms": 4506520,
+      "text": "快了，但不是 Llama-4。我们采取的路径是，先研发自研芯片来处理"
+    },
+    {
+      "end_ms": 4524600,
+      "source_event_index": 658,
+      "start_ms": 4516120,
+      "text": "排序和推荐类业务的推理任务，比如 Reels、动态消息广告等等。那块"
+    },
+    {
+      "end_ms": 4531920,
+      "source_event_index": 659,
+      "start_ms": 4524600,
+      "text": "过去消耗了大量 GPU。当我们能够把那部分迁移到自研芯片上之后，我们现在就能"
+    },
+    {
+      "end_ms": 4543400,
+      "source_event_index": 660,
+      "start_ms": 4531920,
+      "text": "把更昂贵的英伟达 GPU 专门留给训练。到某个节点，我们希望能够拥有"
+    },
+    {
+      "end_ms": 4548800,
+      "source_event_index": 661,
+      "start_ms": 4543400,
+      "text": "自己的芯片，先用来训练一些相对简单的任务，然后"
+    },
+    {
+      "end_ms": 4557880,
+      "source_event_index": 662,
+      "start_ms": 4548800,
+      "text": "最终用来训练这些超大规模模型。在此期间，可以说这个项目进展得相当顺利，"
+    },
+    {
+      "end_ms": 4562800,
+      "source_event_index": 663,
+      "start_ms": 4557880,
+      "text": "我们正在有条不紊地推进，并且有一套长期路线图。"
+    },
+    {
+      "end_ms": 4567720,
+      "source_event_index": 664,
+      "start_ms": 4562800,
+      "text": "最后一个问题，这个问题完全跳脱。如果当年让你当 Google+ 的 CEO，"
+    },
+    {
+      "end_ms": 4574840,
+      "source_event_index": 665,
+      "start_ms": 4567720,
+      "text": "你能把它做起来吗？Google+？哎呀。我不知道。"
+    },
+    {
+      "end_ms": 4581080,
+      "source_event_index": 666,
+      "start_ms": 4574840,
+      "text": "这是个非常难回答的反事实假设。好吧，那真正的最后一个问题是："
+    },
+    {
+      "end_ms": 4584280,
+      "source_event_index": 667,
+      "start_ms": 4581080,
+      "text": "当 Gemini 发布时，办公室里有没有人"
+    },
+    {
+      "end_ms": 4597480,
+      "source_event_index": 668,
+      "start_ms": 4584280,
+      "text": "脱口而出那句：“Carthago delenda est”（迦太基必须被毁灭）？没有，我觉得我们现在温和多了。但这是个好问题。"
+    },
+    {
+      "end_ms": 4605880,
+      "source_event_index": 669,
+      "start_ms": 4598800,
+      "text": "问题在于 Google+ 当年根本没有独立的 CEO，它只是一家大公司里的一个部门。你之前问过"
+    },
+    {
+      "end_ms": 4611600,
+      "source_event_index": 670,
+      "start_ms": 4605880,
+      "text": "什么是最稀缺的资源，但你当时是从资金的角度问的。我"
+    },
+    {
+      "end_ms": 4618720,
+      "source_event_index": 671,
+      "start_ms": 4611600,
+      "text": "其实认为，至少对于我们这种规模的大多数公司来说，最稀缺的是专注力。创业初期也许"
+    },
+    {
+      "end_ms": 4624240,
+      "source_event_index": 672,
+      "start_ms": 4618720,
+      "text": "你更受限于资本，你只专注做一件事，可能没有足够的"
+    },
+    {
+      "end_ms": 4630000,
+      "source_event_index": 673,
+      "start_ms": 4624240,
+      "text": "资源。但发展到一定阶段，随着业务性质的变化，你会跨过某个门槛：你同时在"
+    },
+    {
+      "end_ms": 4634680,
+      "source_event_index": 674,
+      "start_ms": 4630000,
+      "text": "推进多个项目，虽然创造的价值更大，但你能亲自引导并确保做好的事情"
+    },
+    {
+      "end_ms": 4642960,
+      "source_event_index": 675,
+      "start_ms": 4634680,
+      "text": "反而变得更加受限。组织里总会出现一些你甚至不知道的"
+    },
+    {
+      "end_ms": 4648880,
+      "source_event_index": 676,
+      "start_ms": 4642960,
+      "text": "意外惊喜，那些当然很棒。但我"
+    },
+    {
+      "end_ms": 4657720,
+      "source_event_index": 677,
+      "start_ms": 4648880,
+      "text": "觉得总体而言，一个组织的能力上限，很大程度上受限于 CEO 和"
+    },
+    {
+      "end_ms": 4669400,
+      "source_event_index": 678,
+      "start_ms": 4657720,
+      "text": "管理团队能够监督和驾驭的范围。这一直是我们非常重视的一点。正如 Ben Horowitz"
+    },
+    {
+      "end_ms": 4678240,
+      "source_event_index": 679,
+      "start_ms": 4669400,
+      "text": "所说：“让最重要的事始终是最重要的事”，努力保持对核心优先事项的专注。"
+    },
+    {
+      "end_ms": 4681760,
+      "source_event_index": 680,
+      "start_ms": 4679280,
+      "text": "太棒了，非常精彩，Mark。非常感谢，聊得非常开心。"
+    },
+    {
+      "end_ms": 4685120,
+      "source_event_index": 681,
+      "start_ms": 4681760,
+      "text": "是啊，真的很开心，谢谢邀请。不客气。"
+    }
+  ],
+  "source_language": "en",
+  "source_payload_sha256": "3368221adc39cd19d547890f51283f6a0a28e263296845233c87421a2d40fef6",
+  "source_transcript_sha256": "c7472dabaf5a49e3bfe5319b1e035d27d389dfa3a75dcdf4c72142508aee67a7",
+  "status": "machine"
+}

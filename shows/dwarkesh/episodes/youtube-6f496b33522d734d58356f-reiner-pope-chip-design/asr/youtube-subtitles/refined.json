@@ -4550,12 +4550,19 @@
     "raw_sha256": "9ca5f28b4fd5a65939ff6716dfa1acc9cc3e2190bcdd5fa84b2ae4875c47b240"
   },
   "translation": {
+    "engine": "antigravity-subagent",
     "event_count": 756,
+    "generated_at": "2026-12-07T12:21:44Z",
     "language": "zh-CN",
-    "payload_sha256": "5b73e1f0f4c6ad2fa88b24c16269ba59419a62888484b1e8c12bfe204c0c70e0",
+    "model": "gemini-4-neon-medium",
+    "model_revision": null,
+    "model_version_visibility": "not-exposed",
+    "payload_path": "shows/dwarkesh/episodes/youtube-6f496b33522d734d58356f-reiner-pope-chip-design/translation.zh-CN.json",
+    "payload_sha256": "1981ef4bc31d1054df0b6403076bca179a6206a9ff488765408e7dcdd885bdfa",
     "rendered_path": "shows/dwarkesh/episodes/youtube-6f496b33522d734d58356f-reiner-pope-chip-design/transcript.zh-CN.md",
-    "rendered_sha256": "697b734216ddff577b2725ccfa6089381239c33d186d8fca3d0778013a121c5d",
-    "source_track": "zh-Hans-en",
-    "track_type": "youtube-auto-translate"
+    "rendered_sha256": "7151cb12127e461de68497a398d88956c5e74f0ea369d521266af3fd2c0dc727",
+    "source_payload_sha256": "e3af3fc453e7def481cfd3ad33e9ba187e08356d9a9aa37074d983ed70691394",
+    "source_transcript_sha256": "4ad8be7dae66d7941b66f58f06a7938a8a8a7708d3ccd79c0865db81276c5891",
+    "track_type": "subagent-machine-translation"
   }
 }

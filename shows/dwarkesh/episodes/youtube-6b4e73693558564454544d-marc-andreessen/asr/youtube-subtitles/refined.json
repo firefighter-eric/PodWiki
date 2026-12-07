@@ -5336,12 +5336,19 @@
     "raw_sha256": "40fe1eb6a20f5bd32ffbd813debed2ea0bd8c8d812417f6524d46a575ed33c66"
   },
   "translation": {
+    "engine": "antigravity-subagent",
     "event_count": 887,
+    "generated_at": "2026-12-07T12:19:40Z",
     "language": "zh-CN",
-    "payload_sha256": "302890e54ba6c9e02ef9ed575b2b29fc9b6774fbd95f3e90f299d19abeb5403a",
+    "model": "gemini-4-neon-medium",
+    "model_revision": null,
+    "model_version_visibility": "not-exposed",
+    "payload_path": "shows/dwarkesh/episodes/youtube-6b4e73693558564454544d-marc-andreessen/translation.zh-CN.json",
+    "payload_sha256": "a992630041664bd0476d50711b6501c2785707773963f8a46b7cf61eeb68def8",
     "rendered_path": "shows/dwarkesh/episodes/youtube-6b4e73693558564454544d-marc-andreessen/transcript.zh-CN.md",
-    "rendered_sha256": "85e6c372220746e0dd5d1b9d78e639b2f718d7682cad8460ae50df82a552fcb4",
-    "source_track": "zh-Hans-en",
-    "track_type": "youtube-auto-translate"
+    "rendered_sha256": "b8f5127c7edb652dd887723aebf65d2b6a2cbd8b340af6d13089518970dd34c9",
+    "source_payload_sha256": "62c07423921047a4e41c4ee4d41246da3190c74a512e8090b9a33014b2f0c88a",
+    "source_transcript_sha256": "a60dd2cae3d74c629ee1dce6a1b7e801778c79f80462d62d353f55d29cc21166",
+    "track_type": "subagent-machine-translation"
   }
 }

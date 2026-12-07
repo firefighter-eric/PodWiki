@@ -204,18 +204,26 @@ def local_translation_segments(
         if not isinstance(document.get(key), str) or not document[key].strip():
             raise ValueError(f"segment translation requires {key}")
     revision = document.get("model_revision")
-    web_translation = document["engine"] == "google-translate-web"
-    subagent_translation = document["engine"] == "codex-subagent"
-    if web_translation or subagent_translation:
-        expected_model = "Advanced (Gemini)" if web_translation else "gpt-6-luna"
+    hosted_models = {
+        "google-translate-web": "Advanced (Gemini)",
+        "codex-subagent": "gpt-6-luna",
+        "antigravity-subagent": None,
+    }
+    engine = document["engine"]
+    hosted_translation = engine in hosted_models
+    if hosted_translation:
+        expected_model = hosted_models[engine]
         if (
-            document["model"] != expected_model
+            (expected_model is not None and document["model"] != expected_model)
             or "model_revision" not in document
             or revision is not None
             or document.get("model_version_visibility") != "not-exposed"
         ):
             raise ValueError("hosted translation requires its observed model and revision visibility")
-        if web_translation and document.get("provider_url") != "https://translate.google.com/":
+        if (
+            engine == "google-translate-web"
+            and document.get("provider_url") != "https://translate.google.com/"
+        ):
             raise ValueError("web translation requires its observed provider")
     elif not isinstance(revision, str) or re.fullmatch(r"[0-9a-f]{40}", revision) is None:
         raise ValueError("local translation requires a pinned model revision")
@@ -242,9 +250,9 @@ def local_translation_segments(
         "engine", "model", "model_revision", "generated_at",
         "source_payload_sha256", "source_transcript_sha256",
     )}
-    if web_translation or subagent_translation:
+    if hosted_translation:
         provenance["model_version_visibility"] = document["model_version_visibility"]
-    if web_translation:
+    if engine == "google-translate-web":
         provenance["provider_url"] = document["provider_url"]
     return segments, provenance
 
@@ -370,6 +378,7 @@ def build_outputs(
         translation_provenance["track_type"] = {
             "google-translate-web": "web-machine-translation",
             "codex-subagent": "subagent-machine-translation",
+            "antigravity-subagent": "subagent-machine-translation",
         }.get(translation_provenance["engine"], "local-machine-translation")
         translation_provenance["payload_path"] = (
             Path(translation_repository_path).with_name("translation.zh-CN.json").as_posix()

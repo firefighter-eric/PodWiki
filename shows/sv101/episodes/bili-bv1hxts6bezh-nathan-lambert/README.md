@@ -68,10 +68,12 @@ transcript:
       source_language: en
       source_path: transcript.en.md
       alignment: segment
-      status: edited
-      generated_at: "2026-08-06T20:46:04Z"
+      status: machine
+      generated_at: '2026-12-07T04:09:22Z'
       source_sha256: 1763e9c31545b747d157da73136eea35bec62a5982223072019f41b54744b4ab
-      sha256: 6636adba493bd56c0ea0323ca95ab63442dae9d371ba36a87274eec5811e2770
+      sha256: 73d6c7d7ceb19984bb52d547ba73196d280464220db33ccee0c19dc6c5f3f2e1
+      engine: antigravity-subagent
+      model: gemini-4-neon-medium
   acquisition_method: audio-asr
   asr_script: scripts/transcribe_qwen3_asr.py
   engine: mlx-audio

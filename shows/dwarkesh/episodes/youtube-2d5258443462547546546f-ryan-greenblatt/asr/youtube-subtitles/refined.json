@@ -10436,12 +10436,19 @@
     "raw_sha256": "545f699d965a8e70fc511fa77bc96b7404cdf341c67c3dc9f936cc18ab9a8469"
   },
   "translation": {
+    "engine": "antigravity-subagent",
     "event_count": 1737,
+    "generated_at": "2026-12-07T04:11:47Z",
     "language": "zh-CN",
-    "payload_sha256": "8c5a90efac50f525d2556b8fa427aa5045cf83f55b2c4ea88c38c34037e3f82c",
+    "model": "gemini-4-neon-medium",
+    "model_revision": null,
+    "model_version_visibility": "not-exposed",
+    "payload_path": "shows/dwarkesh/episodes/youtube-2d5258443462547546546f-ryan-greenblatt/translation.zh-CN.json",
+    "payload_sha256": "0c26eeaaf7c28a96778e5b60068a570f14524fa31c87bdad74a6656a6d4cdab6",
     "rendered_path": "shows/dwarkesh/episodes/youtube-2d5258443462547546546f-ryan-greenblatt/transcript.zh-CN.md",
-    "rendered_sha256": "6cec2b8a8dc61e1ee67880612718c553e3507106af7a0e3dce9a74b43ff86303",
-    "source_track": "zh-Hans-en",
-    "track_type": "youtube-auto-translate"
+    "rendered_sha256": "89b8390f2a03a048c926917a04a6759feb744192bea74a4256360acbd7e9470c",
+    "source_payload_sha256": "8146fae07b087ea04dcc21e0cb122f3c6854e3dac2e33f7ae621a39ef064d4a3",
+    "source_transcript_sha256": "539e5b37a825cf4eed81e64afd87ef2ffe1526309fdd84622bf5ddeefec69067",
+    "track_type": "subagent-machine-translation"
   }
 }

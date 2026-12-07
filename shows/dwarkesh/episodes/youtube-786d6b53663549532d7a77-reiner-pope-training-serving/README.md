@@ -73,9 +73,11 @@ transcript:
       source_path: transcript.en.md
       alignment: segment
       status: machine
-      generated_at: '2026-09-25T17:29:59.602764Z'
+      generated_at: '2026-12-07T18:27:24Z'
       source_sha256: 597a73e46156a087f5c8f9fd0534e98945fe18fe7e23ac905de89f6eeae23880
-      sha256: 641fce62b268aa9548743520209ac8ff34aa29953af0f943d2314123d221f828
+      sha256: 1f5b8f63af09a96b4eb228eada81bc1a8160bff5cb803035742e95809fae987a
+      engine: codex-subagent
+      model: gpt-6-luna
 asr_artifacts:
   raw:
     path: asr/youtube-subtitles/raw.json

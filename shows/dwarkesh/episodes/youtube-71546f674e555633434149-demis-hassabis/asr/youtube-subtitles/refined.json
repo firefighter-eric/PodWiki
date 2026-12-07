@@ -3854,12 +3854,19 @@
     "raw_sha256": "cd9a7bc032ee53b020ead513d67d84d87d7db5889666552ab11c27b2d207d15a"
   },
   "translation": {
+    "engine": "antigravity-subagent",
     "event_count": 640,
+    "generated_at": "2026-12-07T12:07:47Z",
     "language": "zh-CN",
-    "payload_sha256": "b13ed120c3c14b6702dbdd6e9b14463ac44fb79abca834c8a41dcf62275d1378",
+    "model": "gemini-4-neon-medium",
+    "model_revision": null,
+    "model_version_visibility": "not-exposed",
+    "payload_path": "shows/dwarkesh/episodes/youtube-71546f674e555633434149-demis-hassabis/translation.zh-CN.json",
+    "payload_sha256": "da1bf1b7832a74b99d4201b3134ffb1baac63d5d5389c83fb13b889c7f152fc1",
     "rendered_path": "shows/dwarkesh/episodes/youtube-71546f674e555633434149-demis-hassabis/transcript.zh-CN.md",
-    "rendered_sha256": "c58ed123319aadb8ef11dbcda94bb0e0d894a1f4ba11cac9f134936886e25550",
-    "source_track": "zh-Hans-en",
-    "track_type": "youtube-auto-translate"
+    "rendered_sha256": "208ca5f58194c7c2d1962feee8c53382a3b21790df327ca59b26339258a7597b",
+    "source_payload_sha256": "139886fa995ff228fc118cc702e990e218c5fc8659da05f8d44fe1989b5be68b",
+    "source_transcript_sha256": "ec2a3bd500772122ee0d71f49988ad0b6d53599e57898d7d2168ac7b25ade4fc",
+    "track_type": "subagent-machine-translation"
   }
 }
