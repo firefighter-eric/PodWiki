@@ -10850,12 +10850,19 @@
     "raw_sha256": "b6754c15fb1a391759ea9ad99af489c83bbd338b18f25aaeb87beb02568c5f9b"
   },
   "translation": {
+    "engine": "antigravity-subagent",
     "event_count": 1806,
+    "generated_at": "2026-12-07T04:09:15Z",
     "language": "zh-CN",
-    "payload_sha256": "903ac0953b0dcfc345418f184463c5ed141b940ada85ee0797a9e52832e15b10",
+    "model": "gemini-4-neon-medium",
+    "model_revision": null,
+    "model_version_visibility": "not-exposed",
+    "payload_path": "shows/dwarkesh/episodes/youtube-6c58555a7679616a636959-andrej-karpathy/translation.zh-CN.json",
+    "payload_sha256": "5b91c80d6b662ffe48cdf3e9816bf769e8a455c0d6992eb0e8f7f2807f8843a8",
     "rendered_path": "shows/dwarkesh/episodes/youtube-6c58555a7679616a636959-andrej-karpathy/transcript.zh-CN.md",
-    "rendered_sha256": "0916e36a4b60ff151670f5ae8d47984df20ffe4aa82b8d5dd04fbae70336cf12",
-    "source_track": "zh-Hans-en",
-    "track_type": "youtube-auto-translate"
+    "rendered_sha256": "0b8551d84c7bb26288ab06ec7cfedc32c96b03ab780ed375cc8476552497c677",
+    "source_payload_sha256": "5912f7f4ac3f1dbddde146145d88fae5b34e5f02a1338fe1ed8479d1d3ba57ba",
+    "source_transcript_sha256": "ce5c7cd9b51e3efe672e8c56b4369f7a8527a70a31cd49c99c05936df36904bd",
+    "track_type": "subagent-machine-translation"
   }
 }

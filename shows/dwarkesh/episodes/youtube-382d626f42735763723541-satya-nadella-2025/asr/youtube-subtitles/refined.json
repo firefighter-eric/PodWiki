@@ -5810,12 +5810,37 @@
     "raw_sha256": "06249fc9a6d909949356046738db4163a949a83621e7e13df4a6fc605cf083b9"
   },
   "translation": {
+    "engine": "antigravity-subagent",
     "event_count": 966,
+    "generated_at": "2026-12-07T05:11:51Z",
     "language": "zh-CN",
-    "payload_sha256": "41736ff3b75966dc1cffb76b8a6d464aec6a6eb995d86bb4acaada896fb0456e",
+    "model": "gemini-4-neon-medium",
+    "model_revision": null,
+    "model_version_visibility": "not-exposed",
+    "payload_path": "shows/dwarkesh/episodes/youtube-382d626f42735763723541-satya-nadella-2025/translation.zh-CN.json",
+    "payload_sha256": "cdcb110591b10060d62627b2ddf60a4396e37bfd460009be863ee2452aff667f",
     "rendered_path": "shows/dwarkesh/episodes/youtube-382d626f42735763723541-satya-nadella-2025/transcript.zh-CN.md",
-    "rendered_sha256": "38b5a52f70b98a7b65f738407322a8342ec9434b2a57eac6c67a90a925e9b48f",
-    "source_track": "zh-Hans-en",
-    "track_type": "youtube-auto-translate"
+    "rendered_sha256": "40955b1f7581c3d02f5cdf6e73da54ea60a879c5936ae0533310beece3616a77",
+    "revisions": [
+      {
+        "engine": "codex-subagent",
+        "generated_at": "2026-12-07T18:44:39Z",
+        "model": "gpt-6-luna",
+        "model_revision": null,
+        "model_version_visibility": "not-exposed",
+        "source_event_indices": [
+          215,
+          216,
+          245,
+          246,
+          475,
+          476,
+          477
+        ]
+      }
+    ],
+    "source_payload_sha256": "b0b208374feca2db55eec2ae932e29634291eb95b87352c14f38624b7c21c567",
+    "source_transcript_sha256": "b87adc07449b2d2d828bff5157719f7bd87f374b3d6e18a1703b7e2529a9c67e",
+    "track_type": "subagent-machine-translation"
   }
 }

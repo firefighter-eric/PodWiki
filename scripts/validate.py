@@ -2751,6 +2751,11 @@ def validate_episode_translations(
         generated_at = translation.get("generated_at")
         if not is_rfc3339_timestamp(generated_at):
             errors.append(f"{field}.generated_at must be an RFC 3339 timestamp")
+        if "engine" in translation or "model" in translation:
+            for key in ("engine", "model"):
+                value = translation.get(key)
+                if not isinstance(value, str) or not value.strip():
+                    errors.append(f"{field}.{key} must be non-empty when engine or model is present")
 
         translation_path = check_recorded_path(
             translation.get("path"),

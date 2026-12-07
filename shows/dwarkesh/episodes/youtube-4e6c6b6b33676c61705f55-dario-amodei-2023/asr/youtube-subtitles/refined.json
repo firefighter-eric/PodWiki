@@ -7268,12 +7268,19 @@
     "raw_sha256": "969593914be175d229541f314b05e486bb5b02bc5822b30c2cfd9ae27ae265ff"
   },
   "translation": {
+    "engine": "antigravity-subagent",
     "event_count": 1209,
+    "generated_at": "2026-12-07T12:09:06Z",
     "language": "zh-CN",
-    "payload_sha256": "9750ab34f2ad93bbd26b23ef72fac9acbacf42696c581dc9a1252873541c3298",
+    "model": "gemini-4-neon-medium",
+    "model_revision": null,
+    "model_version_visibility": "not-exposed",
+    "payload_path": "shows/dwarkesh/episodes/youtube-4e6c6b6b33676c61705f55-dario-amodei-2023/translation.zh-CN.json",
+    "payload_sha256": "fb3efa650c2c73162e418ac3759e05affadb8382fbdba27f9343064d7954fdb4",
     "rendered_path": "shows/dwarkesh/episodes/youtube-4e6c6b6b33676c61705f55-dario-amodei-2023/transcript.zh-CN.md",
-    "rendered_sha256": "874c80da735f793aedf03961aac1d1316a9532647a514fce5b2da0ce7bb9a573",
-    "source_track": "zh-Hans-en",
-    "track_type": "youtube-auto-translate"
+    "rendered_sha256": "33d18ed18f016ac967f7777d31d14d77669f614c4ad5c72063b77b7466071dce",
+    "source_payload_sha256": "a28ffb8d4d504bd4eb87c09b16e4d6ea744b5eae208c67dbcafc0ca0a00457b4",
+    "source_transcript_sha256": "bd5670b9fa934683c4d38660acc1847f5a2957d07d7b4434e1b883057fb52c46",
+    "track_type": "subagent-machine-translation"
   }
 }

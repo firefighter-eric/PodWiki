@@ -5762,12 +5762,35 @@
     "raw_sha256": "f8757686a63a18a65144915030f8995b6ea2aa2676d634d173f9797a5109ce5c"
   },
   "translation": {
+    "engine": "antigravity-subagent",
     "event_count": 958,
+    "generated_at": "2026-12-07T12:14:45Z",
     "language": "zh-CN",
-    "payload_sha256": "4f96f7678386caf8703332fa330b27d5f4f37fbd283bddfb1862fd1b2bcb4835",
+    "model": "gemini-4-neon-medium",
+    "model_revision": null,
+    "model_version_visibility": "not-exposed",
+    "payload_path": "shows/dwarkesh/episodes/youtube-61563236563155766b4a77-dylan-patel-workforce/translation.zh-CN.json",
+    "payload_sha256": "504e3216a6d63f306a900b607e0f6fc4e2c8fae7d4f1015463657b70476044ad",
     "rendered_path": "shows/dwarkesh/episodes/youtube-61563236563155766b4a77-dylan-patel-workforce/transcript.zh-CN.md",
-    "rendered_sha256": "a418445e20e58be62490b440480ae794fb0377c163120156c66e72953cba308e",
-    "source_track": "zh-Hans-en",
-    "track_type": "youtube-auto-translate"
+    "rendered_sha256": "19a8974067172bd6959b71f35d0e6b7a3b8140a55b3046a9ded44c7ec83fca08",
+    "revisions": [
+      {
+        "engine": "codex-subagent",
+        "generated_at": "2026-12-07T18:44:39Z",
+        "model": "gpt-6-luna",
+        "model_revision": null,
+        "model_version_visibility": "not-exposed",
+        "source_event_indices": [
+          398,
+          399,
+          400,
+          656,
+          657
+        ]
+      }
+    ],
+    "source_payload_sha256": "ca5bce32f471597d97a3634c1a9063ced24659f5fdaf3aecafaf75d5b188a162",
+    "source_transcript_sha256": "ca539b6db6b16692f8c4f2398f58a534fda092bb9d72fbb7b3878598588b8406",
+    "track_type": "subagent-machine-translation"
   }
 }

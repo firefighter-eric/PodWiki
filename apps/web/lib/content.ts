@@ -326,8 +326,14 @@ const transcriptTranslationSchema = z
     generated_at: z.union([z.string().datetime({ offset: true }), z.date()]),
     source_sha256: sha256Schema,
     sha256: sha256Schema,
+    engine: z.string().trim().min(1).optional(),
+    model: z.string().trim().min(1).optional(),
   })
-  .strict();
+  .strict()
+  .refine(({ engine, model }) => (engine === undefined) === (model === undefined), {
+    message: "Translation engine and model must be recorded together",
+    path: ["engine"],
+  });
 
 const episodeTranscriptSchema = transcriptProvenanceSchema.extend({
   translations: z.array(transcriptTranslationSchema).optional().default([]),

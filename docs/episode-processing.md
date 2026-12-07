@@ -663,13 +663,17 @@ shasum -a 256 shows/<show-id>/episodes/<episode-folder>/asr/qwen3-asr/refined.js
   使用 `engine: google-translate-web`、`model: Advanced (Gemini)`、
   `provider_url: https://translate.google.com/`，并明确记录 `model_revision: null`、
   `model_version_visibility: not-exposed`，不得虚构服务未公开的模型版本；
+- 恢复已有 Antigravity 子代理译稿时，使用 `engine: antigravity-subagent` 和生成日志
+  中实际记录的 `model`，并记录 `model_revision: null`、
+  `model_version_visibility: not-exposed`；
 - 完整 `segments` 数组，每项保留英文的 `source_event_index`、`start_ms`、`end_ms`，
   并提供非空、单行的中文 `text`。
 
 importer 拒绝源哈希不符、段数不齐和时间轴漂移，保存根目录 `translation.zh-CN.json`，
 并在 refined 的 translation provenance 中用 `subagent-machine-translation` 记录
-Luna 译稿，用 `local-machine-translation` 和 `web-machine-translation` 分别记录
-既有本地和网页译稿，并记录模型版本或版本不可见状态、输入载荷哈希和输出稿哈希。
+Codex 和 Antigravity 子代理译稿，用 `local-machine-translation` 和
+`web-machine-translation` 分别记录既有本地和网页译稿，并记录模型版本或版本不可见状态、
+输入载荷哈希和输出稿哈希。
 YouTube 平台机器译轨的标记只适用于平台原始载荷。网页翻译还须核对实际输入和界面
 模型，缓存连续分块及原始输出，并拒绝缺号、漏译或源文本被追加导致的错误范围。
 

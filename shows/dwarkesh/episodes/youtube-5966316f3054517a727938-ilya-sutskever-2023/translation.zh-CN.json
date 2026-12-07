@@ -1,0 +1,3022 @@
+{
+  "engine": "antigravity-subagent",
+  "generated_at": "2026-12-07T05:12:16Z",
+  "kind": "podwiki-segment-translation",
+  "language": "zh-CN",
+  "model": "gemini-4-neon-medium",
+  "model_revision": null,
+  "model_version_visibility": "not-exposed",
+  "schema_version": 1,
+  "segments": [
+    {
+      "end_ms": 47040,
+      "source_event_index": 0,
+      "start_ms": 43500,
+      "text": "今天我非常荣幸能采访 Ilya Sutskever，"
+    },
+    {
+      "end_ms": 52200,
+      "source_event_index": 1,
+      "start_ms": 47040,
+      "text": "他是 OpenAI 的联合创始人兼首席科学家。Ilya，欢迎来到《Lunar Society》播客。"
+    },
+    {
+      "end_ms": 55680,
+      "source_event_index": 2,
+      "start_ms": 52200,
+      "text": "谢谢，很高兴来到这里。第一个问题，不许谦虚。"
+    },
+    {
+      "end_ms": 61980,
+      "source_event_index": 3,
+      "start_ms": 55680,
+      "text": "在自己的领域做出一项重大突破的科学家本就不多，"
+    },
+    {
+      "end_ms": 65820,
+      "source_event_index": 4,
+      "start_ms": 61980,
+      "text": "而在整个职业生涯中做出多项独立的、定义该领域的突破的科学家更是凤毛麟角。这其中的区别是什么？是什么让你"
+    },
+    {
+      "end_ms": 70380,
+      "source_event_index": 5,
+      "start_ms": 65820,
+      "text": "与其他研究者有所不同？为什么你能"
+    },
+    {
+      "end_ms": 73140,
+      "source_event_index": 6,
+      "start_ms": 70380,
+      "text": "在自己的领域接连做出多项突破？"
+    },
+    {
+      "end_ms": 81000,
+      "source_event_index": 7,
+      "start_ms": 73680,
+      "text": "谢谢你的夸奖。这个问题很难回答。我非常努力，"
+    },
+    {
+      "end_ms": 89280,
+      "source_event_index": 8,
+      "start_ms": 81000,
+      "text": "我倾尽了全力，到目前为止这很奏效。我觉得仅此而已。"
+    },
+    {
+      "end_ms": 95100,
+      "source_event_index": 9,
+      "start_ms": 90120,
+      "text": "明白了。为什么目前还没有出现更多非法滥用 GPT 的情况，这该如何解释？"
+    },
+    {
+      "end_ms": 99780,
+      "source_event_index": 10,
+      "start_ms": 95100,
+      "text": "为什么没有更多外国政府用它来散布宣传信息，或者诈骗老奶奶？"
+    },
+    {
+      "end_ms": 109200,
+      "source_event_index": 11,
+      "start_ms": 102720,
+      "text": "也许他们还没有真正大规模去做。但如果其中有些事"
+    },
+    {
+      "end_ms": 112920,
+      "source_event_index": 12,
+      "start_ms": 109200,
+      "text": "现在就已经在发生了，我也不会感到惊讶。我完全可以想象他们会拿一些开源"
+    },
+    {
+      "end_ms": 120360,
+      "source_event_index": 13,
+      "start_ms": 112920,
+      "text": "模型去尝试做这类事情。我肯定预期这会是他们"
+    },
+    {
+      "end_ms": 123300,
+      "source_event_index": 14,
+      "start_ms": 120360,
+      "text": "未来感兴趣的方向。从技术上讲，有没有可能他们只是"
+    },
+    {
+      "end_ms": 126780,
+      "source_event_index": 15,
+      "start_ms": 123300,
+      "text": "还没想得足够透彻？或者还没有用这项技术"
+    },
+    {
+      "end_ms": 129360,
+      "source_event_index": 16,
+      "start_ms": 126780,
+      "text": "大规模实施？又或者其实已经在发生了，那就很令人头疼了。"
+    },
+    {
+      "end_ms": 130920,
+      "source_event_index": 17,
+      "start_ms": 129360,
+      "text": "如果真的在发生，你们能追踪到吗？"
+    },
+    {
+      "end_ms": 137340,
+      "source_event_index": 18,
+      "start_ms": 130920,
+      "text": "我认为大规模追踪是可行的，是的。这需要专门的行动，但确实可行。"
+    },
+    {
+      "end_ms": 143280,
+      "source_event_index": 19,
+      "start_ms": 138660,
+      "text": "现在存在这样一个窗口期：AI 已经具备极高的经济价值，比如说达到"
+    },
+    {
+      "end_ms": 147420,
+      "source_event_index": 20,
+      "start_ms": 143280,
+      "text": "飞机那样的量级，但我们还没有达到 AGI。这个窗口期有多长？"
+    },
+    {
+      "end_ms": 152580,
+      "source_event_index": 21,
+      "start_ms": 149280,
+      "text": "很难给出一个精确的答案，但这肯定会是一个"
+    },
+    {
+      "end_ms": 160140,
+      "source_event_index": 22,
+      "start_ms": 152580,
+      "text": "相当可观的、长达数年的窗口期。这也取决于定义。因为在 AI 成为 AGI 之前，"
+    },
+    {
+      "end_ms": 167400,
+      "source_event_index": 23,
+      "start_ms": 161340,
+      "text": "它的价值将会逐年以指数级的方式越来越高。"
+    },
+    {
+      "end_ms": 175140,
+      "source_event_index": 24,
+      "start_ms": 171120,
+      "text": "事后回顾时，人们可能会觉得那个阶段只有一两年，因为那两年的体量"
+    },
+    {
+      "end_ms": 183360,
+      "source_event_index": 25,
+      "start_ms": 175140,
+      "text": "远大于之前的所有年份。但我想说，其实早在去年，AI 就已经创造了相当"
+    },
+    {
+      "end_ms": 189780,
+      "source_event_index": 26,
+      "start_ms": 183360,
+      "text": "可观的经济价值。明年会更大，之后会越来越大。所以"
+    },
+    {
+      "end_ms": 195780,
+      "source_event_index": 27,
+      "start_ms": 190440,
+      "text": "我认为从现在到实现 AGI，基本上都会有好几年的时间"
+    },
+    {
+      "end_ms": 201120,
+      "source_event_index": 28,
+      "start_ms": 196980,
+      "text": "处于这种状态。好的，因为我很好奇，如果有一家"
+    },
+    {
+      "end_ms": 205920,
+      "source_event_index": 29,
+      "start_ms": 201120,
+      "text": "创业公司在使用你们的模型，到了某个时间点，如果你们有了 AGI，全世界就只剩一家公司了，"
+    },
+    {
+      "end_ms": 210840,
+      "source_event_index": 30,
+      "start_ms": 205920,
+      "text": "那就是 OpenAI。那么任何一家企业还有多长的窗口期，可以真正"
+    },
+    {
+      "end_ms": 216540,
+      "source_event_index": 31,
+      "start_ms": 210840,
+      "text": "做出 AGI 做不出来的东西？这其实和问“距离 AGI 还有多久”"
+    },
+    {
+      "end_ms": 222960,
+      "source_event_index": 32,
+      "start_ms": 216540,
+      "text": "是同一个问题。这很难回答。我不太愿意给出一个具体数字。而且还存在这样一种"
+    },
+    {
+      "end_ms": 230400,
+      "source_event_index": 33,
+      "start_ms": 223500,
+      "text": "效应：从事这项技术的乐观者往往会低估"
+    },
+    {
+      "end_ms": 235080,
+      "source_event_index": 34,
+      "start_ms": 230400,
+      "text": "抵达终点所需的时间。不过，我让自己保持脚踏实地的方式，是想想自动驾驶"
+    },
+    {
+      "end_ms": 240480,
+      "source_event_index": 35,
+      "start_ms": 235080,
+      "text": "汽车。具体来说，有一个类比：如果你看看特斯拉的规模，"
+    },
+    {
+      "end_ms": 249060,
+      "source_event_index": 36,
+      "start_ms": 240480,
+      "text": "看看它的自动驾驶表现，它看起来好像什么都能做到。但同时也很明显，"
+    },
+    {
+      "end_ms": 254400,
+      "source_event_index": 37,
+      "start_ms": 249060,
+      "text": "在可靠性方面还有很长的路要走。我们在自己的模型上可能也处于类似的位置："
+    },
+    {
+      "end_ms": 259320,
+      "source_event_index": 38,
+      "start_ms": 254400,
+      "text": "看起来好像也能做所有事情，但与此同时，"
+    },
+    {
+      "end_ms": 266340,
+      "source_event_index": 39,
+      "start_ms": 260460,
+      "text": "我们还需要做更多工作，才能真正解决所有问题，让它变得极其出色、"
+    },
+    {
+      "end_ms": 271620,
+      "source_event_index": 40,
+      "start_ms": 266340,
+      "text": "极其可靠、稳健且行为得当。到 2030 年，AI 将占 GDP 的百分之多少？"
+    },
+    {
+      "end_ms": 275340,
+      "source_event_index": 41,
+      "start_ms": 271620,
+      "text": "天哪，这个问题太难回答了。给我一个上下限估计吧。"
+    },
+    {
+      "end_ms": 281400,
+      "source_event_index": 42,
+      "start_ms": 276840,
+      "text": "问题在于我的误差范围是对数尺度的。我既能想象一个极其庞大的比例，"
+    },
+    {
+      "end_ms": 284220,
+      "source_event_index": 43,
+      "start_ms": 281400,
+      "text": "也能同时想象一个令人失望的很小比例。"
+    },
+    {
+      "end_ms": 289680,
+      "source_event_index": 44,
+      "start_ms": 284220,
+      "text": "好，那我们来看那个比例很小的反事实情景。假设到了 2030 年，这些大语言模型"
+    },
+    {
+      "end_ms": 293400,
+      "source_event_index": 45,
+      "start_ms": 289680,
+      "text": "并没有创造出那么多经济价值。尽管你可能觉得这不太可能发生，"
+    },
+    {
+      "end_ms": 297360,
+      "source_event_index": 46,
+      "start_ms": 293400,
+      "text": "但就目前而言，你对为什么可能发生这种情况的最好解释是什么？"
+    },
+    {
+      "end_ms": 308100,
+      "source_event_index": 47,
+      "start_ms": 300480,
+      "text": "我真的不认为这种情况有多大可能，这是我回答的前提。不过，"
+    },
+    {
+      "end_ms": 313320,
+      "source_event_index": 48,
+      "start_ms": 308100,
+      "text": "如果我接受你问题的假设——为什么它在现实世界中的影响令人失望？"
+    },
+    {
+      "end_ms": 320280,
+      "source_event_index": 49,
+      "start_ms": 313320,
+      "text": "我的答案会是可靠性。如果结果不知怎么变成了："
+    },
+    {
+      "end_ms": 326400,
+      "source_event_index": 50,
+      "start_ms": 322020,
+      "text": "你非常需要它们可靠，而它们最终却不够可靠；或者说可靠性"
+    },
+    {
+      "end_ms": 331380,
+      "source_event_index": 51,
+      "start_ms": 326400,
+      "text": "比我们预想的要难实现得多。我真的不认为会是这样。"
+    },
+    {
+      "end_ms": 337740,
+      "source_event_index": 52,
+      "start_ms": 331380,
+      "text": "但如果我必须挑一个原因，你问我“嘿，为什么事情没按预期发展”，那就会"
+    },
+    {
+      "end_ms": 342720,
+      "source_event_index": 53,
+      "start_ms": 337740,
+      "text": "是可靠性——也就是你仍然不得不检查它的答案并反复核对一切。"
+    },
+    {
+      "end_ms": 347520,
+      "source_event_index": 54,
+      "start_ms": 342720,
+      "text": "这会极大地制约这些系统所能创造的经济价值。"
+    },
+    {
+      "end_ms": 349920,
+      "source_event_index": 55,
+      "start_ms": 347520,
+      "text": "明白了。它们在技术上是成熟的，只是问题在于"
+    },
+    {
+      "end_ms": 353820,
+      "source_event_index": 56,
+      "start_ms": 349920,
+      "text": "它们是否足够可靠。嗯，在某种意义上，不可靠就意味着"
+    },
+    {
+      "end_ms": 356400,
+      "source_event_index": 57,
+      "start_ms": 353820,
+      "text": "技术还不成熟。嗯，有道理。"
+    },
+    {
+      "end_ms": 362520,
+      "source_event_index": 58,
+      "start_ms": 357180,
+      "text": "生成式模型之后是什么？以前你研究的是强化学习。现在这个"
+    },
+    {
+      "end_ms": 365580,
+      "source_event_index": 59,
+      "start_ms": 362520,
+      "text": "基本就是终点了吗？这就是带我们走向 AGI 的范式，还是之后还有别的东西？"
+    },
+    {
+      "end_ms": 370260,
+      "source_event_index": 60,
+      "start_ms": 365580,
+      "text": "我认为这个范式会走得非常非常远，我绝不会低估它。同时也很有"
+    },
+    {
+      "end_ms": 377700,
+      "source_event_index": 61,
+      "start_ms": 370260,
+      "text": "可能，完全照搬现在这个范式还不太会是最终的 AGI 形态。我不太敢"
+    },
+    {
+      "end_ms": 384780,
+      "source_event_index": 62,
+      "start_ms": 377700,
+      "text": "准确预言下一个范式是什么，但它很可能会融合"
+    },
+    {
+      "end_ms": 389340,
+      "source_event_index": 63,
+      "start_ms": 384780,
+      "text": "过去提出的所有不同理念。你指的有什么具体的方向吗？"
+    },
+    {
+      "end_ms": 395640,
+      "source_event_index": 64,
+      "start_ms": 393060,
+      "text": "很难说得太具体。那么，是否可以认为"
+    },
+    {
+      "end_ms": 400740,
+      "source_event_index": 65,
+      "start_ms": 395640,
+      "text": "下一个 token 预测只能帮我们追平人类表现，而无法超越人类？"
+    },
+    {
+      "end_ms": 405180,
+      "source_event_index": 66,
+      "start_ms": 400740,
+      "text": "要怎样才能超越人类表现？我质疑“下一个 token 预测"
+    },
+    {
+      "end_ms": 413760,
+      "source_event_index": 67,
+      "start_ms": 405180,
+      "text": "无法超越人类表现”这一说法。表面上看，似乎确实不能。看起来如果你"
+    },
+    {
+      "end_ms": 419820,
+      "source_event_index": 68,
+      "start_ms": 413760,
+      "text": "只是学习模仿、预测人类的行为，那就意味着你只能复制人类。"
+    },
+    {
+      "end_ms": 427860,
+      "source_event_index": 69,
+      "start_ms": 420420,
+      "text": "但这里有一个反驳论点，说明事情未必如此。如果你的基础神经网络足够聪明，"
+    },
+    {
+      "end_ms": 434820,
+      "source_event_index": 70,
+      "start_ms": 427860,
+      "text": "你只需要问它：“一个拥有极高洞察力、智慧和能力的人会怎么做？”"
+    },
+    {
+      "end_ms": 439740,
+      "source_event_index": 71,
+      "start_ms": 435720,
+      "text": "也许这样的人并不存在，但神经网络很有可能"
+    },
+    {
+      "end_ms": 445080,
+      "source_event_index": 72,
+      "start_ms": 439740,
+      "text": "能够外推出这样一个人会如何行事。你明白我的意思吗？"
+    },
+    {
+      "end_ms": 447420,
+      "source_event_index": 73,
+      "start_ms": 445080,
+      "text": "明白，不过它又从哪里获得关于那样一个人"
+    },
+    {
+      "end_ms": 452460,
+      "source_event_index": 74,
+      "start_ms": 447420,
+      "text": "会怎么做的洞察呢？如果不是从…… 从普通人的数据中。因为你"
+    },
+    {
+      "end_ms": 458280,
+      "source_event_index": 75,
+      "start_ms": 452460,
+      "text": "仔细想想，把下一个 token 预测得足够好究竟意味着什么？这其实是一个"
+    },
+    {
+      "end_ms": 463920,
+      "source_event_index": 76,
+      "start_ms": 458280,
+      "text": "比表面看起来深刻得多的问题。把下一个 token 预测好，意味着你理解了"
+    },
+    {
+      "end_ms": 471240,
+      "source_event_index": 77,
+      "start_ms": 465960,
+      "text": "催生那个 token 的底层现实。"
+    },
+    {
+      "end_ms": 476280,
+      "source_event_index": 78,
+      "start_ms": 472740,
+      "text": "这不只是统计学。好吧，它确实是统计学，但什么是统计学？"
+    },
+    {
+      "end_ms": 483180,
+      "source_event_index": 79,
+      "start_ms": 477720,
+      "text": "为了理解这些统计规律并将它们压缩，你必须理解"
+    },
+    {
+      "end_ms": 488940,
+      "source_event_index": 80,
+      "start_ms": 483180,
+      "text": "这个世界究竟是怎样的，才产生了这组统计规律？于是你就会问：好，这里有这么多"
+    },
+    {
+      "end_ms": 494520,
+      "source_event_index": 81,
+      "start_ms": 488940,
+      "text": "人，人身上究竟是什么造就了他们的行为？是他们有思想、有"
+    },
+    {
+      "end_ms": 500220,
+      "source_event_index": 82,
+      "start_ms": 494520,
+      "text": "情感、有想法，并且以特定方式行事。所有这些都可以从"
+    },
+    {
+      "end_ms": 508080,
+      "source_event_index": 83,
+      "start_ms": 500760,
+      "text": "下一个 token 预测中推导出来。我认为这应该能让你——虽然不是无限地，但"
+    },
+    {
+      "end_ms": 513720,
+      "source_event_index": 84,
+      "start_ms": 508080,
+      "text": "在相当不错的程度上——做到：如果你把一个同时具备这种特质"
+    },
+    {
+      "end_ms": 519480,
+      "source_event_index": 85,
+      "start_ms": 513720,
+      "text": "和那种特质的人拿出来，你能猜出他会怎么做吗？这样的人并不存在，但正因为你极其擅长"
+    },
+    {
+      "end_ms": 522660,
+      "source_event_index": 86,
+      "start_ms": 519480,
+      "text": "预测下一个 token，你依然应该能猜出那样一个人会怎么做——"
+    },
+    {
+      "end_ms": 529800,
+      "source_event_index": 87,
+      "start_ms": 522660,
+      "text": "这个假设中、想象出来的、心智能力远超我们其余所有人的个体。"
+    },
+    {
+      "end_ms": 534360,
+      "source_event_index": 88,
+      "start_ms": 531000,
+      "text": "当我们对这些模型进行强化学习时，还需要多久，"
+    },
+    {
+      "end_ms": 536820,
+      "source_event_index": 89,
+      "start_ms": 534360,
+      "text": "强化学习的大部分数据就会来自 AI 而不是人类？"
+    },
+    {
+      "end_ms": 543240,
+      "source_event_index": 90,
+      "start_ms": 539880,
+      "text": "目前强化学习的大部分数据其实就已经来自 AI 了。"
+    },
+    {
+      "end_ms": 551100,
+      "source_event_index": 91,
+      "start_ms": 545580,
+      "text": "人类被用来训练奖励函数。但随后，奖励函数"
+    },
+    {
+      "end_ms": 556860,
+      "source_event_index": 92,
+      "start_ms": 552240,
+      "text": "与模型之间的交互是自动进行的，整个强化学习过程中"
+    },
+    {
+      "end_ms": 565320,
+      "source_event_index": 93,
+      "start_ms": 556860,
+      "text": "生成的所有数据都是由 AI 创造的。如果你看看当前的技术和范式——"
+    },
+    {
+      "end_ms": 570300,
+      "source_event_index": 94,
+      "start_ms": 565320,
+      "text": "也就是因为 ChatGPT 而备受关注的“基于人类反馈的强化学习"
+    },
+    {
+      "end_ms": 576180,
+      "source_event_index": 95,
+      "start_ms": 570300,
+      "text": "（RLHF）”——人类反馈被用来训练奖励函数，"
+    },
+    {
+      "end_ms": 580620,
+      "source_event_index": 96,
+      "start_ms": 576840,
+      "text": "然后奖励函数再被用来生成训练模型的数据。"
+    },
+    {
+      "end_ms": 583860,
+      "source_event_index": 97,
+      "start_ms": 580620,
+      "text": "明白了。那有没有希望把人类彻底移出闭环，让它"
+    },
+    {
+      "end_ms": 595980,
+      "source_event_index": 98,
+      "start_ms": 583860,
+      "text": "像 AlphaGo 那样自我提升？有的，当然有。你真正想要的，是让"
+    },
+    {
+      "end_ms": 606120,
+      "source_event_index": 99,
+      "start_ms": 596700,
+      "text": "教导 AI 的人类老师与 AI 展开协作。你可以"
+    },
+    {
+      "end_ms": 611760,
+      "source_event_index": 100,
+      "start_ms": 606120,
+      "text": "想象这样一个世界：人类老师完成 1% 的工作，AI 完成 99% 的"
+    },
+    {
+      "end_ms": 617100,
+      "source_event_index": 101,
+      "start_ms": 611760,
+      "text": "工作。你并不希望 100% 全是 AI，但你确实希望形成一种人机协作，"
+    },
+    {
+      "end_ms": 620940,
+      "source_event_index": 102,
+      "start_ms": 617100,
+      "text": "由它来教导下一代机器。我有机会体验过"
+    },
+    {
+      "end_ms": 625260,
+      "source_event_index": 103,
+      "start_ms": 620940,
+      "text": "这些模型，它们似乎不太擅长多步推理。虽然它们一直在进步，"
+    },
+    {
+      "end_ms": 631500,
+      "source_event_index": 104,
+      "start_ms": 625260,
+      "text": "但要怎样才能真正突破这个瓶颈？我认为专门的训练会带我们突破它。"
+    },
+    {
+      "end_ms": 635220,
+      "source_event_index": 105,
+      "start_ms": 631500,
+      "text": "基础模型的不断改进也会带我们突破它。不过，"
+    },
+    {
+      "end_ms": 642960,
+      "source_event_index": 106,
+      "start_ms": 638460,
+      "text": "从根本上说，我也不觉得它们在多步推理上有多差。我其实认为，"
+    },
+    {
+      "end_ms": 646440,
+      "source_event_index": 107,
+      "start_ms": 642960,
+      "text": "它们只是在不被允许“大声思考”时，不擅长在心里做多步推理。"
+    },
+    {
+      "end_ms": 650700,
+      "source_event_index": 108,
+      "start_ms": 646980,
+      "text": "但当允许它们把思考过程说出来时，它们其实相当不错。而且我预计"
+    },
+    {
+      "end_ms": 656760,
+      "source_event_index": 109,
+      "start_ms": 650700,
+      "text": "随着模型变得更好以及专门的训练，这方面会有显著提升。"
+    },
+    {
+      "end_ms": 660180,
+      "source_event_index": 110,
+      "start_ms": 656760,
+      "text": "互联网上的推理类 token 你们快用完了吗？这些 token 够用吗？"
+    },
+    {
+      "end_ms": 668520,
+      "source_event_index": 111,
+      "start_ms": 662700,
+      "text": "给这个问题补充一点背景：现在有一种说法是，总有一天我们会用完"
+    },
+    {
+      "end_ms": 673500,
+      "source_event_index": 112,
+      "start_ms": 668520,
+      "text": "用来训练这些模型的全部 token。是的，我认为这一天终会到来，等到"
+    },
+    {
+      "end_ms": 678540,
+      "source_event_index": 113,
+      "start_ms": 673500,
+      "text": "那一天来临之前，我们需要有其他训练模型的方法，其他能够高效地"
+    },
+    {
+      "end_ms": 683580,
+      "source_event_index": 114,
+      "start_ms": 678540,
+      "text": "提升它们的能力、打磨它们的行为的方法，确保它们在不需要更多数据的情况下，"
+    },
+    {
+      "end_ms": 689400,
+      "source_event_index": 115,
+      "start_ms": 683580,
+      "text": "也能精准无误地做到你想要的事情。你们的数据还没用完吗？还有更多？"
+    },
+    {
+      "end_ms": 693780,
+      "source_event_index": 116,
+      "start_ms": 689400,
+      "text": "是的，我想说目前的数据状况依然相当不错，还有很大的"
+    },
+    {
+      "end_ms": 700200,
+      "source_event_index": 117,
+      "start_ms": 693780,
+      "text": "挖掘空间。但到了某个节点，数据终究会用完。最有价值的数据来源是什么？是"
+    },
+    {
+      "end_ms": 704880,
+      "source_event_index": 118,
+      "start_ms": 700200,
+      "text": "Reddit、Twitter，还是书籍？你们还会从哪里去训练各种不同类型的大量 token？"
+    },
+    {
+      "end_ms": 710220,
+      "source_event_index": 119,
+      "start_ms": 706320,
+      "text": "总体来说，你会想要那些探讨更聪明话题的 token，"
+    },
+    {
+      "end_ms": 712920,
+      "source_event_index": 120,
+      "start_ms": 710220,
+      "text": "以及更有趣的 token。"
+    },
+    {
+      "end_ms": 721260,
+      "source_event_index": 121,
+      "start_ms": 715560,
+      "text": "你刚才提到的所有来源都很有价值。那 Twitter 可能不算吧。不过，我们是否需要走向"
+    },
+    {
+      "end_ms": 724020,
+      "source_event_index": 122,
+      "start_ms": 721260,
+      "text": "多模态来获取更多 token？还是说剩下的文本 token 依然足够？"
+    },
+    {
+      "end_ms": 728460,
+      "source_event_index": 123,
+      "start_ms": 724980,
+      "text": "我认为仅靠文本依然可以走得很远，但走向多模态"
+    },
+    {
+      "end_ms": 731580,
+      "source_event_index": 124,
+      "start_ms": 728460,
+      "text": "看起来是一个非常富有成果的方向。如果你方便谈论这个的话，"
+    },
+    {
+      "end_ms": 734220,
+      "source_event_index": 125,
+      "start_ms": 731580,
+      "text": "还有哪些地方的 token 是我们尚未抓取过的？"
+    },
+    {
+      "end_ms": 741000,
+      "source_event_index": 126,
+      "start_ms": 736860,
+      "text": "显然我不能代表我们公司回答这个问题，但我相信对于每一家机构来说，"
+    },
+    {
+      "end_ms": 744780,
+      "source_event_index": 127,
+      "start_ms": 741000,
+      "text": "这个问题都有不同的答案。不是靠扩大规模，也不是靠增加数据，"
+    },
+    {
+      "end_ms": 749700,
+      "source_event_index": 128,
+      "start_ms": 744780,
+      "text": "单靠算法改进，我们还能获得多少个数量级的提升？"
+    },
+    {
+      "end_ms": 754980,
+      "source_event_index": 129,
+      "start_ms": 750720,
+      "text": "很难回答，但我确定会有一定的空间。这个“一定”是很多还是一点点？"
+    },
+    {
+      "end_ms": 759960,
+      "source_event_index": 130,
+      "start_ms": 755820,
+      "text": "只有一个办法能知道答案。好吧，那我想听听你对以下几个"
+    },
+    {
+      "end_ms": 763740,
+      "source_event_index": 131,
+      "start_ms": 759960,
+      "text": "不同研究方向的快问快答。检索式 Transformer（Retrieval Transformers），也就是以某种方式"
+    },
+    {
+      "end_ms": 767220,
+      "source_event_index": 132,
+      "start_ms": 763740,
+      "text": "把数据存储在模型外部，再通过某种机制去检索它。"
+    },
+    {
+      "end_ms": 770340,
+      "source_event_index": 133,
+      "start_ms": 767220,
+      "text": "看起来很有前景。你把它视为未来的发展路径吗？"
+    },
+    {
+      "end_ms": 774600,
+      "source_event_index": 134,
+      "start_ms": 771960,
+      "text": "看起来很有前景。机器人领域呢？OpenAI 当初"
+    },
+    {
+      "end_ms": 781020,
+      "source_event_index": 135,
+      "start_ms": 774600,
+      "text": "放弃机器人是正确的决定吗？是的，确实正确。当时真的没有"
+    },
+    {
+      "end_ms": 784920,
+      "source_event_index": 136,
+      "start_ms": 781020,
+      "text": "办法继续在机器人领域做下去，因为数据实在太少了。"
+    },
+    {
+      "end_ms": 791580,
+      "source_event_index": 137,
+      "start_ms": 786120,
+      "text": "当时如果你想做机器人，你就必须变成一家机器人公司。你需要"
+    },
+    {
+      "end_ms": 798420,
+      "source_event_index": 138,
+      "start_ms": 791580,
+      "text": "有一支极其庞大的团队，专门负责制造和维护机器人。而且"
+    },
+    {
+      "end_ms": 804600,
+      "source_event_index": 139,
+      "start_ms": 800940,
+      "text": "即便如此，就算你拥有 100 台机器人，这本身就已经是庞大无比的工程了，"
+    },
+    {
+      "end_ms": 811380,
+      "source_event_index": 140,
+      "start_ms": 804600,
+      "text": "但你依然拿不到多少数据。所以在一个绝大部分进展都来自"
+    },
+    {
+      "end_ms": 826620,
+      "source_event_index": 141,
+      "start_ms": 811380,
+      "text": "算力与数据结合的世界里，机器人领域根本没有通往数据的路径。因此当年"
+    },
+    {
+      "end_ms": 830100,
+      "source_event_index": 142,
+      "start_ms": 826620,
+      "text": "我们决定停止机器人项目时，前面确实没有路可走。"
+    },
+    {
+      "end_ms": 836460,
+      "source_event_index": 143,
+      "start_ms": 831600,
+      "text": "那现在有了吗？我想说，现在已经有可能"
+    },
+    {
+      "end_ms": 842520,
+      "source_event_index": 144,
+      "start_ms": 836460,
+      "text": "开辟出一条路了。但你必须真正全心投入到机器人这项事业中。你真的需要"
+    },
+    {
+      "end_ms": 850080,
+      "source_event_index": 145,
+      "start_ms": 842520,
+      "text": "下定决心说：我要造出成千上万、数万甚至数十万台机器人，"
+    },
+    {
+      "end_ms": 855300,
+      "source_event_index": 146,
+      "start_ms": 850080,
+      "text": "想办法从它们身上收集数据，并找到一条渐进式路径，让机器人先做一点"
+    },
+    {
+      "end_ms": 862020,
+      "source_event_index": 147,
+      "start_ms": 855300,
+      "text": "稍微更有用的事。然后把收集到的数据用来训练模型，让它们再去做"
+    },
+    {
+      "end_ms": 865020,
+      "source_event_index": 148,
+      "start_ms": 862020,
+      "text": "稍微更有用一点的事。你可以想象这样一条循序渐进的改进之路："
+    },
+    {
+      "end_ms": 869340,
+      "source_event_index": 149,
+      "start_ms": 865020,
+      "text": "造更多机器人，让它们做更多事，收集更多数据，如此循环。但是"
+    },
+    {
+      "end_ms": 873660,
+      "source_event_index": 150,
+      "start_ms": 869340,
+      "text": "你必须真正致力于这条道路。如果你说“我想把机器人做出来”，"
+    },
+    {
+      "end_ms": 879240,
+      "source_event_index": 151,
+      "start_ms": 873660,
+      "text": "这就是你需要做的事。我相信现在有些公司正在做的正是"
+    },
+    {
+      "end_ms": 885300,
+      "source_event_index": 152,
+      "start_ms": 879240,
+      "text": "这件事。但你必须真心热爱机器人，并且真心愿意去解决"
+    },
+    {
+      "end_ms": 889800,
+      "source_event_index": 153,
+      "start_ms": 885300,
+      "text": "与之相关的一切物理和后勤难题。这和做软件完全不是一回事。"
+    },
+    {
+      "end_ms": 895800,
+      "source_event_index": 154,
+      "start_ms": 891360,
+      "text": "我认为只要动力足够，今天完全可以在机器人领域取得进展。"
+    },
+    {
+      "end_ms": 900120,
+      "source_event_index": 155,
+      "start_ms": 896580,
+      "text": "有哪些想法是你非常想尝试，但因为它们在当前硬件上跑不好而无法实现的？"
+    },
+    {
+      "end_ms": 905340,
+      "source_event_index": 156,
+      "start_ms": 901020,
+      "text": "我不认为当前硬件是瓶颈。事实并非如此。"
+    },
+    {
+      "end_ms": 908520,
+      "source_event_index": 157,
+      "start_ms": 905340,
+      "text": "明白了。也就是说任何你想尝试的东西，直接搭起来跑就行了？"
+    },
+    {
+      "end_ms": 915360,
+      "source_event_index": 158,
+      "start_ms": 909300,
+      "text": "当然。你可能会希望当前硬件更便宜一些，或者"
+    },
+    {
+      "end_ms": 921360,
+      "source_event_index": 159,
+      "start_ms": 918540,
+      "text": "比如说如果内存处理带宽更高一些会更好。"
+    },
+    {
+      "end_ms": 930600,
+      "source_event_index": 160,
+      "start_ms": 923880,
+      "text": "但总体而言，硬件根本不是问题。我们来聊聊对齐（alignment）吧。你认为我们"
+    },
+    {
+      "end_ms": 942840,
+      "source_event_index": 161,
+      "start_ms": 930600,
+      "text": "有朝一日会拥有对齐的数学定义吗？不太可能有一个单一的数学定义。与其说"
+    },
+    {
+      "end_ms": 948540,
+      "source_event_index": 162,
+      "start_ms": 942840,
+      "text": "得出一个数学定义，我认为我们会建立多个定义，从不同侧面去审视"
+    },
+    {
+      "end_ms": 954420,
+      "source_event_index": 163,
+      "start_ms": 948540,
+      "text": "对齐问题。而这正是我们获得所需安全保障的方式。"
+    },
+    {
+      "end_ms": 963000,
+      "source_event_index": 164,
+      "start_ms": 955800,
+      "text": "我的意思是，你可以观察模型在各种测试中的行为一致性，在各种对抗性"
+    },
+    {
+      "end_ms": 969840,
+      "source_event_index": 165,
+      "start_ms": 963000,
+      "text": "压力情境下的表现，也可以从内部审视神经网络是如何运作的。你必须同时"
+    },
+    {
+      "end_ms": 974640,
+      "source_event_index": 166,
+      "start_ms": 969840,
+      "text": "考察好几个这样的维度。那在把一个模型公开发布之前，你需要有多大把握？"
+    },
+    {
+      "end_ms": 978600,
+      "source_event_index": 167,
+      "start_ms": 974640,
+      "text": "100%？还是 95%？这取决于模型的能力有多强。"
+    },
+    {
+      "end_ms": 984240,
+      "source_event_index": 168,
+      "start_ms": 978600,
+      "text": "模型能力越强，我们需要的把握就必须越高。"
+    },
+    {
+      "end_ms": 987540,
+      "source_event_index": 169,
+      "start_ms": 984240,
+      "text": "好吧，那假设它是一个几乎达到 AGI 的系统。AGI 的界限在哪儿？"
+    },
+    {
+      "end_ms": 990360,
+      "source_event_index": 170,
+      "start_ms": 987540,
+      "text": "这取决于你的 AGI 能做什么。记住，AGI 本身是一个很模糊的概念。"
+    },
+    {
+      "end_ms": 1002480,
+      "source_event_index": 171,
+      "start_ms": 992340,
+      "text": "一名普通大学本科生就是 AGI，对吧？关于 AGI 究竟指什么，存在很大的"
+    },
+    {
+      "end_ms": 1009380,
+      "source_event_index": 172,
+      "start_ms": 1002480,
+      "text": "模糊性。根据你把标准划在哪里，你所需要的把握程度就会更高或更低。"
+    },
+    {
+      "end_ms": 1012800,
+      "source_event_index": 173,
+      "start_ms": 1009920,
+      "text": "你刚才提到了几条通往对齐的路径，目前你认为哪一条"
+    },
+    {
+      "end_ms": 1016940,
+      "source_event_index": 174,
+      "start_ms": 1012800,
+      "text": "最有前景？我认为会是多种方法的结合。"
+    },
+    {
+      "end_ms": 1021680,
+      "source_event_index": 175,
+      "start_ms": 1016940,
+      "text": "我真的觉得你不会只想依赖某一种方法。人们会希望采用"
+    },
+    {
+      "end_ms": 1029000,
+      "source_event_index": 176,
+      "start_ms": 1023000,
+      "text": "多种方法的组合：投入大量算力进行对抗测试，找出"
+    },
+    {
+      "end_ms": 1033380,
+      "source_event_index": 177,
+      "start_ms": 1029000,
+      "text": "你希望教给它的行为与它实际表现出来的行为之间的任何偏差；同时，我们"
+    },
+    {
+      "end_ms": 1041600,
+      "source_event_index": 178,
+      "start_ms": 1034340,
+      "text": "用另一个神经网络去审视这个神经网络的内部，理解它内在的运作机制。这些方法"
+    },
+    {
+      "end_ms": 1048080,
+      "source_event_index": 179,
+      "start_ms": 1041600,
+      "text": "全都是必要的。每多一种这样的方法，就能降低一分不对齐的概率。"
+    },
+    {
+      "end_ms": 1055700,
+      "source_event_index": 180,
+      "start_ms": 1048800,
+      "text": "而且你也希望处于这样一种状态：你的对齐程度提升的速度，"
+    },
+    {
+      "end_ms": 1058238,
+      "source_event_index": 181,
+      "start_ms": 1055700,
+      "text": "持续快于模型能力增长的速度。你认为我们今天用来"
+    },
+    {
+      "end_ms": 1058393,
+      "source_event_index": 182,
+      "start_ms": 1058238,
+      "text": "理解模型的方法，会适用于真正极其强大的模型吗？或者说它们的"
+    },
+    {
+      "end_ms": 1058543,
+      "source_event_index": 183,
+      "start_ms": 1058393,
+      "text": "适用性有多高？同样的一套方法在它们身上也能奏效吗？"
+    },
+    {
+      "end_ms": 1059180,
+      "source_event_index": 184,
+      "start_ms": 1058543,
+      "text": "这并不能保证。我想说的是，"
+    },
+    {
+      "end_ms": 1064880,
+      "source_event_index": 185,
+      "start_ms": 1059180,
+      "text": "目前我们对自己模型的理解还非常初级。我们已经取得了一些进展，"
+    },
+    {
+      "end_ms": 1069500,
+      "source_event_index": 186,
+      "start_ms": 1064880,
+      "text": "但还有大得多的进步空间。因此我预计，最终真正会取得"
+    },
+    {
+      "end_ms": 1075260,
+      "source_event_index": 187,
+      "start_ms": 1069500,
+      "text": "成功的方案是：我们拥有一个我们非常理解的小型神经网络，然后交给它一项"
+    },
+    {
+      "end_ms": 1079100,
+      "source_event_index": 188,
+      "start_ms": 1075260,
+      "text": "任务，去研究一个我们尚未理解的大型神经网络的行为，并进行验证。"
+    },
+    {
+      "end_ms": 1082280,
+      "source_event_index": 189,
+      "start_ms": 1079100,
+      "text": "到什么时候，大部分 AI 研究都会由 AI 自己来完成？"
+    },
+    {
+      "end_ms": 1092240,
+      "source_event_index": 190,
+      "start_ms": 1083480,
+      "text": "就像今天你用 Copilot 时，你怎么划分人机分工呢？我预计到了某个时候，你会问"
+    },
+    {
+      "end_ms": 1096620,
+      "source_event_index": 191,
+      "start_ms": 1093380,
+      "text": "ChatGPT 的后代：“嘿，我正在思考这个和那个问题，你能"
+    },
+    {
+      "end_ms": 1102260,
+      "source_event_index": 192,
+      "start_ms": 1096620,
+      "text": "推荐一些值得尝试的、富有成效的想法吗？”而你真的会得到很有价值的想法。我倒不"
+    },
+    {
+      "end_ms": 1104720,
+      "source_event_index": 193,
+      "start_ms": 1102260,
+      "text": "认为这会立刻让你解决以前完全解决不了的问题。"
+    },
+    {
+      "end_ms": 1109460,
+      "source_event_index": 194,
+      "start_ms": 1104720,
+      "text": "明白了。但它只是更快地告诉人类、给人类提供点子之类的，"
+    },
+    {
+      "end_ms": 1113060,
+      "source_event_index": 195,
+      "start_ms": 1109460,
+      "text": "而不是自己直接参与研究？那只是其中一个例子。你可以用很多种"
+    },
+    {
+      "end_ms": 1118040,
+      "source_event_index": 196,
+      "start_ms": 1113060,
+      "text": "方式来切分工作。但真正的瓶颈在于好点子和好洞察，而这正是"
+    },
+    {
+      "end_ms": 1122720,
+      "source_event_index": 197,
+      "start_ms": 1118040,
+      "text": "神经网络能够帮助我们的地方。如果你要为某项对齐研究成果"
+    },
+    {
+      "end_ms": 1127940,
+      "source_event_index": 198,
+      "start_ms": 1122720,
+      "text": "或产品设立一个十亿美元的大奖，你会为这个十亿美元大奖设定什么"
+    },
+    {
+      "end_ms": 1130940,
+      "source_event_index": 199,
+      "start_ms": 1127940,
+      "text": "具体的评判标准？有什么标准适合这样的奖项吗？"
+    },
+    {
+      "end_ms": 1135320,
+      "source_event_index": 200,
+      "start_ms": 1130940,
+      "text": "你问得真巧，我其实正好在思考完全相同的问题。我目前还没有"
+    },
+    {
+      "end_ms": 1145460,
+      "source_event_index": 201,
+      "start_ms": 1135320,
+      "text": "想出确切的标准。也许可以设这样一个奖：在两年、"
+    },
+    {
+      "end_ms": 1150200,
+      "source_event_index": 202,
+      "start_ms": 1146120,
+      "text": "三年或五年之后，我们回过头来看，认定“那就是最核心的成果”。"
+    },
+    {
+      "end_ms": 1155660,
+      "source_event_index": 203,
+      "start_ms": 1151280,
+      "text": "所以不是由评审委员会当下就做决定，而是等上"
+    },
+    {
+      "end_ms": 1160760,
+      "source_event_index": 204,
+      "start_ms": 1155660,
+      "text": "五年再追溯颁发。也就是说，目前还没有哪个具体问题，我们可以明确指出"
+    },
+    {
+      "end_ms": 1164360,
+      "source_event_index": 205,
+      "start_ms": 1160760,
+      "text": "“只要你解决了这个特定问题，就取得了巨大进展”？"
+    },
+    {
+      "end_ms": 1170360,
+      "source_event_index": 206,
+      "start_ms": 1165800,
+      "text": "巨大进展是可以的，但我不会说这就等同于解决了全部问题。"
+    },
+    {
+      "end_ms": 1175460,
+      "source_event_index": 207,
+      "start_ms": 1170360,
+      "text": "你认为端到端训练对于越来越大的模型而言"
+    },
+    {
+      "end_ms": 1179060,
+      "source_event_index": 208,
+      "start_ms": 1175460,
+      "text": "是正确的架构吗？还是我们需要更好的方式把不同模块连接在一起？"
+    },
+    {
+      "end_ms": 1183140,
+      "source_event_index": 209,
+      "start_ms": 1180020,
+      "text": "端到端训练非常有前景，把不同模块连接在一起也非常有前景。"
+    },
+    {
+      "end_ms": 1187280,
+      "source_event_index": 210,
+      "start_ms": 1183680,
+      "text": "什么都很有前景。OpenAI 预计 2024 年的营收将达到"
+    },
+    {
+      "end_ms": 1192440,
+      "source_event_index": 211,
+      "start_ms": 1187280,
+      "text": "十亿美元。这个预测很可能是对的，但我很好奇，当你面对"
+    },
+    {
+      "end_ms": 1197420,
+      "source_event_index": 212,
+      "start_ms": 1192440,
+      "text": "一项全新的通用技术时，你是怎么估算它能带来多大收益的？"
+    },
+    {
+      "end_ms": 1205760,
+      "source_event_index": 213,
+      "start_ms": 1198020,
+      "text": "为什么偏偏是那个数字？我们已经运营产品"
+    },
+    {
+      "end_ms": 1212180,
+      "source_event_index": 214,
+      "start_ms": 1207080,
+      "text": "相当长一段时间了，从两年前 GPT-3 时代通过 API 对外开放以来，我们看到了"
+    },
+    {
+      "end_ms": 1217760,
+      "source_event_index": 215,
+      "start_ms": 1212180,
+      "text": "它的增长轨迹；我们也看到了市场对 DALL-E 的反响如何增长，以及现在大家对"
+    },
+    {
+      "end_ms": 1223640,
+      "source_event_index": 216,
+      "start_ms": 1217760,
+      "text": "ChatGPT 的反响。所有这些都为我们提供了信息，使我们能够做出相对"
+    },
+    {
+      "end_ms": 1229700,
+      "source_event_index": 217,
+      "start_ms": 1223640,
+      "text": "合理的外推。也许这就是答案之一：你必须有数据，"
+    },
+    {
+      "end_ms": 1233120,
+      "source_event_index": 218,
+      "start_ms": 1229700,
+      "text": "不能凭空捏造这些数字，否则你的误差范围"
+    },
+    {
+      "end_ms": 1241820,
+      "source_event_index": 219,
+      "start_ms": 1236840,
+      "text": "在上下两个方向上都会高达 100 倍。但大多数指数增长并不会一直保持指数态势，"
+    },
+    {
+      "end_ms": 1245180,
+      "source_event_index": 220,
+      "start_ms": 1241820,
+      "text": "尤其是当体量越来越大时，对吧？那在这个案例里，"
+    },
+    {
+      "end_ms": 1249920,
+      "source_event_index": 221,
+      "start_ms": 1245180,
+      "text": "你怎么判断？你会做空 AI 吗？"
+    },
+    {
+      "end_ms": 1258260,
+      "source_event_index": 222,
+      "start_ms": 1251900,
+      "text": "跟你聊完之后肯定不会。我们来聊聊后 AGI 时代的未来会是什么样。我猜你现在"
+    },
+    {
+      "end_ms": 1262400,
+      "source_event_index": 223,
+      "start_ms": 1258260,
+      "text": "每周工作 80 个小时，倾注在自己无比痴迷的宏大目标上。如果未来世界"
+    },
+    {
+      "end_ms": 1265520,
+      "source_event_index": 224,
+      "start_ms": 1262400,
+      "text": "基本就像住在一所“AI 养老院”里，你会感到满足吗？"
+    },
+    {
+      "end_ms": 1275060,
+      "source_event_index": 225,
+      "start_ms": 1268220,
+      "text": "AGI 到来之后，你个人会做什么？“AGI 到来后我会做什么，或者人们"
+    },
+    {
+      "end_ms": 1281120,
+      "source_event_index": 226,
+      "start_ms": 1275060,
+      "text": "会做什么”是一个非常棘手的问题。人们将从哪里寻找人生意义？不过，"
+    },
+    {
+      "end_ms": 1289100,
+      "source_event_index": 227,
+      "start_ms": 1281120,
+      "text": "我认为这也是 AI 可以帮我们解决的问题。我能想象的一件事是，"
+    },
+    {
+      "end_ms": 1294680,
+      "source_event_index": 228,
+      "start_ms": 1289760,
+      "text": "通过与 AGI 互动，我们会变得更加开悟，因为它会帮助我们"
+    },
+    {
+      "end_ms": 1300980,
+      "source_event_index": 229,
+      "start_ms": 1295580,
+      "text": "更正确地看待世界，并在这个互动过程中让我们的内心变得更好。想象一下"
+    },
+    {
+      "end_ms": 1306440,
+      "source_event_index": 230,
+      "start_ms": 1300980,
+      "text": "与历史上最出色的冥想导师对话，那将会是一件很有益的事。但是，"
+    },
+    {
+      "end_ms": 1311420,
+      "source_event_index": 231,
+      "start_ms": 1306440,
+      "text": "我也认为，由于世界会发生翻天覆地的变化，人类将很难准确理解"
+    },
+    {
+      "end_ms": 1318500,
+      "source_event_index": 232,
+      "start_ms": 1312740,
+      "text": "究竟正在发生什么，也很难知道该如何真正做出贡献。我认为有一件事"
+    },
+    {
+      "end_ms": 1325100,
+      "source_event_index": 233,
+      "start_ms": 1319340,
+      "text": "是一些人会选择去做的，那就是变成半人半 AI，以便真正拓展自己的心智与"
+    },
+    {
+      "end_ms": 1330080,
+      "source_event_index": 234,
+      "start_ms": 1325100,
+      "text": "理解力，从而真正有能力解决届时社会所面临的最棘手的问题。"
+    },
+    {
+      "end_ms": 1332900,
+      "source_event_index": 235,
+      "start_ms": 1330080,
+      "text": "你会选择变成半人半 AI 吗？这非常有诱惑力。"
+    },
+    {
+      "end_ms": 1339320,
+      "source_event_index": 236,
+      "start_ms": 1334880,
+      "text": "你认为到了公元 3000 年，还会有拥有肉身的人类吗？"
+    },
+    {
+      "end_ms": 1343220,
+      "source_event_index": 237,
+      "start_ms": 1339320,
+      "text": "3000 年？我怎么会知道 3000 年会发生什么？那大概会是什么样子？地球上还会有人类"
+    },
+    {
+      "end_ms": 1346400,
+      "source_event_index": 238,
+      "start_ms": 1343220,
+      "text": "到处走动吗？还是说你们其实已经具体想过，"
+    },
+    {
+      "end_ms": 1353540,
+      "source_event_index": 239,
+      "start_ms": 1346400,
+      "text": "你们究竟希望这个世界变成什么样子？让我来说说我觉得这个问题不太对劲的"
+    },
+    {
+      "end_ms": 1359180,
+      "source_event_index": 240,
+      "start_ms": 1353540,
+      "text": "地方。它隐含了一个前提，好像是由我们来决定希望世界长什么样。"
+    },
+    {
+      "end_ms": 1365480,
+      "source_event_index": 241,
+      "start_ms": 1360080,
+      "text": "我认为这种图景是不对的。变化是唯一不变的规律。因此理所当然，即便"
+    },
+    {
+      "end_ms": 1370400,
+      "source_event_index": 242,
+      "start_ms": 1365480,
+      "text": "在 AGI 建成之后，也不意味着世界会陷入静止。世界会继续变化，"
+    },
+    {
+      "end_ms": 1377780,
+      "source_event_index": 243,
+      "start_ms": 1370400,
+      "text": "继续演化，并经历各种各样的变革。我"
+    },
+    {
+      "end_ms": 1383420,
+      "source_event_index": 244,
+      "start_ms": 1377780,
+      "text": "认为没有任何人知道公元 3000 年的世界会是什么样。不过，"
+    },
+    {
+      "end_ms": 1388460,
+      "source_event_index": 245,
+      "start_ms": 1383420,
+      "text": "我确实希望那时仍有许多人类的后代，过着幸福、充实的"
+    },
+    {
+      "end_ms": 1394820,
+      "source_event_index": 246,
+      "start_ms": 1388460,
+      "text": "生活，可以自由地按自己的意愿行事，并且依然是由他们自己来解决自己的"
+    },
+    {
+      "end_ms": 1401720,
+      "source_event_index": 247,
+      "start_ms": 1394820,
+      "text": "问题。有一种世界我会觉得非常乏味：我们造出了这个强大的"
+    },
+    {
+      "end_ms": 1407180,
+      "source_event_index": 248,
+      "start_ms": 1401720,
+      "text": "工具，然后政府宣布“好了，AGI 说社会应该这样运转，"
+    },
+    {
+      "end_ms": 1412760,
+      "source_event_index": 249,
+      "start_ms": 1407180,
+      "text": "所以我们现在就按这样来运转社会”。我宁愿看到这样一个世界：人们"
+    },
+    {
+      "end_ms": 1418880,
+      "source_event_index": 250,
+      "start_ms": 1412760,
+      "text": "依然有自由去犯自己的错、承担相应的后果，并在道德上逐步演化、"
+    },
+    {
+      "end_ms": 1426500,
+      "source_event_index": 251,
+      "start_ms": 1418880,
+      "text": "靠自己向前进步，而 AGI 更多只是提供一个兜底的基础安全网。"
+    },
+    {
+      "end_ms": 1429620,
+      "source_event_index": 252,
+      "start_ms": 1426500,
+      "text": "你平时花多少时间思考这类问题，又花多少时间纯粹做研究？"
+    },
+    {
+      "end_ms": 1433460,
+      "source_event_index": 253,
+      "start_ms": 1430520,
+      "text": "我确实会花不少时间思考这些问题。它们是非常有趣的问题。"
+    },
+    {
+      "end_ms": 1439460,
+      "source_event_index": 254,
+      "start_ms": 1435860,
+      "text": "我们今天拥有的 AI 能力，在哪些方面超越了我们在 2015 年时的"
+    },
+    {
+      "end_ms": 1444860,
+      "source_event_index": 255,
+      "start_ms": 1439460,
+      "text": "预期？又在哪些方面还没有达到你当时对今天的预期？"
+    },
+    {
+      "end_ms": 1453080,
+      "source_event_index": 256,
+      "start_ms": 1445940,
+      "text": "平心而论，这大致上符合我在 2015 年的预期。在 2015 年，我的想法更多是——我绝不想"
+    },
+    {
+      "end_ms": 1457400,
+      "source_event_index": 257,
+      "start_ms": 1453080,
+      "text": "做空深度学习。我要在深度学习上下最大的赌注。我不知道具体会"
+    },
+    {
+      "end_ms": 1461180,
+      "source_event_index": 258,
+      "start_ms": 1457400,
+      "text": "怎么做，但它一定会自己跑出路来。但有没有什么具体方面是"
+    },
+    {
+      "end_ms": 1466220,
+      "source_event_index": 259,
+      "start_ms": 1461180,
+      "text": "超出你预期或低于你预期的？比如 2015 年时某个具体的预测"
+    },
+    {
+      "end_ms": 1471140,
+      "source_event_index": 260,
+      "start_ms": 1466220,
+      "text": "被推翻了？很遗憾，我不记得"
+    },
+    {
+      "end_ms": 1475940,
+      "source_event_index": 261,
+      "start_ms": 1471140,
+      "text": "我在 2015 年做过什么具体预测了。但我非常确定，总体上，"
+    },
+    {
+      "end_ms": 1484880,
+      "source_event_index": 262,
+      "start_ms": 1476540,
+      "text": "2015 年的我只是想全力在深度学习上押下尽可能大的赌注，但"
+    },
+    {
+      "end_ms": 1489680,
+      "source_event_index": 263,
+      "start_ms": 1484880,
+      "text": "我并不确切知道，也没有具体概念七年后事情会发展到哪一步。"
+    },
+    {
+      "end_ms": 1495860,
+      "source_event_index": 264,
+      "start_ms": 1489680,
+      "text": "哦不对，在 2015 年，还有 2016、2017 年，我确实和人打过不少赌，赌这东西会走得"
+    },
+    {
+      "end_ms": 1502580,
+      "source_event_index": 265,
+      "start_ms": 1495860,
+      "text": "非常远。但说到具体细节……所以情况是两面兼有的：一方面它确实让我感到惊讶，"
+    },
+    {
+      "end_ms": 1509060,
+      "source_event_index": 266,
+      "start_ms": 1502580,
+      "text": "另一方面我也一直在做那些激进的预测，只不过当时我内心也许只有五成相信它们。"
+    },
+    {
+      "end_ms": 1513320,
+      "source_event_index": 267,
+      "start_ms": 1510440,
+      "text": "你现在有什么看法，是连 OpenAI 大多数同事都会觉得异想天开的？"
+    },
+    {
+      "end_ms": 1520940,
+      "source_event_index": 268,
+      "start_ms": 1516140,
+      "text": "因为我们在 OpenAI 内部沟通非常多，大家对我的想法都很了解，而且"
+    },
+    {
+      "end_ms": 1525680,
+      "source_event_index": 269,
+      "start_ms": 1521780,
+      "text": "在 OpenAI 内部，我们在所有这些问题上其实已经达成了高度共识。"
+    },
+    {
+      "end_ms": 1530780,
+      "source_event_index": 270,
+      "start_ms": 1525680,
+      "text": "Google 拥有自研的 TPU 硬件，还拥有来自所有用户的海量数据、Gmail"
+    },
+    {
+      "end_ms": 1534680,
+      "source_event_index": 271,
+      "start_ms": 1531680,
+      "text": "等等。这是否让他们在训练比你们更大、"
+    },
+    {
+      "end_ms": 1536000,
+      "source_event_index": 272,
+      "start_ms": 1534680,
+      "text": "更好的模型方面占据优势？"
+    },
+    {
+      "end_ms": 1541520,
+      "source_event_index": 273,
+      "start_ms": 1538640,
+      "text": "最初 TPU 刚推出时，我非常震撼，心想：“哇，"
+    },
+    {
+      "end_ms": 1545060,
+      "source_event_index": 274,
+      "start_ms": 1541520,
+      "text": "这太厉害了。”但那是因为当时我还不太懂硬件。"
+    },
+    {
+      "end_ms": 1552080,
+      "source_event_index": 275,
+      "start_ms": 1545600,
+      "text": "事实证明，TPU 和 GPU 几乎是同一种东西。"
+    },
+    {
+      "end_ms": 1558740,
+      "source_event_index": 276,
+      "start_ms": 1552800,
+      "text": "它们非常非常相似。GPU 芯片稍微大一点，"
+    },
+    {
+      "end_ms": 1563540,
+      "source_event_index": 277,
+      "start_ms": 1559340,
+      "text": "TPU 芯片稍微小一点，也许稍微便宜一点。但另一方面，GPU 的产量比"
+    },
+    {
+      "end_ms": 1569480,
+      "source_event_index": 278,
+      "start_ms": 1563540,
+      "text": "TPU 高得多，所以算下来 GPU 反而可能更便宜。但从根本上讲，你有一个大型处理器，"
+    },
+    {
+      "end_ms": 1576020,
+      "source_event_index": 279,
+      "start_ms": 1570680,
+      "text": "有大量显存，两者之间存在瓶颈。而 TPU 和 GPU 共同试图解决的"
+    },
+    {
+      "end_ms": 1581240,
+      "source_event_index": 280,
+      "start_ms": 1576020,
+      "text": "核心问题在于：你把一个浮点数从显存搬运到处理器所需的时间，"
+    },
+    {
+      "end_ms": 1586340,
+      "source_event_index": 281,
+      "start_ms": 1581240,
+      "text": "足够处理器执行几百次浮点运算了，"
+    },
+    {
+      "end_ms": 1590540,
+      "source_event_index": 282,
+      "start_ms": 1586340,
+      "text": "这意味着你必须做某种形式的批处理。"
+    },
+    {
+      "end_ms": 1597860,
+      "source_event_index": 283,
+      "start_ms": 1590540,
+      "text": "从这个意义上说，这两种架构是一回事。所以我真的觉得，在某种程度上，"
+    },
+    {
+      "end_ms": 1602900,
+      "source_event_index": 284,
+      "start_ms": 1597860,
+      "text": "硬件唯一重要的是每浮点运算（FLOP）的成本和整体系统成本。"
+    },
+    {
+      "end_ms": 1606980,
+      "source_event_index": 285,
+      "start_ms": 1604100,
+      "text": "两者其实没那么大差别？老实说，我不太清楚。我不知道"
+    },
+    {
+      "end_ms": 1614780,
+      "source_event_index": 286,
+      "start_ms": 1607580,
+      "text": "TPU 的具体成本是多少，但我怀疑非要说的话，TPU 可能反而更贵，"
+    },
+    {
+      "end_ms": 1618220,
+      "source_event_index": 287,
+      "start_ms": 1614780,
+      "text": "因为它们的产量更少。在你的日常工作中，有多少时间"
+    },
+    {
+      "end_ms": 1624020,
+      "source_event_index": 288,
+      "start_ms": 1618220,
+      "text": "是花在配置合适的初始化、确保训练顺利进行以及调好"
+    },
+    {
+      "end_ms": 1626540,
+      "source_event_index": 289,
+      "start_ms": 1624020,
+      "text": "超参数上，又有多少时间是纯粹用来提出全新想法的？"
+    },
+    {
+      "end_ms": 1636800,
+      "source_event_index": 290,
+      "start_ms": 1627500,
+      "text": "我想说两者兼有。提出全新的想法只占工作中的一小部分。"
+    },
+    {
+      "end_ms": 1640760,
+      "source_event_index": 291,
+      "start_ms": 1636800,
+      "text": "提出新想法固然重要，但更重要的是"
+    },
+    {
+      "end_ms": 1645620,
+      "source_event_index": 292,
+      "start_ms": 1640760,
+      "text": "理解实验结果、理解现有的想法、理解到底发生了什么。"
+    },
+    {
+      "end_ms": 1651920,
+      "source_event_index": 293,
+      "start_ms": 1646460,
+      "text": "神经网络是一个极其复杂的系统，对吧？你跑完一次训练，得到了某种表现，"
+    },
+    {
+      "end_ms": 1656540,
+      "source_event_index": 294,
+      "start_ms": 1651920,
+      "text": "这往往很难理解——到底是怎么回事？理解结果、想清楚"
+    },
+    {
+      "end_ms": 1661880,
+      "source_event_index": 295,
+      "start_ms": 1656540,
+      "text": "下一个该跑什么实验，大量时间都花在这上面。弄明白哪里可能出了问题，"
+    },
+    {
+      "end_ms": 1668000,
+      "source_event_index": 296,
+      "start_ms": 1661880,
+      "text": "是什么导致神经网络产生了出乎意料的结果。"
+    },
+    {
+      "end_ms": 1675260,
+      "source_event_index": 297,
+      "start_ms": 1668780,
+      "text": "当然，花在提出新想法上的时间也不少。我不太喜欢"
+    },
+    {
+      "end_ms": 1681860,
+      "source_event_index": 298,
+      "start_ms": 1677120,
+      "text": "那种二分法的表述。倒不是说它不对，而是最核心的活动其实是“理解”。"
+    },
+    {
+      "end_ms": 1684980,
+      "source_event_index": 299,
+      "start_ms": 1683840,
+      "text": "你认为这两者之间的区别是什么？"
+    },
+    {
+      "end_ms": 1689840,
+      "source_event_index": 300,
+      "start_ms": 1685820,
+      "text": "至少在我看来，当你说“提出新想法”时，听起来像是：“哦，如果它这样那样做，"
+    },
+    {
+      "end_ms": 1695480,
+      "source_event_index": 301,
+      "start_ms": 1689840,
+      "text": "会发生什么？”而“理解”更像是：“这整个东西到底是怎么回事？"
+    },
+    {
+      "end_ms": 1700880,
+      "source_event_index": 302,
+      "start_ms": 1695480,
+      "text": "背后真正起作用的底层现象是什么？底层效应是什么？"
+    },
+    {
+      "end_ms": 1704960,
+      "source_event_index": 303,
+      "start_ms": 1702440,
+      "text": "为什么我们要这样做而不是那样做？”当然，"
+    },
+    {
+      "end_ms": 1710180,
+      "source_event_index": 304,
+      "start_ms": 1704960,
+      "text": "这和所谓的“提出新想法”非常接近。但“理解”"
+    },
+    {
+      "end_ms": 1714890,
+      "source_event_index": 305,
+      "start_ms": 1710180,
+      "text": "才是真正的关键所在。这能概括你整个职业生涯吗？如果你"
+    },
+    {
+      "end_ms": 1718700,
+      "source_event_index": 306,
+      "start_ms": 1714890,
+      "text": "回想一下 ImageNet 这样的成果，那更多是新想法，还是更多是理解？"
+    },
+    {
+      "end_ms": 1723920,
+      "source_event_index": 307,
+      "start_ms": 1718700,
+      "text": "哦，那绝对是理解。那是对非常古老的事物的一种全新理解。"
+    },
+    {
+      "end_ms": 1728540,
+      "source_event_index": 308,
+      "start_ms": 1724820,
+      "text": "在 Azure 上进行训练的体验怎么样？"
+    },
+    {
+      "end_ms": 1735320,
+      "source_event_index": 309,
+      "start_ms": 1729380,
+      "text": "棒极了。微软一直是我们的绝佳合作伙伴。他们真的"
+    },
+    {
+      "end_ms": 1742760,
+      "source_event_index": 310,
+      "start_ms": 1736520,
+      "text": "把 Azure 打磨到了非常适合机器学习的水准，"
+    },
+    {
+      "end_ms": 1748280,
+      "source_event_index": 311,
+      "start_ms": 1744140,
+      "text": "我们对此非常满意。整个 AI 生态对于台湾可能发生的突发事件"
+    },
+    {
+      "end_ms": 1753140,
+      "source_event_index": 312,
+      "start_ms": 1748280,
+      "text": "有多脆弱？比如假设台湾发生海啸"
+    },
+    {
+      "end_ms": 1758240,
+      "source_event_index": 313,
+      "start_ms": 1753140,
+      "text": "之类的事情，整个 AI 领域会怎么样？那肯定会是一次重大挫折。"
+    },
+    {
+      "end_ms": 1769400,
+      "source_event_index": 314,
+      "start_ms": 1764180,
+      "text": "几年之内没人能拿到更多新算力。不过我预计新的算力会很快冒出来。比如，"
+    },
+    {
+      "end_ms": 1775220,
+      "source_event_index": 315,
+      "start_ms": 1769400,
+      "text": "我相信英特尔拥有只落后几代工艺的晶圆厂。也就是说，如果英特尔"
+    },
+    {
+      "end_ms": 1781340,
+      "source_event_index": 316,
+      "start_ms": 1775220,
+      "text": "愿意的话，他们可以生产出相当于四年前水平的类 GPU 芯片。虽然不是最顶尖的——"
+    },
+    {
+      "end_ms": 1789200,
+      "source_event_index": 317,
+      "start_ms": 1781940,
+      "text": "其实我也不太确定我关于英特尔的说法准不准确——但我确实知道台湾以外也存在"
+    },
+    {
+      "end_ms": 1794480,
+      "source_event_index": 318,
+      "start_ms": 1789200,
+      "text": "晶圆厂，只是没那么先进。但你依然可以用它们，而且依然能走得很远。"
+    },
+    {
+      "end_ms": 1799220,
+      "source_event_index": 319,
+      "start_ms": 1794480,
+      "text": "这只是成本问题，只是一次挫折。随着这些模型越来越大，"
+    },
+    {
+      "end_ms": 1802340,
+      "source_event_index": 320,
+      "start_ms": 1799220,
+      "text": "推理成本会不会高到令人望而却步？我对这个问题有另一种"
+    },
+    {
+      "end_ms": 1807980,
+      "source_event_index": 321,
+      "start_ms": 1802340,
+      "text": "看法。并不是说推理成本会高到让人负担不起。更强模型的推理"
+    },
+    {
+      "end_ms": 1815660,
+      "source_event_index": 322,
+      "start_ms": 1807980,
+      "text": "确实会变得更贵。但会不会“望而却步”？这取决于它有多有用。"
+    },
+    {
+      "end_ms": 1819620,
+      "source_event_index": 323,
+      "start_ms": 1815660,
+      "text": "如果它的实用价值高于它的成本，那就不会让人望而却步。"
+    },
+    {
+      "end_ms": 1823880,
+      "source_event_index": 324,
+      "start_ms": 1819620,
+      "text": "打个比方，假设你想咨询一位律师。你碰到了某个案子"
+    },
+    {
+      "end_ms": 1828020,
+      "source_event_index": 325,
+      "start_ms": 1823880,
+      "text": "或需要一些建议，你完全乐意花每小时 400 美元。"
+    },
+    {
+      "end_ms": 1833780,
+      "source_event_index": 326,
+      "start_ms": 1829280,
+      "text": "对吧？所以如果你的神经网络能够给出真正可靠的法律建议，"
+    },
+    {
+      "end_ms": 1839360,
+      "source_event_index": 327,
+      "start_ms": 1833780,
+      "text": "你就会说：“我愿意花 400 美元买这个建议。”于是推理成本瞬间就变得完全"
+    },
+    {
+      "end_ms": 1847160,
+      "source_event_index": 328,
+      "start_ms": 1839360,
+      "text": "可以接受了。问题在于，神经网络能否以这个成本给出足够好的答案？"
+    },
+    {
+      "end_ms": 1853160,
+      "source_event_index": 329,
+      "start_ms": 1848060,
+      "text": "是的。那你们只需要在不同模型之间做价格区分就行了？"
+    },
+    {
+      "end_ms": 1862460,
+      "source_event_index": 330,
+      "start_ms": 1853880,
+      "text": "今天就已经是这样了。在我们的产品中，API 提供多种不同规模的神经网络，"
+    },
+    {
+      "end_ms": 1866540,
+      "source_event_index": 331,
+      "start_ms": 1862460,
+      "text": "不同客户会根据各自的使用场景选择不同规模的神经网络。"
+    },
+    {
+      "end_ms": 1872120,
+      "source_event_index": 332,
+      "start_ms": 1867620,
+      "text": "如果有人拿一个小模型微调一下就能达到满意的效果，"
+    },
+    {
+      "end_ms": 1876560,
+      "source_event_index": 333,
+      "start_ms": 1872120,
+      "text": "他们就会用小模型。但如果有人想做更复杂、更有趣的事情，"
+    },
+    {
+      "end_ms": 1879080,
+      "source_event_index": 334,
+      "start_ms": 1876560,
+      "text": "他们就会用最大的模型。你们要如何防止这些模型"
+    },
+    {
+      "end_ms": 1883460,
+      "source_event_index": 335,
+      "start_ms": 1879080,
+      "text": "沦为同质化商品，各家公司互相压价，"
+    },
+    {
+      "end_ms": 1888260,
+      "source_event_index": 336,
+      "start_ms": 1883460,
+      "text": "直到价格基本跌到 GPU 运行成本的水平？是的，毫无疑问存在一股"
+    },
+    {
+      "end_ms": 1891800,
+      "source_event_index": 337,
+      "start_ms": 1888260,
+      "text": "推动商品化的力量。答案就是你必须不断进步。你必须不断"
+    },
+    {
+      "end_ms": 1896660,
+      "source_event_index": 338,
+      "start_ms": 1891800,
+      "text": "改进模型，不断提出新想法，让我们的模型变得更强、"
+    },
+    {
+      "end_ms": 1903260,
+      "source_event_index": 339,
+      "start_ms": 1896660,
+      "text": "更可靠、更值得信赖，让用户可以信任它的答案。就是这些。"
+    },
+    {
+      "end_ms": 1908480,
+      "source_event_index": 340,
+      "start_ms": 1903260,
+      "text": "是的。但假设到了 2025 年，有人以成本价提供 2024 年的模型，"
+    },
+    {
+      "end_ms": 1913100,
+      "source_event_index": 341,
+      "start_ms": 1908480,
+      "text": "而且它依然相当好用。如果仅仅早一年的旧模型表现甚至更好，"
+    },
+    {
+      "end_ms": 1918560,
+      "source_event_index": 342,
+      "start_ms": 1913100,
+      "text": "人们为什么还要用 2025 年的新模型呢？这里有好几个原因。对某些"
+    },
+    {
+      "end_ms": 1923840,
+      "source_event_index": 343,
+      "start_ms": 1918560,
+      "text": "使用场景来说，情况确实可能如此。但 2025 年的新模型将会驱动那些更"
+    },
+    {
+      "end_ms": 1927920,
+      "source_event_index": 344,
+      "start_ms": 1923840,
+      "text": "有趣的场景。此外还有推理成本的问题：如果你能通过研究，"
+    },
+    {
+      "end_ms": 1937460,
+      "source_event_index": 345,
+      "start_ms": 1927920,
+      "text": "以更低的成本来部署和提供同一个模型，那么不同公司提供同一个模型的成本"
+    },
+    {
+      "end_ms": 1942980,
+      "source_event_index": 346,
+      "start_ms": 1938600,
+      "text": "也是不一样的。我也能想象一定程度的专业化，某些公司可能会"
+    },
+    {
+      "end_ms": 1950900,
+      "source_event_index": 347,
+      "start_ms": 1942980,
+      "text": "专注于特定领域，在该领域比其他公司更强。在我看来，这在某种程度上"
+    },
+    {
+      "end_ms": 1956300,
+      "source_event_index": 348,
+      "start_ms": 1950900,
+      "text": "也是应对商品化的一种方式。随着时间推移，这些不同公司的"
+    },
+    {
+      "end_ms": 1961220,
+      "source_event_index": 349,
+      "start_ms": 1956300,
+      "text": "研究方向是会趋同还是分化？他们会越做越相似，还是会"
+    },
+    {
+      "end_ms": 1965480,
+      "source_event_index": 350,
+      "start_ms": 1961220,
+      "text": "分叉进入不同的领域？我想说在短期内，看起来"
+    },
+    {
+      "end_ms": 1970820,
+      "source_event_index": 351,
+      "start_ms": 1966740,
+      "text": "是趋同的。我预计会出现一种“趋同—分化—再趋同”"
+    },
+    {
+      "end_ms": 1977000,
+      "source_event_index": 352,
+      "start_ms": 1971360,
+      "text": "的模式：在短期工作上大家高度趋同，而在长期工作上会出现一定程度的"
+    },
+    {
+      "end_ms": 1981860,
+      "source_event_index": 353,
+      "start_ms": 1977000,
+      "text": "分化。但一旦某个长期方向开始结出硕果，"
+    },
+    {
+      "end_ms": 1985400,
+      "source_event_index": 354,
+      "start_ms": 1981860,
+      "text": "大家就会再次趋同。明白了。当其中一家找到了"
+    },
+    {
+      "end_ms": 1990200,
+      "source_event_index": 355,
+      "start_ms": 1985400,
+      "text": "最有前景的方向，所有人就会…… 没错。显然现在大家公开发表的"
+    },
+    {
+      "end_ms": 1994220,
+      "source_event_index": 356,
+      "start_ms": 1990200,
+      "text": "论文少了，所以这个有前景的方向需要更长时间才会被其他人重新发现。不过"
+    },
+    {
+      "end_ms": 1997940,
+      "source_event_index": 357,
+      "start_ms": 1994220,
+      "text": "我设想的演变过程就是这样：趋同、分化、再趋同。"
+    },
+    {
+      "end_ms": 2002260,
+      "source_event_index": 358,
+      "start_ms": 1998480,
+      "text": "嗯。我们开头稍微聊到过这一点。随着外国政府"
+    },
+    {
+      "end_ms": 2008860,
+      "source_event_index": 359,
+      "start_ms": 2002260,
+      "text": "了解到这些模型有多强大，你会担心间谍活动或某种形式的"
+    },
+    {
+      "end_ms": 2014740,
+      "source_event_index": 360,
+      "start_ms": 2008860,
+      "text": "攻击，来窃取你们的模型权重，或者滥用这些模型来窥探它们吗？"
+    },
+    {
+      "end_ms": 2025480,
+      "source_event_index": 361,
+      "start_ms": 2014740,
+      "text": "是的，这绝对不能掉以轻心。这是我们竭尽全力去防范的问题，"
+    },
+    {
+      "end_ms": 2028300,
+      "source_event_index": 362,
+      "start_ms": 2025480,
+      "text": "而且对于所有构建这类模型的人来说，这都将是一个难题。"
+    },
+    {
+      "end_ms": 2033460,
+      "source_event_index": 363,
+      "start_ms": 2028300,
+      "text": "你们如何防止权重泄露？靠非常优秀的安全团队。"
+    },
+    {
+      "end_ms": 2044800,
+      "source_event_index": 364,
+      "start_ms": 2035020,
+      "text": "有多少人有权限 SSH 登录到存放权重的机器？"
+    },
+    {
+      "end_ms": 2049480,
+      "source_event_index": 365,
+      "start_ms": 2044800,
+      "text": "我们的安全团队做得非常出色，所以我真的不太"
+    },
+    {
+      "end_ms": 2053920,
+      "source_event_index": 366,
+      "start_ms": 2049480,
+      "text": "担心权重会被泄露。在目前的规模下，你期待这些模型出现哪些"
+    },
+    {
+      "end_ms": 2058600,
+      "source_event_index": 367,
+      "start_ms": 2053920,
+      "text": "涌现特性？有没有什么东西会凭空涌现出来？"
+    },
+    {
+      "end_ms": 2064780,
+      "source_event_index": 368,
+      "start_ms": 2059680,
+      "text": "我确信会出现非常令人惊讶的新特性，我一点也不会意外。而我"
+    },
+    {
+      "end_ms": 2068800,
+      "source_event_index": 369,
+      "start_ms": 2064780,
+      "text": "真正感到兴奋、最希望看到的，是可靠性和可控性。"
+    },
+    {
+      "end_ms": 2074380,
+      "source_event_index": 370,
+      "start_ms": 2068800,
+      "text": "我认为这将会是一类极其重要的涌现特性。如果你拥有了"
+    },
+    {
+      "end_ms": 2079540,
+      "source_event_index": 371,
+      "start_ms": 2074380,
+      "text": "可靠性和可控性，就能帮你解决大量问题。可靠性意味着你可以"
+    },
+    {
+      "end_ms": 2085900,
+      "source_event_index": 372,
+      "start_ms": 2079540,
+      "text": "信任模型的输出，可控性意味着你可以掌控它。我们拭目以待，但如果这些"
+    },
+    {
+      "end_ms": 2089140,
+      "source_event_index": 373,
+      "start_ms": 2085900,
+      "text": "涌现特性真的存在，那将会非常酷。有没有办法提前预测这些特性？"
+    },
+    {
+      "end_ms": 2092320,
+      "source_event_index": 374,
+      "start_ms": 2090220,
+      "text": "比如在这个参数量下会发生什么，在那个参数量下又会发生什么？"
+    },
+    {
+      "end_ms": 2097360,
+      "source_event_index": 375,
+      "start_ms": 2092320,
+      "text": "我认为对某些特定能力做一些预测是可行的，尽管这绝对"
+    },
+    {
+      "end_ms": 2102580,
+      "source_event_index": 376,
+      "start_ms": 2097360,
+      "text": "不简单，而且至少在今天还做不到极其精细的预测。但在这方面"
+    },
+    {
+      "end_ms": 2109240,
+      "source_event_index": 377,
+      "start_ms": 2102580,
+      "text": "做得更好非常重要。任何对此感兴趣且有研究思路的人，"
+    },
+    {
+      "end_ms": 2114100,
+      "source_event_index": 378,
+      "start_ms": 2109240,
+      "text": "在这方面都可以做出极具价值的贡献。你对缩放定律（scaling laws）有多看重？"
+    },
+    {
+      "end_ms": 2119440,
+      "source_event_index": 379,
+      "start_ms": 2114820,
+      "text": "有论文说，需要再增加这么多数量级的规模才能把所有推理能力"
+    },
+    {
+      "end_ms": 2122920,
+      "source_event_index": 380,
+      "start_ms": 2119440,
+      "text": "都激发出来。你很看重这种说法吗，还是认为它在某个点会失效？"
+    },
+    {
+      "end_ms": 2131080,
+      "source_event_index": 381,
+      "start_ms": 2123580,
+      "text": "关键在于，缩放定律告诉你的是下一个词预测准确率的对数"
+    },
+    {
+      "end_ms": 2136360,
+      "source_event_index": 382,
+      "start_ms": 2131080,
+      "text": "会如何变化，对吧？把下一个词预测准确率与推理能力"
+    },
+    {
+      "end_ms": 2144700,
+      "source_event_index": 383,
+      "start_ms": 2137020,
+      "text": "关联起来，是一个完全独立的挑战。我确实相信两者之间存在关联，但这种关联很复杂。"
+    },
+    {
+      "end_ms": 2150640,
+      "source_event_index": 384,
+      "start_ms": 2145420,
+      "text": "而且我们可能会发现，还有其他方法能让我们用单位投入换取更强的推理能力。"
+    },
+    {
+      "end_ms": 2157540,
+      "source_event_index": 385,
+      "start_ms": 2154960,
+      "text": "你刚才提到了推理 token，我认为它们会很有帮助。"
+    },
+    {
+      "end_ms": 2167920,
+      "source_event_index": 386,
+      "start_ms": 2160060,
+      "text": "可能还有一些其他方法也能派上用场。你们有没有考虑直接雇人来"
+    },
+    {
+      "end_ms": 2171760,
+      "source_event_index": 387,
+      "start_ms": 2167920,
+      "text": "为你们生成 token？还是说全部都来自互联网上已经存在的内容？"
+    },
+    {
+      "end_ms": 2178240,
+      "source_event_index": 388,
+      "start_ms": 2171760,
+      "text": "我认为依靠人类来教导我们的模型如何做事，尤其是确保它们"
+    },
+    {
+      "end_ms": 2182920,
+      "source_event_index": 389,
+      "start_ms": 2178240,
+      "text": "行为得当、不编造虚假信息，是一件极其合理的做法。"
+    },
+    {
+      "end_ms": 2187240,
+      "source_event_index": 390,
+      "start_ms": 2183760,
+      "text": "你不觉得奇怪吗——我们恰好在拥有 Transformer 的同一时间点，"
+    },
+    {
+      "end_ms": 2192100,
+      "source_event_index": 391,
+      "start_ms": 2187240,
+      "text": "拥有了所需的数据，又恰好在同一时间点拥有了这些 GPU？"
+    },
+    {
+      "end_ms": 2194680,
+      "source_event_index": 392,
+      "start_ms": 2192100,
+      "text": "所有这些事情同时发生，你觉得奇怪吗，还是你不这么看？"
+    },
+    {
+      "end_ms": 2201880,
+      "source_event_index": 393,
+      "start_ms": 2195760,
+      "text": "这确实是一个很有意思的局面。我想说，"
+    },
+    {
+      "end_ms": 2208240,
+      "source_event_index": 394,
+      "start_ms": 2202660,
+      "text": "在某种程度上它既奇怪，又没那么奇怪。为什么没那么奇怪呢？"
+    },
+    {
+      "end_ms": 2214540,
+      "source_event_index": 395,
+      "start_ms": 2208240,
+      "text": "数据存在、GPU 存在、Transformer 存在，这三者背后的驱动力是什么？"
+    },
+    {
+      "end_ms": 2220900,
+      "source_event_index": 396,
+      "start_ms": 2217120,
+      "text": "数据之所以存在，是因为计算机变得更好、更便宜，我们有了越来越小的"
+    },
+    {
+      "end_ms": 2224440,
+      "source_event_index": 397,
+      "start_ms": 2220900,
+      "text": "晶体管。于是到了某个节点，突然之间，"
+    },
+    {
+      "end_ms": 2227500,
+      "source_event_index": 398,
+      "start_ms": 2224440,
+      "text": "人人拥有一台个人电脑在经济上变得可行。一旦人人都有了个人电脑，"
+    },
+    {
+      "end_ms": 2231100,
+      "source_event_index": 399,
+      "start_ms": 2227500,
+      "text": "大家就会非常想把它们连入网络，于是就有了互联网。一旦有了互联网，"
+    },
+    {
+      "end_ms": 2236380,
+      "source_event_index": 400,
+      "start_ms": 2231100,
+      "text": "海量的数据就突然涌现出来。与此同时，GPU 也在同步进步，"
+    },
+    {
+      "end_ms": 2240400,
+      "source_event_index": 401,
+      "start_ms": 2236380,
+      "text": "因为晶体管越来越小，人们一直在寻找能用它们来做什么。"
+    },
+    {
+      "end_ms": 2246280,
+      "source_event_index": 402,
+      "start_ms": 2240940,
+      "text": "结果发现游戏是一个很好的应用场景。后来到了某个时候，英伟达说：“我可以把"
+    },
+    {
+      "end_ms": 2253960,
+      "source_event_index": 403,
+      "start_ms": 2246280,
+      "text": "游戏 GPU 改造成通用 GPU 计算设备，也许会有人觉得"
+    },
+    {
+      "end_ms": 2261340,
+      "source_event_index": 404,
+      "start_ms": 2254560,
+      "text": "它有用。”结果发现它非常适合神经网络。当然，也完全有可能"
+    },
+    {
+      "end_ms": 2267640,
+      "source_event_index": 405,
+      "start_ms": 2261880,
+      "text": "GPU 晚出现五年或十年。假如游戏从来不是"
+    },
+    {
+      "end_ms": 2271120,
+      "source_event_index": 406,
+      "start_ms": 2267640,
+      "text": "一回事——虽然很难想象没有游戏的世界意味着什么——"
+    },
+    {
+      "end_ms": 2277840,
+      "source_event_index": 407,
+      "start_ms": 2272440,
+      "text": "但也许存在一个反事实世界，GPU 比数据晚到五年，"
+    },
+    {
+      "end_ms": 2283720,
+      "source_event_index": 408,
+      "start_ms": 2277840,
+      "text": "或者比数据早到五年，在那种情况下，一切或许就不会像现在这样"
+    },
+    {
+      "end_ms": 2289480,
+      "source_event_index": 409,
+      "start_ms": 2284320,
+      "text": "水到渠成。但这就是我心中的图景：所有这些维度上的进步"
+    },
+    {
+      "end_ms": 2296860,
+      "source_event_index": 410,
+      "start_ms": 2289480,
+      "text": "都是紧密交织在一起的，这并非巧合。你无法随意挑选"
+    },
+    {
+      "end_ms": 2302560,
+      "source_event_index": 411,
+      "start_ms": 2296860,
+      "text": "只在哪个维度上取得进步。这种进步有多大的必然性？"
+    },
+    {
+      "end_ms": 2308380,
+      "source_event_index": 412,
+      "start_ms": 2303340,
+      "text": "假设你、Geoffrey Hinton 和其他几位先驱从未出生，"
+    },
+    {
+      "end_ms": 2311560,
+      "source_event_index": 413,
+      "start_ms": 2308380,
+      "text": "深度学习革命还会大约在同一时间发生吗？会被推迟多久？"
+    },
+    {
+      "end_ms": 2314800,
+      "source_event_index": 414,
+      "start_ms": 2312280,
+      "text": "也许会有一点延迟。大概推迟一年左右吧？"
+    },
+    {
+      "end_ms": 2317260,
+      "source_event_index": 415,
+      "start_ms": 2314800,
+      "text": "真的吗？就只有一年？这其实很难"
+    },
+    {
+      "end_ms": 2322960,
+      "source_event_index": 416,
+      "start_ms": 2317260,
+      "text": "判断。我不太敢给出更长的估计，因为 GPU 会不断进步，"
+    },
+    {
+      "end_ms": 2331960,
+      "source_event_index": 417,
+      "start_ms": 2325900,
+      "text": "我无法想象会没有人发现它。因为还有另一点：假设"
+    },
+    {
+      "end_ms": 2336760,
+      "source_event_index": 418,
+      "start_ms": 2331960,
+      "text": "当时没人做这件事，但计算机仍在不断变得更快更好，训练这些神经网络会变得"
+    },
+    {
+      "end_ms": 2342340,
+      "source_event_index": 419,
+      "start_ms": 2336760,
+      "text": "越来越容易，因为你有了更大的 GPU，所以训练一个神经网络所需的工程量更小了，"
+    },
+    {
+      "end_ms": 2346600,
+      "source_event_index": 420,
+      "start_ms": 2342340,
+      "text": "你甚至不需要把代码优化得那么极致。ImageNet 数据集刚出来时，"
+    },
+    {
+      "end_ms": 2351100,
+      "source_event_index": 421,
+      "start_ms": 2346600,
+      "text": "体量非常庞大，使用起来极其困难。现在想象你等上几年，"
+    },
+    {
+      "end_ms": 2358420,
+      "source_event_index": 422,
+      "start_ms": 2351100,
+      "text": "它就变得很容易下载，人们随手就能拿来折腾。所以我的猜测是"
+    },
+    {
+      "end_ms": 2364900,
+      "source_event_index": 423,
+      "start_ms": 2358420,
+      "text": "最多也就推迟屈指可数的几年。不过我也不敢把话说得太长。"
+    },
+    {
+      "end_ms": 2373780,
+      "source_event_index": 424,
+      "start_ms": 2366160,
+      "text": "毕竟没法重演历史，你无从知晓。我们再回到对齐的话题。作为"
+    },
+    {
+      "end_ms": 2377800,
+      "source_event_index": 425,
+      "start_ms": 2373780,
+      "text": "一个深度理解这些模型的人，凭你的直觉，对齐会有多难？"
+    },
+    {
+      "end_ms": 2385120,
+      "source_event_index": 426,
+      "start_ms": 2379840,
+      "text": "在当前的能力水平下，我们已经有一套相当不错的对齐思路。"
+    },
+    {
+      "end_ms": 2390220,
+      "source_event_index": 427,
+      "start_ms": 2385120,
+      "text": "但我绝不会低估对齐那些真正比我们更聪明、"
+    },
+    {
+      "end_ms": 2397360,
+      "source_event_index": 428,
+      "start_ms": 2390220,
+      "text": "甚至有能力伪装自身意图的模型有多困难。这是我们需要"
+    },
+    {
+      "end_ms": 2407620,
+      "source_event_index": 429,
+      "start_ms": 2399520,
+      "text": "深入思考并开展研究的问题。学术界的研究者经常问我，他们在哪个领域"
+    },
+    {
+      "end_ms": 2413320,
+      "source_event_index": 430,
+      "start_ms": 2407620,
+      "text": "最能做出贡献。而对齐研究正是学术界研究者可以做出"
+    },
+    {
+      "end_ms": 2417220,
+      "source_event_index": 431,
+      "start_ms": 2413860,
+      "text": "非常有意义的贡献的领域之一。除此之外，你认为学术界"
+    },
+    {
+      "end_ms": 2419980,
+      "source_event_index": 432,
+      "start_ms": 2417220,
+      "text": "还能在模型实际能力方面提出重要洞察吗？还是说到了现在这个阶段，"
+    },
+    {
+      "end_ms": 2423280,
+      "source_event_index": 433,
+      "start_ms": 2419980,
+      "text": "这已经完全是企业的事了？企业将会把这些能力变成现实，"
+    },
+    {
+      "end_ms": 2429760,
+      "source_event_index": 434,
+      "start_ms": 2423820,
+      "text": "但学术研究完全有可能提出那些重要洞察。出于某种原因，这似乎"
+    },
+    {
+      "end_ms": 2432820,
+      "source_event_index": 435,
+      "start_ms": 2429760,
+      "text": "现在发生得没那么多，但我并不认为学术界有什么"
+    },
+    {
+      "end_ms": 2440080,
+      "source_event_index": 436,
+      "start_ms": 2434500,
+      "text": "本质上的缺陷。并不是学术界做不到，也许他们只是没有"
+    },
+    {
+      "end_ms": 2446380,
+      "source_event_index": 437,
+      "start_ms": 2440080,
+      "text": "在思考最切中要害的问题，因为身处企业内部可能更容易看清"
+    },
+    {
+      "end_ms": 2450520,
+      "source_event_index": 438,
+      "start_ms": 2446380,
+      "text": "当下真正需要做什么。明白了。但还是有可能"
+    },
+    {
+      "end_ms": 2453400,
+      "source_event_index": 439,
+      "start_ms": 2450520,
+      "text": "有学者突然灵光一闪…… 我完全相信有这种可能。我怎么"
+    },
+    {
+      "end_ms": 2457660,
+      "source_event_index": 440,
+      "start_ms": 2453400,
+      "text": "会排除这种可能性呢？这些语言模型会通过哪些具体步骤，"
+    },
+    {
+      "end_ms": 2464080,
+      "source_event_index": 441,
+      "start_ms": 2458560,
+      "text": "开始真正影响“原子世界”，而不仅仅是“比特世界”？"
+    },
+    {
+      "end_ms": 2470140,
+      "source_event_index": 442,
+      "start_ms": 2465940,
+      "text": "我不认为比特世界和原子世界之间有一道泾渭分明的界线。"
+    },
+    {
+      "end_ms": 2475960,
+      "source_event_index": 443,
+      "start_ms": 2470140,
+      "text": "假设神经网络告诉你：“嘿，有件事你应该去做，它会"
+    },
+    {
+      "end_ms": 2480160,
+      "source_event_index": 444,
+      "start_ms": 2475960,
+      "text": "改善你的生活，但你需要按某种方式重新布置一下你的公寓。”于是你"
+    },
+    {
+      "end_ms": 2485500,
+      "source_event_index": 445,
+      "start_ms": 2480160,
+      "text": "照做了，重新布置了公寓。这时神经网络就已经影响了原子世界。"
+    },
+    {
+      "end_ms": 2490600,
+      "source_event_index": 446,
+      "start_ms": 2487060,
+      "text": "有道理。你认为要达到超人级 AI，还需要一两个像"
+    },
+    {
+      "end_ms": 2496000,
+      "source_event_index": 447,
+      "start_ms": 2490600,
+      "text": "Transformer 那样重大的突破吗？还是说我们其实已经把核心洞察"
+    },
+    {
+      "end_ms": 2499060,
+      "source_event_index": 448,
+      "start_ms": 2496000,
+      "text": "写在某本教科书里了，只需要把它们实现并串联起来？"
+    },
+    {
+      "end_ms": 2506680,
+      "source_event_index": 449,
+      "start_ms": 2500440,
+      "text": "我其实并不觉得这两种情况有那么大区别，让我解释一下为什么。过去"
+    },
+    {
+      "end_ms": 2515320,
+      "source_event_index": 450,
+      "start_ms": 2506680,
+      "text": "取得进步的一种方式就是，我们终于理解了某个东西其实一直都具备"
+    },
+    {
+      "end_ms": 2523300,
+      "source_event_index": 451,
+      "start_ms": 2517900,
+      "text": "某种理想的特性，只是我们以前没意识到。这算突破吗？你可以说是，"
+    },
+    {
+      "end_ms": 2526960,
+      "source_event_index": 452,
+      "start_ms": 2523300,
+      "text": "它确实是。这算实现书本里已有的东西吗？也可以说是。"
+    },
+    {
+      "end_ms": 2533740,
+      "source_event_index": 453,
+      "start_ms": 2528520,
+      "text": "我的感觉是，这类进展很可能会再发生几次。但事后回看，"
+    },
+    {
+      "end_ms": 2538300,
+      "source_event_index": 454,
+      "start_ms": 2533740,
+      "text": "它并不会给人一种“惊天突破”的感觉。大家都会说：“哦，那当然了，这完全"
+    },
+    {
+      "end_ms": 2544300,
+      "source_event_index": 455,
+      "start_ms": 2538300,
+      "text": "显而易见，这样那样做本来就能行。”之所以大家总把 Transformer"
+    },
+    {
+      "end_ms": 2548740,
+      "source_event_index": 456,
+      "start_ms": 2544300,
+      "text": "当作一个标志性的重大进展，是因为它属于那种对几乎所有人来说都并不显而易见的"
+    },
+    {
+      "end_ms": 2555880,
+      "source_event_index": 457,
+      "start_ms": 2548740,
+      "text": "东西，所以人们可以说那是他们之前不知道的。想想深度学习最"
+    },
+    {
+      "end_ms": 2560860,
+      "source_event_index": 458,
+      "start_ms": 2555880,
+      "text": "根本的突破吧：一个用反向传播训练的大型神经网络可以做"
+    },
+    {
+      "end_ms": 2566560,
+      "source_event_index": 459,
+      "start_ms": 2560860,
+      "text": "很多事。它的新意在哪里？不在神经网络，也不在反向传播。"
+    },
+    {
+      "end_ms": 2574180,
+      "source_event_index": 460,
+      "start_ms": 2569980,
+      "text": "但它毫无疑问是一次巨大的观念突破，因为在很长一段时间里，"
+    },
+    {
+      "end_ms": 2578500,
+      "source_event_index": 461,
+      "start_ms": 2574180,
+      "text": "人们就是没看出来。而现在大家都看明白了，每个人又都会说：“嗯，"
+    },
+    {
+      "end_ms": 2582640,
+      "source_event_index": 462,
+      "start_ms": 2578500,
+      "text": "那当然，这太显然了，大型神经网络嘛，谁都知道它们能做到。”"
+    },
+    {
+      "end_ms": 2586060,
+      "source_event_index": 463,
+      "start_ms": 2582640,
+      "text": "你对你前导师新提出的前向-前向算法有什么看法？"
+    },
+    {
+      "end_ms": 2593800,
+      "source_event_index": 464,
+      "start_ms": 2586840,
+      "text": "我认为这是在尝试不用反向传播来训练神经网络。"
+    },
+    {
+      "end_ms": 2600460,
+      "source_event_index": 465,
+      "start_ms": 2594880,
+      "text": "如果你的出发点是试图理解大脑是如何学习神经元连接的，"
+    },
+    {
+      "end_ms": 2606400,
+      "source_event_index": 466,
+      "start_ms": 2600460,
+      "text": "那么这会格外有意思。原因在于，据我所知，"
+    },
+    {
+      "end_ms": 2611380,
+      "source_event_index": 467,
+      "start_ms": 2607180,
+      "text": "神经科学家非常确信大脑无法实现"
+    },
+    {
+      "end_ms": 2615580,
+      "source_event_index": 468,
+      "start_ms": 2611380,
+      "text": "反向传播，因为突触中的信号只能单向传递。"
+    },
+    {
+      "end_ms": 2620620,
+      "source_event_index": 469,
+      "start_ms": 2616660,
+      "text": "所以如果你出于神经科学的动机，想问：“好吧，"
+    },
+    {
+      "end_ms": 2629740,
+      "source_event_index": 470,
+      "start_ms": 2622120,
+      "text": "我该怎么设计一种算法，在不使用反向传播的前提下，尽量逼近反向传播的优良特性？”"
+    },
+    {
+      "end_ms": 2636280,
+      "source_event_index": 471,
+      "start_ms": 2630880,
+      "text": "这就是前向-前向算法试图做的事。但是，"
+    },
+    {
+      "end_ms": 2640360,
+      "source_event_index": 472,
+      "start_ms": 2636280,
+      "text": "如果你只是想从工程上打造一个好用的系统，那就没有任何理由不用反向传播。"
+    },
+    {
+      "end_ms": 2646960,
+      "source_event_index": 473,
+      "start_ms": 2643060,
+      "text": "它是唯一的算法。我听你在不同场合"
+    },
+    {
+      "end_ms": 2653140,
+      "source_event_index": 474,
+      "start_ms": 2646960,
+      "text": "都谈到过，把人类当作 AGI 可以存在的现成案例，"
+    },
+    {
+      "end_ms": 2660760,
+      "source_event_index": 475,
+      "start_ms": 2654280,
+      "text": "那么到什么阶段，你会不再那么看重这个类比，不再觉得在研究中需要去"
+    },
+    {
+      "end_ms": 2663940,
+      "source_event_index": 476,
+      "start_ms": 2660760,
+      "text": "追随它？因为它对你来说是一种重要的存在性证明。"
+    },
+    {
+      "end_ms": 2669880,
+      "source_event_index": 477,
+      "start_ms": 2665620,
+      "text": "到什么阶段，我才会不再把人类视为智能的存在性证明？"
+    },
+    {
+      "end_ms": 2677500,
+      "source_event_index": 478,
+      "start_ms": 2669880,
+      "text": "或者不再把它当作在模型中追求智能时想要效仿的范例。"
+    },
+    {
+      "end_ms": 2684760,
+      "source_event_index": 479,
+      "start_ms": 2677500,
+      "text": "我认为从人类身上获得启发是好事，从大脑中获得启发也是好事。不过，"
+    },
+    {
+      "end_ms": 2690340,
+      "source_event_index": 480,
+      "start_ms": 2684760,
+      "text": "正确地从人类和大脑中获得启发是一门艺术，因为人们很容易抓住"
+    },
+    {
+      "end_ms": 2698800,
+      "source_event_index": 481,
+      "start_ms": 2690340,
+      "text": "人类或大脑中某个非本质的特征不放。许多试图从人类和大脑中"
+    },
+    {
+      "end_ms": 2703060,
+      "source_event_index": 482,
+      "start_ms": 2698800,
+      "text": "汲取灵感的学者，常常会陷得太具体。人们往往会过于纠结："
+    },
+    {
+      "end_ms": 2707800,
+      "source_event_index": 483,
+      "start_ms": 2703060,
+      "text": "“好，我们该遵循哪种认知科学模型？”但与此同时，想想"
+    },
+    {
+      "end_ms": 2712900,
+      "source_event_index": 484,
+      "start_ms": 2707800,
+      "text": "神经网络本身和人工神经元的概念吧，它们同样是受大脑启发而来的，"
+    },
+    {
+      "end_ms": 2719500,
+      "source_event_index": 485,
+      "start_ms": 2712900,
+      "text": "结果却结出了极其丰硕的果实。那怎么把握这个尺度呢？人类的哪些行为"
+    },
+    {
+      "end_ms": 2724060,
+      "source_event_index": 486,
+      "start_ms": 2719500,
+      "text": "是本质的，让你觉得“这证明了它是可行的”？"
+    },
+    {
+      "end_ms": 2730180,
+      "source_event_index": 487,
+      "start_ms": 2724060,
+      "text": "又有哪些是非本质的——不，这其实只是某种更基础机制的涌现现象，"
+    },
+    {
+      "end_ms": 2736000,
+      "source_event_index": 488,
+      "start_ms": 2731800,
+      "text": "我们只需要专注于把自己的基础打牢就行？"
+    },
+    {
+      "end_ms": 2747880,
+      "source_event_index": 489,
+      "start_ms": 2743500,
+      "text": "我们可以、也应该从人类智能中汲取灵感，但必须慎之又慎。"
+    },
+    {
+      "end_ms": 2753100,
+      "source_event_index": 490,
+      "start_ms": 2747880,
+      "text": "最后一个问题。在你身上，为什么“最早投身深度学习革命”"
+    },
+    {
+      "end_ms": 2756640,
+      "source_event_index": 491,
+      "start_ms": 2753100,
+      "text": "与“如今依然是最顶尖的研究者之一”之间有如此强的相关性？人们本以为"
+    },
+    {
+      "end_ms": 2759880,
+      "source_event_index": 492,
+      "start_ms": 2756640,
+      "text": "这两件事未必有那么强的关联。为什么会有这种相关性？"
+    },
+    {
+      "end_ms": 2768220,
+      "source_event_index": 493,
+      "start_ms": 2759880,
+      "text": "我觉得这两件事并没有那么强的相关性。老实说，这个问题很难回答。我只是"
+    },
+    {
+      "end_ms": 2774760,
+      "source_event_index": 494,
+      "start_ms": 2770620,
+      "text": "一直非常努力地尝试，而到目前为止，这恰好足够了。"
+    },
+    {
+      "end_ms": 2778180,
+      "source_event_index": 495,
+      "start_ms": 2774760,
+      "text": "所以靠的是坚持不懈。这是必要条件，但不是"
+    },
+    {
+      "end_ms": 2782320,
+      "source_event_index": 496,
+      "start_ms": 2778180,
+      "text": "充分条件。要想真正把一件事搞明白，需要很多因素汇集在一起。"
+    },
+    {
+      "end_ms": 2789580,
+      "source_event_index": 497,
+      "start_ms": 2782320,
+      "text": "你必须全力以赴，同时也必须拥有看待问题的正确视角。"
+    },
+    {
+      "end_ms": 2794920,
+      "source_event_index": 498,
+      "start_ms": 2789580,
+      "text": "这个问题真的很难给出一个特别有深度的答案。"
+    },
+    {
+      "end_ms": 2800800,
+      "source_event_index": 499,
+      "start_ms": 2797020,
+      "text": "Ilya，能采访你真是莫大的荣幸。非常感谢你做客《Lunar Society》播客，也非常感谢"
+    },
+    {
+      "end_ms": 2804580,
+      "source_event_index": 500,
+      "start_ms": 2800800,
+      "text": "你邀请我们来到你们的办公室。谢谢。嗯，我聊得很开心，非常感谢。"
+    }
+  ],
+  "source_language": "en",
+  "source_payload_sha256": "abad55d14252188d46b5eb7910caeaccdf642bcbb873ea34fc60c346a0a684a6",
+  "source_transcript_sha256": "c42c16187a773274d504273343137d8b1e8632a51a74a5a58578e3bd23d53744",
+  "status": "machine"
+}
