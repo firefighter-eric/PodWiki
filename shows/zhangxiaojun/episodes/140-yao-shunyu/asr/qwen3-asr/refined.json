@@ -11,7 +11,7 @@
   },
   "rendered_transcript": {
     "path": "shows/zhangxiaojun/episodes/140-yao-shunyu/asr/qwen3-asr/transcript.zh-CN.md",
-    "sha256": "e03d99a5c268b71c5749c7263e90eded038d35c2972b7e23d653028c87f0e9e4"
+    "sha256": "d5863c18907701cd8749d2a64659d51facdf101d728f7ff00646500c440e478a"
   },
   "generated_at": "2026-08-06T04:02:32.189252Z",
   "statistics": {
@@ -24,7 +24,7 @@
     {
       "start": 9.2,
       "end": 10.56,
-      "text": "Hello，大家好，我是小俊。",
+      "text": "Hello，大家好，我是小珺。",
       "source_segment_indexes": [
         0
       ],
@@ -22709,7 +22709,7 @@
     {
       "start": 9.2,
       "end": 43.2,
-      "text": "Hello，大家好，我是小俊。今天我们的嘉宾是Google Deep Mind研究员姚舜宇。硅谷有两个很有名的姚舜宇，一个之前在OpenAI跳槽去了腾讯，出任腾讯的首席AI科学家，他之前也来过我们节目。那今天我邀请的是另一位姚舜宇，他此前在Anthropic，现在在Google Deep Minds。我们从近期一系列的模型巨变开始聊起。那接下来就是我对舜宇的访谈。Anthropic作为一个公司来说，它能够实行这种就是比较top down的机制，嗯，是一个很独特的事儿。",
+      "text": "Hello，大家好，我是小珺。今天我们的嘉宾是Google Deep Mind研究员姚舜宇。硅谷有两个很有名的姚舜宇，一个之前在OpenAI跳槽去了腾讯，出任腾讯的首席AI科学家，他之前也来过我们节目。那今天我邀请的是另一位姚舜宇，他此前在Anthropic，现在在Google Deep Minds。我们从近期一系列的模型巨变开始聊起。那接下来就是我对舜宇的访谈。Anthropic作为一个公司来说，它能够实行这种就是比较top down的机制，嗯，是一个很独特的事儿。",
       "refined_segment_indexes": [
         0,
         1,
@@ -28120,5 +28120,25 @@
         2060
       ]
     }
-  ]
+  ],
+  "corrections": {
+    "status": "applied",
+    "map_path": "shows/zhangxiaojun/episodes/140-yao-shunyu/asr/corrections.json",
+    "map_sha256": "444feef81e46c624a09407eb2bfa908b0c8cd66984aeeef4519f994f795e4350",
+    "schema_version": 1,
+    "version": "transcript-corrections-2026-12",
+    "input_asr_sha256": "d66b0b6c9cb7000e82851b311f9fcdf2e07b35ade31bb0b0d26c003125114c52",
+    "rules": [
+      {
+        "id": "correct-segment-001",
+        "match": "Hello，大家好，我是小俊。",
+        "replacement": "Hello，大家好，我是小珺。",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      }
+    ],
+    "total_hits": 1
+  }
 }

@@ -45,13 +45,28 @@
   },
   "rendered_transcript": {
     "path": "shows/zhangxiaojun/episodes/xiaoyuzhou-6a69b07eb581962ce2bd4d97-liu-ziming/asr/qwen3-asr/transcript.zh-CN.md",
-    "sha256": "32dbff7e35bfa20032d0223e686997ac6d9287d54632deebb01140f9360a7a83"
+    "sha256": "f43d1ff72f62042680d5c4cda4a9b29b99ee95389e7064e30df4e7596073f1d6"
   },
   "generated_at": "2026-11-09T02:00:52.551519Z",
   "corrections": {
-    "status": "none",
-    "rules": [],
-    "total_hits": 0
+    "status": "applied",
+    "map_path": "shows/zhangxiaojun/episodes/xiaoyuzhou-6a69b07eb581962ce2bd4d97-liu-ziming/asr/corrections.json",
+    "map_sha256": "25c01a4fb18843310f0e9f862ac82c4f4f925a3ee9839b880c9e5952ef17813b",
+    "schema_version": 1,
+    "version": "transcript-corrections-2026-12",
+    "input_asr_sha256": "06348cd3ce87f549eea62cffd752acfe6d63e96156ba441a037a2e339568523e",
+    "rules": [
+      {
+        "id": "correct-segment-001",
+        "match": "Hello，大家好，我是小俊。",
+        "replacement": "Hello，大家好，我是小珺。",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      }
+    ],
+    "total_hits": 1
   },
   "statistics": {
     "source_segments": 880,
@@ -63,7 +78,7 @@
     {
       "start": 0.72,
       "end": 5.44,
-      "text": "Hello，大家好，我是小俊。",
+      "text": "Hello，大家好，我是小珺。",
       "source_segment_indexes": [
         0
       ],
@@ -9745,7 +9760,7 @@
     {
       "start": 0.72,
       "end": 34.16,
-      "text": "Hello，大家好，我是小俊。我们此前访谈过谢赛宁、洪乐彤，他们分别是来自于欧洲和美国的New Lab。但是今天的这个现象已经不止于海外。二零二六年，中国也涌现了一批新型实验室。这些有研究背景的老师或者学生正在成为一级市场的新宠儿。他们普遍很年轻，有名校科研背景，第一次创业，在还没有产品的时候就能以估值数亿美金融资。",
+      "text": "Hello，大家好，我是小珺。我们此前访谈过谢赛宁、洪乐彤，他们分别是来自于欧洲和美国的New Lab。但是今天的这个现象已经不止于海外。二零二六年，中国也涌现了一批新型实验室。这些有研究背景的老师或者学生正在成为一级市场的新宠儿。他们普遍很年轻，有名校科研背景，第一次创业，在还没有产品的时候就能以估值数亿美金融资。",
       "refined_segment_indexes": [
         0,
         1,

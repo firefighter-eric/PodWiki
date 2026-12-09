@@ -1,4 +1,42 @@
 {
+  "corrections": {
+    "input_asr_sha256": "a50451d1e6f4a5a171922c15ab27843f83b0e2572b2ed5bff91aa67bf1100d08",
+    "map_path": "shows/zhangxiaojun/episodes/152-sun-yutao/asr/corrections.json",
+    "map_sha256": "7270b53a6bdeee7723fe1477ae668262ba6820f7089adf4d1c43970908b1cea2",
+    "rules": [
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "correct-segment-001",
+        "match": "我觉得KIMI有一个特点是所有人好像都不怕杨志林吧",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "replacement": "我觉得KIMI有一个特点是所有人好像都不怕杨植麟吧"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "correct-segment-002",
+        "match": "因为杨志林喜欢说有概率的非共识",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "replacement": "因为杨植麟喜欢说有概率的非共识"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "correct-segment-003",
+        "match": "我是小俊",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "replacement": "我是小珺"
+      }
+    ],
+    "schema_version": 1,
+    "status": "applied",
+    "total_hits": 3,
+    "version": "transcript-corrections-2026-12"
+  },
   "generated_at": "2026-08-26T17:51:10.826595Z",
   "kind": "podwiki-bilibili-subtitle-refined",
   "quality": {
@@ -11,7 +49,7 @@
   },
   "rendered_transcript": {
     "path": "shows/zhangxiaojun/episodes/152-sun-yutao/asr/bilibili-subtitles/transcript.zh-CN.md",
-    "sha256": "10f92f3e94fa035b66dbd455848b264bfee44bd1697b8a03892f6350aaf94f5c"
+    "sha256": "60e120450f75a2b49edd57cce1f04983a3e614f50f9b7be8e3103f09e2653ac4"
   },
   "schema_version": 1,
   "segments": [
@@ -34,7 +72,7 @@
       "sid": 3,
       "source_segment_index": 2,
       "start_ms": 4540,
-      "text": "我是小俊"
+      "text": "我是小珺"
     },
     {
       "end_ms": 7980,
@@ -20992,7 +21030,7 @@
       "sid": 2997,
       "source_segment_index": 2996,
       "start_ms": 6941130,
-      "text": "因为杨志林喜欢说有概率的非共识"
+      "text": "因为杨植麟喜欢说有概率的非共识"
     },
     {
       "end_ms": 6947200,
@@ -22133,7 +22171,7 @@
       "sid": 3160,
       "source_segment_index": 3159,
       "start_ms": 7261590,
-      "text": "我觉得KIMI有一个特点是所有人好像都不怕杨志林吧"
+      "text": "我觉得KIMI有一个特点是所有人好像都不怕杨植麟吧"
     },
     {
       "end_ms": 7266910,

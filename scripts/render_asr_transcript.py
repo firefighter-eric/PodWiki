@@ -94,7 +94,18 @@ def clean_text(
     text = re.sub(r"\uFFFDN?", "", str(value or ""))
     text = re.sub(r"\s+", " ", text).strip()
 
-    for rule in correction_rules:
+    text = apply_text_corrections(text, correction_rules, correction_hits)
+    text = re.sub(r"\s+([，。！？；：、])", r"\1", text)
+    text = re.sub(r"([，。！？；：、])\s+", r"\1", text)
+    return text.strip()
+
+
+def apply_text_corrections(
+    text: str,
+    rules: tuple[CorrectionRule, ...],
+    hits: dict[str, int] | None,
+) -> str:
+    for rule in rules:
         if rule.case_sensitive:
             count = text.count(rule.match)
             text = text.replace(rule.match, rule.replacement)
@@ -110,12 +121,9 @@ def clean_text(
                 text,
                 flags=re.IGNORECASE,
             )
-        if correction_hits is not None and count:
-            correction_hits[rule.rule_id] += count
-
-    text = re.sub(r"\s+([，。！？；：、])", r"\1", text)
-    text = re.sub(r"([，。！？；：、])\s+", r"\1", text)
-    return text.strip()
+        if hits is not None and count:
+            hits[rule.rule_id] += count
+    return text
 
 
 def normalized(text: str) -> str:

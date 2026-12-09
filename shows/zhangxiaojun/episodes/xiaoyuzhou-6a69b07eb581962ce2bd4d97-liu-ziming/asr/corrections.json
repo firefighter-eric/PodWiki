@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "version": "transcript-corrections-2026-12",
+  "episode_id": "zhangxiaojun:xiaoyuzhou-6a69b07eb581962ce2bd4d97",
+  "input_asr_sha256": "06348cd3ce87f549eea62cffd752acfe6d63e96156ba441a037a2e339568523e",
+  "rules": [
+    {
+      "id": "correct-segment-001",
+      "match": "Hello，大家好，我是小俊。",
+      "replacement": "Hello，大家好，我是小珺。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    }
+  ]
+}

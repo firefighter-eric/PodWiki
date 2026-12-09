@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "version": "transcript-corrections-2026-12",
+  "episode_id": "sv101:246",
+  "input_asr_sha256": "79c649897416107d30b8922e4cac17f689d223228f17e2e847a7bc1ea07a72fb",
+  "rules": [
+    {
+      "id": "correct-segment-001",
+      "match": "所以K三这个时候发布，像DeepSeek V1当年一样，有着非常非常多的话题，然后大家也对Kimi这个公司非常有兴趣，包括杨志林之前的一些观点非常有兴趣，所以这些加起来就是K三之所以这次在硅谷取得这么大关注的一个原因。",
+      "replacement": "所以K三这个时候发布，像DeepSeek V1当年一样，有着非常非常多的话题，然后大家也对Kimi这个公司非常有兴趣，包括杨植麟之前的一些观点非常有兴趣，所以这些加起来就是K三之所以这次在硅谷取得这么大关注的一个原因。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    }
+  ]
+}

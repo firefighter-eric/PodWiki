@@ -1,4 +1,24 @@
 {
+  "corrections": {
+    "input_asr_sha256": "b5762ee6ae74fe72d979e8a9e20d430fb30d81631108ae5384fb29b4fd9f1d0c",
+    "map_path": "shows/latetalk/episodes/188-liu-yilun-todd/asr/corrections.json",
+    "map_sha256": "9d2ad78d4588e78452e09bb0ea3f815dccf22d583b2335fc33988461ad06830e",
+    "rules": [
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "correct-segment-001",
+        "match": "梁文峰",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "replacement": "梁文锋"
+      }
+    ],
+    "schema_version": 1,
+    "status": "applied",
+    "total_hits": 1,
+    "version": "transcript-corrections-2026-12"
+  },
   "generated_at": "2026-11-21T08:13:25.503731Z",
   "kind": "podwiki-bilibili-subtitle-refined",
   "quality": {
@@ -11,7 +31,7 @@
   },
   "rendered_transcript": {
     "path": "shows/latetalk/episodes/188-liu-yilun-todd/asr/bilibili-subtitles/transcript.zh-CN.md",
-    "sha256": "7ac2e40cb3017a6e72a16d745b183f9e3dec2c0f745adf716cd0dd48f362d0bf"
+    "sha256": "5c137a724fc0df87a5cc884061b81246a4b0cd84454ffae1d54b2b3fb9a6c64f"
   },
   "schema_version": 1,
   "segments": [
@@ -4850,7 +4870,7 @@
       "sid": 691,
       "source_segment_index": 690,
       "start_ms": 1452790,
-      "text": "梁文峰"
+      "text": "梁文锋"
     },
     {
       "end_ms": 1457000,

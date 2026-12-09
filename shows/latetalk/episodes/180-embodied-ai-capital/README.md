@@ -55,7 +55,7 @@ summary:
     engine: bilibili-subtitles
     model: bilibili-ai-subtitle-zh
     selection_status: selected
-    sha256: 76e85fc2d97fc8eb17784183f04ee43944e11c54aaf5800560918cd3a117aa80
+    sha256: 1b74cc8fc63035cdb49c81d35043e6c5d540d7d0f6f674fb91f4076b18f82c9f
 transcript:
   path: transcript.zh-CN.md
   acquisition_method: platform-ai-subtitle

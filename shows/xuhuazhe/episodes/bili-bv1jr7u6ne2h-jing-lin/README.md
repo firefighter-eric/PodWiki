@@ -54,7 +54,7 @@ summary:
     engine: mlx-audio
     model: mlx-community/Qwen3-ASR-1.7B-8bit
     selection_status: selected
-    sha256: e608eb52105aff45821a5028822bad5f6f40ed3d615ff43db5d207f6f104959a
+    sha256: 879b1a60d51d5ccd297359e7dfbc98598dc3d3a7d16bac70be3602174997e005
 transcript:
   path: transcript.zh-CN.md
   translations: []
@@ -149,7 +149,7 @@ asr_artifacts:
     path: asr/qwen3-asr/transcript.zh-CN.md
     git_ignored: false
     format: podwiki-transcript-markdown-v1
-    sha256: e608eb52105aff45821a5028822bad5f6f40ed3d615ff43db5d207f6f104959a
+    sha256: 879b1a60d51d5ccd297359e7dfbc98598dc3d3a7d16bac70be3602174997e005
   renderer: scripts/render_asr_transcript.py
 ---
 

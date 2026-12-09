@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "version": "transcript-corrections-2026-12",
+  "episode_id": "zhangxiaojun:146",
+  "input_asr_sha256": "dbc99c24823bddec49377155b9b8bde26c086785c4aee8c49270832654ab8c09",
+  "rules": [
+    {
+      "id": "correct-segment-001",
+      "match": "比如说，语数春晚那个表演，我们就在这个公司的群里面发了呀，大家就会讨论啊，说这个东西可能是怎么做的呀，甚至最近的读书会我还想说要不要请一些这方面的专家的朋友来给我们讲一讲，因为我们不怎么做人形，也不怎么做这个 local motion，嗯，问题的也可以请他来教一教我们这个东西里面发展是怎么样的。",
+      "replacement": "比如说，宇树春晚那个表演，我们就在这个公司的群里面发了呀，大家就会讨论啊，说这个东西可能是怎么做的呀，甚至最近的读书会我还想说要不要请一些这方面的专家的朋友来给我们讲一讲，因为我们不怎么做人形，也不怎么做这个 local motion，嗯，问题的也可以请他来教一教我们这个东西里面发展是怎么样的。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    },
+    {
+      "id": "correct-segment-002",
+      "match": "Hello，大家好，我是小俊。",
+      "replacement": "Hello，大家好，我是小珺。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    }
+  ]
+}

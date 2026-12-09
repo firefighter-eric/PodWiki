@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "version": "transcript-corrections-2026-12",
+  "episode_id": "zhangxiaojun:94",
+  "input_asr_sha256": "aa51f07497dce29772eca6fce3e485a2f5d65a337995342516862aa373722a5f",
+  "rules": [
+    {
+      "id": "correct-segment-001",
+      "match": "如果你喜欢我的节目，欢迎前往小宇宙、苹果Podcast、腾讯新闻、喜马拉雅、QQ音乐订阅《张小俊商业访谈录》。",
+      "replacement": "如果你喜欢我的节目，欢迎前往小宇宙、苹果Podcast、腾讯新闻、喜马拉雅、QQ音乐订阅《张小珺商业访谈录》。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    },
+    {
+      "id": "correct-segment-002",
+      "match": "两篇论文的署名呢，分别包括了梁文峰和杨志林。",
+      "replacement": "两篇论文的署名呢，分别包括了梁文锋和杨植麟。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    }
+  ]
+}

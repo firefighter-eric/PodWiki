@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "version": "transcript-corrections-2026-12",
+  "episode_id": "zhangxiaojun:143",
+  "input_asr_sha256": "4408748167b22c6a0ec0200d12d52304faa4bdd8e2f65df8c4a6fcda1430839c",
+  "rules": [
+    {
+      "id": "correct-segment-001",
+      "match": "Hello，大家好，我是小俊。",
+      "replacement": "Hello，大家好，我是小珺。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    }
+  ]
+}

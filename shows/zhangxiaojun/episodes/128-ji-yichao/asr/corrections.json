@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "version": "transcript-corrections-2026-12",
+  "episode_id": "zhangxiaojun:128",
+  "input_asr_sha256": "42ed2ef5e5f7632ac1929ac9b4888081742a608f4d39dec8a5035f1e125ea3cb",
+  "rules": [
+    {
+      "id": "correct-segment-001",
+      "match": "刚才有一些表达，比如说模型的懒惰，嗯，模型比较没有耐心，呃，模型感到压力，模型比较着急，还有包括杨志林以前说长文本影响智商，模型的状态好像跟人还比较像，这是为什么呀？",
+      "replacement": "刚才有一些表达，比如说模型的懒惰，嗯，模型比较没有耐心，呃，模型感到压力，模型比较着急，还有包括杨植麟以前说长文本影响智商，模型的状态好像跟人还比较像，这是为什么呀？",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    },
+    {
+      "id": "correct-segment-002",
+      "match": "然后呃，杨志林那个我也听完了啊，我觉得杨志林他有一个很简短的观点，我是非常同意的，就是在这个登山的过程中，只要问题能够被定义，问题一定能解决。",
+      "replacement": "然后呃，杨植麟那个我也听完了啊，我觉得杨植麟他有一个很简短的观点，我是非常同意的，就是在这个登山的过程中，只要问题能够被定义，问题一定能解决。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    },
+    {
+      "id": "correct-segment-003",
+      "match": "过去一年，我们访谈了前 OpenAI 现腾讯的姚顺宇、Kimi 的杨志林、Minus 的萧红、LaFart 的陈冕等等。",
+      "replacement": "过去一年，我们访谈了前 OpenAI 现腾讯的姚顺宇、Kimi 的杨植麟、Minus 的萧红、LaFart 的陈冕等等。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    },
+    {
+      "id": "correct-segment-004",
+      "match": "对，所以我觉得这其实就有点像杨志林之前说的那个，就是只要问题存在，问题一定能解决。",
+      "replacement": "对，所以我觉得这其实就有点像杨植麟之前说的那个，就是只要问题存在，问题一定能解决。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    },
+    {
+      "id": "correct-segment-005",
+      "match": "然后杨志林那期的话，我觉得其实我觉得他的观点也比较保守，所以没有什么特别明显的。",
+      "replacement": "然后杨植麟那期的话，我觉得其实我觉得他的观点也比较保守，所以没有什么特别明显的。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    },
+    {
+      "id": "correct-segment-006",
+      "match": "前段时间杨志林和姚顺宇都来过我博客，他们的观点你有什么认同和不认同的？",
+      "replacement": "前段时间杨植麟和姚顺宇都来过我博客，他们的观点你有什么认同和不认同的？",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    },
+    {
+      "id": "correct-segment-007",
+      "match": "Hello，大家好，我是小俊。",
+      "replacement": "Hello，大家好，我是小珺。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    }
+  ]
+}

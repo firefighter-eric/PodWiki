@@ -61,7 +61,7 @@ summary:
     engine: "qwen-asr-transformers"
     model: "Qwen/Qwen3-ASR-1.7B-hf"
     selection_status: "selected"
-    sha256: "c66536f60cfa1f287e6fab702cdba27dce9640a96e89fee44c01bd174323a7cf"
+    sha256: "c15ea1f0e99976e72af891e43c4e9b17aa97fd6ea6af044a97e267231533aec6"
 transcript:
   path: "transcript.zh-CN.md"
   translations: []
@@ -220,5 +220,5 @@ last_verified_at: "2026-11-09"
 | [raw](./asr/qwen3-asr/raw.json) | `724146f01df6603640e718fcfee84a001660cb2cdde9f3c3f2324d24ff21bb12` |
 | [aligned](./asr/qwen3-asr/aligned.json.gz) | `95dc761e0d7cafd1a672506221e9150a9eb91c21b6356b64328e8283df5a9941` |
 | [refined](./asr/qwen3-asr/refined.json) | `c6a9a4a29942644b6b1237976fc980752672c6d90d807f68d3e5b3df838d95bc` |
-| [selected 运行稿](./asr/qwen3-asr/transcript.zh-CN.md) | `c66536f60cfa1f287e6fab702cdba27dce9640a96e89fee44c01bd174323a7cf` |
-| [根逐字稿](./transcript.zh-CN.md) | `c66536f60cfa1f287e6fab702cdba27dce9640a96e89fee44c01bd174323a7cf` |
+| [selected 运行稿](./asr/qwen3-asr/transcript.zh-CN.md) | `c15ea1f0e99976e72af891e43c4e9b17aa97fd6ea6af044a97e267231533aec6` |
+| [根逐字稿](./transcript.zh-CN.md) | `c15ea1f0e99976e72af891e43c4e9b17aa97fd6ea6af044a97e267231533aec6` |

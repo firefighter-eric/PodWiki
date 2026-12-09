@@ -11,7 +11,7 @@
   },
   "rendered_transcript": {
     "path": "shows/zhangxiaojun/episodes/138-luo-fuli/asr/qwen3-asr/transcript.zh-CN.md",
-    "sha256": "7df5026e1b23e2850824be643be2195c9d321342a13212a5b1c85fbab5170762"
+    "sha256": "744f6e549fe6b44003c8588cb7063933e986f8bfcd946f059d84bafdf95e3f0c"
   },
   "generated_at": "2026-08-06T08:05:09.170790Z",
   "statistics": {
@@ -24,7 +24,7 @@
     {
       "start": 1.04,
       "end": 2.4,
-      "text": "Hello，大家好，我是小俊。",
+      "text": "Hello，大家好，我是小珺。",
       "source_segment_indexes": [
         0
       ],
@@ -13072,7 +13072,7 @@
     {
       "start": 1.04,
       "end": 35.44,
-      "text": "Hello，大家好，我是小俊。今天我们的嘉宾是罗福利，媒体叫他AI天才少女，但她不喜欢这个称呼。她目前是小米大模型的负责人。访谈是在Open Cloud发布之后，也是在2026年小米米某V二的系列模型发布之后，我们更深入的聊了聊2026年由Open Cloud引发的新一轮的技术范式的变迁，以及呃未来技术演进的前沿话题。那接下来就是我对罗福利的访谈。期待2026年我们和AI共同进步。",
+      "text": "Hello，大家好，我是小珺。今天我们的嘉宾是罗福利，媒体叫他AI天才少女，但她不喜欢这个称呼。她目前是小米大模型的负责人。访谈是在Open Cloud发布之后，也是在2026年小米米某V二的系列模型发布之后，我们更深入的聊了聊2026年由Open Cloud引发的新一轮的技术范式的变迁，以及呃未来技术演进的前沿话题。那接下来就是我对罗福利的访谈。期待2026年我们和AI共同进步。",
       "refined_segment_indexes": [
         0,
         1,
@@ -17440,5 +17440,25 @@
         1185
       ]
     }
-  ]
+  ],
+  "corrections": {
+    "status": "applied",
+    "map_path": "shows/zhangxiaojun/episodes/138-luo-fuli/asr/corrections.json",
+    "map_sha256": "a6478cd81c0c248a58e83ddbd9595046f09b6d72fef2383954e000d56e31930a",
+    "schema_version": 1,
+    "version": "transcript-corrections-2026-12",
+    "input_asr_sha256": "77809fb9cddb37099f6f9ce3f286b3470a58982211798663fd0b12451326a8cb",
+    "rules": [
+      {
+        "id": "correct-segment-001",
+        "match": "Hello，大家好，我是小俊。",
+        "replacement": "Hello，大家好，我是小珺。",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      }
+    ],
+    "total_hits": 1
+  }
 }

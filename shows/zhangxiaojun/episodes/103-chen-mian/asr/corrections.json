@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "version": "transcript-corrections-2026-12",
+  "episode_id": "zhangxiaojun:103",
+  "input_asr_sha256": "66f3858421081b4f0529ca779b5ca48f83d6a5e7a28b2197564571315bc8a979",
+  "rules": [
+    {
+      "id": "correct-segment-001",
+      "match": "Hello，大家好，欢迎收听张小俊商业访谈录，我是小俊，这是一档提供一手高密度信息的商业访谈节目。",
+      "replacement": "Hello，大家好，欢迎收听张小珺商业访谈录，我是小珺，这是一档提供一手高密度信息的商业访谈节目。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    }
+  ]
+}

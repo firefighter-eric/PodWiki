@@ -1,4 +1,24 @@
 {
+  "corrections": {
+    "input_asr_sha256": "e59c1afd0f79f31efd34634ef805f1875feeae2f9fb12e8a467ab1d6b4c949f0",
+    "map_path": "shows/zhangxiaojun/episodes/157-cai-wei/asr/corrections.json",
+    "map_sha256": "296ab5ec7cbcabf41ee5d99f66161af1023f9029671a541ce6c9d7a1c141a508",
+    "rules": [
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "correct-segment-001",
+        "match": "我是小俊",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "replacement": "我是小珺"
+      }
+    ],
+    "schema_version": 1,
+    "status": "applied",
+    "total_hits": 1,
+    "version": "transcript-corrections-2026-12"
+  },
   "generated_at": "2026-11-21T08:13:26.088502Z",
   "kind": "podwiki-bilibili-subtitle-refined",
   "quality": {
@@ -11,7 +31,7 @@
   },
   "rendered_transcript": {
     "path": "shows/zhangxiaojun/episodes/157-cai-wei/asr/bilibili-subtitles/transcript.zh-CN.md",
-    "sha256": "aeef1765f2d3755c0afcc071675eb5a3e8eb90a5f955e6a7d09619efe27ea723"
+    "sha256": "20afdc2d0b489411e28da52a0f1b4a012038ef8b82872f4b4ed2b158fee1515b"
   },
   "schema_version": 1,
   "segments": [
@@ -34,7 +54,7 @@
       "sid": 3,
       "source_segment_index": 2,
       "start_ms": 1400,
-      "text": "我是小俊"
+      "text": "我是小珺"
     },
     {
       "end_ms": 8600,

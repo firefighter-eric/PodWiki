@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "version": "transcript-corrections-2026-12",
+  "episode_id": "sv101:259",
+  "input_asr_sha256": "1c6ea88b17aa5243f458fa791db3912784374a393a47d042b288d5507c85e0f0",
+  "rules": [
+    {
+      "id": "correct-segment-001",
+      "match": "类似时间成立的量化公司还有一家非常有名，它来自于中国，就是大家非常熟悉的DeepSeek的创始人梁文峰联合创办的幻方量化。",
+      "replacement": "类似时间成立的量化公司还有一家非常有名，它来自于中国，就是大家非常熟悉的DeepSeek的创始人梁文锋联合创办的幻方量化。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    }
+  ]
+}

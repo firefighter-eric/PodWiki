@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "version": "transcript-corrections-2026-12",
+  "episode_id": "sv101:263",
+  "input_asr_sha256": "c853d6044a07a505a65077ce93f7b3cfcda225d1c1265904a03beb0abd94615e",
+  "rules": [
+    {
+      "id": "correct-segment-001",
+      "match": "第一个好处还是对于原有的多模态的数据的处理，因为多模态的数据啊，它涉及到很多的文档、图片，甚至在巨深智能场景里面，可能还会有一些短视频。",
+      "replacement": "第一个好处还是对于原有的多模态的数据的处理，因为多模态的数据啊，它涉及到很多的文档、图片，甚至在具身智能场景里面，可能还会有一些短视频。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    }
+  ]
+}

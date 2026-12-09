@@ -1,4 +1,24 @@
 {
+  "corrections": {
+    "input_asr_sha256": "3453f971ff287d8f74811a73190c6351e67dfc0d2f814e9f84b0e33d407d316f",
+    "map_path": "shows/latetalk/episodes/180-embodied-ai-capital/asr/corrections.json",
+    "map_sha256": "4d6c89ba899bb70c38c40da89c13c52eb6f8711846a13f1849343024d16f1a55",
+    "rules": [
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "correct-segment-001",
+        "match": "就像这个巨深公司",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "replacement": "就像这个具身公司"
+      }
+    ],
+    "schema_version": 1,
+    "status": "applied",
+    "total_hits": 1,
+    "version": "transcript-corrections-2026-12"
+  },
   "generated_at": "2026-09-22T16:02:45.888630Z",
   "kind": "podwiki-bilibili-subtitle-refined",
   "quality": {
@@ -11,7 +31,7 @@
   },
   "rendered_transcript": {
     "path": "shows/latetalk/episodes/180-embodied-ai-capital/asr/bilibili-subtitles/transcript.zh-CN.md",
-    "sha256": "76e85fc2d97fc8eb17784183f04ee43944e11c54aaf5800560918cd3a117aa80"
+    "sha256": "1b74cc8fc63035cdb49c81d35043e6c5d540d7d0f6f674fb91f4076b18f82c9f"
   },
   "schema_version": 1,
   "segments": [
@@ -11829,7 +11849,7 @@
       "sid": 1688,
       "source_segment_index": 1687,
       "start_ms": 3595940,
-      "text": "就像这个巨深公司"
+      "text": "就像这个具身公司"
     },
     {
       "end_ms": 3600210,

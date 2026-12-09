@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "version": "transcript-corrections-2026-12",
+  "episode_id": "latetalk:180",
+  "input_asr_sha256": "3453f971ff287d8f74811a73190c6351e67dfc0d2f814e9f84b0e33d407d316f",
+  "rules": [
+    {
+      "id": "correct-segment-001",
+      "match": "就像这个巨深公司",
+      "replacement": "就像这个具身公司",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    }
+  ]
+}

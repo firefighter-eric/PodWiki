@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "version": "transcript-corrections-2026-12",
+  "episode_id": "zhangxiaojun:117",
+  "input_asr_sha256": "3705b4eb1d4c5cff842a42ef336cce1227008340d8a7be898598d4f958add00d",
+  "rules": [
+    {
+      "id": "correct-segment-001",
+      "match": "Hello，大家好，欢迎收听张小俊商业访谈录，我是小俊，这是一档由语言及世界工作室出品的深度访谈节目，我们希望和你一起从这里探索新世界。",
+      "replacement": "Hello，大家好，欢迎收听张小珺商业访谈录，我是小珺，这是一档由语言及世界工作室出品的深度访谈节目，我们希望和你一起从这里探索新世界。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    },
+    {
+      "id": "correct-segment-002",
+      "match": "哦，这就是杨志林说的一方的模型产品。",
+      "replacement": "哦，这就是杨植麟说的一方的模型产品。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    }
+  ]
+}

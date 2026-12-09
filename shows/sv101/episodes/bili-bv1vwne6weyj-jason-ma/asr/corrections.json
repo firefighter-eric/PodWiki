@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "version": "transcript-corrections-2026-12",
+  "episode_id": "sv101:bili-bv1vwne6weyj",
+  "input_asr_sha256": "f64a4199a02403345173750c7c6be00ef0d9efd5f330cbab1cc959d7c608e35a",
+  "rules": [
+    {
+      "id": "correct-segment-001",
+      "match": "然后我们内部的话也做很多零巧手的研究",
+      "replacement": "然后我们内部的话也做很多灵巧手的研究",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    },
+    {
+      "id": "correct-segment-002",
+      "match": "所以我觉得作为一个巨深的公司",
+      "replacement": "所以我觉得作为一个具身的公司",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    },
+    {
+      "id": "correct-segment-003",
+      "match": "作为一个巨深的公司",
+      "replacement": "作为一个具身的公司",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    },
+    {
+      "id": "correct-segment-004",
+      "match": "零巧手训练的话",
+      "replacement": "灵巧手训练的话",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    }
+  ]
+}

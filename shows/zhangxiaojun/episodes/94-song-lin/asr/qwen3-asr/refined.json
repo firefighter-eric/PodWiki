@@ -50,13 +50,37 @@
   },
   "rendered_transcript": {
     "path": "shows/zhangxiaojun/episodes/94-song-lin/asr/qwen3-asr/transcript.zh-CN.md",
-    "sha256": "a88504fb3a4745b342790d62f10df1636b47facaab453ba496e9591a9a502ae0"
+    "sha256": "f7200c71b04f9f18e8ed5330a9e0611c9e104d3ad2edb1bc986dfda8a155686e"
   },
   "generated_at": "2026-08-09T23:28:31.750414Z",
   "corrections": {
-    "status": "none",
-    "rules": [],
-    "total_hits": 0
+    "status": "applied",
+    "map_path": "shows/zhangxiaojun/episodes/94-song-lin/asr/corrections.json",
+    "map_sha256": "b4bd819ed6da94c8e8ebbda243bd3787b300ab82a0597ccb05c801163ed60353",
+    "schema_version": 1,
+    "version": "transcript-corrections-2026-12",
+    "input_asr_sha256": "aa51f07497dce29772eca6fce3e485a2f5d65a337995342516862aa373722a5f",
+    "rules": [
+      {
+        "id": "correct-segment-001",
+        "match": "如果你喜欢我的节目，欢迎前往小宇宙、苹果Podcast、腾讯新闻、喜马拉雅、QQ音乐订阅《张小俊商业访谈录》。",
+        "replacement": "如果你喜欢我的节目，欢迎前往小宇宙、苹果Podcast、腾讯新闻、喜马拉雅、QQ音乐订阅《张小珺商业访谈录》。",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "correct-segment-002",
+        "match": "两篇论文的署名呢，分别包括了梁文峰和杨志林。",
+        "replacement": "两篇论文的署名呢，分别包括了梁文锋和杨植麟。",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      }
+    ],
+    "total_hits": 2
   },
   "statistics": {
     "source_segments": 731,
@@ -244,7 +268,7 @@
     {
       "start": 165.92,
       "end": 169.28,
-      "text": "两篇论文的署名呢，分别包括了梁文峰和杨志林。",
+      "text": "两篇论文的署名呢，分别包括了梁文锋和杨植麟。",
       "source_segment_indexes": [
         16
       ],
@@ -8076,7 +8100,7 @@
     {
       "start": 9341.775,
       "end": 9351.055,
-      "text": "如果你喜欢我的节目，欢迎前往小宇宙、苹果Podcast、腾讯新闻、喜马拉雅、QQ音乐订阅《张小俊商业访谈录》。",
+      "text": "如果你喜欢我的节目，欢迎前往小宇宙、苹果Podcast、腾讯新闻、喜马拉雅、QQ音乐订阅《张小珺商业访谈录》。",
       "source_segment_indexes": [
         728
       ],
@@ -8160,7 +8184,7 @@
     {
       "start": 150.48,
       "end": 184.64,
-      "text": "那今天这期节目延续我们的论文系列啊，我邀请MIT的松林来给大家解读DeepSeek和Kimmy的最新论文。DeepSeek和Kimmy这一次又一次的撞车了，在同一天发布论文，这两篇论文都集中在改进注意力机制以处理长文本的任务上。两篇论文的署名呢，分别包括了梁文峰和杨志林。松林会带领大家来读最新的这两篇论文，同时也会对比对照讲解春节前另外一家大模型公司MiniMax发布的新型注意力的模型。那松林先给大家打个招呼，并做一个简单的自我介绍，包括你的研究方向。",
+      "text": "那今天这期节目延续我们的论文系列啊，我邀请MIT的松林来给大家解读DeepSeek和Kimmy的最新论文。DeepSeek和Kimmy这一次又一次的撞车了，在同一天发布论文，这两篇论文都集中在改进注意力机制以处理长文本的任务上。两篇论文的署名呢，分别包括了梁文锋和杨植麟。松林会带领大家来读最新的这两篇论文，同时也会对比对照讲解春节前另外一家大模型公司MiniMax发布的新型注意力的模型。那松林先给大家打个招呼，并做一个简单的自我介绍，包括你的研究方向。",
       "refined_segment_indexes": [
         14,
         15,
@@ -11232,7 +11256,7 @@
     {
       "start": 9339.535,
       "end": 9362.895,
-      "text": "好啦，这期节目就是这样。如果你喜欢我的节目，欢迎前往小宇宙、苹果Podcast、腾讯新闻、喜马拉雅、QQ音乐订阅《张小俊商业访谈录》。如果你有其他想邀请的嘉宾、想听的内容，或者你有任何想探讨的话题，都欢迎各位听众朋友们在评论区里留言。那我们下期再见，拜拜。",
+      "text": "好啦，这期节目就是这样。如果你喜欢我的节目，欢迎前往小宇宙、苹果Podcast、腾讯新闻、喜马拉雅、QQ音乐订阅《张小珺商业访谈录》。如果你有其他想邀请的嘉宾、想听的内容，或者你有任何想探讨的话题，都欢迎各位听众朋友们在评论区里留言。那我们下期再见，拜拜。",
       "refined_segment_indexes": [
         727,
         728,

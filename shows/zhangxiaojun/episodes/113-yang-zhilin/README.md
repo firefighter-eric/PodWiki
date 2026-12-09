@@ -66,7 +66,7 @@ summary:
     engine: mlx-audio
     model: mlx-community/Qwen3-ASR-1.7B-8bit
     selection_status: selected
-    sha256: e9bdc7882eed21db1f8c189a3ce2e9245769ee52fa672b154b370a9d1c1ce82b
+    sha256: 817f91a04d5703b619d6bad13e98201fb7eb96e9bb887912f300ed77d985294f
 transcript:
   path: transcript.zh-CN.md
   platform_subtitle_access: not-exposed-as-public-track

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "version": "transcript-corrections-2026-12",
+  "episode_id": "latetalk:183",
+  "input_asr_sha256": "a58a55e20af182a321d3f9cf3630fa24868fa45d272a4ba53678a15f44fe2bc5",
+  "rules": [
+    {
+      "id": "correct-segment-001",
+      "match": "其实三季度你能看到更多人和公司在投身这个方向，包括智普的唐杰老师他会发微博来描述智普对耳塞的重视。",
+      "replacement": "其实三季度你能看到更多人和公司在投身这个方向，包括智谱的唐杰老师他会发微博来描述智普对耳塞的重视。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    },
+    {
+      "id": "correct-segment-002",
+      "match": "然后这也带来一个隐性的问题，就是很多就是巨深智能领域的一些公司，他们接下来可能会面临什么影响？",
+      "replacement": "然后这也带来一个隐性的问题，就是很多就是具身智能领域的一些公司，他们接下来可能会面临什么影响？",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    }
+  ]
+}

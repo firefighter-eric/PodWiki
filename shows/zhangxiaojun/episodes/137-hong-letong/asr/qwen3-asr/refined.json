@@ -50,13 +50,28 @@
   },
   "rendered_transcript": {
     "path": "shows/zhangxiaojun/episodes/137-hong-letong/asr/qwen3-asr/transcript.zh-CN.md",
-    "sha256": "e2004fdfeb87330af3d69e296aff07fcab3a7655e9fbda68951462106d635393"
+    "sha256": "95daea3cdd291d0a25930b48d1b4f5036015424c305b0f2acfd1bb0852755329"
   },
   "generated_at": "2026-08-09T22:48:48.437422Z",
   "corrections": {
-    "status": "none",
-    "rules": [],
-    "total_hits": 0
+    "status": "applied",
+    "map_path": "shows/zhangxiaojun/episodes/137-hong-letong/asr/corrections.json",
+    "map_sha256": "80a32863a3432f663b9d5467a7a55dd22cb565f1b03a685a3f964dc947ae6376",
+    "schema_version": 1,
+    "version": "transcript-corrections-2026-12",
+    "input_asr_sha256": "00fa1760806e9b77aa6bb03885ab02fb65a77cd8d7a63967f7b39f071192d55f",
+    "rules": [
+      {
+        "id": "correct-segment-001",
+        "match": "Hello，大家好，我是小俊。",
+        "replacement": "Hello，大家好，我是小珺。",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      }
+    ],
+    "total_hits": 1
   },
   "statistics": {
     "source_segments": 1733,
@@ -68,7 +83,7 @@
     {
       "start": 14.48,
       "end": 15.76,
-      "text": "Hello，大家好，我是小俊。",
+      "text": "Hello，大家好，我是小珺。",
       "source_segment_indexes": [
         0
       ],
@@ -19133,7 +19148,7 @@
     {
       "start": 14.48,
       "end": 40.8,
-      "text": "Hello，大家好，我是小俊。今天我们来到了美国硅谷，此刻正在扎克伯格最早的创业所在地Facebook House。这是一栋外表为淡蓝色的可爱的小房子。而今天也将迎来商业访谈录最年轻的一位嘉宾，她是一位零零后的华人女孩，名字叫洪乐彤。她的探索方向是AI for Math，所创办的公司Axim刚刚完成了估值为十六亿美元的A轮融资。",
+      "text": "Hello，大家好，我是小珺。今天我们来到了美国硅谷，此刻正在扎克伯格最早的创业所在地Facebook House。这是一栋外表为淡蓝色的可爱的小房子。而今天也将迎来商业访谈录最年轻的一位嘉宾，她是一位零零后的华人女孩，名字叫洪乐彤。她的探索方向是AI for Math，所创办的公司Axim刚刚完成了估值为十六亿美元的A轮融资。",
       "refined_segment_indexes": [
         0,
         1,
