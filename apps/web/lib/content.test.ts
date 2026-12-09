@@ -257,7 +257,9 @@ function convertFixtureEpisodeToEnglish(episodeRoot: string) {
       status: machine
       generated_at: "2026-08-08T12:00:00Z"
       source_sha256: ${sourceSha256}
-      sha256: ${translationSha256}`,
+      sha256: ${translationSha256}
+      engine: codex-subagent
+      model: gpt-6-luna`,
     ));
 }
 

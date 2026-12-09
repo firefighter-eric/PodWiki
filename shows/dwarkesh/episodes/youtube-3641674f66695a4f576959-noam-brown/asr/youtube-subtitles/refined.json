@@ -5972,20 +5972,38 @@
     "raw_sha256": "258337de55420ee0ed0f4d758f2dbc35cd8c931980ff29c250c3752c0b6d93e5"
   },
   "translation": {
-    "engine": "google-translate-web",
+    "engine": "antigravity-subagent",
     "event_count": 993,
-    "generated_at": "2026-09-25T16:43:03.317924Z",
+    "generated_at": "2026-12-07T05:12:20Z",
     "language": "zh-CN",
-    "model": "Advanced (Gemini)",
+    "model": "gemini-4-neon-medium",
     "model_revision": null,
     "model_version_visibility": "not-exposed",
     "payload_path": "shows/dwarkesh/episodes/youtube-3641674f66695a4f576959-noam-brown/translation.zh-CN.json",
-    "payload_sha256": "013a0d366bf18aaf1f31ad257052e8c37066e66d8b274b62766227177172f41e",
-    "provider_url": "https://translate.google.com/",
+    "payload_sha256": "924caa4a35e5bb9748022c95432462afe566d6a4df59c0b822fddca59aa1e20b",
     "rendered_path": "shows/dwarkesh/episodes/youtube-3641674f66695a4f576959-noam-brown/transcript.zh-CN.md",
-    "rendered_sha256": "5b09d815420fd022002a75fc015c1706b0363bf8efcf51aef6b0d284199af742",
+    "rendered_sha256": "4b37998f21d7b1ff87c6201176f2041301647a5365b51931c1e8447e68f3bf72",
+    "revisions": [
+      {
+        "engine": "codex-subagent",
+        "generated_at": "2026-12-07T18:45:59Z",
+        "model": "gpt-6-luna",
+        "model_revision": null,
+        "model_version_visibility": "not-exposed",
+        "source_event_indices": [
+          214,
+          215,
+          523,
+          524,
+          879,
+          880,
+          972,
+          973
+        ]
+      }
+    ],
     "source_payload_sha256": "a8b60d36ea96acf75123bb5bdbed6bdc3eff807d8423882ffa5132997db040b9",
     "source_transcript_sha256": "e62c1deb7e92e122dc393583afa0bf05f19e2557ebcd2043f9aab65db347669d",
-    "track_type": "web-machine-translation"
+    "track_type": "subagent-machine-translation"
   }
 }

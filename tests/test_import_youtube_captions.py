@@ -194,6 +194,35 @@ class YoutubeCaptionImportTests(unittest.TestCase):
                     source_transcript=english, source_segments=segments,
                 )
 
+    def test_antigravity_translation_records_the_observed_model(self):
+        source, segments, english, document = self.local_translation_fixture()
+        document.update(
+            engine="antigravity-subagent", model="gemini-example",
+            model_revision=None, model_version_visibility="not-exposed",
+        )
+        _, refined, _, _ = build_outputs(
+            canonical_url="https://www.youtube.com/watch?v=-RXD4bTuFTo",
+            info={"id": "-RXD4bTuFTo", "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA"},
+            source_payload_bytes=source,
+            translation_payload_bytes=json.dumps(document).encode(),
+            title="An episode", generated_at="2026-08-18T00:00:00Z",
+            source_language="en", translation_track="zh-Hans-en",
+            raw_repository_path="raw.json", transcript_repository_path="transcript.en.md",
+            translation_repository_path="shows/example/episodes/example/transcript.zh-CN.md",
+            local_translation=True,
+        )
+        provenance = json.loads(refined)["translation"]
+        self.assertEqual(provenance["track_type"], "subagent-machine-translation")
+        self.assertEqual(provenance["engine"], "antigravity-subagent")
+        self.assertEqual(provenance["model"], "gemini-example")
+        self.assertNotIn("source_track", provenance)
+        document["model_revision"] = "a" * 40
+        with self.assertRaisesRegex(ValueError, "hosted translation requires"):
+            local_translation_segments(
+                json.dumps(document).encode(), source_payload=source,
+                source_transcript=english, source_segments=segments,
+            )
+
     def test_translation_replacement_changes_only_translation_and_provenance(self):
         source, _, english, document = self.local_translation_fixture()
         (ROOT / ".cache").mkdir(exist_ok=True)

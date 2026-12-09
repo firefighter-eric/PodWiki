@@ -1,0 +1,4325 @@
+{
+  "engine": "antigravity-subagent",
+  "generated_at": "2026-12-07T05:11:37Z",
+  "kind": "podwiki-segment-translation",
+  "language": "zh-CN",
+  "model": "gemini-4-neon-medium",
+  "model_revision": null,
+  "model_version_visibility": "not-exposed",
+  "revisions": [
+    {
+      "engine": "codex-subagent",
+      "generated_at": "2026-12-07T18:44:39Z",
+      "model": "gpt-6-luna",
+      "model_revision": null,
+      "model_version_visibility": "not-exposed",
+      "source_event_indices": [
+        108,
+        109
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "segments": [
+    {
+      "end_ms": 47400,
+      "source_event_index": 0,
+      "start_ms": 44800,
+      "text": "Satya，非常感谢你来做客这期播客。"
+    },
+    {
+      "end_ms": 52840,
+      "source_event_index": 1,
+      "start_ms": 48920,
+      "text": "等一下我们会聊到微软刚刚取得的两项重大突破，"
+    },
+    {
+      "end_ms": 58320,
+      "source_event_index": 2,
+      "start_ms": 52840,
+      "text": "也先恭喜你们，同一天登上《自然》期刊：一个是就摆在我们面前的 Majorana 芯片，"
+    },
+    {
+      "end_ms": 63800,
+      "source_event_index": 3,
+      "start_ms": 58320,
+      "text": "另一个是世界与人类动作模型。不过我们能不能先接着刚才的话题聊下去？"
+    },
+    {
+      "end_ms": 67360,
+      "source_event_index": 4,
+      "start_ms": 63800,
+      "text": "你刚才在讲，你在八九十年代亲眼见过的那些事情，"
+    },
+    {
+      "end_ms": 72920,
+      "source_event_index": 5,
+      "start_ms": 67360,
+      "text": "如今正在再次上演。让我感到兴奋的是……Dwarkesh，"
+    },
+    {
+      "end_ms": 76800,
+      "source_event_index": 6,
+      "start_ms": 72920,
+      "text": "首先，能上你的播客真是太棒了。我是你的忠实听众，"
+    },
+    {
+      "end_ms": 85489,
+      "source_event_index": 7,
+      "start_ms": 76800,
+      "text": "非常喜欢你做访谈的方式，也很欣赏你探讨的广泛议题。"
+    },
+    {
+      "end_ms": 91680,
+      "source_event_index": 8,
+      "start_ms": 85489,
+      "text": "让我觉得兴奋的地方在于……这让我有点想起我刚入科技行业的头几年，"
+    },
+    {
+      "end_ms": 98280,
+      "source_event_index": 9,
+      "start_ms": 91680,
+      "text": "大概是从 90 年代初开始，当时大家真的在激烈争论，未来到底是"
+    },
+    {
+      "end_ms": 104880,
+      "source_event_index": 10,
+      "start_ms": 98280,
+      "text": "RISC 还是 CISC，或者“嘿，我们真的能用 x86 来造服务器吗？”"
+    },
+    {
+      "end_ms": 111680,
+      "source_event_index": 11,
+      "start_ms": 106000,
+      "text": "我刚加入微软那会儿，正好是 Windows NT 起步的时候。所以，"
+    },
+    {
+      "end_ms": 119840,
+      "source_event_index": 12,
+      "start_ms": 111680,
+      "text": "从最底层的芯片平台，到操作系统，再到应用层——整个全栈体系——"
+    },
+    {
+      "end_ms": 129080,
+      "source_event_index": 13,
+      "start_ms": 120640,
+      "text": "一切都在被重新审视。你也可以说云计算之前就带来了不少这样的变革，"
+    },
+    {
+      "end_ms": 137360,
+      "source_event_index": 14,
+      "start_ms": 129080,
+      "text": "分布式计算和云计算显然改变了客户端-服务器架构。互联网（Web）也带来了"
+    },
+    {
+      "end_ms": 144320,
+      "source_event_index": 15,
+      "start_ms": 137360,
+      "text": "翻天覆地的变化。但这一次给人的感觉，至少在我亲身经历过的历次浪潮里，"
+    },
+    {
+      "end_ms": 150040,
+      "source_event_index": 16,
+      "start_ms": 144320,
+      "text": "它的全栈重塑程度可能比以往任何一次都要更深。回过头去看八九十年代，"
+    },
+    {
+      "end_ms": 154240,
+      "source_event_index": 17,
+      "start_ms": 150040,
+      "text": "哪些决策最终成为了长期赢家，哪些没有，尤其是考虑到"
+    },
+    {
+      "end_ms": 158640,
+      "source_event_index": 18,
+      "start_ms": 154240,
+      "text": "你当年还在 Sun Microsystems 工作过，他们在 90 年代互联网泡沫中有过一段很有意思的经历。"
+    },
+    {
+      "end_ms": 163120,
+      "source_event_index": 19,
+      "start_ms": 158640,
+      "text": "现在很多人说这波数据中心建设潮是个泡沫，"
+    },
+    {
+      "end_ms": 166800,
+      "source_event_index": 20,
+      "start_ms": 163120,
+      "text": "但与此同时，我们今天拥有的互联网，也正是当年那波建设留下的成果。"
+    },
+    {
+      "end_ms": 170960,
+      "source_event_index": 21,
+      "start_ms": 166800,
+      "text": "从历史中我们能学到什么经验，来判断什么能经受住时间考验？什么是内在的"
+    },
+    {
+      "end_ms": 182680,
+      "source_event_index": 22,
+      "start_ms": 170960,
+      "text": "长期结构性趋势？什么又只是昙花一现？如果回顾我亲身参与过的四次大转型，"
+    },
+    {
+      "end_ms": 191000,
+      "source_event_index": 23,
+      "start_ms": 182680,
+      "text": "第一次是客户端和客户端-服务器时代。也就是图形用户界面（GUI）的诞生，"
+    },
+    {
+      "end_ms": 198400,
+      "source_event_index": 24,
+      "start_ms": 191000,
+      "text": "以及 x86 架构基本让我们得以用它来构建服务器。"
+    },
+    {
+      "end_ms": 205840,
+      "source_event_index": 25,
+      "start_ms": 199440,
+      "text": "对我来说当时这一点非常清晰。我记得 1991 年去参加 PDC（微软专业开发者大会），那时我其实还在 Sun 工作。"
+    },
+    {
+      "end_ms": 215440,
+      "source_event_index": 26,
+      "start_ms": 205840,
+      "text": "91 年我去了旧金山的 Moscone 会议中心。微软在那次大会上首次介绍了 Win32 接口，"
+    },
+    {
+      "end_ms": 220440,
+      "source_event_index": 27,
+      "start_ms": 215440,
+      "text": "我当时一下子就看明白了接下来会发生什么：服务器领域也终将成为"
+    },
+    {
+      "end_ms": 231520,
+      "source_event_index": 28,
+      "start_ms": 220440,
+      "text": "x86 的天下。当规模优势开始不断向某项技术汇聚时，那就是你必须押注的长期趋势。"
+    },
+    {
+      "end_ms": 238360,
+      "source_event_index": 29,
+      "start_ms": 231520,
+      "text": "在客户端发生过的事情，也一定会在服务器端重演，紧接着"
+    },
+    {
+      "end_ms": 244280,
+      "source_event_index": 30,
+      "start_ms": 238360,
+      "text": "你就能真正构建起客户端-服务器应用了。于是，应用模式就此清晰。"
+    },
+    {
+      "end_ms": 249640,
+      "source_event_index": 31,
+      "start_ms": 244280,
+      "text": "再往后，互联网（Web）成了我们必须应对的头等大事，"
+    },
+    {
+      "end_ms": 256680,
+      "source_event_index": 32,
+      "start_ms": 249640,
+      "text": "事实上我刚加入微软没多久，Netscape 浏览器——或者说 Mosaic 浏览器——就问世了，"
+    },
+    {
+      "end_ms": 262640,
+      "source_event_index": 33,
+      "start_ms": 256680,
+      "text": "大概是 93 年 11 月还是 12 月吧，对吧？就是安德森（Marc Andreessen）和他的团队做出来的那个。"
+    },
+    {
+      "end_ms": 267760,
+      "source_event_index": 34,
+      "start_ms": 262640,
+      "text": "那是一个以很有意思的方式彻底改变游戏规则的事件：当时我们刚刚在客户端-服务器浪潮中起势，"
+    },
+    {
+      "end_ms": 273360,
+      "source_event_index": 35,
+      "start_ms": 267760,
+      "text": "而且眼看就要赢下那场仗了。结果迎面撞上了"
+    },
+    {
+      "end_ms": 278840,
+      "source_event_index": 36,
+      "start_ms": 273360,
+      "text": "浏览器时刻，所以我们必须做出调整。而且我们当时的调整其实做得相当不错，"
+    },
+    {
+      "end_ms": 290840,
+      "source_event_index": 37,
+      "start_ms": 278840,
+      "text": "因为浏览器代表了一种全新的应用模式。我们在所有业务中都积极拥抱了它，"
+    },
+    {
+      "end_ms": 296160,
+      "source_event_index": 38,
+      "start_ms": 290840,
+      "text": "不管是在 Word 里支持 HTML，还是自己从头打造浏览器去参与竞争，"
+    },
+    {
+      "end_ms": 302960,
+      "source_event_index": 39,
+      "start_ms": 296160,
+      "text": "再到在我们的服务器技术栈上构建 Web 服务器去追赶。只不过，"
+    },
+    {
+      "end_ms": 309840,
+      "source_event_index": 40,
+      "start_ms": 302960,
+      "text": "我们当然也错过了后来被证明是互联网上最庞大的商业模式，"
+    },
+    {
+      "end_ms": 315120,
+      "source_event_index": 41,
+      "start_ms": 309840,
+      "text": "因为我们当时都以为互联网的核心在于分布式，谁能想到“搜索”"
+    },
+    {
+      "end_ms": 323320,
+      "source_event_index": 42,
+      "start_ms": 315120,
+      "text": "会成为组织互联网信息的最大赢家呢？这一点我们显然没看出来，"
+    },
+    {
+      "end_ms": 329880,
+      "source_event_index": 43,
+      "start_ms": 323320,
+      "text": "而 Google 看准了，并且执行得极其出色。所以这对我来说是一个深刻的教训："
+    },
+    {
+      "end_ms": 339840,
+      "source_event_index": 44,
+      "start_ms": 329880,
+      "text": "你不仅要看对技术趋势，还必须看清在这个趋势下，价值究竟会在哪里被创造出来。"
+    },
+    {
+      "end_ms": 348720,
+      "source_event_index": 45,
+      "start_ms": 339840,
+      "text": "这种商业模式的迁移，往往比技术趋势本身的转变还要更难把握。"
+    },
+    {
+      "end_ms": 358040,
+      "source_event_index": 46,
+      "start_ms": 348720,
+      "text": "那在 AI 时代，价值会在哪里被创造出来？这是个非常好的问题。我觉得有两个地方"
+    },
+    {
+      "end_ms": 362600,
+      "source_event_index": 47,
+      "start_ms": 358040,
+      "text": "我是比较有把握的。第一个是做得好的超大规模云服务商（hyperscalers），"
+    },
+    {
+      "end_ms": 367200,
+      "source_event_index": 48,
+      "start_ms": 362600,
+      "text": "因为最根本的一点是，就像 Sam（Sam Altman）和其他人描述的那样，"
+    },
+    {
+      "end_ms": 374720,
+      "source_event_index": 49,
+      "start_ms": 367200,
+      "text": "如果智能是算力的对数，那么谁能提供海量算力，谁就是大赢家。"
+    },
+    {
+      "end_ms": 380360,
+      "source_event_index": 50,
+      "start_ms": 376640,
+      "text": "另一件有意思的事是，如果你看看任何 AI 工作负载的底层，"
+    },
+    {
+      "end_ms": 384600,
+      "source_event_index": 51,
+      "start_ms": 380360,
+      "text": "比如拿 ChatGPT 来说，虽然大家都在为 GPU 端发生的一切感到兴奋——"
+    },
+    {
+      "end_ms": 392600,
+      "source_event_index": 52,
+      "start_ms": 384600,
+      "text": "这确实很棒——但实际上，我看待自己的服务器集群时，关注的是 AI 加速器、存储"
+    },
+    {
+      "end_ms": 397480,
+      "source_event_index": 53,
+      "start_ms": 392600,
+      "text": "与通用算力之间的配比。而且在规模化时，这些都必须同步扩展。没错。"
+    },
+    {
+      "end_ms": 406040,
+      "source_event_index": 54,
+      "start_ms": 397480,
+      "text": "所以，全世界对这类基础设施的需求将会呈指数级增长。"
+    },
+    {
+      "end_ms": 407560,
+      "source_event_index": 55,
+      "start_ms": 406040,
+      "text": "是的。事实上，拥有这些 AI 工作负载简直是天赐良机，"
+    },
+    {
+      "end_ms": 414400,
+      "source_event_index": 56,
+      "start_ms": 407560,
+      "text": "因为你猜怎么着？它们对算力的渴求越来越强，"
+    },
+    {
+      "end_ms": 420680,
+      "source_event_index": 57,
+      "start_ms": 415040,
+      "text": "不仅在训练阶段，现在我们知道，在测试时（test-time）也是如此。当你想到 AI Agent 时，"
+    },
+    {
+      "end_ms": 427040,
+      "source_event_index": 58,
+      "start_ms": 420680,
+      "text": "结果发现 AI Agent 会让算力消耗呈指数级攀升，因为这不再受限于"
+    },
+    {
+      "end_ms": 434200,
+      "source_event_index": 59,
+      "start_ms": 427040,
+      "text": "单个人类调用一个程序，而是一个人类调用的程序又去调用海量其他"
+    },
+    {
+      "end_ms": 440040,
+      "source_event_index": 60,
+      "start_ms": 434200,
+      "text": "程序。这将催生极其庞大、极其可观的算力基础设施需求与规模。所以"
+    },
+    {
+      "end_ms": 445840,
+      "source_event_index": 61,
+      "start_ms": 440040,
+      "text": "我们的超大规模云业务、Azure 业务，以及其他超大规模云厂商，我认为这会是一块大蛋糕。"
+    },
+    {
+      "end_ms": 455080,
+      "source_event_index": 62,
+      "start_ms": 446400,
+      "text": "再往上走，格局就变得有些模糊了。你可能会说，会不会出现一个赢家通吃的模型——"
+    },
+    {
+      "end_ms": 461120,
+      "source_event_index": 63,
+      "start_ms": 455080,
+      "text": "我实在看不出来会这样。顺便说一句，这也是我学到的另一条经验：非常清楚地判断"
+    },
+    {
+      "end_ms": 465800,
+      "source_event_index": 64,
+      "start_ms": 461120,
+      "text": "哪些市场是赢家通吃的，哪些市场不是赢家通吃的，"
+    },
+    {
+      "end_ms": 471400,
+      "source_event_index": 65,
+      "start_ms": 465800,
+      "text": "在某种意义上决定了一切。我甚至记得早期刚做 Azure 的时候，"
+    },
+    {
+      "end_ms": 476080,
+      "source_event_index": 66,
+      "start_ms": 471400,
+      "text": "亚马逊遥遥领先，很多人跑来跟我说，投资人也跑来跟我说："
+    },
+    {
+      "end_ms": 481800,
+      "source_event_index": 67,
+      "start_ms": 476080,
+      "text": "“噢，大局已定了。你们没戏的。亚马逊是赢家通吃。”"
+    },
+    {
+      "end_ms": 486840,
+      "source_event_index": 68,
+      "start_ms": 481800,
+      "text": "因为在客户端-服务器时代跟 Oracle 和 IBM 竞争过，我很清楚，买方"
+    },
+    {
+      "end_ms": 492000,
+      "source_event_index": 69,
+      "start_ms": 486840,
+      "text": "绝不会容忍赢家通吃。从结构上讲，超大规模云永远不会"
+    },
+    {
+      "end_ms": 500000,
+      "source_event_index": 70,
+      "start_ms": 492000,
+      "text": "成为赢家通吃的市场，因为买方都很精明。消费级市场有时候可能会出现赢家通吃，"
+    },
+    {
+      "end_ms": 506520,
+      "source_event_index": 71,
+      "start_ms": 500000,
+      "text": "但只要买方是公司、企业、IT 部门，"
+    },
+    {
+      "end_ms": 511440,
+      "source_event_index": 72,
+      "start_ms": 506520,
+      "text": "他们就一定会需要多家供应商。所以你只要成为那几家供应商之一就行。"
+    },
+    {
+      "end_ms": 518120,
+      "source_event_index": 73,
+      "start_ms": 512920,
+      "text": "我认为在模型层面也会发生同样的事。会有开源模型，会存在"
+    },
+    {
+      "end_ms": 522160,
+      "source_event_index": 74,
+      "start_ms": 518120,
+      "text": "一种制衡力量。就像在 Windows 上，我学到的一个重要教训就是，"
+    },
+    {
+      "end_ms": 528520,
+      "source_event_index": 75,
+      "start_ms": 523240,
+      "text": "如果你有一个闭源操作系统，就一定会出现它的互补品，"
+    },
+    {
+      "end_ms": 532120,
+      "source_event_index": 76,
+      "start_ms": 528520,
+      "text": "那就是开源系统。所以在某种程度上，这会"
+    },
+    {
+      "end_ms": 539560,
+      "source_event_index": 77,
+      "start_ms": 532120,
+      "text": "对市场格局形成实实在在的制约。我认为在模型领域有一个维度：也许会有"
+    },
+    {
+      "end_ms": 543720,
+      "source_event_index": 78,
+      "start_ms": 539560,
+      "text": "少数几家闭源模型，但肯定也会有开源替代方案，而开源"
+    },
+    {
+      "end_ms": 550360,
+      "source_event_index": 79,
+      "start_ms": 543720,
+      "text": "替代方案实际上会确保闭源领域不会出现赢家通吃的局面。"
+    },
+    {
+      "end_ms": 556240,
+      "source_event_index": 80,
+      "start_ms": 550360,
+      "text": "这就是我对模型层的判断。而且话说回来，我们也别忽略一点：如果这东西真的"
+    },
+    {
+      "end_ms": 562960,
+      "source_event_index": 81,
+      "start_ms": 556240,
+      "text": "像人们吹捧的那么强大，各国政府绝不会坐视不管，任由"
+    },
+    {
+      "end_ms": 569560,
+      "source_event_index": 82,
+      "start_ms": 562960,
+      "text": "私营公司一家独大……全世界都是如此。所以，我不认为这会是赢家通吃。"
+    },
+    {
+      "end_ms": 574360,
+      "source_event_index": 83,
+      "start_ms": 569560,
+      "text": "再往上的应用层，我觉得还是老规矩：在消费级领域，"
+    },
+    {
+      "end_ms": 578600,
+      "source_event_index": 84,
+      "start_ms": 574360,
+      "text": "某些品类可能会出现赢家通吃的网络效应。"
+    },
+    {
+      "end_ms": 585600,
+      "source_event_index": 85,
+      "start_ms": 578600,
+      "text": "毕竟 ChatGPT 就是个绝佳例子。它是一个规模化的消费级产品，"
+    },
+    {
+      "end_ms": 592800,
+      "source_event_index": 86,
+      "start_ms": 585600,
+      "text": "已经真正达到了逃逸速度。我打开 App Store，总能看到它稳居前五，"
+    },
+    {
+      "end_ms": 600240,
+      "source_event_index": 87,
+      "start_ms": 592800,
+      "text": "我就感叹：“哇，真是不可思议。”所以他们成功把先发优势"
+    },
+    {
+      "end_ms": 606680,
+      "source_event_index": 88,
+      "start_ms": 600240,
+      "text": "转化成了应用层的优势。在消费级市场，这种情况是有可能发生的。至于企业级市场，"
+    },
+    {
+      "end_ms": 611560,
+      "source_event_index": 89,
+      "start_ms": 606680,
+      "text": "我认为还是会按细分品类出现不同的赢家。至少我大致就是这样分析的。"
+    },
+    {
+      "end_ms": 619120,
+      "source_event_index": 90,
+      "start_ms": 611560,
+      "text": "我有好多想追问的问题。我们马上就会聊到量子计算，但关于"
+    },
+    {
+      "end_ms": 625320,
+      "source_event_index": 91,
+      "start_ms": 619120,
+      "text": "“模型可能会走向商品化”这个观点：也许二十年前也有人会对云计算提出类似的论点——"
+    },
+    {
+      "end_ms": 629320,
+      "source_event_index": 92,
+      "start_ms": 625320,
+      "text": "说白了，云计算本质上不就是芯片加机箱嘛。"
+    },
+    {
+      "end_ms": 634680,
+      "source_event_index": 93,
+      "start_ms": 630000,
+      "text": "但最终，你们和其他几家还是摸索出了在云业务上获取惊人利润率的方法。"
+    },
+    {
+      "end_ms": 641480,
+      "source_event_index": 94,
+      "start_ms": 634680,
+      "text": "你们找到了实现规模经济并创造附加值的路径。从根本上说，"
+    },
+    {
+      "end_ms": 646800,
+      "source_event_index": 95,
+      "start_ms": 641480,
+      "text": "抛开那些术语不谈，如果你拥有了 AGI，而且它能帮你造出更好的 AI——现在"
+    },
+    {
+      "end_ms": 650960,
+      "source_event_index": 96,
+      "start_ms": 646800,
+      "text": "靠的是合成数据和强化学习（RL）；未来也许是自动化的 AI 研究员——这看起来就像是"
+    },
+    {
+      "end_ms": 655880,
+      "source_event_index": 97,
+      "start_ms": 650960,
+      "text": "巩固领先优势的绝佳护城河。我很好奇你怎么看待这一点，也就是在模型上保持领先到底有多重要。"
+    },
+    {
+      "end_ms": 659240,
+      "source_event_index": 98,
+      "start_ms": 655880,
+      "text": "一旦上了规模，就没有什么是真正的商品化业务。"
+    },
+    {
+      "end_ms": 664000,
+      "source_event_index": 99,
+      "start_ms": 660000,
+      "text": "正如你刚才提到的云计算，当年人人都说：“噢，云就是个标准化商品。”可是，"
+    },
+    {
+      "end_ms": 668080,
+      "source_event_index": 100,
+      "start_ms": 664000,
+      "text": "当你做到一定规模时……运营一家超大规模云服务商所需的专业能力……你可能会说：“噢，"
+    },
+    {
+      "end_ms": 671040,
+      "source_event_index": 101,
+      "start_ms": 668080,
+      "text": "这有什么难的？不就是把服务器往机架里一塞、堆起来嘛。”对。"
+    },
+    {
+      "end_ms": 676920,
+      "source_event_index": 102,
+      "start_ms": 671040,
+      "text": "事实上，在超大规模云刚起步时，大多数人都觉得：“市面上托管商这么多，"
+    },
+    {
+      "end_ms": 683640,
+      "source_event_index": 103,
+      "start_ms": 676920,
+      "text": "那都不是什么好生意。这里面能有什么门道？超大规模云到底算不算门好生意？”"
+    },
+    {
+      "end_ms": 689520,
+      "source_event_index": 104,
+      "start_ms": 683640,
+      "text": "结果证明它是一门实打实的好生意，原因就在于运营——以 Azure 为例——"
+    },
+    {
+      "end_ms": 695360,
+      "source_event_index": 105,
+      "start_ms": 689520,
+      "text": "覆盖全球 60 多个区域、承载海量算力的这套全球计算体系所需的专业积累，"
+    },
+    {
+      "end_ms": 700640,
+      "source_event_index": 106,
+      "start_ms": 695360,
+      "text": "是极难被复制的。所以我刚才想表达的重点其实是，"
+    },
+    {
+      "end_ms": 708520,
+      "source_event_index": 107,
+      "start_ms": 701440,
+      "text": "到底会不会只有一家赢家？它是不是赢家通吃？因为这一点你必须判断对。"
+    },
+    {
+      "end_ms": 715360,
+      "source_event_index": 108,
+      "start_ms": 708520,
+      "text": "我喜欢进入潜在市场规模（TAM）很大的类别，在这些市场里你不必承担某种风险，"
+    },
+    {
+      "end_ms": 723760,
+      "source_event_index": 109,
+      "start_ms": 715360,
+      "text": "即整个市场赢家通吃的风险。最理想的状态，是身处一个能容纳好几位赢家的大市场，"
+    },
+    {
+      "end_ms": 732120,
+      "source_event_index": 110,
+      "start_ms": 723760,
+      "text": "而你是其中之一。这就是我提到超大规模云这一层时的意思。"
+    },
+    {
+      "end_ms": 740720,
+      "source_event_index": 111,
+      "start_ms": 732120,
+      "text": "在模型层，首先，模型最终总得运行在某种超大规模算力之上。所以这种紧密结合，"
+    },
+    {
+      "end_ms": 747400,
+      "source_event_index": 112,
+      "start_ms": 740720,
+      "text": "我觉得会一直存在。而且不只是模型本身；模型需要状态，这意味着"
+    },
+    {
+      "end_ms": 753560,
+      "source_event_index": 113,
+      "start_ms": 747400,
+      "text": "它需要存储，还需要常规算力来运行这些 Agent 以及 Agent 的运行环境。"
+    },
+    {
+      "end_ms": 759240,
+      "source_event_index": 114,
+      "start_ms": 753560,
+      "text": "所以在我看来，那种由某一家独占一个模型、包揽一切的极端情况"
+    },
+    {
+      "end_ms": 768040,
+      "source_event_index": 115,
+      "start_ms": 759240,
+      "text": "未必会发生。说到超大规模云服务商这一侧，顺便提一句，你们作为云厂商"
+    },
+    {
+      "end_ms": 772720,
+      "source_event_index": 116,
+      "start_ms": 768040,
+      "text": "还有一个很有意思的优势：特别是随着推理时扩展（inference-time scaling）的兴起，"
+    },
+    {
+      "end_ms": 777520,
+      "source_event_index": 117,
+      "start_ms": 772720,
+      "text": "以及它被用于训练未来模型，你们可以把数据中心和 GPU 的成本分摊掉，"
+    },
+    {
+      "end_ms": 782040,
+      "source_event_index": 118,
+      "start_ms": 777520,
+      "text": "不仅用来做训练，之后还能继续用来做推理。"
+    },
+    {
+      "end_ms": 787160,
+      "source_event_index": 119,
+      "start_ms": 782040,
+      "text": "我很好奇你把微软和 Azure 定位成哪一种超大规模云服务商？是侧重于"
+    },
+    {
+      "end_ms": 791400,
+      "source_event_index": 120,
+      "start_ms": 787160,
+      "text": "预训练这一端？还是侧重于提供 o3 这类推理服务？还是说你们的态度就是"
+    },
+    {
+      "end_ms": 795120,
+      "source_event_index": 121,
+      "start_ms": 791400,
+      "text": "“市面上任何模型我们都托管和部署，"
+    },
+    {
+      "end_ms": 803160,
+      "source_event_index": 122,
+      "start_ms": 795120,
+      "text": "我们在这方面保持中立”？你问到点子上了。我们建设算力集群的思路，"
+    },
+    {
+      "end_ms": 812720,
+      "source_event_index": 123,
+      "start_ms": 803160,
+      "text": "在某种意义上是要顺着摩尔定律走。我认为这会像"
+    },
+    {
+      "end_ms": 821840,
+      "source_event_index": 124,
+      "start_ms": 812720,
+      "text": "我们过去做其他业务一样：每年持续更新集群硬件，"
+    },
+    {
+      "end_ms": 829160,
+      "source_event_index": 125,
+      "start_ms": 821840,
+      "text": "按这些设备的生命周期来计提折旧，然后把集群的布局与调度做到极致，"
+    },
+    {
+      "end_ms": 837320,
+      "source_event_index": 126,
+      "start_ms": 829160,
+      "text": "让你能在上面高利用率地运行各类不同的任务。"
+    },
+    {
+      "end_ms": 845240,
+      "source_event_index": 127,
+      "start_ms": 838040,
+      "text": "有时候会有非常庞大的训练任务，需要高度集中的峰值"
+    },
+    {
+      "end_ms": 851680,
+      "source_event_index": 128,
+      "start_ms": 845800,
+      "text": "浮点算力（FLOPS），而且必须紧密协同。这很好，我们应该具备足够的"
+    },
+    {
+      "end_ms": 856960,
+      "source_event_index": 129,
+      "start_ms": 851680,
+      "text": "数据中心规模来满足这种需求。但归根结底，现在这些任务都在变得如此庞大，"
+    },
+    {
+      "end_ms": 862760,
+      "source_event_index": 130,
+      "start_ms": 856960,
+      "text": "哪怕是预训练规模，如果要继续扩大，到了某个阶段"
+    },
+    {
+      "end_ms": 868480,
+      "source_event_index": 131,
+      "start_ms": 862760,
+      "text": "也必然要跨越单个数据中心的边界。现在差不多已经到这个节点了。"
+    },
+    {
+      "end_ms": 875560,
+      "source_event_index": 132,
+      "start_ms": 868480,
+      "text": "那好，一旦预训练开始跨越数据中心边界，它和"
+    },
+    {
+      "end_ms": 881520,
+      "source_event_index": 133,
+      "start_ms": 875560,
+      "text": "其他分布式任务还有多大区别呢？我的想法是，分布式计算终归还是分布式计算，"
+    },
+    {
+      "end_ms": 886720,
+      "source_event_index": 134,
+      "start_ms": 881520,
+      "text": "所以要把你的集群建得既能承接大型训练任务，"
+    },
+    {
+      "end_ms": 892920,
+      "source_event_index": 135,
+      "start_ms": 886720,
+      "text": "又能承接测试时算力（test-time compute），还能承接——实际上，如果强化学习（RL）这条路走通的话，"
+    },
+    {
+      "end_ms": 899960,
+      "source_event_index": 136,
+      "start_ms": 892920,
+      "text": "你会先训出一个大模型，然后在此基础上开展海量的 RL。在我看来，"
+    },
+    {
+      "end_ms": 904480,
+      "source_event_index": 137,
+      "start_ms": 899960,
+      "text": "这就像是需要更多的训练算力，因为你要为不同任务打造出高度专业化、"
+    },
+    {
+      "end_ms": 909080,
+      "source_event_index": 138,
+      "start_ms": 904480,
+      "text": "经过蒸馏的模型。所以你需要这样的集群，同时还要满足"
+    },
+    {
+      "end_ms": 911840,
+      "source_event_index": 139,
+      "start_ms": 909080,
+      "text": "在线推理服务的需求。说到底，光速的物理限制摆在那里，"
+    },
+    {
+      "end_ms": 917320,
+      "source_event_index": 140,
+      "start_ms": 911840,
+      "text": "你不可能只在得克萨斯建一个数据中心，然后说：“我要从这里服务全世界。”"
+    },
+    {
+      "end_ms": 922120,
+      "source_event_index": 141,
+      "start_ms": 917320,
+      "text": "你必须在世界各地都部署推理集群，才能真正服务全球用户。"
+    },
+    {
+      "end_ms": 929320,
+      "source_event_index": 142,
+      "start_ms": 922120,
+      "text": "这就是我对打造真正超大规模算力集群的思考。"
+    },
+    {
+      "end_ms": 936640,
+      "source_event_index": 143,
+      "start_ms": 929320,
+      "text": "对了，我还希望我的存储和通用算力也紧挨着这些设施部署，"
+    },
+    {
+      "end_ms": 946840,
+      "source_event_index": 144,
+      "start_ms": 936640,
+      "text": "因为并不是只有无状态的 AI 加速器。我的训练数据本身需要存储，"
+    },
+    {
+      "end_ms": 950640,
+      "source_event_index": 145,
+      "start_ms": 946840,
+      "text": "而且我希望能够复用资源、同时调度多个训练任务，我希望拥有"
+    },
+    {
+      "end_ms": 958920,
+      "source_event_index": 146,
+      "start_ms": 950640,
+      "text": "记忆能力，我还希望提供让这些 Agent 能够执行程序的运行环境。"
+    },
+    {
+      "end_ms": 965200,
+      "source_event_index": 147,
+      "start_ms": 959720,
+      "text": "我大致就是这么考虑的。你们最近披露，微软的 AI 年化营收"
+    },
+    {
+      "end_ms": 970480,
+      "source_event_index": 148,
+      "start_ms": 965200,
+      "text": "达到了 130 亿美元。按你们目前的同比增速算，大概四年后"
+    },
+    {
+      "end_ms": 975680,
+      "source_event_index": 149,
+      "start_ms": 970480,
+      "text": "就会翻十倍。如果趋势延续，你们的 AI 营收将达到 1300 亿美元。"
+    },
+    {
+      "end_ms": 981840,
+      "source_event_index": 150,
+      "start_ms": 975680,
+      "text": "如果真到了那一天，你预计这么多智能——这种工业级规模的应用——会怎么落地？"
+    },
+    {
+      "end_ms": 985600,
+      "source_event_index": 151,
+      "start_ms": 981840,
+      "text": "是通过 Office 吗？还是通过你们把模型部署出来供别人托管使用？"
+    },
+    {
+      "end_ms": 990800,
+      "source_event_index": 152,
+      "start_ms": 986960,
+      "text": "是不是必须得有 AGI 才能撑起 1300 亿美元的营收？那会是什么景象？"
+    },
+    {
+      "end_ms": 995520,
+      "source_event_index": 153,
+      "start_ms": 990800,
+      "text": "Dwarkesh，我是这样看这个问题的，这问题问得很好，因为从某种层面讲，"
+    },
+    {
+      "end_ms": 1002680,
+      "source_event_index": 154,
+      "start_ms": 995520,
+      "text": "如果智能真的迎来爆发、极大丰富，甚至成为触手可及的基础商品，"
+    },
+    {
+      "end_ms": 1009720,
+      "source_event_index": 155,
+      "start_ms": 1002680,
+      "text": "我们首先必须观察到的现象就是 GDP 增长。在谈微软的营收会是什么样之前，"
+    },
+    {
+      "end_ms": 1013160,
+      "source_event_index": 156,
+      "start_ms": 1009720,
+      "text": "整件事里其实只有一个真正的约束指标。而现在大家在 AGI 炒作上有点"
+    },
+    {
+      "end_ms": 1024320,
+      "source_event_index": 157,
+      "start_ms": 1013160,
+      "text": "跑得太靠前了。想想发达国家现在的增速是多少？2%，"
+    },
+    {
+      "end_ms": 1034680,
+      "source_event_index": 158,
+      "start_ms": 1024320,
+      "text": "扣除通胀后几乎是零增长吧？站在 2025 年的今天，我虽然不是经济学家，"
+    },
+    {
+      "end_ms": 1039520,
+      "source_event_index": 159,
+      "start_ms": 1034680,
+      "text": "但至少在我看来，我们面临着实实在在的增长难题。所以，第一件"
+    },
+    {
+      "end_ms": 1047280,
+      "source_event_index": 160,
+      "start_ms": 1039520,
+      "text": "我们都该看的事是：既然我们说这堪比工业革命，那就得拿出"
+    },
+    {
+      "end_ms": 1054960,
+      "source_event_index": 161,
+      "start_ms": 1047280,
+      "text": "工业革命级别的增长。在我看来，那意味着全球 10%、7% 的增长，发达国家"
+    },
+    {
+      "end_ms": 1063480,
+      "source_event_index": 162,
+      "start_ms": 1054960,
+      "text": "扣除通胀后达到 5% 的增长。这才是真正的标志。不能只是供给侧自嗨。"
+    },
+    {
+      "end_ms": 1068760,
+      "source_event_index": 163,
+      "start_ms": 1064880,
+      "text": "事实上，现在很多人都在写文章讨论这一点，我很高兴看到这种讨论——"
+    },
+    {
+      "end_ms": 1074240,
+      "source_event_index": 164,
+      "start_ms": 1068760,
+      "text": "那就是这场变革最大的赢家不会是科技公司，而是"
+    },
+    {
+      "end_ms": 1082320,
+      "source_event_index": 165,
+      "start_ms": 1074240,
+      "text": "广泛使用这种极大丰富的新商品的各行各业。突然之间，生产力大幅提升，"
+    },
+    {
+      "end_ms": 1090400,
+      "source_event_index": 166,
+      "start_ms": 1082320,
+      "text": "经济以更快的速度增长。到了那个时候，我们整个科技行业自然都会很好。"
+    },
+    {
+      "end_ms": 1095680,
+      "source_event_index": 167,
+      "start_ms": 1090400,
+      "text": "对我来说，那才是真正的里程碑。至于我们自己宣称达成了某个 AGI 里程碑，"
+    },
+    {
+      "end_ms": 1104680,
+      "source_event_index": 168,
+      "start_ms": 1095680,
+      "text": "在我看来不过是毫无意义的刷榜（benchmark hacking）。真正的基准测试是：世界经济实现 10% 的增长。"
+    },
+    {
+      "end_ms": 1107760,
+      "source_event_index": 169,
+      "start_ms": 1104680,
+      "text": "好，如果世界经济增长 10%，全球经济总量大概是 100 万亿美元左右，如果"
+    },
+    {
+      "end_ms": 1114120,
+      "source_event_index": 170,
+      "start_ms": 1107760,
+      "text": "增长 10%，那就是每年额外创造出 10 万亿美元的价值。"
+    },
+    {
+      "end_ms": 1120480,
+      "source_event_index": 171,
+      "start_ms": 1114120,
+      "text": "果真如此的话，你作为超大规模云服务商……800 亿美元资本开支听起来已经很多了，"
+    },
+    {
+      "end_ms": 1124000,
+      "source_event_index": 172,
+      "start_ms": 1120480,
+      "text": "但你是不是应该投 8000 亿美元才对？如果你真的觉得再过几年，"
+    },
+    {
+      "end_ms": 1127680,
+      "source_event_index": 173,
+      "start_ms": 1124000,
+      "text": "我们就能把全球经济增速推到这个水平，而且核心瓶颈在于："
+    },
+    {
+      "end_ms": 1133920,
+      "source_event_index": 174,
+      "start_ms": 1127680,
+      "text": "你有没有足够的算力来部署这些 AI 去完成所有这些工作？"
+    },
+    {
+      "end_ms": 1143080,
+      "source_event_index": 175,
+      "start_ms": 1133920,
+      "text": "这话没错。不过话说回来，典型的供给侧思维是：“嘿，我先把基础设施建好，需求自然会来。”"
+    },
+    {
+      "end_ms": 1149120,
+      "source_event_index": 176,
+      "start_ms": 1143080,
+      "text": "这确实是一种逻辑，毕竟我们也这么干了，承担了足够大的风险去投入。"
+    },
+    {
+      "end_ms": 1157800,
+      "source_event_index": 177,
+      "start_ms": 1149120,
+      "text": "但到了某个节点，供给和需求必须匹配起来。所以我两边都在紧盯。"
+    },
+    {
+      "end_ms": 1165400,
+      "source_event_index": 178,
+      "start_ms": 1157800,
+      "text": "如果你一味沉迷于供给侧的自我亢奋，而不是真正搞清楚"
+    },
+    {
+      "end_ms": 1170240,
+      "source_event_index": 179,
+      "start_ms": 1165400,
+      "text": "如何把算力转化为给客户的真实价值，那你是很容易彻底跑偏的。"
+    },
+    {
+      "end_ms": 1176320,
+      "source_event_index": 180,
+      "start_ms": 1172040,
+      "text": "正因如此，我非常看重我们的推理营收。这也是我们之所以披露"
+    },
+    {
+      "end_ms": 1181400,
+      "source_event_index": 181,
+      "start_ms": 1176320,
+      "text": "推理营收的原因之一……有意思的是，没多少公司在谈自己真实的营收，"
+    },
+    {
+      "end_ms": 1185920,
+      "source_event_index": 182,
+      "start_ms": 1181400,
+      "text": "但对我来说，这是校准思考节奏的重要调节阀。"
+    },
+    {
+      "end_ms": 1190840,
+      "source_event_index": 183,
+      "start_ms": 1185920,
+      "text": "你不可能要求供需在每一个时间点都严丝合缝地对称匹配，但你必须要有"
+    },
+    {
+      "end_ms": 1198960,
+      "source_event_index": 184,
+      "start_ms": 1190840,
+      "text": "存在性证明，证明你能够把昨天投入的资本，转化为今天的"
+    },
+    {
+      "end_ms": 1205080,
+      "source_event_index": 185,
+      "start_ms": 1198960,
+      "text": "真实需求，这样你才能继续加大投入，甚至是指数级地投入，同时心里有底，"
+    },
+    {
+      "end_ms": 1209520,
+      "source_event_index": 186,
+      "start_ms": 1205080,
+      "text": "不至于让节奏彻底错配。我有点好奇，这两种观点之间是否存在矛盾，"
+    },
+    {
+      "end_ms": 1213480,
+      "source_event_index": 187,
+      "start_ms": 1209520,
+      "text": "因为你做得非常出色的一件事，就是敢于下早期重注。"
+    },
+    {
+      "end_ms": 1219400,
+      "source_event_index": 188,
+      "start_ms": 1213480,
+      "text": "你在 2019 年就投资了 OpenAI，那时候连 Copilot 和任何实际应用都还没有。"
+    },
+    {
+      "end_ms": 1225200,
+      "source_event_index": 189,
+      "start_ms": 1219400,
+      "text": "回看工业革命，那些带动 6%、10% 增长的铁路建设和"
+    },
+    {
+      "end_ms": 1228400,
+      "source_event_index": 190,
+      "start_ms": 1225200,
+      "text": "各类基建，很多都不是先说“我们已经卖出了车票赚了钱，"
+    },
+    {
+      "end_ms": 1230680,
+      "source_event_index": 191,
+      "start_ms": 1228400,
+      "text": "现在再来扩建……”当时确实亏掉了大把的钱。"
+    },
+    {
+      "end_ms": 1238200,
+      "source_event_index": 192,
+      "start_ms": 1230680,
+      "text": "确实如此。所以，如果你真的觉得这里有潜力让全球经济增速翻 5 倍或 10 倍，"
+    },
+    {
+      "end_ms": 1244280,
+      "source_event_index": 193,
+      "start_ms": 1238200,
+      "text": "却还在问“那 GPT-4 的营收是多少？”——"
+    },
+    {
+      "end_ms": 1247440,
+      "source_event_index": 194,
+      "start_ms": 1244280,
+      "text": "如果你真相信下一代技术有这种可能，难道不应该直接说："
+    },
+    {
+      "end_ms": 1251320,
+      "source_event_index": 195,
+      "start_ms": 1248080,
+      "text": "“放手大干吧，直接砸几千亿美元建算力！”我是说，"
+    },
+    {
+      "end_ms": 1256040,
+      "source_event_index": 196,
+      "start_ms": 1251320,
+      "text": "这种可能性是存在的，对吧？这里面有个很有意思的地方，对吧？"
+    },
+    {
+      "end_ms": 1267520,
+      "source_event_index": 197,
+      "start_ms": 1262360,
+      "text": "正因为如此，至少对我而言，对算力集群采取平衡策略才格外重要。"
+    },
+    {
+      "end_ms": 1272520,
+      "source_event_index": 198,
+      "start_ms": 1267520,
+      "text": "重点不只是建算力，而是建的算力既要能帮我训练"
+    },
+    {
+      "end_ms": 1278120,
+      "source_event_index": 199,
+      "start_ms": 1272520,
+      "text": "下一个大模型，也要能把下一个大模型真正服务出去。只有把这两件事都做到，"
+    },
+    {
+      "end_ms": 1282400,
+      "source_event_index": 200,
+      "start_ms": 1278120,
+      "text": "你才算真正处于能够从自己的投资中获益的位置。"
+    },
+    {
+      "end_ms": 1287240,
+      "source_event_index": 201,
+      "start_ms": 1282400,
+      "text": "所以，这并不是一场单纯比谁能训出模型的竞赛，"
+    },
+    {
+      "end_ms": 1292560,
+      "source_event_index": 202,
+      "start_ms": 1287240,
+      "text": "而是一场打造出能在真实世界被广泛使用的基础商品、从而推动……的竞赛。"
+    },
+    {
+      "end_ms": 1297880,
+      "source_event_index": 203,
+      "start_ms": 1292560,
+      "text": "你必须有一套完整的思路，而不能只盯着其中一个环节。"
+    },
+    {
+      "end_ms": 1304400,
+      "source_event_index": 204,
+      "start_ms": 1297880,
+      "text": "另外还有一点，市场上肯定会出现过度建设（overbuild）。正如你刚才"
+    },
+    {
+      "end_ms": 1310520,
+      "source_event_index": 205,
+      "start_ms": 1304400,
+      "text": "提到互联网泡沫时期的情形，现在全行业都已经收到风声了："
+    },
+    {
+      "end_ms": 1315040,
+      "source_event_index": 206,
+      "start_ms": 1310520,
+      "text": "我们需要更多能源，需要更多算力。谢天谢地大家都有了这共识。所以所有人都会竞相投入。"
+    },
+    {
+      "end_ms": 1320240,
+      "source_event_index": 207,
+      "start_ms": 1315040,
+      "text": "事实上，不只是企业在砸钱，各国政府也会投入巨额资本，"
+    },
+    {
+      "end_ms": 1328160,
+      "source_event_index": 208,
+      "start_ms": 1320240,
+      "text": "很明显将会出现……我特别兴奋自己能当一个租用方，因为顺便说一句，我自己建了很多，"
+    },
+    {
+      "end_ms": 1334160,
+      "source_event_index": 209,
+      "start_ms": 1328160,
+      "text": "也租了很多。一想到 2027 年、2028 年我能租到大量算力容量，我就激动不已，"
+    },
+    {
+      "end_ms": 1338880,
+      "source_event_index": 210,
+      "start_ms": 1334160,
+      "text": "因为我看着现在各地大兴土木的建设潮，心想：“这太棒了。”"
+    },
+    {
+      "end_ms": 1343240,
+      "source_event_index": 211,
+      "start_ms": 1338880,
+      "text": "这么大规模的算力建设唯一必然导致的结果，就是价格会降下来。"
+    },
+    {
+      "end_ms": 1348080,
+      "source_event_index": 212,
+      "start_ms": 1344200,
+      "text": "说到价格下降，你最近在 DeepSeek 模型发布后发了条推文，提到了"
+    },
+    {
+      "end_ms": 1354760,
+      "source_event_index": 213,
+      "start_ms": 1348080,
+      "text": "杰文斯悖论（Jevons’ Paradox）。我很想听你展开讲讲。杰文斯悖论发生在"
+    },
+    {
+      "end_ms": 1363080,
+      "source_event_index": 214,
+      "start_ms": 1354760,
+      "text": "某种商品的需求具有高度弹性的时候。但智能的需求真的受限于价格不够低吗？"
+    },
+    {
+      "end_ms": 1367920,
+      "source_event_index": 215,
+      "start_ms": 1363080,
+      "text": "因为至少从我作为普通消费者的使用场景来看，智能现在已经非常便宜了。"
+    },
+    {
+      "end_ms": 1372560,
+      "source_event_index": 216,
+      "start_ms": 1367920,
+      "text": "每百万 token 也就两美分左右。我真的需要它降到 0.02 美分吗？我目前真正"
+    },
+    {
+      "end_ms": 1377360,
+      "source_event_index": 217,
+      "start_ms": 1372560,
+      "text": "卡脖子的，其实是希望它变得更聪明。如果你要收我 100 倍的钱，去跑一次规模大 100 倍的训练，"
+    },
+    {
+      "end_ms": 1381320,
+      "source_event_index": 218,
+      "start_ms": 1377360,
+      "text": "我很乐意让公司去收这个钱。但也许你在企业级市场或其他地方"
+    },
+    {
+      "end_ms": 1385160,
+      "source_event_index": 219,
+      "start_ms": 1381320,
+      "text": "看到了不一样的情况。到底是什么核心应用场景，真的需要智能降到"
+    },
+    {
+      "end_ms": 1390240,
+      "source_event_index": 220,
+      "start_ms": 1385160,
+      "text": "每百万 token 0.002 美分呢？我认为真正的关键在于 token 的效用。"
+    },
+    {
+      "end_ms": 1400480,
+      "source_event_index": 221,
+      "start_ms": 1390240,
+      "text": "两件事必须同时发生：智能既要变得更强，也要变得更便宜。每当"
+    },
+    {
+      "end_ms": 1406360,
+      "source_event_index": 222,
+      "start_ms": 1400480,
+      "text": "出现一项突破——就像 DeepSeek 所做的那样——单位 token 性能的有效前沿"
+    },
+    {
+      "end_ms": 1414200,
+      "source_event_index": 223,
+      "start_ms": 1406360,
+      "text": "发生了改变，整条曲线被掰弯，技术前沿向前推进，这就自然会带来"
+    },
+    {
+      "end_ms": 1420840,
+      "source_event_index": 224,
+      "start_ms": 1414200,
+      "text": "更多需求。云计算当年就是这么回事。有件很有意思的事：我们过去曾以为"
+    },
+    {
+      "end_ms": 1425880,
+      "source_event_index": 225,
+      "start_ms": 1420840,
+      "text": "“天哪，在客户端-服务器时代，该卖的服务器我们都已经卖完了。”结果一旦我们把"
+    },
+    {
+      "end_ms": 1432960,
+      "source_event_index": 226,
+      "start_ms": 1425880,
+      "text": "服务器搬上云端，大家突然开始消耗多得多的算力，因为买起来"
+    },
+    {
+      "end_ms": 1440280,
+      "source_event_index": 227,
+      "start_ms": 1432960,
+      "text": "更便宜了，而且具备弹性，可以按量计费而不是买断许可证，"
+    },
+    {
+      "end_ms": 1443960,
+      "source_event_index": 228,
+      "start_ms": 1440280,
+      "text": "整个市场一下子彻底打开了。我记得当年去"
+    },
+    {
+      "end_ms": 1449040,
+      "source_event_index": 229,
+      "start_ms": 1443960,
+      "text": "像印度这样的国家，推销说“这是我们的 SQL Server”。当时只卖出了一点点，"
+    },
+    {
+      "end_ms": 1453880,
+      "source_event_index": 230,
+      "start_ms": 1449040,
+      "text": "但老天，如今印度云计算市场的规模，远远超过我们在传统服务器时代"
+    },
+    {
+      "end_ms": 1459840,
+      "source_event_index": 231,
+      "start_ms": 1453880,
+      "text": "所能做到的一切。我认为 AI 也会如此。你想想，如果你真的想在"
+    },
+    {
+      "end_ms": 1465960,
+      "source_event_index": 232,
+      "start_ms": 1459840,
+      "text": "全球南方国家、在发展中国家，把极其廉价的 token"
+    },
+    {
+      "end_ms": 1472000,
+      "source_event_index": 233,
+      "start_ms": 1465960,
+      "text": "普及到医疗健康领域，那将会是史无前例的巨大变革。"
+    },
+    {
+      "end_ms": 1539840,
+      "source_event_index": 234,
+      "start_ms": 1536120,
+      "text": "我觉得别人听到像我这样待在旧金山的人说话，完全有理由觉得："
+    },
+    {
+      "end_ms": 1543760,
+      "source_event_index": 235,
+      "start_ms": 1540360,
+      "text": "“他们有点天真，根本不知道在真实世界里落地部署是什么样子。”"
+    },
+    {
+      "end_ms": 1548840,
+      "source_event_index": 236,
+      "start_ms": 1543760,
+      "text": "作为一位长期与《财富》500 强合作、帮他们把技术部署给"
+    },
+    {
+      "end_ms": 1553600,
+      "source_event_index": 237,
+      "start_ms": 1548840,
+      "text": "数亿乃至数十亿用户的管理者，你觉得这些能力的实际部署"
+    },
+    {
+      "end_ms": 1557000,
+      "source_event_index": 238,
+      "start_ms": 1553600,
+      "text": "会有多快？就算你已经有了能干活的 Agent，就算"
+    },
+    {
+      "end_ms": 1562320,
+      "source_event_index": 239,
+      "start_ms": 1557000,
+      "text": "它们能替你做远程工作，面对各种合规要求和固有的"
+    },
+    {
+      "end_ms": 1567360,
+      "source_event_index": 240,
+      "start_ms": 1562320,
+      "text": "瓶颈，这会成为一个巨大的阻碍，还是说很快就能跨过去？"
+    },
+    {
+      "end_ms": 1576160,
+      "source_event_index": 241,
+      "start_ms": 1567360,
+      "text": "这确实会是一个实实在在的挑战，因为核心问题在于变革管理，也就是流程"
+    },
+    {
+      "end_ms": 1584720,
+      "source_event_index": 242,
+      "start_ms": 1576160,
+      "text": "再造。这里有个很有意思的类比，我经常拿来举例：试想一下，像我们这样的"
+    },
+    {
+      "end_ms": 1594400,
+      "source_event_index": 243,
+      "start_ms": 1584720,
+      "text": "跨国公司在还没有 PC、电子邮件和电子表格之前是怎么做业绩预测的？大家发传真，"
+    },
+    {
+      "end_ms": 1602120,
+      "source_event_index": 244,
+      "start_ms": 1594400,
+      "text": "收到传真后再写成公司内部备忘录四处传阅，有人把数字录入进去，"
+    },
+    {
+      "end_ms": 1610520,
+      "source_event_index": 245,
+      "start_ms": 1602120,
+      "text": "最后终于拼出一份预测报告，可能刚好赶上下个季度开始。"
+    },
+    {
+      "end_ms": 1615040,
+      "source_event_index": 246,
+      "start_ms": 1611200,
+      "text": "后来有人说：“嘿，我直接建一个 Excel 表格，放进邮件里"
+    },
+    {
+      "end_ms": 1619520,
+      "source_event_index": 247,
+      "start_ms": 1615040,
+      "text": "群发出去。大家直接上去填，我就能拿到预测了。”于是，整个"
+    },
+    {
+      "end_ms": 1627680,
+      "source_event_index": 248,
+      "start_ms": 1619520,
+      "text": "预测业务流程彻底变了，因为工作载体和工作流都变了。"
+    },
+    {
+      "end_ms": 1636520,
+      "source_event_index": 249,
+      "start_ms": 1627680,
+      "text": "把 AI 引入知识工作，需要发生的正是同样的事。事实上，当我们"
+    },
+    {
+      "end_ms": 1642440,
+      "source_event_index": 250,
+      "start_ms": 1636520,
+      "text": "思考所有这些 Agent 时，最根本的是出现了全新的工作方式和工作流。"
+    },
+    {
+      "end_ms": 1648600,
+      "source_event_index": 251,
+      "start_ms": 1642440,
+      "text": "举个例子，就连准备咱们这期播客，我也是打开我的 Copilot 说：“嘿，我要去跟"
+    },
+    {
+      "end_ms": 1656840,
+      "source_event_index": 252,
+      "start_ms": 1648600,
+      "text": "Dwarkesh 聊我们的量子计算发布，还有我们为游戏生成打造的新模型。"
+    },
+    {
+      "end_ms": 1664240,
+      "source_event_index": 253,
+      "start_ms": 1657680,
+      "text": "给我整理一份去之前我该看的所有资料的摘要。”它知道那两篇《自然》"
+    },
+    {
+      "end_ms": 1670240,
+      "source_event_index": 254,
+      "start_ms": 1664240,
+      "text": "论文，直接抓取了内容。我甚至说：“嘿，用播客对话的形式讲给我听。”结果它还真"
+    },
+    {
+      "end_ms": 1676240,
+      "source_event_index": 255,
+      "start_ms": 1670240,
+      "text": "像模像样地生成了一段我们俩对谈的音频。于是这就成了——而且我随后还把它分享给了"
+    },
+    {
+      "end_ms": 1680960,
+      "source_event_index": 256,
+      "start_ms": 1676240,
+      "text": "我的团队。我把内容放进了 Pages——也就是我们的协作文档载体——"
+    },
+    {
+      "end_ms": 1687520,
+      "source_event_index": 257,
+      "start_ms": 1680960,
+      "text": "然后共享出去。所以对我而言，新的工作流就是：和 AI 一起思考，和同事一起协作。"
+    },
+    {
+      "end_ms": 1695120,
+      "source_event_index": 258,
+      "start_ms": 1687520,
+      "text": "这对每一位从事知识工作的人来说，都是一场根本性的变革管理——突然之间大家都在摸索"
+    },
+    {
+      "end_ms": 1701320,
+      "source_event_index": 259,
+      "start_ms": 1695120,
+      "text": "这些新范式：“我该如何用全新的方式完成我的知识工作？”这必然"
+    },
+    {
+      "end_ms": 1706680,
+      "source_event_index": 260,
+      "start_ms": 1701320,
+      "text": "需要时间。销售、财务、供应链等领域全都会经历这个过程。"
+    },
+    {
+      "end_ms": 1711160,
+      "source_event_index": 261,
+      "start_ms": 1706680,
+      "text": "对于成熟企业来说，我觉得这就像——你知道，"
+    },
+    {
+      "end_ms": 1716600,
+      "source_event_index": 262,
+      "start_ms": 1711160,
+      "text": "我特别喜欢用的另一个类比，就是制造业当年推行的精益生产（Lean）。我很喜欢"
+    },
+    {
+      "end_ms": 1721240,
+      "source_event_index": 263,
+      "start_ms": 1716600,
+      "text": "这个类比，因为在某种意义上，精益生产成为了一套方法论，教人们如何审视"
+    },
+    {
+      "end_ms": 1726320,
+      "source_event_index": 264,
+      "start_ms": 1721240,
+      "text": "制造业的端到端流程，让它变得更高效。核心就是持续改进，"
+    },
+    {
+      "end_ms": 1730520,
+      "source_event_index": 265,
+      "start_ms": 1726320,
+      "text": "即减少浪费、增加价值。这正是知识工作领域即将迎来的变革。"
+    },
+    {
+      "end_ms": 1735040,
+      "source_event_index": 266,
+      "start_ms": 1730520,
+      "text": "这就像是专门面向知识工作的“精益化”。而这将是管理团队"
+    },
+    {
+      "end_ms": 1740640,
+      "source_event_index": 267,
+      "start_ms": 1735040,
+      "text": "以及每一位知识工作者要下的苦功夫，这需要时间去沉淀。"
+    },
+    {
+      "end_ms": 1745480,
+      "source_event_index": 268,
+      "start_ms": 1740640,
+      "text": "能就这个类比简短追问一下吗？精益生产带来的一大变化，"
+    },
+    {
+      "end_ms": 1750400,
+      "source_event_index": 269,
+      "start_ms": 1745480,
+      "text": "是在物理上彻底改变了工厂车间的面貌。它暴露出了很多瓶颈，是人们在真正"
+    },
+    {
+      "end_ms": 1755480,
+      "source_event_index": 270,
+      "start_ms": 1750400,
+      "text": "审视流程和工作流之前根本没意识到的。"
+    },
+    {
+      "end_ms": 1758120,
+      "source_event_index": 271,
+      "start_ms": 1755480,
+      "text": "你刚才简短提到了你自己的工作流——AI 是如何改变你的工作流的。"
+    },
+    {
+      "end_ms": 1765200,
+      "source_event_index": 272,
+      "start_ms": 1758120,
+      "text": "我很好奇能不能再多展开讲讲：当你手下有这些越来越聪明的 AI Agent 时，"
+    },
+    {
+      "end_ms": 1768840,
+      "source_event_index": 273,
+      "start_ms": 1765200,
+      "text": "掌管一家大公司会是一种怎样的体验？"
+    },
+    {
+      "end_ms": 1777240,
+      "source_event_index": 274,
+      "start_ms": 1769640,
+      "text": "你问得很有意思。我一直在想，比如说现在，我们日常非常"
+    },
+    {
+      "end_ms": 1782480,
+      "source_event_index": 275,
+      "start_ms": 1777240,
+      "text": "依赖邮件。我每天早上一到办公室，一看收件箱全满了，就得一封封回复，"
+    },
+    {
+      "end_ms": 1788280,
+      "source_event_index": 276,
+      "start_ms": 1782480,
+      "text": "所以我迫不及待地希望这些 Copilot Agent 能帮我自动写好"
+    },
+    {
+      "end_ms": 1797920,
+      "source_event_index": 277,
+      "start_ms": 1788280,
+      "text": "草稿，让我只需要审核、点击发送就行。不过我现在在 Copilot 里已经至少有十个 Agent 了，"
+    },
+    {
+      "end_ms": 1806080,
+      "source_event_index": 278,
+      "start_ms": 1799080,
+      "text": "针对不同任务向它们查询不同信息。我觉得未来会出现一种全新的"
+    },
+    {
+      "end_ms": 1812160,
+      "source_event_index": 279,
+      "start_ms": 1806080,
+      "text": "“收件箱”——也就是与我协同工作的成千上万甚至数百万个 Agent，"
+    },
+    {
+      "end_ms": 1818480,
+      "source_event_index": 280,
+      "start_ms": 1812160,
+      "text": "会向我上报异常情况、发送通知、请示指令。"
+    },
+    {
+      "end_ms": 1823800,
+      "source_event_index": 281,
+      "start_ms": 1818480,
+      "text": "所以至少在我看来，未来需要一套新的脚手架，也就是“Agent 管理器”。"
+    },
+    {
+      "end_ms": 1830680,
+      "source_event_index": 282,
+      "start_ms": 1824960,
+      "text": "它不再只是一个聊天界面。我需要一个比聊天框更聪明的界面，用来"
+    },
+    {
+      "end_ms": 1835000,
+      "source_event_index": 283,
+      "start_ms": 1830680,
+      "text": "管理所有这些 Agent 以及它们之间的交互。这就是为什么我认为 Copilot"
+    },
+    {
+      "end_ms": 1843480,
+      "source_event_index": 284,
+      "start_ms": 1835000,
+      "text": "作为“AI 的用户界面（UI for AI）”是一件极其重大的事。我们每个人都会拥有它。所以基本可以这样理解："
+    },
+    {
+      "end_ms": 1850600,
+      "source_event_index": 285,
+      "start_ms": 1843480,
+      "text": "一方面是知识工作，另一方面是知识工作者。知识工作本身可能会由无数个"
+    },
+    {
+      "end_ms": 1857920,
+      "source_event_index": 286,
+      "start_ms": 1850600,
+      "text": "Agent 来完成，但你依然需要一位人类知识工作者，去统筹所有这些“数字知识工作者”。"
+    },
+    {
+      "end_ms": 1861840,
+      "source_event_index": 287,
+      "start_ms": 1858600,
+      "text": "而这，正是我们必须要打造出来的交互界面。"
+    },
+    {
+      "end_ms": 1869360,
+      "source_event_index": 288,
+      "start_ms": 1864120,
+      "text": "你是全世界极少数可以说自己随时能调动 20 万人……你身边围绕着"
+    },
+    {
+      "end_ms": 1873000,
+      "source_event_index": 289,
+      "start_ms": 1869360,
+      "text": "由微软这家公司及其全体员工组成的庞大智能集群。"
+    },
+    {
+      "end_ms": 1879480,
+      "source_event_index": 290,
+      "start_ms": 1873000,
+      "text": "你必须去管理它、与它交互，思考如何"
+    },
+    {
+      "end_ms": 1884160,
+      "source_event_index": 291,
+      "start_ms": 1879480,
+      "text": "把它用到极致。希望未来世界上更多人也能拥有这种体验。"
+    },
+    {
+      "end_ms": 1888160,
+      "source_event_index": 292,
+      "start_ms": 1884720,
+      "text": "我挺好奇你的收件箱——是不是意味着以后每个人的收件箱，"
+    },
+    {
+      "end_ms": 1890560,
+      "source_event_index": 293,
+      "start_ms": 1888160,
+      "text": "早上打开都会像你现在这样。好，在继续聊那个之前，"
+    },
+    {
+      "end_ms": 1894720,
+      "source_event_index": 294,
+      "start_ms": 1890560,
+      "text": "我还有很多 AI 问题想问你，但我现在特别想先问问微软研究院刚刚宣布的"
+    },
+    {
+      "end_ms": 1899960,
+      "source_event_index": 295,
+      "start_ms": 1894720,
+      "text": "量子计算重大突破。你能给大家讲讲这到底是怎么回事吗？"
+    },
+    {
+      "end_ms": 1908360,
+      "source_event_index": 296,
+      "start_ms": 1899960,
+      "text": "这对我们来说又是一段长达 30 年的征程。真是难以置信。我是微软历史上第三位"
+    },
+    {
+      "end_ms": 1918200,
+      "source_event_index": 297,
+      "start_ms": 1908360,
+      "text": "为量子计算感到兴奋的 CEO。这里最核心的突破，或者说我们一直秉持的愿景是："
+    },
+    {
+      "end_ms": 1926720,
+      "source_event_index": 298,
+      "start_ms": 1918200,
+      "text": "要想造出一台真正能用的实用规模（utility-scale）量子计算机，你必须先取得物理学上的突破。"
+    },
+    {
+      "end_ms": 1943080,
+      "source_event_index": 299,
+      "start_ms": 1926720,
+      "text": "我们选择的路线是：要想获得噪声更低、"
+    },
+    {
+      "end_ms": 1952280,
+      "source_event_index": 300,
+      "start_ms": 1943080,
+      "text": "更可靠的量子比特（qubit），办法就是押注一种从物理本质上就更可靠的特性，"
+    },
+    {
+      "end_ms": 1962400,
+      "source_event_index": 301,
+      "start_ms": 1952280,
+      "text": "这正是我们走向马约拉纳零模（Majorana zero modes）的原因——它在 20 世纪 30 年代就已在理论上被预言。"
+    },
+    {
+      "end_ms": 1967680,
+      "source_event_index": 302,
+      "start_ms": 1962400,
+      "text": "问题在于，我们真的能在物理上把它制造出来吗？真的能造出来吗？"
+    },
+    {
+      "end_ms": 1973880,
+      "source_event_index": 303,
+      "start_ms": 1967680,
+      "text": "所以这次的重大突破实质上就是——我知道你也采访过 Chetan——我们终于"
+    },
+    {
+      "end_ms": 1984000,
+      "source_event_index": 304,
+      "start_ms": 1973880,
+      "text": "拿到了存在性证明，在一种全新的物质形态中实现了马约拉纳零模的物理学突破。"
+    },
+    {
+      "end_ms": 1989760,
+      "source_event_index": 305,
+      "start_ms": 1984000,
+      "text": "正因如此，我们很喜欢把它类比为量子计算领域的“晶体管时刻”："
+    },
+    {
+      "end_ms": 2000920,
+      "source_event_index": 306,
+      "start_ms": 1989760,
+      "text": "我们实际上创造出了一种新的物态，即拓扑态，这"
+    },
+    {
+      "end_ms": 2012240,
+      "source_event_index": 307,
+      "start_ms": 2000920,
+      "text": "意味着我们现在不仅能可靠地保护量子信息、对其进行测量，还能把它制造出来。"
+    },
+    {
+      "end_ms": 2020840,
+      "source_event_index": 308,
+      "start_ms": 2012240,
+      "text": "既然我们已经攻克了这项最核心的基础制造工艺，"
+    },
+    {
+      "end_ms": 2026960,
+      "source_event_index": 309,
+      "start_ms": 2020840,
+      "text": "我们就可以着手打造 Majorana 芯片了。Majorana 1 在我看来将"
+    },
+    {
+      "end_ms": 2034440,
+      "source_event_index": 310,
+      "start_ms": 2026960,
+      "text": "成为第一款有潜力容纳百万级物理量子比特的芯片。在此之上，"
+    },
+    {
+      "end_ms": 2044040,
+      "source_event_index": 311,
+      "start_ms": 2034440,
+      "text": "就能构建出数千个经过纠错的逻辑量子比特。到那时，真正的好戏就开场了。你突然间就拥有了"
+    },
+    {
+      "end_ms": 2050800,
+      "source_event_index": 312,
+      "start_ms": 2044040,
+      "text": "建造真正实用规模量子计算机的能力，这对我来说现在变得可行得多。"
+    },
+    {
+      "end_ms": 2059440,
+      "source_event_index": 313,
+      "start_ms": 2050800,
+      "text": "如果没有这样的突破，你固然还是能达成各种阶段性里程碑，"
+    },
+    {
+      "end_ms": 2063320,
+      "source_event_index": 314,
+      "start_ms": 2059440,
+      "text": "但永远不可能造出实用规模的量子计算机。这就是我们如此兴奋的原因。"
+    },
+    {
+      "end_ms": 2065520,
+      "source_event_index": 315,
+      "start_ms": 2063320,
+      "text": "太了不起了。顺便说一句，我猜摆在这儿的就是它吧。"
+    },
+    {
+      "end_ms": 2067000,
+      "source_event_index": 316,
+      "start_ms": 2065520,
+      "text": "没错，就是它。"
+    },
+    {
+      "end_ms": 2069040,
+      "source_event_index": 317,
+      "start_ms": 2067000,
+      "text": "我有点忘了，我们管它叫 Majorana 对吧？是的，"
+    },
+    {
+      "end_ms": 2072760,
+      "source_event_index": 318,
+      "start_ms": 2069040,
+      "text": "没错，Majorana 1。我很高兴我们以它来命名。"
+    },
+    {
+      "end_ms": 2084960,
+      "source_event_index": 319,
+      "start_ms": 2074480,
+      "text": "想想看，我们竟然能把一台百万量子比特级的量子计算机，放进这么小一块"
+    },
+    {
+      "end_ms": 2092200,
+      "source_event_index": 320,
+      "start_ms": 2084960,
+      "text": "芯片尺寸里，这简直难以置信。关键就在这里：除非我们能做到这一点，"
+    },
+    {
+      "end_ms": 2095600,
+      "source_event_index": 321,
+      "start_ms": 2092200,
+      "text": "否则你连造出实用规模量子计算机的梦都别想做。"
+    },
+    {
+      "end_ms": 2101200,
+      "source_event_index": 322,
+      "start_ms": 2095600,
+      "text": "你是说最终的一百万个量子比特，都能放进这么大一块芯片里？哇，太震撼了。"
+    },
+    {
+      "end_ms": 2108240,
+      "source_event_index": 323,
+      "start_ms": 2101200,
+      "text": "其他公司——比如 Google、IBM 等等——已经宣布做出了上百个物理量子比特。"
+    },
+    {
+      "end_ms": 2113520,
+      "source_event_index": 324,
+      "start_ms": 2108240,
+      "text": "你们现在虽然只是推出了第一代，但你们的核心观点是，你们的路线在极限规模上要可扩展得多。"
+    },
+    {
+      "end_ms": 2119680,
+      "source_event_index": 325,
+      "start_ms": 2113520,
+      "text": "是的。而且我们做的另一件事，是采取了将软件与硬件解耦的策略。"
+    },
+    {
+      "end_ms": 2125880,
+      "source_event_index": 326,
+      "start_ms": 2119680,
+      "text": "我们在持续构建自己的软件技术栈，目前我们不仅与"
+    },
+    {
+      "end_ms": 2136160,
+      "source_event_index": 327,
+      "start_ms": 2128080,
+      "text": "中性原子路线、离子阱路线的团队合作，也在和光子学等其他颇具潜力的"
+    },
+    {
+      "end_ms": 2140560,
+      "source_event_index": 328,
+      "start_ms": 2136160,
+      "text": "技术路线合作，这意味着未来会有多种不同类型的"
+    },
+    {
+      "end_ms": 2145360,
+      "source_event_index": 329,
+      "start_ms": 2140560,
+      "text": "量子计算机。事实上，我们上一次对外公布的成果好像是 24 个"
+    },
+    {
+      "end_ms": 2152440,
+      "source_event_index": 330,
+      "start_ms": 2145360,
+      "text": "逻辑量子比特。所以我们在量子纠错方面也取得了非常出色的突破，正是这些突破"
+    },
+    {
+      "end_ms": 2160400,
+      "source_event_index": 331,
+      "start_ms": 2152440,
+      "text": "让我们即便在中性原子和离子阱量子计算机上，也能实现 20 多个逻辑量子比特，"
+    },
+    {
+      "end_ms": 2165240,
+      "source_event_index": 332,
+      "start_ms": 2160400,
+      "text": "而且我觉得这一整年我们都会持续推进，你会看到我们不断刷新这个标杆。"
+    },
+    {
+      "end_ms": 2174480,
+      "source_event_index": 333,
+      "start_ms": 2166280,
+      "text": "但与此同时我们也说：“让我们回到第一性原理，自己造一台"
+    },
+    {
+      "end_ms": 2181360,
+      "source_event_index": 334,
+      "start_ms": 2174480,
+      "text": "押注拓扑量子比特的量子计算机。”这正是今天这项突破的意义所在。"
+    },
+    {
+      "end_ms": 2188000,
+      "source_event_index": 335,
+      "start_ms": 2181360,
+      "text": "太棒了。那要扩展到百万拓扑量子比特、数千逻辑量子比特的水平，"
+    },
+    {
+      "end_ms": 2192560,
+      "source_event_index": 336,
+      "start_ms": 2188000,
+      "text": "预计的时间表是怎样的？如果说你们现在造出了第一个“晶体管”，"
+    },
+    {
+      "end_ms": 2195880,
+      "source_event_index": 337,
+      "start_ms": 2192560,
+      "text": "那这里的“摩尔定律”会是什么样？我们显然已经在这个方向上耕耘了"
+    },
+    {
+      "end_ms": 2203400,
+      "source_event_index": 338,
+      "start_ms": 2195880,
+      "text": "30 年。我很高兴我们现在既拿下了物理突破，又拿下了制造工艺突破。"
+    },
+    {
+      "end_ms": 2207800,
+      "source_event_index": 339,
+      "start_ms": 2204440,
+      "text": "我真希望我们现在就已经有一台量子计算机了，因为顺便说一句，量子计算机"
+    },
+    {
+      "end_ms": 2211600,
+      "source_event_index": 340,
+      "start_ms": 2207800,
+      "text": "最先能帮我们干的事，就是造出更好的量子计算机——因为用它来"
+    },
+    {
+      "end_ms": 2218360,
+      "source_event_index": 341,
+      "start_ms": 2211600,
+      "text": "模拟逐原子构建这些新型量子门的过程，会容易得多。"
+    },
+    {
+      "end_ms": 2224920,
+      "source_event_index": 342,
+      "start_ms": 2218360,
+      "text": "但无论如何，既然我们已经掌握了制造工艺，下一步真正要做的，"
+    },
+    {
+      "end_ms": 2232560,
+      "source_event_index": 343,
+      "start_ms": 2224920,
+      "text": "就是去造出第一台容错量子计算机。这是顺理成章的一步。"
+    },
+    {
+      "end_ms": 2239040,
+      "source_event_index": 344,
+      "start_ms": 2232560,
+      "text": "所以现在我可以说：“噢，也许在 2027、2028、2029 年，我们就能真正"
+    },
+    {
+      "end_ms": 2245040,
+      "source_event_index": 345,
+      "start_ms": 2239040,
+      "text": "把它造出来。”既然现在有了这一个量子门，我能不能把它集成到集成电路里，再把"
+    },
+    {
+      "end_ms": 2251800,
+      "source_event_index": 346,
+      "start_ms": 2245040,
+      "text": "这些集成电路装进一台真正的计算机？这就是接下来的自然演进。"
+    },
+    {
+      "end_ms": 2258360,
+      "source_event_index": 347,
+      "start_ms": 2251800,
+      "text": "那到了 27、28 年，你们把它做出来并跑通之后，你设想它是怎么用的？是通过"
+    },
+    {
+      "end_ms": 2263320,
+      "source_event_index": 348,
+      "start_ms": 2258360,
+      "text": "API 对外提供访问？还是你们内部先用来做材料学和化学研究？"
+    },
+    {
+      "end_ms": 2267320,
+      "source_event_index": 349,
+      "start_ms": 2263320,
+      "text": "这是个好问题。让我一直感到兴奋的一点是，哪怕就在今天的世界里……"
+    },
+    {
+      "end_ms": 2276960,
+      "source_event_index": 350,
+      "start_ms": 2269440,
+      "text": "我们之前有量子项目，也给它加了一些 API。而我们在大约两年前"
+    },
+    {
+      "end_ms": 2286240,
+      "source_event_index": 351,
+      "start_ms": 2276960,
+      "text": "想通的一个关键突破，是把 HPC（高性能计算）技术栈、AI 技术栈和量子计算结合在一起看。"
+    },
+    {
+      "end_ms": 2294520,
+      "source_event_index": 352,
+      "start_ms": 2286240,
+      "text": "事实上，你仔细想想，AI 就像是模拟器的仿真器，而量子计算就像是"
+    },
+    {
+      "end_ms": 2299880,
+      "source_event_index": 353,
+      "start_ms": 2294520,
+      "text": "自然界的模拟器。量子计算能做什么？顺便说一句，量子计算并不会"
+    },
+    {
+      "end_ms": 2305480,
+      "source_event_index": 354,
+      "start_ms": 2299880,
+      "text": "取代经典计算。量子计算擅长它自己能做的事，而经典计算也同样会……"
+    },
+    {
+      "end_ms": 2313800,
+      "source_event_index": 355,
+      "start_ms": 2307720,
+      "text": "量子计算会极其擅长处理那些数据量不大、但状态空间探索极其庞大的任务。"
+    },
+    {
+      "end_ms": 2319640,
+      "source_event_index": 356,
+      "start_ms": 2313800,
+      "text": "也就是说，输入数据很轻，但你需要探索的状态数呈指数级增长。"
+    },
+    {
+      "end_ms": 2328120,
+      "source_event_index": 357,
+      "start_ms": 2319640,
+      "text": "模拟仿真就是一个绝佳领域：化学物理、各种材料科学，还有生物学。"
+    },
+    {
+      "end_ms": 2335440,
+      "source_event_index": 358,
+      "start_ms": 2328120,
+      "text": "我们已经开始做的一件事，就是真正把 AI 用作仿真引擎。"
+    },
+    {
+      "end_ms": 2342200,
+      "source_event_index": 359,
+      "start_ms": 2335440,
+      "text": "但你接着还可以用它来训练。所以我的理解是，如果你把 AI 和量子计算结合起来，也许你会用"
+    },
+    {
+      "end_ms": 2348560,
+      "source_event_index": 360,
+      "start_ms": 2342200,
+      "text": "量子计算来生成合成数据，然后交由 AI 用来训练更出色的模型，让模型学会"
+    },
+    {
+      "end_ms": 2353760,
+      "source_event_index": 361,
+      "start_ms": 2348560,
+      "text": "对化学、物理或类似领域进行建模。这两者将会结合在一起使用。"
+    },
+    {
+      "end_ms": 2358840,
+      "source_event_index": 362,
+      "start_ms": 2353760,
+      "text": "其实即便在今天，我们在高性能计算（HPC）与 AI 的结合上，做的也基本上就是这件事。"
+    },
+    {
+      "end_ms": 2365400,
+      "source_event_index": 363,
+      "start_ms": 2358840,
+      "text": "我希望未来能用量子计算机替代其中一部分 HPC 环节。"
+    },
+    {
+      "end_ms": 2431800,
+      "source_event_index": 364,
+      "start_ms": 2427800,
+      "text": "你能不能稍微讲讲，你是如何做出这类科研决策的——"
+    },
+    {
+      "end_ms": 2435520,
+      "source_event_index": 365,
+      "start_ms": 2431800,
+      "text": "它们往往要过 20 年、30 年才能真正产生回报，尤其是在"
+    },
+    {
+      "end_ms": 2442920,
+      "source_event_index": 366,
+      "start_ms": 2435520,
+      "text": "微软这样体量的公司里？显然，你对这个项目的技术细节非常了解。"
+    },
+    {
+      "end_ms": 2447960,
+      "source_event_index": 367,
+      "start_ms": 2443440,
+      "text": "对于微软研究院所做的所有项目，你都有精力做到这种程度吗？"
+    },
+    {
+      "end_ms": 2452920,
+      "source_event_index": 368,
+      "start_ms": 2447960,
+      "text": "你怎么判断自己当下押注的方向在 20 年后会有回报？它必须靠"
+    },
+    {
+      "end_ms": 2456560,
+      "source_event_index": 369,
+      "start_ms": 2452920,
+      "text": "组织内部自发涌现，还是你有办法持续跟进这一切？"
+    },
+    {
+      "end_ms": 2470360,
+      "source_event_index": 370,
+      "start_ms": 2458280,
+      "text": "我觉得非常了不起的一件事，是比尔当年大概在 95 年创办了微软研究院（MSR）。我认为"
+    },
+    {
+      "end_ms": 2477040,
+      "source_event_index": 371,
+      "start_ms": 2470360,
+      "text": "在那些由好奇心驱动的科研机构的漫长历史中，专门成立一个"
+    },
+    {
+      "end_ms": 2484400,
+      "source_event_index": 372,
+      "start_ms": 2477040,
+      "text": "专注于基础研究的机构，而且 MSR 这些年来已经建立起了深厚的制度化"
+    },
+    {
+      "end_ms": 2492240,
+      "source_event_index": 373,
+      "start_ms": 2484400,
+      "text": "实力，所以当我考虑资本配置或预算时，我们首先会把筹码放进去，明确说："
+    },
+    {
+      "end_ms": 2501560,
+      "source_event_index": 374,
+      "start_ms": 2492880,
+      "text": "“这就是 MSR 的预算。”我们每年都必须抱着这样的心态去投入：这些押注中的大多数"
+    },
+    {
+      "end_ms": 2508680,
+      "source_event_index": 375,
+      "start_ms": 2501560,
+      "text": "都不会在任何有限的时间框架内见效。也许到微软第六任 CEO 时才会从中受益。"
+    },
+    {
+      "end_ms": 2516120,
+      "source_event_index": 376,
+      "start_ms": 2508680,
+      "text": "在科技行业，我觉得这是理所当然的事。我真正思考的问题是："
+    },
+    {
+      "end_ms": 2524080,
+      "source_event_index": 377,
+      "start_ms": 2516120,
+      "text": "当量子计算、新模型或诸如此类的技术时机成熟时，你能不能"
+    },
+    {
+      "end_ms": 2531920,
+      "source_event_index": 378,
+      "start_ms": 2524080,
+      "text": "真正抓住机会？作为一家老牌巨头，回顾科技史，问题往往不在于大家没有"
+    },
+    {
+      "end_ms": 2541880,
+      "source_event_index": 379,
+      "start_ms": 2531920,
+      "text": "投入研发，而在于你需要一种懂得如何接住一项创新并将其规模化的文化。"
+    },
+    {
+      "end_ms": 2549760,
+      "source_event_index": 380,
+      "start_ms": 2541880,
+      "text": "坦白讲，这对 CEO 和管理团队来说才是最难的地方，也挺耐人寻味的。"
+    },
+    {
+      "end_ms": 2558840,
+      "source_event_index": 381,
+      "start_ms": 2551440,
+      "text": "这既关乎良好的判断力，也关乎优秀的文化。有时候我们做对了，"
+    },
+    {
+      "end_ms": 2565080,
+      "source_event_index": 382,
+      "start_ms": 2558840,
+      "text": "有时候我们做错了；我可以列举出 MSR 里上千个我们本该"
+    },
+    {
+      "end_ms": 2573960,
+      "source_event_index": 383,
+      "start_ms": 2565080,
+      "text": "率先引领、却没有做成的项目。我总是问自己为什么。原因在于我们当时没能"
+    },
+    {
+      "end_ms": 2582920,
+      "source_event_index": 384,
+      "start_ms": 2573960,
+      "text": "建立足够的信念，也没能想透整套路径——不仅要承接创新，还要把它"
+    },
+    {
+      "end_ms": 2587560,
+      "source_event_index": 385,
+      "start_ms": 2582920,
+      "text": "变成一款有用的产品，并配上能推向市场的商业模式。"
+    },
+    {
+      "end_ms": 2593720,
+      "source_event_index": 386,
+      "start_ms": 2587560,
+      "text": "这就是 CEO 和管理团队的职责：不只是为某一项技术感到兴奋，"
+    },
+    {
+      "end_ms": 2599840,
+      "source_event_index": 387,
+      "start_ms": 2593720,
+      "text": "而是能够真正把整件事完整地落地执行。这说起来容易，做起来难。"
+    },
+    {
+      "end_ms": 2605080,
+      "source_event_index": 388,
+      "start_ms": 2599840,
+      "text": "你刚才提到微软未来可能还有三任继任 CEO，如果每一任都能"
+    },
+    {
+      "end_ms": 2608440,
+      "source_event_index": 389,
+      "start_ms": 2605080,
+      "text": "把市值提升一个数量级，那等到你们迎来下一次突破时，"
+    },
+    {
+      "end_ms": 2612320,
+      "source_event_index": 390,
+      "start_ms": 2608440,
+      "text": "微软的体量就快赶上全球经济总和了吧。别忘了，世界经济也将以"
+    },
+    {
+      "end_ms": 2616320,
+      "source_event_index": 391,
+      "start_ms": 2612320,
+      "text": "10% 的速度增长，所以我们没问题的。我们来聊聊你们刚刚取得的"
+    },
+    {
+      "end_ms": 2619880,
+      "source_event_index": 392,
+      "start_ms": 2616320,
+      "text": "另一项重大突破吧。你们竟然在同一天发布了这两项成果，真是太惊人了，"
+    },
+    {
+      "end_ms": 2623120,
+      "source_event_index": 393,
+      "start_ms": 2619880,
+      "text": "也就是你们的游戏世界模型。我很想听你介绍一下这方面的情况。"
+    },
+    {
+      "end_ms": 2632240,
+      "source_event_index": 394,
+      "start_ms": 2623120,
+      "text": "我们把它命名为 Muse。它将成为这种世界行动模型，或者说人类行动模型。"
+    },
+    {
+      "end_ms": 2638440,
+      "source_event_index": 395,
+      "start_ms": 2633080,
+      "text": "这非常酷。显然，DALL-E 和 Sora 在生成式模型方面"
+    },
+    {
+      "end_ms": 2642480,
+      "source_event_index": 396,
+      "start_ms": 2638440,
+      "text": "已经展现出了令人难以置信的能力。而我们"
+    },
+    {
+      "end_ms": 2650040,
+      "source_event_index": 397,
+      "start_ms": 2642480,
+      "text": "想要攻克的一个方向，就是利用游戏玩法数据。你能不能真正"
+    },
+    {
+      "end_ms": 2656640,
+      "source_event_index": 398,
+      "start_ms": 2650040,
+      "text": "生成既保持一致性、又能呈现出该游戏所代表的多样性、"
+    },
+    {
+      "end_ms": 2660520,
+      "source_event_index": 399,
+      "start_ms": 2656640,
+      "text": "并且对用户修改（mod）保持持久性的游戏画面？"
+    },
+    {
+      "end_ms": 2667040,
+      "source_event_index": 400,
+      "start_ms": 2661880,
+      "text": "这就是 Muse 要做的事。团队与我们旗下的一个游戏工作室展开了合作，"
+    },
+    {
+      "end_ms": 2673320,
+      "source_event_index": 401,
+      "start_ms": 2668320,
+      "text": "这也是我们在《自然》（Nature）上发表的另一篇论文。让我感到很兴奋的一点是，"
+    },
+    {
+      "end_ms": 2680520,
+      "source_event_index": 402,
+      "start_ms": 2673320,
+      "text": "我们很快就会有一批游戏目录，开始应用这些模型，"
+    },
+    {
+      "end_ms": 2685520,
+      "source_event_index": 403,
+      "start_ms": 2680520,
+      "text": "或者说训练这些模型来生成游戏，然后直接上手游玩。"
+    },
+    {
+      "end_ms": 2692520,
+      "source_event_index": 404,
+      "start_ms": 2686320,
+      "text": "事实上，菲尔·斯宾塞（Phil Spencer）第一次向我展示它的时候，手里拿着一个 Xbox 手柄，"
+    },
+    {
+      "end_ms": 2699320,
+      "source_event_index": 405,
+      "start_ms": 2692520,
+      "text": "这个模型直接接收手柄输入，并根据输入实时生成画面输出，而且与游戏本身"
+    },
+    {
+      "end_ms": 2708400,
+      "source_event_index": 406,
+      "start_ms": 2699320,
+      "text": "高度一致。对我来说，那是一个巨大的“哇”时刻。有点像我们第一次"
+    },
+    {
+      "end_ms": 2715000,
+      "source_event_index": 407,
+      "start_ms": 2708400,
+      "text": "看到 ChatGPT 补全句子，或者看到 DALL-E 画画、Sora 生成视频一样，就是那种震撼时刻。"
+    },
+    {
+      "end_ms": 2721880,
+      "source_event_index": 408,
+      "start_ms": 2717600,
+      "text": "今天早上我有机会和你们的首席研究员 Katja 一起看了一些实时演示视频。"
+    },
+    {
+      "end_ms": 2727000,
+      "source_event_index": 409,
+      "start_ms": 2721880,
+      "text": "直到和她聊完之后，我才真正意识到"
+    },
+    {
+      "end_ms": 2731320,
+      "source_event_index": 410,
+      "start_ms": 2727000,
+      "text": "这件事有多不可思议——过去我们是用 AI 来对智能体建模，"
+    },
+    {
+      "end_ms": 2736000,
+      "source_event_index": 411,
+      "start_ms": 2731320,
+      "text": "而现在用同样的技术去对智能体周围的世界建模，就能给出一致的"
+    },
+    {
+      "end_ms": 2740280,
+      "source_event_index": 412,
+      "start_ms": 2736000,
+      "text": "实时画面——我们会把它的演示视频叠放在这期播客画面上，让大家能"
+    },
+    {
+      "end_ms": 2743680,
+      "source_event_index": 413,
+      "start_ms": 2740280,
+      "text": "亲眼看看。我想播客上线时它也已经正式发布了，大家也可以去官网看。"
+    },
+    {
+      "end_ms": 2749120,
+      "source_event_index": 414,
+      "start_ms": 2743680,
+      "text": "这件事本身就非常惊人。在你担任 CEO 期间，你投入了数百亿甚至上千亿美元"
+    },
+    {
+      "end_ms": 2753920,
+      "source_event_index": 415,
+      "start_ms": 2749120,
+      "text": "来打造微软游戏业务并收购大量 IP。"
+    },
+    {
+      "end_ms": 2762840,
+      "source_event_index": 416,
+      "start_ms": 2756400,
+      "text": "事后回看，如果你能把所有这些数据融合成一个大模型，让玩家获得"
+    },
+    {
+      "end_ms": 2768400,
+      "source_event_index": 417,
+      "start_ms": 2762840,
+      "text": "同时穿梭、游历多个游戏世界的体验，"
+    },
+    {
+      "end_ms": 2773120,
+      "source_event_index": 418,
+      "start_ms": 2768400,
+      "text": "而且如果这就是游戏行业的未来方向，那这笔投资看起来简直太划算了。"
+    },
+    {
+      "end_ms": 2781520,
+      "source_event_index": 419,
+      "start_ms": 2773120,
+      "text": "你当初对此有过预感吗？我不会说我们投资游戏是为了"
+    },
+    {
+      "end_ms": 2787360,
+      "source_event_index": 420,
+      "start_ms": 2781520,
+      "text": "训练模型。坦白说，我们投资游戏是因为——微软历史上有一件很有意思的事："
+    },
+    {
+      "end_ms": 2793160,
+      "source_event_index": 421,
+      "start_ms": 2787360,
+      "text": "我们在做出 Windows 之前就先做出了第一款游戏。《微软模拟飞行》（Flight Simulator）早在"
+    },
+    {
+      "end_ms": 2800000,
+      "source_event_index": 422,
+      "start_ms": 2793160,
+      "text": "我们开发 Windows 之前就是微软的产品了。所以游戏在微软有着悠久的历史，"
+    },
+    {
+      "end_ms": 2805120,
+      "source_event_index": 423,
+      "start_ms": 2800000,
+      "text": "我们做游戏，首先是为了游戏本身。我一直强调，我不喜欢"
+    },
+    {
+      "end_ms": 2810920,
+      "source_event_index": 424,
+      "start_ms": 2805120,
+      "text": "把某项业务仅仅当作达成其他目的的手段。每项业务本身都必须是目的。"
+    },
+    {
+      "end_ms": 2814800,
+      "source_event_index": 425,
+      "start_ms": 2810920,
+      "text": "当然，我们也不是一家多元控股集团。我们是一家需要把"
+    },
+    {
+      "end_ms": 2820920,
+      "source_event_index": 426,
+      "start_ms": 2814800,
+      "text": "所有这些资产整合起来、通过创造附加价值成为更好所有者的公司。比如，云游戏"
+    },
+    {
+      "end_ms": 2827240,
+      "source_event_index": 427,
+      "start_ms": 2820920,
+      "text": "对我们来说就是顺理成章的投资，因为它能扩大潜在市场规模（TAM），让人们"
+    },
+    {
+      "end_ms": 2831040,
+      "source_event_index": 428,
+      "start_ms": 2827240,
+      "text": "在任何地方都能玩游戏。AI 与游戏的结合也是同样的道理："
+    },
+    {
+      "end_ms": 2836080,
+      "source_event_index": 429,
+      "start_ms": 2831040,
+      "text": "我们确实认为它能起到帮助，甚至可能改变行业——从长远看，这有点像游戏界的 CGI 时刻。"
+    },
+    {
+      "end_ms": 2840240,
+      "source_event_index": 430,
+      "start_ms": 2836080,
+      "text": "这非常棒。作为全球最大的游戏发行商，"
+    },
+    {
+      "end_ms": 2844360,
+      "source_event_index": 431,
+      "start_ms": 2840240,
+      "text": "这对我们会很有帮助。但与此同时，我们依然必须做出高质量的游戏。我的意思是，"
+    },
+    {
+      "end_ms": 2850720,
+      "source_event_index": 432,
+      "start_ms": 2844360,
+      "text": "作为游戏发行商，你不可能不把这件事放在第一位。"
+    },
+    {
+      "end_ms": 2856360,
+      "source_event_index": 433,
+      "start_ms": 2850720,
+      "text": "但这份数据资产的价值并不仅仅局限于游戏场景，"
+    },
+    {
+      "end_ms": 2862200,
+      "source_event_index": 434,
+      "start_ms": 2856360,
+      "text": "它还能催生通用的行动模型和世界模型，这就太棒了。我的意思是，"
+    },
+    {
+      "end_ms": 2867800,
+      "source_event_index": 435,
+      "start_ms": 2862200,
+      "text": "我觉得游戏数据对于微软，或许就像 YouTube 对于谷歌一样。"
+    },
+    {
+      "end_ms": 2872640,
+      "source_event_index": 436,
+      "start_ms": 2867800,
+      "text": "正是因此，我对此感到非常兴奋。"
+    },
+    {
+      "end_ms": 2876320,
+      "source_event_index": 437,
+      "start_ms": 2872640,
+      "text": "对，我刚才也是这个意思，就是你可以在许多不同类型的游戏之间拥有一种统一的体验。"
+    },
+    {
+      "end_ms": 2881040,
+      "source_event_index": 438,
+      "start_ms": 2876320,
+      "text": "除了 AI 之外，这项技术与微软过去投入的其他方向——"
+    },
+    {
+      "end_ms": 2886000,
+      "source_event_index": 439,
+      "start_ms": 2881040,
+      "text": "比如混合现实——是如何衔接的？或者它是否能让"
+    },
+    {
+      "end_ms": 2891600,
+      "source_event_index": 440,
+      "start_ms": 2886000,
+      "text": "小型游戏工作室也有机会做出 3A 动作游戏？展望未来五到十年，"
+    },
+    {
+      "end_ms": 2895240,
+      "source_event_index": 441,
+      "start_ms": 2891600,
+      "text": "你能想象出哪些应用方式？我一直把这三件事"
+    },
+    {
+      "end_ms": 2902680,
+      "source_event_index": 442,
+      "start_ms": 2895240,
+      "text": "视为基石——说来有意思，早在五六七年前我就说过，"
+    },
+    {
+      "end_ms": 2908440,
+      "source_event_index": 443,
+      "start_ms": 2902680,
+      "text": "我们要押注的三大方向是 AI、量子计算和混合现实。直到今天我依然"
+    },
+    {
+      "end_ms": 2912800,
+      "source_event_index": 444,
+      "start_ms": 2908440,
+      "text": "坚信它们，因为从某种意义上说，真正需要解决的大问题是什么？"
+    },
+    {
+      "end_ms": 2922440,
+      "source_event_index": 445,
+      "start_ms": 2912800,
+      "text": "临场感。这就是混合现实的梦想：你能不能创造出真正的临场感？"
+    },
+    {
+      "end_ms": 2928480,
+      "source_event_index": 446,
+      "start_ms": 2922440,
+      "text": "就像你和我现在面对面录这期播客一样。老实说，事实证明这是其中"
+    },
+    {
+      "end_ms": 2933800,
+      "source_event_index": 447,
+      "start_ms": 2928480,
+      "text": "较难攻克的挑战之一。我原本以为它会更容易解决，但其实更棘手，"
+    },
+    {
+      "end_ms": 2940160,
+      "source_event_index": 448,
+      "start_ms": 2933800,
+      "text": "也许仅仅是因为社交层面的因素，比如要在头上佩戴设备等等。"
+    },
+    {
+      "end_ms": 2943880,
+      "source_event_index": 449,
+      "start_ms": 2940160,
+      "text": "不过实际上，我们对现在与 Anduril 以及帕尔默（Palmer）的合作感到非常兴奋，"
+    },
+    {
+      "end_ms": 2949200,
+      "source_event_index": 450,
+      "start_ms": 2943880,
+      "text": "包括他们将如何推进 IVAS 项目，因为那是一个非常出色的"
+    },
+    {
+      "end_ms": 2956600,
+      "source_event_index": 451,
+      "start_ms": 2949200,
+      "text": "应用场景。所以我们在那个方向上会继续推进。但另一方面，还有 2D 屏幕。事实证明，"
+    },
+    {
+      "end_ms": 2962920,
+      "source_event_index": 452,
+      "start_ms": 2956600,
+      "text": "像 Teams 这样的产品，借着疫情的推动，我们其实已经能够"
+    },
+    {
+      "end_ms": 2969800,
+      "source_event_index": 453,
+      "start_ms": 2962920,
+      "text": "在 2D 界面上创造出相当程度的临场感。我认为这会继续发展，这是一个长期趋势。"
+    },
+    {
+      "end_ms": 2974680,
+      "source_event_index": 454,
+      "start_ms": 2969800,
+      "text": "量子计算我们刚才聊过了，AI 是第三个。所以我看着这三件事，"
+    },
+    {
+      "end_ms": 2980840,
+      "source_event_index": 455,
+      "start_ms": 2974680,
+      "text": "思考的是如何把它们结合在一起。归根结底，不是为了技术而技术，"
+    },
+    {
+      "end_ms": 2986760,
+      "source_event_index": 456,
+      "start_ms": 2980840,
+      "text": "而是去解决人类在生活中真正看重的一些根本问题，并且把它们带入"
+    },
+    {
+      "end_ms": 2991840,
+      "source_event_index": 457,
+      "start_ms": 2986760,
+      "text": "我们的经济体系中，推动生产力提升。如果我们能把这件事做好，"
+    },
+    {
+      "end_ms": 2995640,
+      "source_event_index": 458,
+      "start_ms": 2991840,
+      "text": "那我觉得我们就真正取得了进步。等你写下一本书时，你可得"
+    },
+    {
+      "end_ms": 2998960,
+      "source_event_index": 459,
+      "start_ms": 2995640,
+      "text": "好好解释一下为什么这三块拼图会恰好在差不多同一时期汇合，"
+    },
+    {
+      "end_ms": 3002280,
+      "source_event_index": 460,
+      "start_ms": 2998960,
+      "text": "对吧？按理说并没有什么内在原因，让你觉得量子计算和 AI 会在"
+    },
+    {
+      "end_ms": 3007040,
+      "source_event_index": 461,
+      "start_ms": 3002280,
+      "text": "2028 年和 2025 年前后相继爆发。没错。从某种层面上，"
+    },
+    {
+      "end_ms": 3011600,
+      "source_event_index": 462,
+      "start_ms": 3007040,
+      "text": "我是这样看这个问题的——我有一个很简单的框架：首先，有没有底层系统的突破？对我来说，"
+    },
+    {
+      "end_ms": 3018120,
+      "source_event_index": 463,
+      "start_ms": 3011600,
+      "text": "系统层面的突破就是量子计算。其次，有没有业务逻辑层的突破？对我来说"
+    },
+    {
+      "end_ms": 3027120,
+      "source_event_index": 464,
+      "start_ms": 3018120,
+      "text": "那就是 AI，也就是：逻辑层能不能用一种截然不同的方式来推理？不再是"
+    },
+    {
+      "end_ms": 3031840,
+      "source_event_index": 465,
+      "start_ms": 3027120,
+      "text": "以命令式的方式手写代码，而是拥有一个能够学习的系统？这就是 AI。"
+    },
+    {
+      "end_ms": 3038000,
+      "source_event_index": 466,
+      "start_ms": 3031840,
+      "text": "而 UI 交互层就是临场感。我们再回到 AI 聊一会儿，在你"
+    },
+    {
+      "end_ms": 3045200,
+      "source_event_index": 467,
+      "start_ms": 3038000,
+      "text": "2017 年出的那本书里——你 2019 年就非常早期地投资了 OpenAI，2017 年甚至更早——你在书里写道：“人们"
+    },
+    {
+      "end_ms": 3050320,
+      "source_event_index": 468,
+      "start_ms": 3045200,
+      "text": "也可以说，我们正在孕育一个新物种，一个智能或许没有上限的物种。”"
+    },
+    {
+      "end_ms": 3055120,
+      "source_event_index": 469,
+      "start_ms": 3050320,
+      "text": "在 2017 年就谈论这些，当然是极其超前的。我们刚才一直在很细致地讨论"
+    },
+    {
+      "end_ms": 3062760,
+      "source_event_index": 470,
+      "start_ms": 3055120,
+      "text": "Agent、Office Copilot、资本支出等等。但如果把视角"
+    },
+    {
+      "end_ms": 3069760,
+      "source_event_index": 471,
+      "start_ms": 3062760,
+      "text": "拉远，重新审视你当年说过的这句话，想想你作为一家超大规模云厂商的掌舵人，"
+    },
+    {
+      "end_ms": 3074600,
+      "source_event_index": 472,
+      "start_ms": 3069760,
+      "text": "同时也在开展这些模型的研究，为打造这个“新物种”提供训练、推理和科研支持，"
+    },
+    {
+      "end_ms": 3078000,
+      "source_event_index": 473,
+      "start_ms": 3074600,
+      "text": "放在宏大的格局下来看，你是怎么看待这件事的？"
+    },
+    {
+      "end_ms": 3082400,
+      "source_event_index": 474,
+      "start_ms": 3079520,
+      "text": "你认为在你担任 CEO 期间，我们会走向超越人类的智能吗？"
+    },
+    {
+      "end_ms": 3090200,
+      "source_event_index": 475,
+      "start_ms": 3082400,
+      "text": "我想连 Mustafa 也在用这个词。事实上他最近也用过“新物种”这个说法。"
+    },
+    {
+      "end_ms": 3104120,
+      "source_event_index": 476,
+      "start_ms": 3092720,
+      "text": "我切入这个问题的角度是：你绝对需要信任。在我们宣称它是一个像“物种”"
+    },
+    {
+      "end_ms": 3111720,
+      "source_event_index": 477,
+      "start_ms": 3104120,
+      "text": "一样宏大的存在之前，最根本、必须先做对的事情，是建立真正的信任，"
+    },
+    {
+      "end_ms": 3118080,
+      "source_event_index": 478,
+      "start_ms": 3111720,
+      "text": "无论是个人层面还是社会层面的信任，都必须内嵌其中。这才是最难的问题。"
+    },
+    {
+      "end_ms": 3126400,
+      "source_event_index": 479,
+      "start_ms": 3118080,
+      "text": "我认为限制这种技术力量发挥的最大瓶颈之一，将是我们的法律——姑且称之为"
+    },
+    {
+      "end_ms": 3129920,
+      "source_event_index": 480,
+      "start_ms": 3126400,
+      "text": "基础设施吧，我们一直在谈论各种算力基础设施，那么"
+    },
+    {
+      "end_ms": 3136360,
+      "source_event_index": 481,
+      "start_ms": 3129920,
+      "text": "法律基础设施将如何演进来应对这一切？整个现代世界"
+    },
+    {
+      "end_ms": 3146520,
+      "source_event_index": 482,
+      "start_ms": 3136360,
+      "text": "都是建立在人类拥有财产权、享有权利并承担法律责任这些基础之上的。"
+    },
+    {
+      "end_ms": 3154880,
+      "source_event_index": 483,
+      "start_ms": 3148440,
+      "text": "这是必须首先厘清的根本问题：这对于人类如今当作工具使用的任何系统"
+    },
+    {
+      "end_ms": 3161480,
+      "source_event_index": 484,
+      "start_ms": 3154880,
+      "text": "意味着什么？如果人类打算把更多权限委托给这些系统，"
+    },
+    {
+      "end_ms": 3168080,
+      "source_event_index": 485,
+      "start_ms": 3161480,
+      "text": "那么这套结构该如何演进？在这一点真正解决之前，我认为光谈论"
+    },
+    {
+      "end_ms": 3174240,
+      "source_event_index": 486,
+      "start_ms": 3168080,
+      "text": "技术能力本身是不够的。你是说，在搞清楚这些问题之前，我们根本无法部署"
+    },
+    {
+      "end_ms": 3177280,
+      "source_event_index": 487,
+      "start_ms": 3174240,
+      "text": "这类智能体吗？绝对如此。因为归根结底，"
+    },
+    {
+      "end_ms": 3181480,
+      "source_event_index": 488,
+      "start_ms": 3177280,
+      "text": "这行不通。今天，除非有一个人类在背后为它承担赔偿与法律责任，"
+    },
+    {
+      "end_ms": 3187200,
+      "source_event_index": 489,
+      "start_ms": 3181480,
+      "text": "否则你根本无法部署这些智能系统。顺着你的观点，这也是为什么"
+    },
+    {
+      "end_ms": 3192520,
+      "source_event_index": 490,
+      "start_ms": 3187200,
+      "text": "我认为即便是最强大的 AI，本质上也是在某个人的委托授权下"
+    },
+    {
+      "end_ms": 3198680,
+      "source_event_index": 491,
+      "start_ms": 3192520,
+      "text": "开展工作的。你可以说，哦，这都是对齐问题之类的。"
+    },
+    {
+      "end_ms": 3205240,
+      "source_event_index": 492,
+      "start_ms": 3198680,
+      "text": "所以我觉得你确实必须让对齐机制真正奏效，并在某种程度上可验证，"
+    },
+    {
+      "end_ms": 3209760,
+      "source_event_index": 493,
+      "start_ms": 3205240,
+      "text": "但我根本不认为你可以把失控的智能体部署出去。比如，"
+    },
+    {
+      "end_ms": 3215760,
+      "source_event_index": 494,
+      "start_ms": 3209760,
+      "text": "所谓的 AI 能力爆发（takeoff）问题也许是个真问题，但在它成为现实问题之前，真正的"
+    },
+    {
+      "end_ms": 3224640,
+      "source_event_index": 495,
+      "start_ms": 3215760,
+      "text": "问题会先出现在法庭上。没有任何社会会允许一个人站出来说：“那是 AI 干的。”"
+    },
+    {
+      "end_ms": 3229040,
+      "source_event_index": 496,
+      "start_ms": 3224640,
+      "text": "是的。不过世界上有那么多不同的社会，我想知道会不会有某个国家"
+    },
+    {
+      "end_ms": 3232640,
+      "source_event_index": 497,
+      "start_ms": 3229040,
+      "text": "的法律体系对此更宽容。如果你无法阻止能力爆发，"
+    },
+    {
+      "end_ms": 3236000,
+      "source_event_index": 498,
+      "start_ms": 3232640,
+      "text": "那你可能还是会担心——它不一定非得发生在美国，对吧？"
+    },
+    {
+      "end_ms": 3248280,
+      "source_event_index": 499,
+      "start_ms": 3244280,
+      "text": "难道我们觉得就没有社会在乎这件事吗？当然可能会有恶意行为者，我不是说"
+    },
+    {
+      "end_ms": 3253320,
+      "source_event_index": 500,
+      "start_ms": 3248280,
+      "text": "不会有恶意行为者；今天也有网络犯罪分子和流氓国家，他们一直都会存在。"
+    },
+    {
+      "end_ms": 3259240,
+      "source_event_index": 501,
+      "start_ms": 3253320,
+      "text": "但如果认为整个人类社会都不在乎这件事，那也不符合"
+    },
+    {
+      "end_ms": 3266400,
+      "source_event_index": 502,
+      "start_ms": 3259240,
+      "text": "事实。我想我们所有人都会在乎。我们今天也知道该如何应对流氓国家和恶意行为者。"
+    },
+    {
+      "end_ms": 3274000,
+      "source_event_index": 503,
+      "start_ms": 3266400,
+      "text": "全世界不会袖手旁观地说“我们会容忍这种事”。所以我很庆幸"
+    },
+    {
+      "end_ms": 3281780,
+      "source_event_index": 504,
+      "start_ms": 3274000,
+      "text": "我们拥有一种国际秩序，让流氓国家里的任何恶意行为者都要承担后果。"
+    },
+    {
+      "end_ms": 3285920,
+      "source_event_index": 505,
+      "start_ms": 3281780,
+      "text": "没错。但如果你描绘的是一个能实现 10% 经济增长的图景，我觉得这真的"
+    },
+    {
+      "end_ms": 3293720,
+      "source_event_index": 506,
+      "start_ms": 3286480,
+      "text": "取决于能否让类似 AGI 的技术落地，因为数十万亿美元的价值，"
+    },
+    {
+      "end_ms": 3299920,
+      "source_event_index": 507,
+      "start_ms": 3293720,
+      "text": "听起来已经接近全球人类工资总额了——大约 60 万亿美元的经济体量。要达到那个"
+    },
+    {
+      "end_ms": 3305560,
+      "source_event_index": 508,
+      "start_ms": 3299920,
+      "text": "量级，你必须以非常显著的方式实现劳动自动化，或大幅增强人类劳动。"
+    },
+    {
+      "end_ms": 3310480,
+      "source_event_index": 509,
+      "start_ms": 3306360,
+      "text": "如果这是可能的，而且一旦我们理清了相应的法律后果，"
+    },
+    {
+      "end_ms": 3316160,
+      "source_event_index": 510,
+      "start_ms": 3310480,
+      "text": "哪怕就在你的任期内解决这些问题，看起来也相当有可能。你会"
+    },
+    {
+      "end_ms": 3319840,
+      "source_event_index": 511,
+      "start_ms": 3316160,
+      "text": "思考超人类智能吗？比如把它看作你职业生涯中做的最大的一件事？"
+    },
+    {
+      "end_ms": 3325280,
+      "source_event_index": 512,
+      "start_ms": 3321280,
+      "text": "你提到了另一点。我知道 David Autor 和其他学者也经常讨论这个问题，也就是"
+    },
+    {
+      "end_ms": 3329240,
+      "source_event_index": 513,
+      "start_ms": 3325280,
+      "text": "那 60% 的劳动份额——我觉得另一个必须面对的问题是，至少先谈谈"
+    },
+    {
+      "end_ms": 3335720,
+      "source_event_index": 514,
+      "start_ms": 3329240,
+      "text": "我们的民主社会。我认为，为了维持稳定的社会结构"
+    },
+    {
+      "end_ms": 3342600,
+      "source_event_index": 515,
+      "start_ms": 3335720,
+      "text": "以及民主制度的正常运转，你不能只有资本回报，而没有劳动回报。我们可以"
+    },
+    {
+      "end_ms": 3353360,
+      "source_event_index": 516,
+      "start_ms": 3342600,
+      "text": "讨论它，但那 60% 必须被重新估值。用我自己的简单看法来说——也许你会觉得天真——"
+    },
+    {
+      "end_ms": 3361000,
+      "source_event_index": 517,
+      "start_ms": 3354040,
+      "text": "我们会开始看重不同类型的人类劳动。今天被视为"
+    },
+    {
+      "end_ms": 3368000,
+      "source_event_index": 518,
+      "start_ms": 3361000,
+      "text": "高价值的人类劳动，未来可能会商品化；而同时会出现一些我们重新珍视的新价值。"
+    },
+    {
+      "end_ms": 3375400,
+      "source_event_index": 519,
+      "start_ms": 3368000,
+      "text": "包括那位来到我身边帮我做物理治疗的人，或者任何其他角色，"
+    },
+    {
+      "end_ms": 3382680,
+      "source_event_index": 520,
+      "start_ms": 3376880,
+      "text": "不管未来我们珍视的是什么，归根结底，如果没有劳动回报，"
+    },
+    {
+      "end_ms": 3388040,
+      "source_event_index": 521,
+      "start_ms": 3382680,
+      "text": "没有工作带来的意义与尊严等等，那就会成为部署这些技术的"
+    },
+    {
+      "end_ms": 3392040,
+      "source_event_index": 522,
+      "start_ms": 3388040,
+      "text": "另一个瓶颈。说到对齐方面，两年前，"
+    },
+    {
+      "end_ms": 3397080,
+      "source_event_index": 523,
+      "start_ms": 3392040,
+      "text": "你们发布了 Sydney 版本的必应（Bing）。先把话说清楚，我觉得以当时的能力水平来看，"
+    },
+    {
+      "end_ms": 3403560,
+      "source_event_index": 524,
+      "start_ms": 3397080,
+      "text": "那其实是一个挺迷人、挺讨喜、有点滑稽的未对齐案例。"
+    },
+    {
+      "end_ms": 3407840,
+      "source_event_index": 525,
+      "start_ms": 3403560,
+      "text": "但那是因为当时它还只是聊天机器人，思考 30 秒，"
+    },
+    {
+      "end_ms": 3417080,
+      "source_event_index": 526,
+      "start_ms": 3407840,
+      "text": "给你一段搞笑或不太恰当的回复。但如果你想想那种系统——它当时"
+    },
+    {
+      "end_ms": 3422560,
+      "source_event_index": 527,
+      "start_ms": 3418520,
+      "text": "好像还试图劝一位《纽约时报》记者离开他的妻子之类的——如果你"
+    },
+    {
+      "end_ms": 3427480,
+      "source_event_index": 528,
+      "start_ms": 3422560,
+      "text": "往未来想，当你拥有能够持续运行数小时、数周、"
+    },
+    {
+      "end_ms": 3434560,
+      "source_event_index": 529,
+      "start_ms": 3427480,
+      "text": "甚至数月的 Agent，就像一群自主运行的 AGI 集群，它们可能以类似的方式出现未对齐"
+    },
+    {
+      "end_ms": 3443040,
+      "source_event_index": 530,
+      "start_ms": 3434560,
+      "text": "并把事情搞砸，甚至彼此协作，那你接下来有什么计划，"
+    },
+    {
+      "end_ms": 3449400,
+      "source_event_index": 531,
+      "start_ms": 3443040,
+      "text": "好在真正强大的系统到来时能做对？说得没错。这也是为什么"
+    },
+    {
+      "end_ms": 3457520,
+      "source_event_index": 532,
+      "start_ms": 3452320,
+      "text": "当我们平时分配算力时，也要专门为对齐挑战分配算力。"
+    },
+    {
+      "end_ms": 3461560,
+      "source_event_index": 533,
+      "start_ms": 3457520,
+      "text": "更重要的是，你打算在什么样的运行时环境中"
+    },
+    {
+      "end_ms": 3468160,
+      "source_event_index": 534,
+      "start_ms": 3461560,
+      "text": "监控这些系统？围绕它的可观测性是什么？其实我们今天在"
+    },
+    {
+      "end_ms": 3473520,
+      "source_event_index": 535,
+      "start_ms": 3468160,
+      "text": "传统领域也已经在处理很多类似的问题，比如网络安全。我们不会"
+    },
+    {
+      "end_ms": 3478320,
+      "source_event_index": 536,
+      "start_ms": 3473520,
+      "text": "把软件写完就直接撒手不管。你开发了软件，然后还要持续监控它。"
+    },
+    {
+      "end_ms": 3485040,
+      "source_event_index": 537,
+      "start_ms": 3478320,
+      "text": "你会监控网络攻击，监控故障注入等等。"
+    },
+    {
+      "end_ms": 3489600,
+      "source_event_index": 538,
+      "start_ms": 3485040,
+      "text": "因此，我认为我们必须在这些系统的部署侧建立起足够完善的软件工程体系，"
+    },
+    {
+      "end_ms": 3495880,
+      "source_event_index": 539,
+      "start_ms": 3489600,
+      "text": "同时在模型内部做好对齐。这些里面，"
+    },
+    {
+      "end_ms": 3499640,
+      "source_event_index": 540,
+      "start_ms": 3495880,
+      "text": "有些是真正的科学问题，有些是真正的工程问题，"
+    },
+    {
+      "end_ms": 3506240,
+      "source_event_index": 541,
+      "start_ms": 3499640,
+      "text": "我们都必须去攻克。这也意味着我们要在这一切中"
+    },
+    {
+      "end_ms": 3510520,
+      "source_event_index": 542,
+      "start_ms": 3506240,
+      "text": "承担起自身的责任。所以我更倾向于在能够真正管控"
+    },
+    {
+      "end_ms": 3516680,
+      "source_event_index": 543,
+      "start_ms": 3510520,
+      "text": "其作用范围和规模的场景下部署这些系统。"
+    },
+    {
+      "end_ms": 3523840,
+      "source_event_index": 544,
+      "start_ms": 3516680,
+      "text": "你不能随随便便把一个会造成伤害的东西放到世界上，因为社会"
+    },
+    {
+      "end_ms": 3531040,
+      "source_event_index": 545,
+      "start_ms": 3523840,
+      "text": "是不会给予许可的。当你真的拥有可以替你完成"
+    },
+    {
+      "end_ms": 3536160,
+      "source_event_index": 546,
+      "start_ms": 3531040,
+      "text": "数周工作量的 Agent 时，在允许它去运营一家随机的财富 500 强公司之前，"
+    },
+    {
+      "end_ms": 3541120,
+      "source_event_index": 547,
+      "start_ms": 3536160,
+      "text": "你希望得到的最低限度保障是什么？我觉得即便是在使用像 Deep Research 这样的工具时，"
+    },
+    {
+      "end_ms": 3548240,
+      "source_event_index": 548,
+      "start_ms": 3541120,
+      "text": "我们想要的最低保障——尤其是在赋予任何系统"
+    },
+    {
+      "end_ms": 3551960,
+      "source_event_index": 549,
+      "start_ms": 3548240,
+      "text": "物理具身能力之前——我认为物理具身本身就是一道关键门槛，"
+    },
+    {
+      "end_ms": 3557920,
+      "source_event_index": 550,
+      "start_ms": 3551960,
+      "text": "跨过它需要格外谨慎，这是其一。另一点则是，比如"
+    },
+    {
+      "end_ms": 3566040,
+      "source_event_index": 551,
+      "start_ms": 3557920,
+      "text": "它所处运行时环境的权限控制。你会希望有明确保证："
+    },
+    {
+      "end_ms": 3572600,
+      "source_event_index": 552,
+      "start_ms": 3567240,
+      "text": "它被关在沙盒里，不会越出这个沙盒。"
+    },
+    {
+      "end_ms": 3577480,
+      "source_event_index": 553,
+      "start_ms": 3572600,
+      "text": "当然，我们现在已经有了联网搜索，它已经在某种程度上走出了沙盒。"
+    },
+    {
+      "end_ms": 3585120,
+      "source_event_index": 554,
+      "start_ms": 3577480,
+      "text": "但即便是它用联网搜索做什么、写下什么代码——顺着你说的，比如"
+    },
+    {
+      "end_ms": 3589800,
+      "source_event_index": 555,
+      "start_ms": 3585120,
+      "text": "如果它只是为了完成某项计算而写了一堆代码，"
+    },
+    {
+      "end_ms": 3597040,
+      "source_event_index": 556,
+      "start_ms": 3589800,
+      "text": "这些代码部署在哪里？它们是仅仅为了生成这次输出而临时存在的，"
+    },
+    {
+      "end_ms": 3600240,
+      "source_event_index": 557,
+      "start_ms": 3597040,
+      "text": "还是会直接把代码发布到外部世界里？"
+    },
+    {
+      "end_ms": 3606120,
+      "source_event_index": 558,
+      "start_ms": 3601760,
+      "text": "这些都是你可以在行动空间里加以管控的方面。"
+    },
+    {
+      "end_ms": 3610520,
+      "source_event_index": 559,
+      "start_ms": 3606120,
+      "text": "抛开安全问题不谈，当你思考微软自己的产品套件时，"
+    },
+    {
+      "end_ms": 3618000,
+      "source_event_index": 560,
+      "start_ms": 3611480,
+      "text": "如果未来真的有了如此强大的 AI，到了某个阶段，它就不只是像 Copilot 那样——"
+    },
+    {
+      "end_ms": 3621280,
+      "source_event_index": 561,
+      "start_ms": 3618000,
+      "text": "比如你之前提到用它来准备这期播客——而更像是你直接把工作"
+    },
+    {
+      "end_ms": 3627960,
+      "source_event_index": 562,
+      "start_ms": 3621280,
+      "text": "委派给同事。结合你们现有的产品套件，"
+    },
+    {
+      "end_ms": 3634240,
+      "source_event_index": 563,
+      "start_ms": 3627960,
+      "text": "把这种能力融入进去会是什么样子？大家常讨论大语言模型会不会被其他东西商品化。"
+    },
+    {
+      "end_ms": 3641000,
+      "source_event_index": 564,
+      "start_ms": 3634240,
+      "text": "我反倒好奇，如果大语言模型成了你访问所有这些数据库、画布、Excel 表格等等的"
+    },
+    {
+      "end_ms": 3646600,
+      "source_event_index": 565,
+      "start_ms": 3641000,
+      "text": "主要入口，那大语言模型有没有可能反过来把 Office 商品化？"
+    },
+    {
+      "end_ms": 3655920,
+      "source_event_index": 566,
+      "start_ms": 3649880,
+      "text": "这是个很有意思的问题。至少在第一阶段，我是这样理解的："
+    },
+    {
+      "end_ms": 3665400,
+      "source_event_index": 567,
+      "start_ms": 3656840,
+      "text": "大语言模型能不能帮我更高效地使用所有这些工具和画布来完成知识工作？"
+    },
+    {
+      "end_ms": 3675040,
+      "source_event_index": 568,
+      "start_ms": 3665400,
+      "text": "我看过最棒的演示之一，是一位医生准备肿瘤多学科会诊（tumor board）的工作流。她"
+    },
+    {
+      "end_ms": 3682360,
+      "source_event_index": 569,
+      "start_ms": 3675040,
+      "text": "即将参加一场肿瘤会诊会议，她用 Copilot 做的第一件事就是生成会议议程，"
+    },
+    {
+      "end_ms": 3689360,
+      "source_event_index": 570,
+      "start_ms": 3682360,
+      "text": "因为大语言模型能帮助梳理存放在 SharePoint 站点里的所有病例。"
+    },
+    {
+      "end_ms": 3694160,
+      "source_event_index": 571,
+      "start_ms": 3689360,
+      "text": "它会分析说：“这些病例——显然肿瘤会诊是事关重大的会议，你"
+    },
+    {
+      "end_ms": 3700040,
+      "source_event_index": 572,
+      "start_ms": 3694160,
+      "text": "需要留意不同病例之间的差异，从而合理分配讨论时间。”"
+    },
+    {
+      "end_ms": 3706280,
+      "source_event_index": 573,
+      "start_ms": 3700040,
+      "text": "哪怕只是“生成一份懂得如何分配时间的议程”这项推理任务，就已经非常出色了。所以我用"
+    },
+    {
+      "end_ms": 3713320,
+      "source_event_index": 574,
+      "start_ms": 3706280,
+      "text": "大语言模型来做这件事。接着进入会议，我在 Teams 通话里和所有同事讨论。我可以"
+    },
+    {
+      "end_ms": 3719880,
+      "source_event_index": 575,
+      "start_ms": 3713320,
+      "text": "全神贯注于病例本身，而不必分心记笔记，因为现在有这个 AI Copilot 负责全程"
+    },
+    {
+      "end_ms": 3728000,
+      "source_event_index": 576,
+      "start_ms": 3719880,
+      "text": "转写会议内容。而且它不只是一份逐字稿，而是沉淀为一条数据库记录，"
+    },
+    {
+      "end_ms": 3735120,
+      "source_event_index": 577,
+      "start_ms": 3728000,
+      "text": "会议里的一切内容以后随时都能回溯调用。然后她走出会议室，"
+    },
+    {
+      "end_ms": 3740760,
+      "source_event_index": 578,
+      "start_ms": 3735120,
+      "text": "刚才专心讨论了病例，完全没有被记笔记分散精力。她同时还是一位教学医生，"
+    },
+    {
+      "end_ms": 3747920,
+      "source_event_index": 579,
+      "start_ms": 3740760,
+      "text": "接下来要为上课备课。于是她打开 Copilot 说：“把我的肿瘤会诊会议内容"
+    },
+    {
+      "end_ms": 3755160,
+      "source_event_index": 580,
+      "start_ms": 3747920,
+      "text": "做成一份 PowerPoint 幻灯片，好让我给学生讲解。”"
+    },
+    {
+      "end_ms": 3762400,
+      "source_event_index": 581,
+      "start_ms": 3755160,
+      "text": "就是这种模式。我们拥有的 UI 和框架就像一块块画布，如今正由"
+    },
+    {
+      "end_ms": 3771040,
+      "source_event_index": 582,
+      "start_ms": 3762400,
+      "text": "大语言模型来填充。整个工作流本身正在被重塑，知识工作得以高效完成。"
+    },
+    {
+      "end_ms": 3778920,
+      "source_event_index": 583,
+      "start_ms": 3771040,
+      "text": "有件挺有意思的事：如果在 80 年代末有人走过来对我说：“以后你桌子上会有"
+    },
+    {
+      "end_ms": 3785480,
+      "source_event_index": 584,
+      "start_ms": 3778920,
+      "text": "一百万份文档。”我肯定会说：“这什么鬼东西？”我当时真的会"
+    },
+    {
+      "end_ms": 3791880,
+      "source_event_index": 585,
+      "start_ms": 3785480,
+      "text": "以为桌上要堆一百万份纸质文件。但现实是，我们现在确实拥有"
+    },
+    {
+      "end_ms": 3796160,
+      "source_event_index": 586,
+      "start_ms": 3791880,
+      "text": "一百万份电子表格和一百万份文档。我没有那么多，但你有。"
+    },
+    {
+      "end_ms": 3800320,
+      "source_event_index": 587,
+      "start_ms": 3796160,
+      "text": "它们全都在那儿。所以，即便到了 Agent 时代，情况也是一样的。依然"
+    },
+    {
+      "end_ms": 3805080,
+      "source_event_index": 588,
+      "start_ms": 3800320,
+      "text": "会有一个 UI 层。对我来说，Office 并不只是今天形态的办公软件，它是"
+    },
+    {
+      "end_ms": 3811800,
+      "source_event_index": 589,
+      "start_ms": 3805080,
+      "text": "面向知识工作的 UI 层。它会随着工作流的演进而演进，这就是我们要打造的。"
+    },
+    {
+      "end_ms": 3816920,
+      "source_event_index": 590,
+      "start_ms": 3811800,
+      "text": "我确实认为，今天现有的 SaaS 应用——这些本质上是 CRUD 的应用——"
+    },
+    {
+      "end_ms": 3822560,
+      "source_event_index": 591,
+      "start_ms": 3816920,
+      "text": "将会发生根本性变革，因为业务逻辑将更多地迁移到这个 Agent 层。"
+    },
+    {
+      "end_ms": 3827120,
+      "source_event_index": 592,
+      "start_ms": 3822560,
+      "text": "事实上，我今天用 Copilot 时另一个很酷的体验是，当我说："
+    },
+    {
+      "end_ms": 3830680,
+      "source_event_index": 593,
+      "start_ms": 3827120,
+      "text": "“嘿，我正准备和一位客户开会。”我只需要说："
+    },
+    {
+      "end_ms": 3836080,
+      "source_event_index": 594,
+      "start_ms": 3830680,
+      "text": "“把这次会议我需要了解的所有资料都整理给我。”它就会从我的 CRM 数据库里拉取数据，"
+    },
+    {
+      "end_ms": 3844720,
+      "source_event_index": 595,
+      "start_ms": 3836080,
+      "text": "从我的 Microsoft Graph 里拉取信息，生成一份综合性的资料文档，甚至还能在上面"
+    },
+    {
+      "end_ms": 3850080,
+      "source_event_index": 596,
+      "start_ms": 3844720,
+      "text": "运行业务逻辑。对我来说，这将会彻底改变我们今天所熟知的 SaaS 应用。"
+    },
+    {
+      "end_ms": 3855520,
+      "source_event_index": 597,
+      "start_ms": 3851320,
+      "text": "SaaS 行业一年的规模大概在数千亿到数万亿美元之间，"
+    },
+    {
+      "end_ms": 3862080,
+      "source_event_index": 598,
+      "start_ms": 3855520,
+      "text": "取决于你怎么统计。如果这一层真的会被 AI 坍缩整合，"
+    },
+    {
+      "end_ms": 3867680,
+      "source_event_index": 599,
+      "start_ms": 3862600,
+      "text": "那么未来十年微软的下一个台阶，是不是市值再翻十倍？因为这涉及"
+    },
+    {
+      "end_ms": 3872760,
+      "source_event_index": 600,
+      "start_ms": 3868280,
+      "text": "数万亿美元的市场……这同时也会在 SaaS 领域创造出大量新价值。"
+    },
+    {
+      "end_ms": 3882360,
+      "source_event_index": 601,
+      "start_ms": 3872760,
+      "text": "我们或许没有足够重视的一件事，是全球目前积压了多少"
+    },
+    {
+      "end_ms": 3890200,
+      "source_event_index": 602,
+      "start_ms": 3882360,
+      "text": "IT 需求。代码生成技术，再加上"
+    },
+    {
+      "end_ms": 3895640,
+      "source_event_index": 603,
+      "start_ms": 3890200,
+      "text": "我可以用 Agent 去查询并调用你所有的 SaaS 应用、从中榨取出更高价值，"
+    },
+    {
+      "end_ms": 3905160,
+      "source_event_index": 604,
+      "start_ms": 3896160,
+      "text": "这将带来史上最大规模的应用大爆发——只不过它们会叫作 Agent——从而让每个垂直领域、"
+    },
+    {
+      "end_ms": 3912360,
+      "source_event_index": 605,
+      "start_ms": 3905160,
+      "text": "每个行业、每个品类的需求，突然间都能得到满足。"
+    },
+    {
+      "end_ms": 3917600,
+      "source_event_index": 606,
+      "start_ms": 3912360,
+      "text": "所以这里面会诞生巨大的价值。但你不能原地踏步，不能还像过去那样说："
+    },
+    {
+      "end_ms": 3921920,
+      "source_event_index": 607,
+      "start_ms": 3917600,
+      "text": "“哦，我把某个狭窄的业务流程做成数据表结构，再在浏览器里配个 UI，"
+    },
+    {
+      "end_ms": 3927680,
+      "source_event_index": 608,
+      "start_ms": 3921920,
+      "text": "这就是我的产品。”那样肯定行不通了。你必须沿着技术栈往上走，问自己："
+    },
+    {
+      "end_ms": 3933920,
+      "source_event_index": 609,
+      "start_ms": 3927680,
+      "text": "“我要参与完成的核心任务是什么？”你得把自己的 SaaS 应用"
+    },
+    {
+      "end_ms": 3939480,
+      "source_event_index": 610,
+      "start_ms": 3933920,
+      "text": "打造成一个极其出色的 Agent，让它融入多 Agent 协作的世界。"
+    },
+    {
+      "end_ms": 3943800,
+      "source_event_index": 611,
+      "start_ms": 3939480,
+      "text": "只要你能做到这一点，我认为你甚至还能进一步提升自身价值。"
+    },
+    {
+      "end_ms": 3946480,
+      "source_event_index": 612,
+      "start_ms": 3943800,
+      "text": "我能问你几个关于你在微软这些年经历的问题吗？"
+    },
+    {
+      "end_ms": 3948320,
+      "source_event_index": 613,
+      "start_ms": 3946480,
+      "text": "当然可以。做一名“公司人”（company man）"
+    },
+    {
+      "end_ms": 3954240,
+      "source_event_index": 614,
+      "start_ms": 3948320,
+      "text": "是不是被低估了？你职业生涯的大部分时间都在微软度过，某种程度上可以说，"
+    },
+    {
+      "end_ms": 3958000,
+      "source_event_index": 615,
+      "start_ms": 3954240,
+      "text": "你之所以能创造如此巨大的价值，正是因为你亲历了这里的文化、历史"
+    },
+    {
+      "end_ms": 3962120,
+      "source_event_index": 616,
+      "start_ms": 3958000,
+      "text": "与技术。你从基层一路成长起来，拥有深厚的背景认知。是不是应该有更多公司"
+    },
+    {
+      "end_ms": 3965640,
+      "source_event_index": 617,
+      "start_ms": 3962120,
+      "text": "交由拥有这种深厚积淀的人来执掌？这是个很棒的问题。我之前"
+    },
+    {
+      "end_ms": 3976480,
+      "source_event_index": 618,
+      "start_ms": 3965640,
+      "text": "倒没从这个角度想过。在微软的这 34 年里，"
+    },
+    {
+      "end_ms": 3984520,
+      "source_event_index": 619,
+      "start_ms": 3978880,
+      "text": "每一年我都对身处微软感到更加兴奋，而不是觉得“哦，我是一个公司老员工”"
+    },
+    {
+      "end_ms": 3994320,
+      "source_event_index": 620,
+      "start_ms": 3984520,
+      "text": "之类的。我对这一点非常认真，对每一个加入微软的人也是如此。并不是说"
+    },
+    {
+      "end_ms": 3999400,
+      "source_event_index": 621,
+      "start_ms": 3994320,
+      "text": "他们只是来微软打工，而是只要他们觉得可以把这里当作一个平台，去实现"
+    },
+    {
+      "end_ms": 4006000,
+      "source_event_index": 622,
+      "start_ms": 3999400,
+      "text": "既有经济回报、又有目标感与使命感的事业，"
+    },
+    {
+      "end_ms": 4013200,
+      "source_event_index": 623,
+      "start_ms": 4006000,
+      "text": "这就是我们之间的契约。所以我同意，公司必须营造一种"
+    },
+    {
+      "end_ms": 4020360,
+      "source_event_index": 624,
+      "start_ms": 4013200,
+      "text": "让人们愿意走进来、并像我一样成为“公司人”的文化。微软"
+    },
+    {
+      "end_ms": 4026600,
+      "source_event_index": 625,
+      "start_ms": 4020360,
+      "text": "至少在我身上做对的地方远多于做错的，我也希望今后一直如此。"
+    },
+    {
+      "end_ms": 4032360,
+      "source_event_index": 626,
+      "start_ms": 4027920,
+      "text": "你刚才提到未来第六任 CEO 将会受益于你们现在启动的研究，"
+    },
+    {
+      "end_ms": 4035400,
+      "source_event_index": 627,
+      "start_ms": 4032360,
+      "text": "那你在做什么来留住未来的“萨提亚·纳德拉”们，让他们"
+    },
+    {
+      "end_ms": 4039840,
+      "source_event_index": 628,
+      "start_ms": 4035400,
+      "text": "有机会成长为未来的领袖？这很有意思。今年是微软成立第 50 年，"
+    },
+    {
+      "end_ms": 4051360,
+      "source_event_index": 629,
+      "start_ms": 4039840,
+      "text": "我对此思考了很多。正确的思路是：长寿不是目标，保持相关性才是。"
+    },
+    {
+      "end_ms": 4058960,
+      "source_event_index": 630,
+      "start_ms": 4052240,
+      "text": "我和微软所有 20 万名员工每天都必须自问的是：我们正在做的事情，"
+    },
+    {
+      "end_ms": 4065720,
+      "source_event_index": 631,
+      "start_ms": 4058960,
+      "text": "对于不断演进的世界而言是否有用、是否切合时代——不仅是今天，更是明天？"
+    },
+    {
+      "end_ms": 4075120,
+      "source_event_index": 632,
+      "start_ms": 4068720,
+      "text": "我们所处的行业没有任何稳固的特许经营护城河，这是另一大难点。你看"
+    },
+    {
+      "end_ms": 4082120,
+      "source_event_index": 633,
+      "start_ms": 4075120,
+      "text": "我们今年要花掉的研发预算，全都是对五年后将发生什么的押注。"
+    },
+    {
+      "end_ms": 4088120,
+      "source_event_index": 634,
+      "start_ms": 4082120,
+      "text": "你基本上必须抱着这样的态度投入进去：“我们正在做"
+    },
+    {
+      "end_ms": 4094360,
+      "source_event_index": 635,
+      "start_ms": 4088120,
+      "text": "我们认为未来会至关重要的事。”这就是你必须专注的。同时要明白"
+    },
+    {
+      "end_ms": 4097960,
+      "source_event_index": 636,
+      "start_ms": 4094360,
+      "text": "这里面存在命中率问题，你不可能百发百中——你必须对失败有很高的容忍度。"
+    },
+    {
+      "end_ms": 4109800,
+      "source_event_index": 637,
+      "start_ms": 4097960,
+      "text": "你必须进行足够多次射门尝试，才能说：“好，"
+    },
+    {
+      "end_ms": 4115680,
+      "source_event_index": 638,
+      "start_ms": 4109800,
+      "text": "作为一家公司，我们能够跨越周期、抵达彼岸。”这正是这个行业棘手的地方。"
+    },
+    {
+      "end_ms": 4119080,
+      "source_event_index": 639,
+      "start_ms": 4115680,
+      "text": "说到这儿——你刚提到再过两个月就是微软成立"
+    },
+    {
+      "end_ms": 4125800,
+      "source_event_index": 640,
+      "start_ms": 4119080,
+      "text": "50 周年了。如果看全球市值前十的公司，"
+    },
+    {
+      "end_ms": 4132680,
+      "source_event_index": 641,
+      "start_ms": 4125800,
+      "text": "或者前五的公司，除了微软之外，几乎所有公司都比微软年轻。这是"
+    },
+    {
+      "end_ms": 4136320,
+      "source_event_index": 642,
+      "start_ms": 4132680,
+      "text": "一个很有意思的现象：为什么最成功的公司往往"
+    },
+    {
+      "end_ms": 4142280,
+      "source_event_index": 643,
+      "start_ms": 4136320,
+      "text": "都很年轻？财富 500 强公司的平均寿命大概也就 10 到 15 年。"
+    },
+    {
+      "end_ms": 4149000,
+      "source_event_index": 644,
+      "start_ms": 4142280,
+      "text": "微软究竟做对了什么，才能在这么多年里始终保持相关性？你是怎么不断“再创业”的？"
+    },
+    {
+      "end_ms": 4156680,
+      "source_event_index": 645,
+      "start_ms": 4151200,
+      "text": "我很喜欢里德·霍夫曼（Reid Hoffman）用的这个词——“再创业”（refounding）。就是这种心态。人们"
+    },
+    {
+      "end_ms": 4165200,
+      "source_event_index": 646,
+      "start_ms": 4156680,
+      "text": "常谈论“创始人模式”（founder mode），但对我们这些凡人 CEO 来说，更像是“再创业者模式”（refounder mode）。"
+    },
+    {
+      "end_ms": 4180040,
+      "source_event_index": 647,
+      "start_ms": 4168080,
+      "text": "能够以全新的眼光重新审视事物，才是关键所在。回到你的问题：我们能不能在文化上"
+    },
+    {
+      "end_ms": 4188920,
+      "source_event_index": 648,
+      "start_ms": 4180040,
+      "text": "营造出一种让“再创业”成为习惯的环境？每天走进公司时我们都问自己："
+    },
+    {
+      "end_ms": 4194960,
+      "source_event_index": 649,
+      "start_ms": 4188920,
+      "text": "“我们觉得自己对这个地方负有使命，能够去改变我们所做之事以及我们与外部世界关系的"
+    },
+    {
+      "end_ms": 4201400,
+      "source_event_index": 650,
+      "start_ms": 4195640,
+      "text": "核心假设。我们有没有给自己这样的许可？”我觉得很多时候，"
+    },
+    {
+      "end_ms": 4206800,
+      "source_event_index": 651,
+      "start_ms": 4201400,
+      "text": "公司会被既有的商业模式或其他条条框框过度束缚。你必须"
+    },
+    {
+      "end_ms": 4209960,
+      "source_event_index": 652,
+      "start_ms": 4206800,
+      "text": "主动打破自我设限。如果有一天你真的离开微软，"
+    },
+    {
+      "end_ms": 4215840,
+      "source_event_index": 653,
+      "start_ms": 4209960,
+      "text": "你会创办一家什么样的公司？我会创办什么公司？天哪。"
+    },
+    {
+      "end_ms": 4221440,
+      "source_event_index": 654,
+      "start_ms": 4215840,
+      "text": "这时候我内心那个“公司人”就会跳出来说：“我永远不会离开微软。”"
+    },
+    {
+      "end_ms": 4232040,
+      "source_event_index": 655,
+      "start_ms": 4221440,
+      "text": "如果我真的要考虑做点什么，我会挑一个……当我回望"
+    },
+    {
+      "end_ms": 4239600,
+      "source_event_index": 656,
+      "start_ms": 4232040,
+      "text": "科技的梦想时，我们一直说技术是最宏大、最伟大的普惠力量。"
+    },
+    {
+      "end_ms": 4249200,
+      "source_event_index": 657,
+      "start_ms": 4239600,
+      "text": "我觉得我们终于真正拥有了这种能力。如果我们能够不断提升每美元每瓦生成的 token 数，"
+    },
+    {
+      "end_ms": 4256400,
+      "source_event_index": 658,
+      "start_ms": 4249200,
+      "text": "我很想找到某个能够应用这种能力的领域，"
+    },
+    {
+      "end_ms": 4263280,
+      "source_event_index": 659,
+      "start_ms": 4256400,
+      "text": "一个目前服务严重不足的领域。比如医疗、教育……"
+    },
+    {
+      "end_ms": 4273880,
+      "source_event_index": 660,
+      "start_ms": 4263280,
+      "text": "公共部门也会是另一个方向。如果你看看这些服务严重不足的领域，"
+    },
+    {
+      "end_ms": 4279040,
+      "source_event_index": 661,
+      "start_ms": 4273880,
+      "text": "作为这个国家的公民，或者任何地方社会的一员，如果所有这些充裕的智能"
+    },
+    {
+      "end_ms": 4284120,
+      "source_event_index": 662,
+      "start_ms": 4279040,
+      "text": "能够转化为更好的医疗、更好的教育，"
+    },
+    {
+      "end_ms": 4290640,
+      "source_event_index": 663,
+      "start_ms": 4284120,
+      "text": "以及更好地为公民服务的公共机构，我的生活是不是会好得多？那就是我会想去做的方向。"
+    },
+    {
+      "end_ms": 4295560,
+      "source_event_index": 664,
+      "start_ms": 4292080,
+      "text": "听了你对不同问题的回答，有一件事我还是不太确定，"
+    },
+    {
+      "end_ms": 4304040,
+      "source_event_index": 665,
+      "start_ms": 4295560,
+      "text": "就是你到底认为 AGI 是否存在。会不会出现一种能够自动化所有认知劳动的技术，"
+    },
+    {
+      "end_ms": 4308080,
+      "source_event_index": 666,
+      "start_ms": 4304040,
+      "text": "也就是任何人在电脑上能做的一切工作？这正是我对人们讨论 AGI 的"
+    },
+    {
+      "end_ms": 4315480,
+      "source_event_index": 667,
+      "start_ms": 4308080,
+      "text": "定义感到不满的地方。认知劳动并不是静态不变的。今天有一种认知劳动，"
+    },
+    {
+      "end_ms": 4325560,
+      "source_event_index": 668,
+      "start_ms": 4315480,
+      "text": "但如果以后我有一个收件箱专门用来管理我所有的 Agent，那算不算新的认知劳动？"
+    },
+    {
+      "end_ms": 4332640,
+      "source_event_index": 669,
+      "start_ms": 4327600,
+      "text": "今天的认知劳动也许会被自动化，那随之创造出来的"
+    },
+    {
+      "end_ms": 4338440,
+      "source_event_index": 670,
+      "start_ms": 4332640,
+      "text": "新认知劳动呢？这两方面都必须考虑到，也就是不断迁移的……"
+    },
+    {
+      "end_ms": 4344840,
+      "source_event_index": 671,
+      "start_ms": 4338440,
+      "text": "所以我至少在自己脑海里会做一个区分：不要把“知识工作者”"
+    },
+    {
+      "end_ms": 4352320,
+      "source_event_index": 672,
+      "start_ms": 4344840,
+      "text": "和“知识工作”混为一谈。今天的知识工作很可能会被自动化。"
+    },
+    {
+      "end_ms": 4360160,
+      "source_event_index": 673,
+      "start_ms": 4352320,
+      "text": "谁说我的人生目标就是每天分拣邮件？就让 AI Agent 去替我分拣邮件吧。"
+    },
+    {
+      "end_ms": 4365040,
+      "source_event_index": 674,
+      "start_ms": 4360160,
+      "text": "但在分拣完邮件之后，它交给我一项更高层次的认知劳动：“嘿，"
+    },
+    {
+      "end_ms": 4370080,
+      "source_event_index": 675,
+      "start_ms": 4365040,
+      "text": "这是三份我特别需要你审阅的草稿。”这就上升到了一个新的抽象层级。"
+    },
+    {
+      "end_ms": 4374680,
+      "source_event_index": 676,
+      "start_ms": 4370080,
+      "text": "但 AI 以后会不会连第二件事也接管了？有可能，但一旦它接管了"
+    },
+    {
+      "end_ms": 4381240,
+      "source_event_index": 677,
+      "start_ms": 4374680,
+      "text": "第二件事，就会出现第三件事。历史上我们经历过无数次"
+    },
+    {
+      "end_ms": 4387960,
+      "source_event_index": 678,
+      "start_ms": 4381240,
+      "text": "改变认知劳动形态的工具变革，为什么现在我们反而"
+    },
+    {
+      "end_ms": 4395200,
+      "source_event_index": 679,
+      "start_ms": 4387960,
+      "text": "担心所有的认知劳动都会消失呢？我相信你以前也听过马匹的例子，"
+    },
+    {
+      "end_ms": 4399240,
+      "source_event_index": 680,
+      "start_ms": 4395200,
+      "text": "马在某些方面依然有用，有些地形汽车开不上去。"
+    },
+    {
+      "end_ms": 4403360,
+      "source_event_index": 681,
+      "start_ms": 4399240,
+      "text": "但指望大街上到处还能看到马、还能雇佣"
+    },
+    {
+      "end_ms": 4407240,
+      "source_event_index": 682,
+      "start_ms": 4403360,
+      "text": "数百万匹马，那是不可能发生的。所以人们会想，类似的事情"
+    },
+    {
+      "end_ms": 4411040,
+      "source_event_index": 683,
+      "start_ms": 4407240,
+      "text": "会不会也发生在人类身上？可马的能力只在非常狭窄的一个维度上。"
+    },
+    {
+      "end_ms": 4417360,
+      "source_event_index": 684,
+      "start_ms": 4411040,
+      "text": "在人类历史上，我们看重这种狭窄的所谓“认知劳动”，"
+    },
+    {
+      "end_ms": 4423000,
+      "source_event_index": 685,
+      "start_ms": 4417360,
+      "text": "其实也不过短短 200 年而已。拿化学来举例吧。如果"
+    },
+    {
+      "end_ms": 4430960,
+      "source_event_index": 686,
+      "start_ms": 4423000,
+      "text": "量子计算加上 AI 真的帮我们在新材料科学等领域取得巨大突破，"
+    },
+    {
+      "end_ms": 4437400,
+      "source_event_index": 687,
+      "start_ms": 4430960,
+      "text": "由它们来完成新材料研发，这当然太棒了。但这会剥夺"
+    },
+    {
+      "end_ms": 4445520,
+      "source_event_index": 688,
+      "start_ms": 4437920,
+      "text": "人类所能做的所有其他事情吗？为什么我们不能生活在一个拥有"
+    },
+    {
+      "end_ms": 4454520,
+      "source_event_index": 689,
+      "start_ms": 4445520,
+      "text": "强大认知机器、而同时我们的认知自主权并未被夺走的世界里呢？"
+    },
+    {
+      "end_ms": 4459240,
+      "source_event_index": 690,
+      "start_ms": 4455120,
+      "text": "我换个场景来问这个问题，不直接针对你，这样你回答起来可能"
+    },
+    {
+      "end_ms": 4464760,
+      "source_event_index": 691,
+      "start_ms": 4460360,
+      "text": "不会觉得尴尬。假设在微软董事会里，你能想象未来引入一位 AI 董事吗？"
+    },
+    {
+      "end_ms": 4473040,
+      "source_event_index": 692,
+      "start_ms": 4464760,
+      "text": "它有没有可能具备足够的判断力、上下文和全局观，成为一名有价值的顾问？"
+    },
+    {
+      "end_ms": 4480680,
+      "source_event_index": 693,
+      "start_ms": 4474520,
+      "text": "这是个很好的例子。我们在 Teams 里新增的一项功能就是协调型 Agent（facilitator agent）。它的目标——"
+    },
+    {
+      "end_ms": 4487920,
+      "source_event_index": 694,
+      "start_ms": 4480680,
+      "text": "目前还处于早期阶段——是让这个协调型 Agent 能够运用长期记忆，不仅结合"
+    },
+    {
+      "end_ms": 4493240,
+      "source_event_index": 695,
+      "start_ms": 4487920,
+      "text": "当前会议的上下文，还结合我正在推进的项目、团队背景"
+    },
+    {
+      "end_ms": 4498800,
+      "source_event_index": 696,
+      "start_ms": 4493240,
+      "text": "等各种信息，成为一名出色的会议协调者。我甚至非常乐意在董事会上使用它，"
+    },
+    {
+      "end_ms": 4502680,
+      "source_event_index": 697,
+      "start_ms": 4498800,
+      "text": "因为董事会上很容易跑题。毕竟董事们每季度才来开一次会，他们"
+    },
+    {
+      "end_ms": 4511080,
+      "source_event_index": 698,
+      "start_ms": 4502680,
+      "text": "需要努力消化像微软这样一家复杂公司里正在发生的一切。如果有一个协调型 Agent"
+    },
+    {
+      "end_ms": 4520480,
+      "source_event_index": 699,
+      "start_ms": 4511080,
+      "text": "能真正帮助所有人紧扣议题、聚焦真正重要的问题，那太棒了。"
+    },
+    {
+      "end_ms": 4524560,
+      "source_event_index": 700,
+      "start_ms": 4520480,
+      "text": "回到你刚才的问题，这几乎就相当于"
+    },
+    {
+      "end_ms": 4530000,
+      "source_event_index": 701,
+      "start_ms": 4524560,
+      "text": "拥有一个具备无限记忆的助手来协助我们。毕竟，"
+    },
+    {
+      "end_ms": 4537240,
+      "source_event_index": 702,
+      "start_ms": 4530000,
+      "text": "赫伯特·西蒙（Herbert Simon）说过什么来着？人类都是有限理性的。所以，如果人类的"
+    },
+    {
+      "end_ms": 4546600,
+      "source_event_index": 703,
+      "start_ms": 4537240,
+      "text": "有限理性能够因为外部有一个认知放大器而得到弥补，那真是太好了。"
+    },
+    {
+      "end_ms": 4551080,
+      "source_event_index": 704,
+      "start_ms": 4546600,
+      "text": "说到材料和化学领域，我记得你最近说过，你希望把这些领域"
+    },
+    {
+      "end_ms": 4557880,
+      "source_event_index": 705,
+      "start_ms": 4551080,
+      "text": "未来 250 年的进步压缩到未来 25 年内完成。不过当我"
+    },
+    {
+      "end_ms": 4561880,
+      "source_event_index": 706,
+      "start_ms": 4557880,
+      "text": "想象未来 250 年可能实现的事情时，我想的是太空旅行、"
+    },
+    {
+      "end_ms": 4568320,
+      "source_event_index": 707,
+      "start_ms": 4561880,
+      "text": "太空电梯、长生不老、治愈所有疾病。你觉得未来 25 年就能实现这些？"
+    },
+    {
+      "end_ms": 4575240,
+      "source_event_index": 708,
+      "start_ms": 4569400,
+      "text": "我之所以这么说，是因为我特别有感于工业革命历时"
+    },
+    {
+      "end_ms": 4583920,
+      "source_event_index": 709,
+      "start_ms": 4575240,
+      "text": "250 年。如今我们必须完成从碳基能源体系向全新体系的全面转型。"
+    },
+    {
+      "end_ms": 4589040,
+      "source_event_index": 710,
+      "start_ms": 4584920,
+      "text": "这意味着我们必须从根本上重塑过去 250 年来"
+    },
+    {
+      "end_ms": 4594080,
+      "source_event_index": 711,
+      "start_ms": 4589040,
+      "text": "化学领域所发生的一切。正因如此，我希望我们能拥有这样的量子计算机，让它"
+    },
+    {
+      "end_ms": 4599360,
+      "source_event_index": 712,
+      "start_ms": 4594080,
+      "text": "帮助我们发现新材料，然后我们制造出这些新材料，去解决"
+    },
+    {
+      "end_ms": 4605120,
+      "source_event_index": 713,
+      "start_ms": 4599360,
+      "text": "我们在这颗星球上面临的所有挑战。在那之后，我完全支持星际旅行。"
+    },
+    {
+      "end_ms": 4608960,
+      "source_event_index": 714,
+      "start_ms": 4605120,
+      "text": "太精彩了。萨提亚，非常感谢你抽出时间。非常感谢，聊得很愉快。谢谢。"
+    },
+    {
+      "end_ms": 4615031,
+      "source_event_index": 715,
+      "start_ms": 4608960,
+      "text": "太棒了，谢谢你。"
+    }
+  ],
+  "source_language": "en",
+  "source_payload_sha256": "6cf30846caa947a9cb4f2aa47e76a5fc46f1e5d8453fd077d1eab7dc4beaa195",
+  "source_transcript_sha256": "55a635c169dfe03b1d5f5df014d6f948dd7013a1a9ac6774817476f8acfb8d63",
+  "status": "machine"
+}

@@ -9092,20 +9092,40 @@
     "raw_sha256": "305db13d3fcf407e3fb0a81599f3334ff05d7f698890172470b52af26833bb1a"
   },
   "translation": {
-    "engine": "google-translate-web",
+    "engine": "antigravity-subagent",
     "event_count": 1513,
-    "generated_at": "2026-09-25T16:29:30.761228Z",
+    "generated_at": "2026-12-07T12:25:19Z",
     "language": "zh-CN",
-    "model": "Advanced (Gemini)",
+    "model": "gemini-4-neon-medium",
     "model_revision": null,
     "model_version_visibility": "not-exposed",
     "payload_path": "shows/dwarkesh/episodes/youtube-73524b4247564656594177-david-reich/translation.zh-CN.json",
-    "payload_sha256": "342e90242a40630d19e4a6b9982080558b0d6ad238766f58d030a8a21cd7b829",
-    "provider_url": "https://translate.google.com/",
+    "payload_sha256": "59d246f8e81d631ad57439965935d323f44b803e29d7819bb3b3fe8c367efff2",
     "rendered_path": "shows/dwarkesh/episodes/youtube-73524b4247564656594177-david-reich/transcript.zh-CN.md",
-    "rendered_sha256": "d6b15df795bb5b0c065f69a9ea1835494e086ff0e534a4e89853d192508dcb17",
+    "rendered_sha256": "907d0c2b421643adc1233ecec6e0e4271b5f693a7f094b2fee15ba608dbcf524",
+    "revisions": [
+      {
+        "engine": "codex-subagent",
+        "generated_at": "2026-12-07T18:46:11Z",
+        "model": "gpt-6-luna",
+        "model_revision": null,
+        "model_version_visibility": "not-exposed",
+        "source_event_indices": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          247,
+          248,
+          1316,
+          1317,
+          1318
+        ]
+      }
+    ],
     "source_payload_sha256": "3d18410a93b44fec4fb6efb88abf959d64bfdc83cc2b95788a1fd8231eb01777",
     "source_transcript_sha256": "1c5a8521332bbba9b03317d1304efa26c2d7cf59374fda255a998e190b965675",
-    "track_type": "web-machine-translation"
+    "track_type": "subagent-machine-translation"
   }
 }

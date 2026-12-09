@@ -73,9 +73,11 @@ transcript:
       source_path: transcript.en.md
       alignment: segment
       status: machine
-      generated_at: '2026-09-25T16:43:03.317924Z'
+      generated_at: '2026-12-07T18:45:59Z'
       source_sha256: e62c1deb7e92e122dc393583afa0bf05f19e2557ebcd2043f9aab65db347669d
-      sha256: 5b09d815420fd022002a75fc015c1706b0363bf8efcf51aef6b0d284199af742
+      sha256: 4b37998f21d7b1ff87c6201176f2041301647a5365b51931c1e8447e68f3bf72
+      engine: antigravity-subagent
+      model: gemini-4-neon-medium
 asr_artifacts:
   raw:
     path: asr/youtube-subtitles/raw.json

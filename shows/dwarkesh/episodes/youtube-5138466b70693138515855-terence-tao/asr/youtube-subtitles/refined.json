@@ -5372,12 +5372,32 @@
     "raw_sha256": "a0a49c641d52b5d42f9900ab91e608d4a8c482c201c2165188af5b4dd6016542"
   },
   "translation": {
+    "engine": "antigravity-subagent",
     "event_count": 893,
+    "generated_at": "2026-12-07T05:16:22Z",
     "language": "zh-CN",
-    "payload_sha256": "e457766a4823dfdc6241e0592c9a7d634ff78735e0df04a39207aa660d5f05c7",
+    "model": "gemini-4-neon-medium",
+    "model_revision": null,
+    "model_version_visibility": "not-exposed",
+    "payload_path": "shows/dwarkesh/episodes/youtube-5138466b70693138515855-terence-tao/translation.zh-CN.json",
+    "payload_sha256": "b4dd334b6df396cd8eda03992a2118783605ffa4ac16cbf2c22bb46606ca0aa8",
     "rendered_path": "shows/dwarkesh/episodes/youtube-5138466b70693138515855-terence-tao/transcript.zh-CN.md",
-    "rendered_sha256": "e319c4de73b3bf8bea63e47ea3ac6dc28a8c40c1797005f835f87989d0b0bbf7",
-    "source_track": "zh-Hans-en",
-    "track_type": "youtube-auto-translate"
+    "rendered_sha256": "2fca4d1c717daa2f01f6ba274e5fa594efed032ba56afc82bee415a7d621e158",
+    "revisions": [
+      {
+        "engine": "codex-subagent",
+        "generated_at": "2026-12-07T18:43:48Z",
+        "model": "gpt-6-luna",
+        "model_revision": null,
+        "model_version_visibility": "not-exposed",
+        "source_event_indices": [
+          146,
+          147
+        ]
+      }
+    ],
+    "source_payload_sha256": "cd762540f6d2b815a0a4a9417910556e1ff1407d537db3616a4662e5b194866b",
+    "source_transcript_sha256": "5ea7bd2af2e467b762a5d81bedae03db7bcb2efe4fbdecb0f52335f9762262bf",
+    "track_type": "subagent-machine-translation"
   }
 }
