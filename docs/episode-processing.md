@@ -578,6 +578,10 @@ SHA-256、版本、每条规则的预期/实际命中数，并在命中漂移时
 默认 no-op，替换必须显式 `--rerender` 且限定具体单集。refined
 与 Markdown 由可恢复 transaction journal 成对提交，中断后下一次调用先完成事务。
 
+Bilibili 字幕的单集纠错使用同一 map 格式，`input_asr_sha256` 绑定原始字幕响应的
+载荷哈希。重新导入已有纠错表的单集时传入 `--episode-id`，importer 核对命中数，
+并在已有 raw 产物时要求其字节一致。仓库审计从 raw 重放纠错并校验 refined 和逐字稿。
+
 历史全局规则只迁移为确实改变文本的 14 份单集 map，不批量改写旧 refined。旧 refined
 因而不会伪造新的 map provenance；CI 中的 `scripts/audit_correction_migration.py` 会把
 map 绑定到精确 aligned SHA，重放 56 次预期命中，并证明旧 refined segments/blocks 与

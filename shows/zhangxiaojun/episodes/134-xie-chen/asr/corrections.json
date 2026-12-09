@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "version": "transcript-corrections-2026-12",
+  "episode_id": "zhangxiaojun:134",
+  "input_asr_sha256": "1aacf6755be9c44f8a4291e6408ba9662f90d1ba5d6f7693b5d4f38eb194bf8c",
+  "rules": [
+    {
+      "id": "correct-segment-001",
+      "match": "那它本质上来讲呢，就是去分析巨深智能的数据跟自动驾驶不一样，它最多的肯定不是基于自己的本体产生的数据，嗯，因为没有足够规模化的本体的数据，那更多的要依赖于仿真和互联网以及人类数据。",
+      "replacement": "那它本质上来讲呢，就是去分析具身智能的数据跟自动驾驶不一样，它最多的肯定不是基于自己的本体产生的数据，嗯，因为没有足够规模化的本体的数据，那更多的要依赖于仿真和互联网以及人类数据。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    },
+    {
+      "id": "correct-segment-002",
+      "match": "解决巨深啊数据问题的基石，或者说，我认为仿真是这个整个这个巨深智能，它对于这个呃学习所需要的这个前提条件。",
+      "replacement": "解决巨深啊数据问题的基石，或者说，我认为仿真是这个整个这个具身智能，它对于这个呃学习所需要的这个前提条件。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    },
+    {
+      "id": "correct-segment-003",
+      "match": "我觉得可能Figure是希望成为巨深领域的特斯拉，对吧？",
+      "replacement": "我觉得可能Figure是希望成为具身领域的特斯拉，对吧？",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    },
+    {
+      "id": "correct-segment-004",
+      "match": "不是只有呃巨深智能或者是自动驾驶团队在做VLA。",
+      "replacement": "不是只有呃具身智能或者是自动驾驶团队在做VLA。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    },
+    {
+      "id": "correct-segment-005",
+      "match": "Hello，大家好，我是小俊。",
+      "replacement": "Hello，大家好，我是小珺。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    },
+    {
+      "id": "correct-segment-006",
+      "match": "有巨深领域的特斯拉吗？",
+      "replacement": "有具身领域的特斯拉吗？",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    }
+  ]
+}

@@ -154,7 +154,7 @@ asr_artifacts:
     path: asr/qwen3-asr/transcript.zh-CN.md
     git_ignored: false
     format: podwiki-transcript-markdown-v1
-    sha256: 4b954c787a3f88ea7cb268088a0a5d7f2dfeb0f4100bc48ab1b9cfddbb3049a7
+    sha256: f8f288d67e5fc4b1c8bd5382f25598df1deb1ead249580089f708f164f6b5011
   renderer: scripts/render_asr_transcript.py
 asr_runs:
   - id: qwen3-asr
@@ -176,7 +176,7 @@ summary:
     engine: mlx-audio
     model: mlx-community/Qwen3-ASR-1.7B-8bit
     selection_status: selected
-    sha256: 4b954c787a3f88ea7cb268088a0a5d7f2dfeb0f4100bc48ab1b9cfddbb3049a7
+    sha256: f8f288d67e5fc4b1c8bd5382f25598df1deb1ead249580089f708f164f6b5011
 ---
 
 # 机械神教与反人性策略：华尔街量化巨头的AI之路【硅谷101播客】

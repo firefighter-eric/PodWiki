@@ -14,8 +14,10 @@ from import_bilibili_subtitles import (  # noqa: E402
     build_outputs,
     load_cached_inputs,
     reject_output_conflicts,
+    sha256_bytes,
     subtitle_segments,
 )
+from render_asr_transcript import load_correction_map  # noqa: E402
 
 
 CANONICAL_URL = "https://www.bilibili.com/video/BV1yFbo66E4q/"
@@ -135,6 +137,50 @@ class BilibiliSubtitleImportTests(unittest.TestCase):
                 raw_repository_path="raw.json",
                 transcript_repository_path="transcript.zh-CN.md",
             )
+
+    def test_builds_corrected_subtitle_without_changing_raw(self) -> None:
+        info = metadata_document()["source"]
+        assert isinstance(info, dict)
+        payload = subtitle_payload()
+        kwargs = {
+            "canonical_url": CANONICAL_URL,
+            "info": info,
+            "subtitle_payload_bytes": payload,
+            "title": "An episode",
+            "generated_at": "2026-08-20T00:00:00Z",
+            "language": "zh-CN",
+            "access_context": "authenticated",
+            "raw_repository_path": "raw.json",
+            "transcript_repository_path": "transcript.zh-CN.md",
+        }
+        raw, _, _ = build_outputs(**kwargs)
+        (ROOT / ".cache").mkdir(exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=ROOT / ".cache") as directory:
+            path = Path(directory) / "corrections.json"
+            path.write_text(json.dumps({
+                "schema_version": 1,
+                "episode_id": "example:001",
+                "version": "test",
+                "input_asr_sha256": sha256_bytes(payload),
+                "rules": [{
+                    "id": "fix-first",
+                    "match": "第一段",
+                    "replacement": "第一节",
+                    "reason": "Fixture correction",
+                    "expected_hits": 1,
+                }],
+            }))
+            correction_map = load_correction_map(path, episode_id="example:001")
+            corrected_raw, refined, transcript = build_outputs(**kwargs, correction_map=correction_map)
+            with self.assertRaisesRegex(ValueError, "original Bilibili subtitle payload"):
+                build_outputs(
+                    **(kwargs | {"subtitle_payload_bytes": subtitle_payload(last_end=119.0)}),
+                    correction_map=correction_map,
+                )
+        self.assertEqual(corrected_raw, raw)
+        self.assertEqual(json.loads(refined)["segments"][0]["text"], "第一节")
+        self.assertEqual(json.loads(refined)["corrections"]["total_hits"], 1)
+        self.assertIn("[00:00:00] 第一节", transcript.decode())
 
     def test_rejects_non_monotonic_segments(self) -> None:
         with self.assertRaisesRegex(ValueError, "not monotonic"):

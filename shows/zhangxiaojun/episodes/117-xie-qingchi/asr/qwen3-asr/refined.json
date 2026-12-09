@@ -50,13 +50,37 @@
   },
   "rendered_transcript": {
     "path": "shows/zhangxiaojun/episodes/117-xie-qingchi/asr/qwen3-asr/transcript.zh-CN.md",
-    "sha256": "4e29ad575c514848b33dc463975903bedeaeb9938d597ba3bfab64e39d7d731a"
+    "sha256": "e65d562940e133cb564c986a0e6e856eff8024f010a0f447f5dc1ec1637da6e7"
   },
   "generated_at": "2026-08-09T22:08:09.384553Z",
   "corrections": {
-    "status": "none",
-    "rules": [],
-    "total_hits": 0
+    "status": "applied",
+    "map_path": "shows/zhangxiaojun/episodes/117-xie-qingchi/asr/corrections.json",
+    "map_sha256": "3be0f6e676238afc3b7e19cf230a3d9fe51f78259f531cd813acc0e5d41d12a1",
+    "schema_version": 1,
+    "version": "transcript-corrections-2026-12",
+    "input_asr_sha256": "3705b4eb1d4c5cff842a42ef336cce1227008340d8a7be898598d4f958add00d",
+    "rules": [
+      {
+        "id": "correct-segment-001",
+        "match": "Hello，大家好，欢迎收听张小俊商业访谈录，我是小俊，这是一档由语言及世界工作室出品的深度访谈节目，我们希望和你一起从这里探索新世界。",
+        "replacement": "Hello，大家好，欢迎收听张小珺商业访谈录，我是小珺，这是一档由语言及世界工作室出品的深度访谈节目，我们希望和你一起从这里探索新世界。",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "correct-segment-002",
+        "match": "哦，这就是杨志林说的一方的模型产品。",
+        "replacement": "哦，这就是杨植麟说的一方的模型产品。",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      }
+    ],
+    "total_hits": 2
   },
   "statistics": {
     "source_segments": 1987,
@@ -123,7 +147,7 @@
     {
       "start": 47.2,
       "end": 59.12,
-      "text": "Hello，大家好，欢迎收听张小俊商业访谈录，我是小俊，这是一档由语言及世界工作室出品的深度访谈节目，我们希望和你一起从这里探索新世界。",
+      "text": "Hello，大家好，欢迎收听张小珺商业访谈录，我是小珺，这是一档由语言及世界工作室出品的深度访谈节目，我们希望和你一起从这里探索新世界。",
       "source_segment_indexes": [
         5
       ],
@@ -8560,7 +8584,7 @@
     {
       "start": 6504.467,
       "end": 6507.347,
-      "text": "哦，这就是杨志林说的一方的模型产品。",
+      "text": "哦，这就是杨植麟说的一方的模型产品。",
       "source_segment_indexes": [
         772
       ],
@@ -21945,7 +21969,7 @@
     {
       "start": 33.04,
       "end": 63.68,
-      "text": "如果我们反过去看别的lesson，它的意义在于说，会在有些时刻手工特征是有用的，直到算力再增长一个量级，彻底把手工特征打败。Hello，大家好，欢迎收听张小俊商业访谈录，我是小俊，这是一档由语言及世界工作室出品的深度访谈节目，我们希望和你一起从这里探索新世界。今天的嘉宾是谢清池，他是美团光年之外的产品负责人。",
+      "text": "如果我们反过去看别的lesson，它的意义在于说，会在有些时刻手工特征是有用的，直到算力再增长一个量级，彻底把手工特征打败。Hello，大家好，欢迎收听张小珺商业访谈录，我是小珺，这是一档由语言及世界工作室出品的深度访谈节目，我们希望和你一起从这里探索新世界。今天的嘉宾是谢清池，他是美团光年之外的产品负责人。",
       "refined_segment_indexes": [
         4,
         5,
@@ -24229,7 +24253,7 @@
     {
       "start": 6472.707,
       "end": 6507.347,
-      "text": "我觉得，如果我我们是从工业界的角度来看的话，那工业界需需要平衡好两者，因为对用户来，用户是不关心你是手工特征还是机器学习，对吧？嗯。反正我用的好用就好了啊，所以你也可以看到，嗯，GPT的能力或者说Cloud的能力在越来越接近Manus，就是说，嗯，模型它在学习这些东西，或者说你你人工构建的一些那些那些那些那些那些路径和方法，它是可以用模型来学到的。哦，这就是杨志林说的一方的模型产品。",
+      "text": "我觉得，如果我我们是从工业界的角度来看的话，那工业界需需要平衡好两者，因为对用户来，用户是不关心你是手工特征还是机器学习，对吧？嗯。反正我用的好用就好了啊，所以你也可以看到，嗯，GPT的能力或者说Cloud的能力在越来越接近Manus，就是说，嗯，模型它在学习这些东西，或者说你你人工构建的一些那些那些那些那些那些路径和方法，它是可以用模型来学到的。哦，这就是杨植麟说的一方的模型产品。",
       "refined_segment_indexes": [
         769,
         770,

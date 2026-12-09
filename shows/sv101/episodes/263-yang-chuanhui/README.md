@@ -139,7 +139,7 @@ asr_artifacts:
     path: asr/qwen3-asr/transcript.zh-CN.md
     git_ignored: false
     format: podwiki-transcript-markdown-v1
-    sha256: ccbc1a6ceee3431ef709c2d90ead9be97f371f2ddea8d61f9c82f5ebb2ee44e2
+    sha256: e6ca8da1e24767185b3535f0620b9601e56caf39c4e3b82c817e6be4c1c9b050
   renderer: scripts/render_asr_transcript.py
 asr_runs:
   - id: qwen3-asr
@@ -161,7 +161,7 @@ summary:
     engine: mlx-audio
     model: mlx-community/Qwen3-ASR-1.7B-8bit
     selection_status: selected
-    sha256: ccbc1a6ceee3431ef709c2d90ead9be97f371f2ddea8d61f9c82f5ebb2ee44e2
+    sha256: e6ca8da1e24767185b3535f0620b9601e56caf39c4e3b82c817e6be4c1c9b050
 ---
 
 # 数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉【硅谷101播客】

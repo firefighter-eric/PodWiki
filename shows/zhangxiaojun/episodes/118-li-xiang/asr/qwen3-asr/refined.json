@@ -50,13 +50,28 @@
   },
   "rendered_transcript": {
     "path": "shows/zhangxiaojun/episodes/118-li-xiang/asr/qwen3-asr/transcript.zh-CN.md",
-    "sha256": "63d8d7647123878d5989a938b3b4259409f85e1b993616747341f0484b0606ab"
+    "sha256": "dcfb4b26e743e3314ed04ce5c3a0b4ddeb71c09e136db9efe559359e0ef3c4bc"
   },
   "generated_at": "2026-08-09T22:16:53.371508Z",
   "corrections": {
-    "status": "none",
-    "rules": [],
-    "total_hits": 0
+    "status": "applied",
+    "map_path": "shows/zhangxiaojun/episodes/118-li-xiang/asr/corrections.json",
+    "map_sha256": "a92771f60e682c672aa88582bc60be07575f4458cf52316b6d111d41ac4c86c1",
+    "schema_version": 1,
+    "version": "transcript-corrections-2026-12",
+    "input_asr_sha256": "a611b489b99dba39547a9100e1355611b085650b1ed1855f24683198c9706bb5",
+    "rules": [
+      {
+        "id": "correct-segment-001",
+        "match": "对，如果你把端到端想成是其实是巨深智能的执行的一个环节，对吧？",
+        "replacement": "对，如果你把端到端想成是其实是具身智能的执行的一个环节，对吧？",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      }
+    ],
+    "total_hits": 1
   },
   "statistics": {
     "source_segments": 1605,
@@ -5997,7 +6012,7 @@
     {
       "start": 3377.744,
       "end": 3381.424,
-      "text": "对，如果你把端到端想成是其实是巨深智能的执行的一个环节，对吧？",
+      "text": "对，如果你把端到端想成是其实是具身智能的执行的一个环节，对吧？",
       "source_segment_indexes": [
         539
       ],
@@ -19051,7 +19066,7 @@
     {
       "start": 3365.984,
       "end": 3398.784,
-      "text": "我们刚刚在聊 VLA 嘛，那是不是意味着端到端才出来一年，你们就要换架构了？这个是不是太快了？去年端到端就被放弃了吗？不是没有放弃，还是我刚才讲的，其实端到端其实是 VLA 的一部分。对，如果你把端到端想成是其实是巨深智能的执行的一个环节，对吧？那它其实就是我们 VLA 的 A 的部分。就我 A 的部分其实仍然是在拿这个语料在做训练的，嗯，对，其实它就组成了我的 A 的部分了。那只是我要多语言的部分，还要多更强的 3D 视频和高清 2D 视频的部分。嗯，所以可能一步直达 VLA 吗？",
+      "text": "我们刚刚在聊 VLA 嘛，那是不是意味着端到端才出来一年，你们就要换架构了？这个是不是太快了？去年端到端就被放弃了吗？不是没有放弃，还是我刚才讲的，其实端到端其实是 VLA 的一部分。对，如果你把端到端想成是其实是具身智能的执行的一个环节，对吧？那它其实就是我们 VLA 的 A 的部分。就我 A 的部分其实仍然是在拿这个语料在做训练的，嗯，对，其实它就组成了我的 A 的部分了。那只是我要多语言的部分，还要多更强的 3D 视频和高清 2D 视频的部分。嗯，所以可能一步直达 VLA 吗？",
       "refined_segment_indexes": [
         535,
         536,

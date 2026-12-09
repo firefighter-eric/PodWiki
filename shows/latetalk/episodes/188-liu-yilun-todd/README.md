@@ -75,7 +75,7 @@ summary:
     engine: bilibili-subtitles
     model: bilibili-ai-subtitle-zh
     selection_status: selected
-    sha256: 7ac2e40cb3017a6e72a16d745b183f9e3dec2c0f745adf716cd0dd48f362d0bf
+    sha256: 5c137a724fc0df87a5cc884061b81246a4b0cd84454ffae1d54b2b3fb9a6c64f
 transcript:
   path: transcript.zh-CN.md
   acquisition_method: platform-ai-subtitle
@@ -107,7 +107,7 @@ asr_artifacts:
     path: asr/bilibili-subtitles/transcript.zh-CN.md
     git_ignored: false
     format: podwiki-transcript-markdown-v1
-    sha256: 7ac2e40cb3017a6e72a16d745b183f9e3dec2c0f745adf716cd0dd48f362d0bf
+    sha256: 5c137a724fc0df87a5cc884061b81246a4b0cd84454ffae1d54b2b3fb9a6c64f
   renderer: scripts/import_bilibili_subtitles.py
 asr_runs:
   - id: bilibili-subtitles

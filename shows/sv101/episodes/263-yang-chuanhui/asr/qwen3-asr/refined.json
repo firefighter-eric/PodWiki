@@ -50,13 +50,28 @@
   },
   "rendered_transcript": {
     "path": "shows/sv101/episodes/263-yang-chuanhui/asr/qwen3-asr/transcript.zh-CN.md",
-    "sha256": "ccbc1a6ceee3431ef709c2d90ead9be97f371f2ddea8d61f9c82f5ebb2ee44e2"
+    "sha256": "e6ca8da1e24767185b3535f0620b9601e56caf39c4e3b82c817e6be4c1c9b050"
   },
   "generated_at": "2026-12-04T16:07:29.605089Z",
   "corrections": {
-    "status": "none",
-    "rules": [],
-    "total_hits": 0
+    "status": "applied",
+    "map_path": "shows/sv101/episodes/263-yang-chuanhui/asr/corrections.json",
+    "map_sha256": "9f78b3cec305de68ccf38ea1fe257149d8d6f094224c0abacd6d097b2658729c",
+    "schema_version": 1,
+    "version": "transcript-corrections-2026-12",
+    "input_asr_sha256": "c853d6044a07a505a65077ce93f7b3cfcda225d1c1265904a03beb0abd94615e",
+    "rules": [
+      {
+        "id": "correct-segment-001",
+        "match": "第一个好处还是对于原有的多模态的数据的处理，因为多模态的数据啊，它涉及到很多的文档、图片，甚至在巨深智能场景里面，可能还会有一些短视频。",
+        "replacement": "第一个好处还是对于原有的多模态的数据的处理，因为多模态的数据啊，它涉及到很多的文档、图片，甚至在具身智能场景里面，可能还会有一些短视频。",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      }
+    ],
+    "total_hits": 1
   },
   "statistics": {
     "source_segments": 448,
@@ -2532,7 +2547,7 @@
     {
       "start": 1704.232,
       "end": 1714.232,
-      "text": "第一个好处还是对于原有的多模态的数据的处理，因为多模态的数据啊，它涉及到很多的文档、图片，甚至在巨深智能场景里面，可能还会有一些短视频。",
+      "text": "第一个好处还是对于原有的多模态的数据的处理，因为多模态的数据啊，它涉及到很多的文档、图片，甚至在具身智能场景里面，可能还会有一些短视频。",
       "source_segment_indexes": [
         224
       ],
@@ -5612,7 +5627,7 @@
     {
       "start": 1694.632,
       "end": 1724.472,
-      "text": "那在计算呢，是可以比较好的去做弹性的扩展的一些各种各样不同的计算引擎。那湖库一点的架构，它主要有几个好处啊。第一个好处还是对于原有的多模态的数据的处理，因为多模态的数据啊，它涉及到很多的文档、图片，甚至在巨深智能场景里面，可能还会有一些短视频。那这些数据啊，往往每一个数据它的数据量就比较大。如果放在数据库的库内，存储跟计算放到一起，没有办法单独做扩展。",
+      "text": "那在计算呢，是可以比较好的去做弹性的扩展的一些各种各样不同的计算引擎。那湖库一点的架构，它主要有几个好处啊。第一个好处还是对于原有的多模态的数据的处理，因为多模态的数据啊，它涉及到很多的文档、图片，甚至在具身智能场景里面，可能还会有一些短视频。那这些数据啊，往往每一个数据它的数据量就比较大。如果放在数据库的库内，存储跟计算放到一起，没有办法单独做扩展。",
       "refined_segment_indexes": [
         222,
         223,

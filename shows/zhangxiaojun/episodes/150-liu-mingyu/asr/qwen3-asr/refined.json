@@ -50,13 +50,46 @@
   },
   "rendered_transcript": {
     "path": "shows/zhangxiaojun/episodes/150-liu-mingyu/asr/qwen3-asr/transcript.zh-CN.md",
-    "sha256": "e63fffe49e4abd364fad16878ac3221487e76292d40c84993f3f608b8d333ddc"
+    "sha256": "019e0a6ccec219cc17ef6f8925ff0b4821bf16d47d455d49e667ee5277c6a2c9"
   },
   "generated_at": "2026-08-15T12:08:40.927341Z",
   "corrections": {
-    "status": "none",
-    "rules": [],
-    "total_hits": 0
+    "status": "applied",
+    "map_path": "shows/zhangxiaojun/episodes/150-liu-mingyu/asr/corrections.json",
+    "map_sha256": "80b1f63d8104abbd97f748326c50589c16d6ad8124cc60fc20f725091f738a00",
+    "schema_version": 1,
+    "version": "transcript-corrections-2026-12",
+    "input_asr_sha256": "d70c1ff3986b532334a1f401cf3cb1ed5c04cb1bbe4df3efcb1f00ad5e3ff220",
+    "rules": [
+      {
+        "id": "correct-segment-001",
+        "match": "就是为机器人构建一个黑客帝国，对，你们阐释一下这个愿景，我认为世界模型可以帮助这些啊巨深智能啊有来做到这个泛化的效果，嗯，那我觉得任何AI的问题要解的问题就是这个泛化的问题，你能不能在你看过的训练数据之外也能表现的非常的好泛化，对不对？",
+        "replacement": "就是为机器人构建一个黑客帝国，对，你们阐释一下这个愿景，我认为世界模型可以帮助这些啊具身智能啊有来做到这个泛化的效果，嗯，那我觉得任何AI的问题要解的问题就是这个泛化的问题，你能不能在你看过的训练数据之外也能表现的非常的好泛化，对不对？",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "correct-segment-002",
+        "match": "嗯，我记得以前杨志林跟我说，他们做语言模型，他就是把语言当做最重要的呃智能提升的工具。",
+        "replacement": "嗯，我记得以前杨植麟跟我说，他们做语言模型，他就是把语言当做最重要的呃智能提升的工具。",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "correct-segment-003",
+        "match": "Hello，大家好，我是小俊。",
+        "replacement": "Hello，大家好，我是小珺。",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      }
+    ],
+    "total_hits": 3
   },
   "statistics": {
     "source_segments": 1687,
@@ -68,7 +101,7 @@
     {
       "start": 12.0,
       "end": 13.52,
-      "text": "Hello，大家好，我是小俊。",
+      "text": "Hello，大家好，我是小珺。",
       "source_segment_indexes": [
         0
       ],
@@ -8630,7 +8663,7 @@
     {
       "start": 5873.63,
       "end": 5897.95,
-      "text": "就是为机器人构建一个黑客帝国，对，你们阐释一下这个愿景，我认为世界模型可以帮助这些啊巨深智能啊有来做到这个泛化的效果，嗯，那我觉得任何AI的问题要解的问题就是这个泛化的问题，你能不能在你看过的训练数据之外也能表现的非常的好泛化，对不对？",
+      "text": "就是为机器人构建一个黑客帝国，对，你们阐释一下这个愿景，我认为世界模型可以帮助这些啊具身智能啊有来做到这个泛化的效果，嗯，那我觉得任何AI的问题要解的问题就是这个泛化的问题，你能不能在你看过的训练数据之外也能表现的非常的好泛化，对不对？",
       "source_segment_indexes": [
         780
       ],
@@ -10423,7 +10456,7 @@
     {
       "start": 7339.049,
       "end": 7346.489,
-      "text": "嗯，我记得以前杨志林跟我说，他们做语言模型，他就是把语言当做最重要的呃智能提升的工具。",
+      "text": "嗯，我记得以前杨植麟跟我说，他们做语言模型，他就是把语言当做最重要的呃智能提升的工具。",
       "source_segment_indexes": [
         943
       ],
@@ -18609,7 +18642,7 @@
     {
       "start": 12.0,
       "end": 42.64,
-      "text": "Hello，大家好，我是小俊。今天我在上海，谈话对象是英伟达的研究副总裁刘明玉。我们的谈话时间是黄仁勋刚刚访华之后的一个月。明玉给我的印象一直是穿着很朴素，背着一个有点旧的斜挎包，态度很谦和。不过英伟达内部的人告诉我，他不像是一个典型的研究者，更像是一个工程上的领导者。黄仁勋给他一个评价是GSD，Getting Shit Done。",
+      "text": "Hello，大家好，我是小珺。今天我在上海，谈话对象是英伟达的研究副总裁刘明玉。我们的谈话时间是黄仁勋刚刚访华之后的一个月。明玉给我的印象一直是穿着很朴素，背着一个有点旧的斜挎包，态度很谦和。不过英伟达内部的人告诉我，他不像是一个典型的研究者，更像是一个工程上的领导者。黄仁勋给他一个评价是GSD，Getting Shit Done。",
       "refined_segment_indexes": [
         0,
         1,
@@ -20808,7 +20841,7 @@
     {
       "start": 5873.63,
       "end": 5897.95,
-      "text": "就是为机器人构建一个黑客帝国，对，你们阐释一下这个愿景，我认为世界模型可以帮助这些啊巨深智能啊有来做到这个泛化的效果，嗯，那我觉得任何AI的问题要解的问题就是这个泛化的问题，你能不能在你看过的训练数据之外也能表现的非常的好泛化，对不对？",
+      "text": "就是为机器人构建一个黑客帝国，对，你们阐释一下这个愿景，我认为世界模型可以帮助这些啊具身智能啊有来做到这个泛化的效果，嗯，那我觉得任何AI的问题要解的问题就是这个泛化的问题，你能不能在你看过的训练数据之外也能表现的非常的好泛化，对不对？",
       "refined_segment_indexes": [
         778
       ]
@@ -21311,7 +21344,7 @@
     {
       "start": 7314.169,
       "end": 7346.729,
-      "text": "我们认为物理世界的模型跟这个数字世界的模型最不一样的地方，就是物理世界的agent会take action，会改变这个世界的状态。嗯，我们认为一个好的物理世界的foundation model也要把action当成first-class citizen。嗯，这是为什么我们把language哦video跟action合在一起建这个cosmos上。嗯，我记得以前杨志林跟我说，他们做语言模型，他就是把语言当做最重要的呃智能提升的工具。对。",
+      "text": "我们认为物理世界的模型跟这个数字世界的模型最不一样的地方，就是物理世界的agent会take action，会改变这个世界的状态。嗯，我们认为一个好的物理世界的foundation model也要把action当成first-class citizen。嗯，这是为什么我们把language哦video跟action合在一起建这个cosmos上。嗯，我记得以前杨植麟跟我说，他们做语言模型，他就是把语言当做最重要的呃智能提升的工具。对。",
       "refined_segment_indexes": [
         938,
         939,

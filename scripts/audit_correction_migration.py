@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 from typing import Any
 
+from import_bilibili_subtitles import apply_subtitle_corrections, subtitle_segments, transcript_bytes
 from podwiki_io import resolve_aligned_artifact
 from render_asr_transcript import (
     load_correction_map,
@@ -17,6 +18,7 @@ from render_asr_transcript import (
     sha256_file,
     validate_correction_hits,
 )
+from validate import extract_front_matter_lines, top_level_front_matter_scalar
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -121,11 +123,47 @@ def audit_map(map_path: Path) -> dict[str, Any]:
     }
 
 
+def audit_bilibili_map(map_path: Path) -> dict[str, Any]:
+    episode_dir = map_path.parent.parent
+    run_dir = map_path.parent / "bilibili-subtitles"
+    raw_path = run_dir / "raw.json"
+    refined_path = run_dir / "refined.json"
+    transcript_path = run_dir / "transcript.zh-CN.md"
+    episode_id = top_level_front_matter_scalar(
+        extract_front_matter_lines((episode_dir / "README.md").read_text(encoding="utf-8")), "id"
+    )
+    if not episode_id:
+        raise ValueError(f"missing episode ID: {episode_dir}")
+    correction_map = load_correction_map(map_path, episode_id=episode_id)
+    raw = read_json_strict(raw_path)
+    refined = read_json_strict(refined_path)
+    segments = subtitle_segments(raw["payload"])
+    provenance = apply_subtitle_corrections(
+        segments, correction_map, payload_sha256=raw["source"]["payload_sha256"]
+    )
+    if segments != refined.get("segments") or provenance != refined.get("corrections"):
+        raise ValueError(f"correction map does not reproduce Bilibili segments: {map_path}")
+    title = transcript_path.read_text(encoding="utf-8").splitlines()[0].removeprefix("# ")
+    if transcript_bytes(title, segments) != transcript_path.read_bytes():
+        raise ValueError(f"correction map does not reproduce Bilibili transcript: {map_path}")
+    return {
+        "episode_id": episode_id,
+        "map_path": _repository_path(map_path),
+        "version": correction_map.version,
+        "hits": provenance["total_hits"],
+        "segments_equal": True,
+        "transcript_bytes_equal": True,
+    }
+
+
 def audit_repository() -> dict[str, Any]:
     map_paths = sorted(
         PROJECT_ROOT.glob("shows/*/episodes/*/asr/corrections.json")
     )
-    results = [audit_map(path) for path in map_paths]
+    results = [
+        audit_map(path) if (path.parent / "qwen3-asr").is_dir() else audit_bilibili_map(path)
+        for path in map_paths
+    ]
     legacy_results = [
         result for result in results if result["version"] == LEGACY_MIGRATION_VERSION
     ]

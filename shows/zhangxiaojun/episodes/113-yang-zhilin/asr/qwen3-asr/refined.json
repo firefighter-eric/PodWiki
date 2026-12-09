@@ -11,7 +11,7 @@
   },
   "rendered_transcript": {
     "path": "shows/zhangxiaojun/episodes/113-yang-zhilin/asr/qwen3-asr/transcript.zh-CN.md",
-    "sha256": "e9bdc7882eed21db1f8c189a3ce2e9245769ee52fa672b154b370a9d1c1ce82b"
+    "sha256": "817f91a04d5703b619d6bad13e98201fb7eb96e9bb887912f300ed77d985294f"
   },
   "generated_at": "2026-08-06T07:16:06.272003Z",
   "statistics": {
@@ -57,7 +57,7 @@
     {
       "start": 23.04,
       "end": 24.4,
-      "text": "Hello，大家好，我是小俊。",
+      "text": "Hello，大家好，我是小珺。",
       "source_segment_indexes": [
         3
       ],
@@ -68,7 +68,7 @@
     {
       "start": 24.8,
       "end": 28.08,
-      "text": "今天的嘉宾是月之暗面的创始人兼CEO杨志林。",
+      "text": "今天的嘉宾是月之暗面的创始人兼CEO杨植麟。",
       "source_segment_indexes": [
         4
       ],
@@ -79,7 +79,7 @@
     {
       "start": 28.4,
       "end": 35.52,
-      "text": "就在一年前呢，我们发布了一篇文章，叫做《杨志林复盘大模型创业这一年，向延绵而未知的雪山前进》。",
+      "text": "就在一年前呢，我们发布了一篇文章，叫做《杨植麟复盘大模型创业这一年，向延绵而未知的雪山前进》。",
       "source_segment_indexes": [
         5
       ],
@@ -8561,7 +8561,7 @@
     {
       "start": 23.04,
       "end": 38.32,
-      "text": "Hello，大家好，我是小俊。今天的嘉宾是月之暗面的创始人兼CEO杨志林。就在一年前呢，我们发布了一篇文章，叫做《杨志林复盘大模型创业这一年，向延绵而未知的雪山前进》。那么时隔一年呢，我们再次对话。",
+      "text": "Hello，大家好，我是小珺。今天的嘉宾是月之暗面的创始人兼CEO杨植麟。就在一年前呢，我们发布了一篇文章，叫做《杨植麟复盘大模型创业这一年，向延绵而未知的雪山前进》。那么时隔一年呢，我们再次对话。",
       "refined_segment_indexes": [
         3,
         4,
@@ -10807,5 +10807,43 @@
         774
       ]
     }
-  ]
+  ],
+  "corrections": {
+    "status": "applied",
+    "map_path": "shows/zhangxiaojun/episodes/113-yang-zhilin/asr/corrections.json",
+    "map_sha256": "302b4c29ec993ecb776e64631241cb1f04ddb1dd592323fa0879c4399a063a2b",
+    "schema_version": 1,
+    "version": "transcript-corrections-2026-12",
+    "input_asr_sha256": "b9b2bd26e0742410bfe4356fbd38198ee0263ee9a852b955d717a6110467e1d0",
+    "rules": [
+      {
+        "id": "correct-segment-001",
+        "match": "就在一年前呢，我们发布了一篇文章，叫做《杨志林复盘大模型创业这一年，向延绵而未知的雪山前进》。",
+        "replacement": "就在一年前呢，我们发布了一篇文章，叫做《杨植麟复盘大模型创业这一年，向延绵而未知的雪山前进》。",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "correct-segment-002",
+        "match": "今天的嘉宾是月之暗面的创始人兼CEO杨志林。",
+        "replacement": "今天的嘉宾是月之暗面的创始人兼CEO杨植麟。",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "correct-segment-003",
+        "match": "Hello，大家好，我是小俊。",
+        "replacement": "Hello，大家好，我是小珺。",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      }
+    ],
+    "total_hits": 3
+  }
 }

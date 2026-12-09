@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "version": "transcript-corrections-2026-12",
+  "episode_id": "latetalk:188",
+  "input_asr_sha256": "b5762ee6ae74fe72d979e8a9e20d430fb30d81631108ae5384fb29b4fd9f1d0c",
+  "rules": [
+    {
+      "id": "correct-segment-001",
+      "match": "梁文峰",
+      "replacement": "梁文锋",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    }
+  ]
+}

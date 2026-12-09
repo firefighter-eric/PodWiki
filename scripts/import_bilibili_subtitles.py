@@ -16,6 +16,13 @@ from pathlib import Path
 from typing import Any
 
 from acquire_media import canonical_source_url
+from render_asr_transcript import (
+    CorrectionMap,
+    apply_text_corrections,
+    correction_provenance,
+    load_correction_map,
+    validate_correction_hits,
+)
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -37,6 +44,7 @@ def parse_args() -> argparse.Namespace:
         help="Record only the non-sensitive access mode used to discover the track.",
     )
     parser.add_argument("--title")
+    parser.add_argument("--episode-id", help="Required when the episode has a correction map")
     parser.add_argument("--overwrite", action="store_true")
     return parser.parse_args()
 
@@ -247,6 +255,21 @@ def json_bytes(document: dict[str, Any]) -> bytes:
     ).encode("utf-8")
 
 
+def apply_subtitle_corrections(
+    segments: list[dict[str, Any]], correction_map: CorrectionMap, *, payload_sha256: str
+) -> dict[str, Any]:
+    if correction_map.input_asr_sha256 != payload_sha256:
+        raise ValueError("correction map hash does not match the original Bilibili subtitle payload")
+    hits = dict.fromkeys((rule.rule_id for rule in correction_map.rules), 0)
+    for segment in segments:
+        text = apply_text_corrections(segment["text"], correction_map.rules, hits)
+        if not text.strip() or "\r" in text or "\n" in text:
+            raise ValueError("a corrected Bilibili subtitle must remain non-empty and single-line")
+        segment["text"] = text
+    validate_correction_hits(correction_map, hits=hits)
+    return correction_provenance(correction_map, hits=hits)
+
+
 def build_outputs(
     *,
     canonical_url: str,
@@ -258,11 +281,18 @@ def build_outputs(
     access_context: str,
     raw_repository_path: str,
     transcript_repository_path: str,
+    correction_map: CorrectionMap | None = None,
 ) -> tuple[bytes, bytes, bytes]:
     payload = load_json(subtitle_payload_bytes, label="subtitle JSON")
     segments = subtitle_segments(payload)
     duration_ms = source_duration_ms(info)
     validate_edge_coverage(segments, duration_ms=duration_ms)
+    payload_sha256 = sha256_bytes(subtitle_payload_bytes)
+    corrections = (
+        apply_subtitle_corrections(segments, correction_map, payload_sha256=payload_sha256)
+        if correction_map is not None
+        else None
+    )
     transcript = transcript_bytes(title, segments)
 
     raw_document = {
@@ -282,7 +312,7 @@ def build_outputs(
             "track_type": "bilibili-ai-subtitle",
             "format": "bilibili-ai-subtitle-json",
             "access_context": access_context,
-            "payload_sha256": sha256_bytes(subtitle_payload_bytes),
+            "payload_sha256": payload_sha256,
         },
         "payload": payload,
     }
@@ -310,6 +340,8 @@ def build_outputs(
             "sha256": sha256_bytes(transcript),
         },
     }
+    if corrections is not None:
+        refined_document["corrections"] = corrections
     return raw, json_bytes(refined_document), transcript
 
 
@@ -369,6 +401,16 @@ def main() -> int:
     generated_at = utc_now()
     run_dir = episode_dir / "asr" / DEFAULT_RUN_ID
     run_relative = run_dir.relative_to(ROOT).as_posix()
+    map_path = run_dir.parent / "corrections.json"
+    correction_map = None
+    if map_path.exists():
+        if not args.episode_id:
+            raise ValueError("--episode-id is required to apply the existing correction map")
+        correction_map = load_correction_map(map_path, episode_id=args.episode_id)
+    raw_path = run_dir / "raw.json"
+    original_raw = raw_path.read_bytes() if correction_map and raw_path.is_file() else None
+    if original_raw is not None:
+        generated_at = load_json(original_raw, label="original raw subtitle")["generated_at"]
     raw, refined, transcript = build_outputs(
         canonical_url=canonical_url,
         info=info,
@@ -379,9 +421,12 @@ def main() -> int:
         access_context=args.access_context,
         raw_repository_path=f"{run_relative}/raw.json",
         transcript_repository_path=f"{run_relative}/transcript.{DEFAULT_LANGUAGE}.md",
+        correction_map=correction_map,
     )
+    if original_raw is not None and original_raw != raw:
+        raise ValueError("applying corrections would change the recorded raw Bilibili subtitle")
     outputs = {
-        run_dir / "raw.json": raw,
+        raw_path: raw,
         run_dir / "refined.json": refined,
         run_dir / f"transcript.{DEFAULT_LANGUAGE}.md": transcript,
         episode_dir / f"transcript.{DEFAULT_LANGUAGE}.md": transcript,

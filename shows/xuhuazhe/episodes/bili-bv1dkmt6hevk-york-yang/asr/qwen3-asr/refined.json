@@ -50,13 +50,46 @@
   },
   "rendered_transcript": {
     "path": "shows/xuhuazhe/episodes/bili-bv1dkmt6hevk-york-yang/asr/qwen3-asr/transcript.zh-CN.md",
-    "sha256": "c19c97212821f328cf4d8ae94d3d857cd7941a4f831a189f417c63570ce2aac4"
+    "sha256": "0bc18d5091c169d3c0c9dcda8e6564d2d7145554e6f24d44a91e80d9a5aa35f9"
   },
   "generated_at": "2026-10-13T18:08:21.877631Z",
   "corrections": {
-    "status": "none",
-    "rules": [],
-    "total_hits": 0
+    "status": "applied",
+    "map_path": "shows/xuhuazhe/episodes/bili-bv1dkmt6hevk-york-yang/asr/corrections.json",
+    "map_sha256": "0b232ef842977df47cadeb5ce2184602a88653c7f51d7cff3c6da2c9d9a36056",
+    "schema_version": 1,
+    "version": "transcript-corrections-2026-12",
+    "input_asr_sha256": "c822e50f31476961b22353e57a5277c83ef01269e19bced41129217df5304400",
+    "rules": [
+      {
+        "id": "correct-segment-001",
+        "match": "选择这巨深智能这件事儿本身，呃，是你一直有的一个一个小念头吗？",
+        "replacement": "选择这具身智能这件事儿本身，呃，是你一直有的一个一个小念头吗？",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "correct-segment-002",
+        "match": "机器人的这就巨深智能的ChatGPT moment到底在哪？",
+        "replacement": "机器人的这就具身智能的ChatGPT moment到底在哪？",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "correct-segment-003",
+        "match": "如果说起巨深行业最敢讲话的人，York想必算一个。",
+        "replacement": "如果说起具身行业最敢讲话的人，York想必算一个。",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      }
+    ],
+    "total_hits": 3
   },
   "statistics": {
     "source_segments": 601,
@@ -68,7 +101,7 @@
     {
       "start": 1.52,
       "end": 5.76,
-      "text": "如果说起巨深行业最敢讲话的人，York想必算一个。",
+      "text": "如果说起具身行业最敢讲话的人，York想必算一个。",
       "source_segment_indexes": [
         0
       ],
@@ -266,7 +299,7 @@
     {
       "start": 103.28,
       "end": 110.08,
-      "text": "选择这巨深智能这件事儿本身，呃，是你一直有的一个一个小念头吗？",
+      "text": "选择这具身智能这件事儿本身，呃，是你一直有的一个一个小念头吗？",
       "source_segment_indexes": [
         18
       ],
@@ -706,7 +739,7 @@
     {
       "start": 479.552,
       "end": 483.152,
-      "text": "机器人的这就巨深智能的ChatGPT moment到底在哪？",
+      "text": "机器人的这就具身智能的ChatGPT moment到底在哪？",
       "source_segment_indexes": [
         58
       ],
@@ -6681,7 +6714,7 @@
     {
       "start": 1.52,
       "end": 32.64,
-      "text": "如果说起巨深行业最敢讲话的人，York想必算一个。作为机器人公司Dyna的联合创始人，York已经连续创业十年。大学毕业后，他创办了智能零售公司Keeper，研发用于超市场景的智能购物车，通过计算机视觉实现商品的识别与自助结账。二零二一年，Keeper被美国独角兽公司Instacart以三点五亿美元收购。几年后，他再次离开舒适区，投身机器人行业，创立Dyna。",
+      "text": "如果说起具身行业最敢讲话的人，York想必算一个。作为机器人公司Dyna的联合创始人，York已经连续创业十年。大学毕业后，他创办了智能零售公司Keeper，研发用于超市场景的智能购物车，通过计算机视觉实现商品的识别与自助结账。二零二一年，Keeper被美国独角兽公司Instacart以三点五亿美元收购。几年后，他再次离开舒适区，投身机器人行业，创立Dyna。",
       "refined_segment_indexes": [
         0,
         1,
@@ -6719,7 +6752,7 @@
     {
       "start": 98.24,
       "end": 132.64,
-      "text": "但是考虑到我的受众可能巨深的朋友们多一点，所以还是从巨深聊起。选择这巨深智能这件事儿本身，呃，是你一直有的一个一个小念头吗？还是说你在某个时间节点觉得巨深这件事儿是对的选择？因为在美国似乎呃agent创业或者AI的软件创业是更流行的一种模式啊，所以想好奇一下你是怎么样决定做这件事儿的？就当时其实做第一家公司的时候，我们还是积累了挺多和硬件有关的一些经验的。",
+      "text": "但是考虑到我的受众可能巨深的朋友们多一点，所以还是从巨深聊起。选择这具身智能这件事儿本身，呃，是你一直有的一个一个小念头吗？还是说你在某个时间节点觉得巨深这件事儿是对的选择？因为在美国似乎呃agent创业或者AI的软件创业是更流行的一种模式啊，所以想好奇一下你是怎么样决定做这件事儿的？就当时其实做第一家公司的时候，我们还是积累了挺多和硬件有关的一些经验的。",
       "refined_segment_indexes": [
         17,
         18,
@@ -6843,7 +6876,7 @@
     {
       "start": 472.018,
       "end": 506.752,
-      "text": "但是我们觉得平台化它不是一个一天就能推成的事儿，因为现在行业里面聊的最多的就是。机器人的这就巨深智能的ChatGPT moment到底在哪？那我觉得ChatGPT moment本身就是一个各种因素结合在一块儿才产生的一个moment。就首先整个模型它是一个软件产品，它的分发渠道，它的这个这个用户的需求其实是相对比较明确的。所以模型有了突破以后，再去这个做分发，去这个高速增长是一件相对自然的事情。",
+      "text": "但是我们觉得平台化它不是一个一天就能推成的事儿，因为现在行业里面聊的最多的就是。机器人的这就具身智能的ChatGPT moment到底在哪？那我觉得ChatGPT moment本身就是一个各种因素结合在一块儿才产生的一个moment。就首先整个模型它是一个软件产品，它的分发渠道，它的这个这个用户的需求其实是相对比较明确的。所以模型有了突破以后，再去这个做分发，去这个高速增长是一件相对自然的事情。",
       "refined_segment_indexes": [
         57,
         58,

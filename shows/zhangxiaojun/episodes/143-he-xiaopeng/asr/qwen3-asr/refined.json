@@ -50,13 +50,28 @@
   },
   "rendered_transcript": {
     "path": "shows/zhangxiaojun/episodes/143-he-xiaopeng/asr/qwen3-asr/transcript.zh-CN.md",
-    "sha256": "e1b2a122c4d0068e953a8311511a8b26b39f04b4d4ea3cfa892e97d55637e704"
+    "sha256": "10e687e2add2ee162b82eb48bf14f457efe0742a9699b8b90a89737524939db3"
   },
   "generated_at": "2026-08-09T22:53:14.905237Z",
   "corrections": {
-    "status": "none",
-    "rules": [],
-    "total_hits": 0
+    "status": "applied",
+    "map_path": "shows/zhangxiaojun/episodes/143-he-xiaopeng/asr/corrections.json",
+    "map_sha256": "1f37a7f6d5d3d4d821a78402289935034a3e50cb63eab5a9f24018f2dd641af0",
+    "schema_version": 1,
+    "version": "transcript-corrections-2026-12",
+    "input_asr_sha256": "4408748167b22c6a0ec0200d12d52304faa4bdd8e2f65df8c4a6fcda1430839c",
+    "rules": [
+      {
+        "id": "correct-segment-001",
+        "match": "Hello，大家好，我是小俊。",
+        "replacement": "Hello，大家好，我是小珺。",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      }
+    ],
+    "total_hits": 1
   },
   "statistics": {
     "source_segments": 805,
@@ -222,7 +237,7 @@
     {
       "start": 53.44,
       "end": 54.72,
-      "text": "Hello，大家好，我是小俊。",
+      "text": "Hello，大家好，我是小珺。",
       "source_segment_indexes": [
         14
       ],
@@ -8944,7 +8959,7 @@
     {
       "start": 53.44,
       "end": 87.44,
-      "text": "Hello，大家好，我是小俊。未尽之约是一档由微博财经和语言及世界工作室联合出品的访谈节目。那今天我们的嘉宾是小鹏集团的创始人兼CEO何小鹏，我们一起来聊聊他在物理AI上的探索，但是他还有很多不能说的秘密。在节目正式开始之前啊，我想先对于你最近对于AI的体感来做一个小的调研。你最近使用最多的几个AI产品是什么？那我还真不多，那还是在非常传统的AI产品，千问豆包。",
+      "text": "Hello，大家好，我是小珺。未尽之约是一档由微博财经和语言及世界工作室联合出品的访谈节目。那今天我们的嘉宾是小鹏集团的创始人兼CEO何小鹏，我们一起来聊聊他在物理AI上的探索，但是他还有很多不能说的秘密。在节目正式开始之前啊，我想先对于你最近对于AI的体感来做一个小的调研。你最近使用最多的几个AI产品是什么？那我还真不多，那还是在非常传统的AI产品，千问豆包。",
       "refined_segment_indexes": [
         14,
         15,

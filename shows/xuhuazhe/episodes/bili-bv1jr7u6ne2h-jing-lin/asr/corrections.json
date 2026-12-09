@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "version": "transcript-corrections-2026-12",
+  "episode_id": "xuhuazhe:bili-bv1jr7u6ne2h",
+  "input_asr_sha256": "6a3122352e727a4903cffc3d1d3fe437ed0bede71589d4159e70861bf9fca675",
+  "rules": [
+    {
+      "id": "correct-segment-001",
+      "match": "机器人也很具体啊，我相信王星星早期螺丝也很多都是自己拧。",
+      "replacement": "机器人也很具体啊，我相信王兴兴早期螺丝也很多都是自己拧。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    },
+    {
+      "id": "correct-segment-002",
+      "match": "你很喜欢守住初心啊，是的，王星星也是对吧？",
+      "replacement": "你很喜欢守住初心啊，是的，王兴兴也是对吧？",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    }
+  ]
+}

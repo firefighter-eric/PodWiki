@@ -50,13 +50,28 @@
   },
   "rendered_transcript": {
     "path": "shows/sv101/episodes/259-atlas-wang-wei-wu/asr/qwen3-asr/transcript.zh-CN.md",
-    "sha256": "4b954c787a3f88ea7cb268088a0a5d7f2dfeb0f4100bc48ab1b9cfddbb3049a7"
+    "sha256": "f8f288d67e5fc4b1c8bd5382f25598df1deb1ead249580089f708f164f6b5011"
   },
   "generated_at": "2026-12-04T15:57:28.038415Z",
   "corrections": {
-    "status": "none",
-    "rules": [],
-    "total_hits": 0
+    "status": "applied",
+    "map_path": "shows/sv101/episodes/259-atlas-wang-wei-wu/asr/corrections.json",
+    "map_sha256": "9c07d82136896f8c476c31cbe5dc115c81dbade6eccdcc0b2593d38b64214166",
+    "schema_version": 1,
+    "version": "transcript-corrections-2026-12",
+    "input_asr_sha256": "1c6ea88b17aa5243f458fa791db3912784374a393a47d042b288d5507c85e0f0",
+    "rules": [
+      {
+        "id": "correct-segment-001",
+        "match": "类似时间成立的量化公司还有一家非常有名，它来自于中国，就是大家非常熟悉的DeepSeek的创始人梁文峰联合创办的幻方量化。",
+        "replacement": "类似时间成立的量化公司还有一家非常有名，它来自于中国，就是大家非常熟悉的DeepSeek的创始人梁文锋联合创办的幻方量化。",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      }
+    ],
+    "total_hits": 1
   },
   "statistics": {
     "source_segments": 1122,
@@ -398,7 +413,7 @@
     {
       "start": 223.2,
       "end": 233.2,
-      "text": "类似时间成立的量化公司还有一家非常有名，它来自于中国，就是大家非常熟悉的DeepSeek的创始人梁文峰联合创办的幻方量化。",
+      "text": "类似时间成立的量化公司还有一家非常有名，它来自于中国，就是大家非常熟悉的DeepSeek的创始人梁文锋联合创办的幻方量化。",
       "source_segment_indexes": [
         30
       ],
@@ -12498,7 +12513,7 @@
     {
       "start": 223.2,
       "end": 248.724,
-      "text": "类似时间成立的量化公司还有一家非常有名，它来自于中国，就是大家非常熟悉的DeepSeek的创始人梁文峰联合创办的幻方量化。那今天我们的两位嘉宾啊，他们都是来自于这个神秘且保密度极高的行业。其中一位嘉宾呢，就来自于我们刚刚提到的X T X Markets，这家公司的背景也很有意思，它来自于伦敦。",
+      "text": "类似时间成立的量化公司还有一家非常有名，它来自于中国，就是大家非常熟悉的DeepSeek的创始人梁文锋联合创办的幻方量化。那今天我们的两位嘉宾啊，他们都是来自于这个神秘且保密度极高的行业。其中一位嘉宾呢，就来自于我们刚刚提到的X T X Markets，这家公司的背景也很有意思，它来自于伦敦。",
       "refined_segment_indexes": [
         30,
         31,

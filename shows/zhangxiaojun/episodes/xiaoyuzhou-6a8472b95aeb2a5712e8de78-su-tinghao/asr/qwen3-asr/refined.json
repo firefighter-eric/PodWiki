@@ -45,13 +45,28 @@
   },
   "rendered_transcript": {
     "path": "shows/zhangxiaojun/episodes/xiaoyuzhou-6a8472b95aeb2a5712e8de78-su-tinghao/asr/qwen3-asr/transcript.zh-CN.md",
-    "sha256": "c66536f60cfa1f287e6fab702cdba27dce9640a96e89fee44c01bd174323a7cf"
+    "sha256": "c15ea1f0e99976e72af891e43c4e9b17aa97fd6ea6af044a97e267231533aec6"
   },
   "generated_at": "2026-11-09T01:44:08.188585Z",
   "corrections": {
-    "status": "none",
-    "rules": [],
-    "total_hits": 0
+    "status": "applied",
+    "map_path": "shows/zhangxiaojun/episodes/xiaoyuzhou-6a8472b95aeb2a5712e8de78-su-tinghao/asr/corrections.json",
+    "map_sha256": "f222078d54271629abee30a310a3a62f7c7f7d248f30834069e5fa7b63463221",
+    "schema_version": 1,
+    "version": "transcript-corrections-2026-12",
+    "input_asr_sha256": "95dc761e0d7cafd1a672506221e9150a9eb91c21b6356b64328e8283df5a9941",
+    "rules": [
+      {
+        "id": "correct-segment-001",
+        "match": "Hello，大家好，我是小俊。",
+        "replacement": "Hello，大家好，我是小珺。",
+        "reason": "保留本次转写修订中逐段核对的文本。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      }
+    ],
+    "total_hits": 1
   },
   "statistics": {
     "source_segments": 721,
@@ -63,7 +78,7 @@
     {
       "start": 4.8,
       "end": 6.4,
-      "text": "Hello，大家好，我是小俊。",
+      "text": "Hello，大家好，我是小珺。",
       "source_segment_indexes": [
         0
       ],
@@ -7996,7 +8011,7 @@
     {
       "start": 4.8,
       "end": 38.24,
-      "text": "Hello，大家好，我是小俊。今天是一集很可爱的播客，嘉宾是出生于二零零九年，现今十七岁的高二学生苏廷浩。他高中阶段独立的做预训练研究，发表的一篇关于 attention 机制的论文，刚刚被 ICML 二零二六 May Track 接收。我们的节目访谈过许许多多成熟的 AI 研究者，但是这是第一次，我打开了一个高中生的 AI 世界。他的表达时常有些令我感到新鲜和奇妙。",
+      "text": "Hello，大家好，我是小珺。今天是一集很可爱的播客，嘉宾是出生于二零零九年，现今十七岁的高二学生苏廷浩。他高中阶段独立的做预训练研究，发表的一篇关于 attention 机制的论文，刚刚被 ICML 二零二六 May Track 接收。我们的节目访谈过许许多多成熟的 AI 研究者，但是这是第一次，我打开了一个高中生的 AI 世界。他的表达时常有些令我感到新鲜和奇妙。",
       "refined_segment_indexes": [
         0,
         1,

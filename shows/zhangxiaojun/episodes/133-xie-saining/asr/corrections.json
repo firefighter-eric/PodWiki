@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "version": "transcript-corrections-2026-12",
+  "episode_id": "zhangxiaojun:133",
+  "input_asr_sha256": "f9bf81ce29c36114f35171aa55f24d035290ca68d55c923e5d1e2d0b56588a7d",
+  "rules": [
+    {
+      "id": "correct-segment-001",
+      "match": "对，他希望呃像杨志林就是说加入多模态，他们希望不要是一个傻的多模态，哦，是我同意，当然不应该用一个傻的多模态，哦，但或者我觉得是如果不加入视觉啊，你一定会很傻，哦，然后但我觉得这件事情其实问题的根本在于，到底怎么定义聪明和傻？",
+      "replacement": "对，他希望呃像杨植麟就是说加入多模态，他们希望不要是一个傻的多模态，哦，是我同意，当然不应该用一个傻的多模态，哦，但或者我觉得是如果不加入视觉啊，你一定会很傻，哦，然后但我觉得这件事情其实问题的根本在于，到底怎么定义聪明和傻？",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    },
+    {
+      "id": "correct-segment-002",
+      "match": "Hello，大家好，我是小俊。",
+      "replacement": "Hello，大家好，我是小珺。",
+      "reason": "保留本次转写修订中逐段核对的文本。",
+      "expected_hits": 1
+    }
+  ]
+}
