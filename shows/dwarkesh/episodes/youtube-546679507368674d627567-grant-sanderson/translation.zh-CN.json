@@ -1,0 +1,7072 @@
+{
+  "engine": "antigravity-subagent",
+  "generated_at": "2026-12-07T12:07:57Z",
+  "kind": "podwiki-segment-translation",
+  "language": "zh-CN",
+  "model": "gemini-4-neon-medium",
+  "model_revision": null,
+  "model_version_visibility": "not-exposed",
+  "schema_version": 1,
+  "segments": [
+    {
+      "end_ms": 4880,
+      "source_event_index": 0,
+      "start_ms": 160,
+      "text": "今天，我请来了 Grant Sanderson 对谈。他运营着 3Blue1Brown 频道，目前正在做一个新项目，"
+    },
+    {
+      "end_ms": 9440,
+      "source_event_index": 1,
+      "start_ms": 4880,
+      "text": "专门记录 AI 在数学领域取得的进展。我之所以想和你聊这个话题，是因为在所有领域中，"
+    },
+    {
+      "end_ms": 13680,
+      "source_event_index": 2,
+      "start_ms": 9440,
+      "text": "AI 在数学上取得的进步是最快的。"
+    },
+    {
+      "end_ms": 17200,
+      "source_event_index": 3,
+      "start_ms": 13680,
+      "text": "无论这里正在发生什么，无论我们看到的 AI 进展以何种方式发生或尚未发生，"
+    },
+    {
+      "end_ms": 21120,
+      "source_event_index": 4,
+      "start_ms": 17200,
+      "text": "都将预示着随着 AI 越来越强大，世界其他领域会发生什么。"
+    },
+    {
+      "end_ms": 26320,
+      "source_event_index": 5,
+      "start_ms": 21120,
+      "text": "我想从三年前第一次采访你时问过你的一个问题说起。"
+    },
+    {
+      "end_ms": 30960,
+      "source_event_index": 6,
+      "start_ms": 26320,
+      "text": "当时我问你，一旦我们有了能在国际数学奥林匹克（IMO）上拿到金牌的 AI，"
+    },
+    {
+      "end_ms": 33040,
+      "source_event_index": 7,
+      "start_ms": 30960,
+      "text": "那不就是 AGI 了吗？考虑到这些题目有多难，"
+    },
+    {
+      "end_ms": 35840,
+      "source_event_index": 8,
+      "start_ms": 33040,
+      "text": "它不就应该能做到人类能做的任何事情了吗？"
+    },
+    {
+      "end_ms": 40560,
+      "source_event_index": 9,
+      "start_ms": 35840,
+      "text": "你当时的回答，事后看来非常明智且准确。"
+    },
+    {
+      "end_ms": 43840,
+      "source_event_index": 10,
+      "start_ms": 40560,
+      "text": "你说，那只会成为又一个基准测试，就像 AI 此前通过的所有其他基准测试一样。"
+    },
+    {
+      "end_ms": 47280,
+      "source_event_index": 11,
+      "start_ms": 43840,
+      "text": "显然，从那以后 AI 在通用能力上确实变强了，但当这件事真正发生时，"
+    },
+    {
+      "end_ms": 54800,
+      "source_event_index": 12,
+      "start_ms": 47280,
+      "text": "并不会出现某种“豁然开朗”的奇点时刻。首先，我很好奇你当时是基于什么直觉判断，"
+    },
+    {
+      "end_ms": 58720,
+      "source_event_index": 13,
+      "start_ms": 54800,
+      "text": "为什么这件事后来真的如你所料。其次，我也很好奇，"
+    },
+    {
+      "end_ms": 63920,
+      "source_event_index": 14,
+      "start_ms": 58720,
+      "text": "你觉得这种局限性还能持续多久？等到 AI 解决了某道千禧年大奖难题时，"
+    },
+    {
+      "end_ms": 69120,
+      "source_event_index": 15,
+      "start_ms": 63920,
+      "text": "你觉得经济中是不是仍然会有很多人类在做的任务，"
+    },
+    {
+      "end_ms": 73120,
+      "source_event_index": 16,
+      "start_ms": 69120,
+      "text": "是 AI 依然无法自动化的？这是个很有意思的问题，因为在提前不知道解法长什么样之前，"
+    },
+    {
+      "end_ms": 76720,
+      "source_event_index": 17,
+      "start_ms": 73120,
+      "text": "其实很难回答。"
+    },
+    {
+      "end_ms": 82560,
+      "source_event_index": 18,
+      "start_ms": 76720,
+      "text": "就拿国际数学奥林匹克（IMO）来说，你三年前问那个问题的核心出发点在于，"
+    },
+    {
+      "end_ms": 86640,
+      "source_event_index": 19,
+      "start_ms": 82560,
+      "text": "这些题目的某些解法看起来确实非常需要创造力。"
+    },
+    {
+      "end_ms": 92320,
+      "source_event_index": 20,
+      "start_ms": 86640,
+      "text": "出题人也会刻意设计那些没那么容易靠刷题训练出来的题目。"
+    },
+    {
+      "end_ms": 96640,
+      "source_event_index": 21,
+      "start_ms": 92320,
+      "text": "但 IMO 有一个“公开的秘密”，那就是其中很多题目其实真的可以靠训练攻克。"
+    },
+    {
+      "end_ms": 103520,
+      "source_event_index": 22,
+      "start_ms": 98080,
+      "text": "正如你指出的，现在这个“AI 与数学”项目之所以有意思，"
+    },
+    {
+      "end_ms": 108400,
+      "source_event_index": 23,
+      "start_ms": 103520,
+      "text": "原因之一在于 AI 的能力前沿是参差不齐、呈尖峰状的，而数学恰好就处在一个尖峰上。"
+    },
+    {
+      "end_ms": 111920,
+      "source_event_index": 24,
+      "start_ms": 108400,
+      "text": "不过这种参差不齐本身还具有分形特征，因为当你放大观察"
+    },
+    {
+      "end_ms": 116240,
+      "source_event_index": 25,
+      "start_ms": 111920,
+      "text": "数学内部的具体进展时，会发现有些部分比其他部分容易得多。"
+    },
+    {
+      "end_ms": 118560,
+      "source_event_index": 26,
+      "start_ms": 116240,
+      "text": "就说 IMO 吧，这在今天已经算是旧闻了。"
+    },
+    {
+      "end_ms": 121840,
+      "source_event_index": 27,
+      "start_ms": 118560,
+      "text": "AI 在这上面表现得相当不错已经有两年时间了。"
+    },
+    {
+      "end_ms": 125920,
+      "source_event_index": 28,
+      "start_ms": 121840,
+      "text": "如果不是因为下面这个原因，它们在 2024 年就已经拿金牌了。"
+    },
+    {
+      "end_ms": 130640,
+      "source_event_index": 29,
+      "start_ms": 125920,
+      "text": "它们非常厉害，基本上已经彻底秒杀了几何题。"
+    },
+    {
+      "end_ms": 133360,
+      "source_event_index": 30,
+      "start_ms": 130640,
+      "text": "IMO 有四大类题型：几何、"
+    },
+    {
+      "end_ms": 139280,
+      "source_event_index": 31,
+      "start_ms": 133360,
+      "text": "数论、代数和组合数学。至于几何题，从 2024 年起 AI 只要 19 秒就能解出来，"
+    },
+    {
+      "end_ms": 144000,
+      "source_event_index": 32,
+      "start_ms": 139280,
+      "text": "因为它本质上是个暴力求解器。而公开的秘密是，对人类学生来说，"
+    },
+    {
+      "end_ms": 149280,
+      "source_event_index": 33,
+      "start_ms": 144000,
+      "text": "几何题其实也有暴力套路可走。组合数学才是真正的变数："
+    },
+    {
+      "end_ms": 155360,
+      "source_event_index": 34,
+      "start_ms": 149280,
+      "text": "这类题目更富有趣味性，看起来更像益智谜题。那一年的试卷上刚好有两道组合题，"
+    },
+    {
+      "end_ms": 159120,
+      "source_event_index": 35,
+      "start_ms": 155360,
+      "text": "平时并不总是这样。总共四个类别、六道题目，"
+    },
+    {
+      "end_ms": 163440,
+      "source_event_index": 36,
+      "start_ms": 159120,
+      "text": "所以哪一类会出现两道题，完全是随机的。"
+    },
+    {
+      "end_ms": 167280,
+      "source_event_index": 37,
+      "start_ms": 163440,
+      "text": "如果那年多出几道几何题，AI 当年就能拿到金牌。"
+    },
+    {
+      "end_ms": 172720,
+      "source_event_index": 38,
+      "start_ms": 167280,
+      "text": "但它在组合题上就比较吃力。那些试图守护“人类数学最后阵地”的人"
+    },
+    {
+      "end_ms": 179440,
+      "source_event_index": 39,
+      "start_ms": 172720,
+      "text": "可能会说，组合题才是更需要创造力的题目。"
+    },
+    {
+      "end_ms": 185680,
+      "source_event_index": 40,
+      "start_ms": 179440,
+      "text": "即便如此，回到你问题的核心——如果 AI 解决了一道千禧年大奖难题，那它是不是也能"
+    },
+    {
+      "end_ms": 192400,
+      "source_event_index": 41,
+      "start_ms": 186480,
+      "text": "胜任大量白领工作？——这其实隐含了一个假设：从我们现在所处的位置"
+    },
+    {
+      "end_ms": 197120,
+      "source_event_index": 42,
+      "start_ms": 192400,
+      "text": "迈向那个目标的瓶颈，和让 AI 做好白领工作的瓶颈是同一个东西。"
+    },
+    {
+      "end_ms": 201760,
+      "source_event_index": 43,
+      "start_ms": 197120,
+      "text": "我们可以设想几种不同的情况。如果聚焦于黎曼猜想，"
+    },
+    {
+      "end_ms": 210960,
+      "source_event_index": 44,
+      "start_ms": 201760,
+      "text": "解决它可能会是什么样子？现在的模型非常擅长在某个特定知识领域"
+    },
+    {
+      "end_ms": 214880,
+      "source_event_index": 45,
+      "start_ms": 210960,
+      "text": "钻研得极深，同时又精通另一个领域、再另一个领域。"
+    },
+    {
+      "end_ms": 219360,
+      "source_event_index": 46,
+      "start_ms": 215440,
+      "text": "你也提到过这一点。拥有这种超人般广度的系统，"
+    },
+    {
+      "end_ms": 223680,
+      "source_event_index": 47,
+      "start_ms": 219360,
+      "text": "对各个领域都了如指掌，却一直没能擦出把它们串联起来的灵感火花，这本身就很奇怪。"
+    },
+    {
+      "end_ms": 228960,
+      "source_event_index": 48,
+      "start_ms": 224560,
+      "text": "我觉得现在已经开始看到一些苗头，AI 真的开始在自己擅长的不同领域之间"
+    },
+    {
+      "end_ms": 231680,
+      "source_event_index": 49,
+      "start_ms": 228960,
+      "text": "发现联系了。我们待会儿肯定还会聊到这个。"
+    },
+    {
+      "end_ms": 235760,
+      "source_event_index": 50,
+      "start_ms": 231680,
+      "text": "如果黎曼猜想的解法最终就是这种跨领域连接，"
+    },
+    {
+      "end_ms": 240880,
+      "source_event_index": 51,
+      "start_ms": 235760,
+      "text": "在我看来，这和做好白领工作所需要的能力截然不同。"
+    },
+    {
+      "end_ms": 244320,
+      "source_event_index": 52,
+      "start_ms": 240880,
+      "text": "而且我们有理由相信，黎曼猜想的解法很可能就是这种性质。"
+    },
+    {
+      "end_ms": 249600,
+      "source_event_index": 53,
+      "start_ms": 244320,
+      "text": "不知道你听没听说过休·蒙哥马利（Hugh Montgomery）和弗里曼·戴森（Freeman Dyson）在普林斯顿高等研究院的故事。"
+    },
+    {
+      "end_ms": 256320,
+      "source_event_index": 54,
+      "start_ms": 251040,
+      "text": "稍微跑个题，但这是个很有趣的故事。我记不清是不是在吃午饭的时候，"
+    },
+    {
+      "end_ms": 261120,
+      "source_event_index": 55,
+      "start_ms": 256320,
+      "text": "反正当时这位数论学家正试图弄清楚"
+    },
+    {
+      "end_ms": 265760,
+      "source_event_index": 56,
+      "start_ms": 261120,
+      "text": "黎曼 ζ 函数零点对之间的统计相关性。"
+    },
+    {
+      "end_ms": 269120,
+      "source_event_index": 57,
+      "start_ms": 265760,
+      "text": "黎曼猜想的核心就是这些零点是否全部落在一条直线上。"
+    },
+    {
+      "end_ms": 272880,
+      "source_event_index": 58,
+      "start_ms": 269120,
+      "text": "他提出了一个可以定量研究的问题，并写下了一个公式。"
+    },
+    {
+      "end_ms": 275040,
+      "source_event_index": 59,
+      "start_ms": 272880,
+      "text": "公式长得很像 1 除以正弦平方之类的形式。"
+    },
+    {
+      "end_ms": 278160,
+      "source_event_index": 60,
+      "start_ms": 275040,
+      "text": "物理学家弗里曼·戴森一看就说：“这个表达式我认识。"
+    },
+    {
+      "end_ms": 282000,
+      "source_event_index": 61,
+      "start_ms": 278160,
+      "text": "它出现在研究随机厄米特矩阵特征值的时候。”"
+    },
+    {
+      "end_ms": 287760,
+      "source_event_index": 62,
+      "start_ms": 282000,
+      "text": "而随机厄米特矩阵又是研究原子核能级时会遇到的东西。"
+    },
+    {
+      "end_ms": 292880,
+      "source_event_index": 63,
+      "start_ms": 288320,
+      "text": "这两个表面上风马牛不相及的领域，统计规律竟然完全相同，"
+    },
+    {
+      "end_ms": 298480,
+      "source_event_index": 64,
+      "start_ms": 292880,
+      "text": "这一发现促使人们开始探索随机矩阵理论中是否还有其他内容"
+    },
+    {
+      "end_ms": 302800,
+      "source_event_index": 65,
+      "start_ms": 298480,
+      "text": "可能与黎曼 ζ 函数有关。我觉得这条路最终能不能结出硕果，"
+    },
+    {
+      "end_ms": 306640,
+      "source_event_index": 66,
+      "start_ms": 302800,
+      "text": "目前还是个开放问题。但把两个不同领域架起桥梁的这种做法——"
+    },
+    {
+      "end_ms": 312240,
+      "source_event_index": 67,
+      "start_ms": 306640,
+      "text": "如果黎曼猜想的解法最终就是把类似这样的想法"
+    },
+    {
+      "end_ms": 317040,
+      "source_event_index": 68,
+      "start_ms": 312240,
+      "text": "进一步推进下去——那它就非常符合我们预期中 LLM 擅长数学的方式。"
+    },
+    {
+      "end_ms": 320720,
+      "source_event_index": 69,
+      "start_ms": 317040,
+      "text": "它们既是量子物理专家，又是解析数论专家。"
+    },
+    {
+      "end_ms": 325360,
+      "source_event_index": 70,
+      "start_ms": 320720,
+      "text": "它们理应能直接看出这种相似性，而不需要等着蒙哥马利和戴森"
+    },
+    {
+      "end_ms": 330080,
+      "source_event_index": 71,
+      "start_ms": 325360,
+      "text": "凑巧一起吃顿午饭聊起来。而这和白领工作完全是两码事。"
+    },
+    {
+      "end_ms": 336400,
+      "source_event_index": 72,
+      "start_ms": 330640,
+      "text": "如果说你现在很难把 AI 当成一名视频剪辑师来用，"
+    },
+    {
+      "end_ms": 340800,
+      "source_event_index": 73,
+      "start_ms": 336400,
+      "text": "那并不是因为它什么都懂、只差在两个领域之间灵光一闪。"
+    },
+    {
+      "end_ms": 346080,
+      "source_event_index": 74,
+      "start_ms": 340800,
+      "text": "另一种可能性则是……怎么打个恰当的比方呢？"
+    },
+    {
+      "end_ms": 349920,
+      "source_event_index": 75,
+      "start_ms": 346080,
+      "text": "也许我们可以想想费马大定理。从费马提出这个问题那一刻，"
+    },
+    {
+      "end_ms": 354880,
+      "source_event_index": 76,
+      "start_ms": 349920,
+      "text": "到它最终的解法呈现出来的样子，这个解法动用了"
+    },
+    {
+      "end_ms": 358880,
+      "source_event_index": 77,
+      "start_ms": 354880,
+      "text": "极其庞大的数学理论工具。这个问题的迷人之处在于"
+    },
+    {
+      "end_ms": 363040,
+      "source_event_index": 78,
+      "start_ms": 358880,
+      "text": "它的表述极其简单：问的是 xⁿ + yⁿ = zⁿ。"
+    },
+    {
+      "end_ms": 367680,
+      "source_event_index": 79,
+      "start_ms": 363680,
+      "text": "当 n 大于 3 时，这个方程有没有整数解？"
+    },
+    {
+      "end_ms": 372800,
+      "source_event_index": 80,
+      "start_ms": 369040,
+      "text": "你可能会以为这题应该能用初等数论的方法解出来，"
+    },
+    {
+      "end_ms": 377920,
+      "source_event_index": 81,
+      "start_ms": 372800,
+      "text": "但据我们目前所知，根本不行。至于真正的解法——也许存在"
+    },
+    {
+      "end_ms": 382960,
+      "source_event_index": 82,
+      "start_ms": 377920,
+      "text": "更简单的办法，但也可能非得这么复杂不可——"
+    },
+    {
+      "end_ms": 387120,
+      "source_event_index": 83,
+      "start_ms": 382960,
+      "text": "它涉及一整套极其复杂的思想体系，建立在围绕椭圆曲线"
+    },
+    {
+      "end_ms": 390800,
+      "source_event_index": 84,
+      "start_ms": 387120,
+      "text": "长达数个世纪的研究之上。同时还有另一座思想大山，"
+    },
+    {
+      "end_ms": 395200,
+      "source_event_index": 85,
+      "start_ms": 390800,
+      "text": "围绕着所谓“模形式”的对象建立起来。这两座大山都必须先筑起来，"
+    },
+    {
+      "end_ms": 399680,
+      "source_event_index": 86,
+      "start_ms": 395200,
+      "text": "你才能提出那个把它们联系起来的正确问题。如果黎曼猜想的解法需要"
+    },
+    {
+      "end_ms": 404960,
+      "source_event_index": 87,
+      "start_ms": 399680,
+      "text": "凭空筑起一座新大山，那这种能力——提出全新正确概念的能力——"
+    },
+    {
+      "end_ms": 410320,
+      "source_event_index": 88,
+      "start_ms": 404960,
+      "text": "就和 AI 目前所展现出的智能特质截然不同了。"
+    },
+    {
+      "end_ms": 414880,
+      "source_event_index": 89,
+      "start_ms": 411200,
+      "text": "倒不是说你雇个视频剪辑师本身需要这种能力。"
+    },
+    {
+      "end_ms": 421760,
+      "source_event_index": 90,
+      "start_ms": 414880,
+      "text": "但如果 AI 已经能够筑起新的理论大山，把我们思考某个学科的正确方式"
+    },
+    {
+      "end_ms": 427440,
+      "source_event_index": 91,
+      "start_ms": 421760,
+      "text": "凝练成全新的理论体系，那这种级别的智能"
+    },
+    {
+      "end_ms": 431600,
+      "source_event_index": 92,
+      "start_ms": 427440,
+      "text": "如果只局限在数学筑山本身，而没有渗透到经济的其他各个角落，"
+    },
+    {
+      "end_ms": 435680,
+      "source_event_index": 93,
+      "start_ms": 431600,
+      "text": "那反倒令人意外了。或者至少，就算它没法"
+    },
+    {
+      "end_ms": 440240,
+      "source_event_index": 94,
+      "start_ms": 435680,
+      "text": "字面意义上做完白领人类能做的每一件事，它也一定会带来翻天覆地的变革，"
+    },
+    {
+      "end_ms": 444880,
+      "source_event_index": 95,
+      "start_ms": 440240,
+      "text": "绝不会像在 IMO 拿金牌那样对现实世界毫无波澜。"
+    },
+    {
+      "end_ms": 448320,
+      "source_event_index": 96,
+      "start_ms": 444880,
+      "text": "首先我得承认，我这绝对是在“移动球门柱”了。"
+    },
+    {
+      "end_ms": 451760,
+      "source_event_index": 97,
+      "start_ms": 449200,
+      "text": "两三年前我采访 Dario 时，曾问过他："
+    },
+    {
+      "end_ms": 455840,
+      "source_event_index": 98,
+      "start_ms": 451760,
+      "text": "为什么模型没能利用自己庞大的知识量把不同想法串联起来，"
+    },
+    {
+      "end_ms": 458320,
+      "source_event_index": 99,
+      "start_ms": 455840,
+      "text": "从而做出新的发现？这看起来像是那种，哪怕只是一个"
+    },
+    {
+      "end_ms": 460752,
+      "source_event_index": 100,
+      "start_ms": 458320,
+      "text": "智力中等的人，只要掌握了这么多信息，"
+    },
+    {
+      "end_ms": 465200,
+      "source_event_index": 101,
+      "start_ms": 460752,
+      "text": "就能做出医学发现的事情——比如知道某种药会引发偏头痛，"
+    },
+    {
+      "end_ms": 470880,
+      "source_event_index": 102,
+      "start_ms": 465200,
+      "text": "另一种东西有某种作用，于是联想到也许同一种药能同时治好这两种病。"
+    },
+    {
+      "end_ms": 476880,
+      "source_event_index": 103,
+      "start_ms": 472240,
+      "text": "从一个外行的视角来看，数学显然就是这样一个领域，比如最近找到"
+    },
+    {
+      "end_ms": 481280,
+      "source_event_index": 104,
+      "start_ms": 476880,
+      "text": "单位距离问题猜想的反例，就是这种跨界连接的典型例子。"
+    },
+    {
+      "end_ms": 485440,
+      "source_event_index": 105,
+      "start_ms": 481280,
+      "text": "所以我这确实是在移动球门柱。不过我们也可以接着问，下一个基准测试会是什么？"
+    },
+    {
+      "end_ms": 490160,
+      "source_event_index": 106,
+      "start_ms": 485440,
+      "text": "既然 AI 现在已经能做到我们原本以为它早该做到的事，那么"
+    },
+    {
+      "end_ms": 494480,
+      "source_event_index": 107,
+      "start_ms": 490160,
+      "text": "下一个真正会令人惊叹的里程碑是什么？这里有几个候选方向。"
+    },
+    {
+      "end_ms": 498640,
+      "source_event_index": 108,
+      "start_ms": 495360,
+      "text": "一个可能是从零开始提出有趣的问题，另一个"
+    },
+    {
+      "end_ms": 505680,
+      "source_event_index": 109,
+      "start_ms": 498640,
+      "text": "则是提出全新的数学对象或概念框架，从而开创或统一整个领域。"
+    },
+    {
+      "end_ms": 511360,
+      "source_event_index": 110,
+      "start_ms": 505680,
+      "text": "关于第一点，我们今天之所以有这些千禧年大奖难题，"
+    },
+    {
+      "end_ms": 516880,
+      "source_event_index": 111,
+      "start_ms": 511360,
+      "text": "是因为数学家先发现了它们。黎曼之所以提出"
+    },
+    {
+      "end_ms": 522800,
+      "source_event_index": 112,
+      "start_ms": 516880,
+      "text": "黎曼 ζ 函数这个概念，是因为他觉得这个函数的零点"
+    },
+    {
+      "end_ms": 527920,
+      "source_event_index": 113,
+      "start_ms": 522800,
+      "text": "会和素数的分布密度存在某种联系。搞清楚我们一开始为什么觉得"
+    },
+    {
+      "end_ms": 531680,
+      "source_event_index": 114,
+      "start_ms": 527920,
+      "text": "这个东西值得研究，为什么要构造出这个对象，并试图"
+    },
+    {
+      "end_ms": 535200,
+      "source_event_index": 115,
+      "start_ms": 531680,
+      "text": "回答关于它的问题——尤其是回答关于它的这个特定问题——这听起来"
+    },
+    {
+      "end_ms": 541840,
+      "source_event_index": 116,
+      "start_ms": 535200,
+      "text": "就像是下一个基准测试该考的东西。你举的这两个例子都非常精准。"
+    },
+    {
+      "end_ms": 546000,
+      "source_event_index": 117,
+      "start_ms": 543040,
+      "text": "如果听众对单位距离猜想感兴趣，有一个叫 Polylog 的数学频道"
+    },
+    {
+      "end_ms": 549680,
+      "source_event_index": 118,
+      "start_ms": 546000,
+      "text": "做了一期非常棒的视频专门讲这件事。"
+    },
+    {
+      "end_ms": 555200,
+      "source_event_index": 119,
+      "start_ms": 551680,
+      "text": "所有这些讨论都在促使人们反思“做数学”本身的过程。"
+    },
+    {
+      "end_ms": 557200,
+      "source_event_index": 120,
+      "start_ms": 555200,
+      "text": "大家会想：“哇，这东西能干这么厉害的事。"
+    },
+    {
+      "end_ms": 560080,
+      "source_event_index": 121,
+      "start_ms": 557200,
+      "text": "那对我们人类意味着什么？”那个视频里有一位讲者引用了这样一句话："
+    },
+    {
+      "end_ms": 566400,
+      "source_event_index": 122,
+      "start_ms": 560080,
+      "text": "“优秀的数学家证明定理，伟大的数学家提出猜想，"
+    },
+    {
+      "end_ms": 570560,
+      "source_event_index": 123,
+      "start_ms": 566400,
+      "text": "而最伟大的数学家创造定义。”这几乎和你刚才的框架一模一样。"
+    },
+    {
+      "end_ms": 575280,
+      "source_event_index": 124,
+      "start_ms": 571760,
+      "text": "我们需要猜想生成器，然后是定义生成器。"
+    },
+    {
+      "end_ms": 579680,
+      "source_event_index": 125,
+      "start_ms": 575280,
+      "text": "那才是顶级数学家的境界。不过我不太明白，"
+    },
+    {
+      "end_ms": 584560,
+      "source_event_index": 126,
+      "start_ms": 579680,
+      "text": "具体要怎么把这种能力做成一个基准测试。通常我一想到“基准测试”这个词，"
+    },
+    {
+      "end_ms": 588880,
+      "source_event_index": 127,
+      "start_ms": 584560,
+      "text": "脑海里浮现的就是一道球门：球要么进了，要么没进。"
+    },
+    {
+      "end_ms": 593520,
+      "source_event_index": 128,
+      "start_ms": 588880,
+      "text": "你可以非常明确地说：“好，这件事做成了。”这部分是为了能做像 RLVR 这样的训练，"
+    },
+    {
+      "end_ms": 598240,
+      "source_event_index": 129,
+      "start_ms": 593520,
+      "text": "但部分也是为了确保我们在评判时没有偷换标准、移动球门柱。"
+    },
+    {
+      "end_ms": 601600,
+      "source_event_index": 130,
+      "start_ms": 598240,
+      "text": "OpenAI 可以高调发新闻稿宣布推翻了单位距离猜想，"
+    },
+    {
+      "end_ms": 606320,
+      "source_event_index": 131,
+      "start_ms": 601600,
+      "text": "因为这是一个清晰、明确的成果，做到了就是做到了。但试想一下，如果发新闻稿说"
+    },
+    {
+      "end_ms": 611440,
+      "source_event_index": 132,
+      "start_ms": 606320,
+      "text": "GPT-5.4 提出了一个非常棒的猜想，“我们保证，"
+    },
+    {
+      "end_ms": 615520,
+      "source_event_index": 133,
+      "start_ms": 611440,
+      "text": "大家都觉得这是个好猜想。”这给人的冲击力完全不一样。"
+    },
+    {
+      "end_ms": 621040,
+      "source_event_index": 134,
+      "start_ms": 616720,
+      "text": "但这并不意味着它不是一个值得思考的正确方向。"
+    },
+    {
+      "end_ms": 624640,
+      "source_event_index": 135,
+      "start_ms": 621040,
+      "text": "如果它真的以某种基准测试的形式出现——比如搞个分数线，"
+    },
+    {
+      "end_ms": 630080,
+      "source_event_index": 136,
+      "start_ms": 624640,
+      "text": "说因为我们能定量评估一个猜想有多好，所以它及格了——那我反而会很惊讶。"
+    },
+    {
+      "end_ms": 634560,
+      "source_event_index": 137,
+      "start_ms": 630640,
+      "text": "更可能的情况是，你会从与数学家的交谈中"
+    },
+    {
+      "end_ms": 638640,
+      "source_event_index": 138,
+      "start_ms": 634560,
+      "text": "感受到一种口风的转变，感受到他们谈论与 AI 合作有多大用处时的态度变化。"
+    },
+    {
+      "end_ms": 643760,
+      "source_event_index": 139,
+      "start_ms": 640080,
+      "text": "你刚才提到的我那个新系列——目前还完全没制作完成，可能还得"
+    },
+    {
+      "end_ms": 648000,
+      "source_event_index": 140,
+      "start_ms": 643760,
+      "text": "再过几个月才能上线——形式就是我们采访了很多数学家。"
+    },
+    {
+      "end_ms": 652320,
+      "source_event_index": 141,
+      "start_ms": 648000,
+      "text": "有意思的是，我们一年多以前就开始录这个项目了，看着他们谈论 AI 的口风"
+    },
+    {
+      "end_ms": 659200,
+      "source_event_index": 142,
+      "start_ms": 652320,
+      "text": "从 2025 年年中到如今 2026 年发生了一点微妙的变化，这特别好玩。"
+    },
+    {
+      "end_ms": 661280,
+      "source_event_index": 143,
+      "start_ms": 659200,
+      "text": "在现实世界里，这不过是很短的一段时间。"
+    },
+    {
+      "end_ms": 665440,
+      "source_event_index": 144,
+      "start_ms": 661280,
+      "text": "但在 AI 世界里，这简直像过了几个纪元。我们正好目睹了这几个纪元里的口风转变。"
+    },
+    {
+      "end_ms": 670640,
+      "source_event_index": 145,
+      "start_ms": 666720,
+      "text": "我觉得衡量“提出猜想的能力”最终会更偏向主观，"
+    },
+    {
+      "end_ms": 675120,
+      "source_event_index": 146,
+      "start_ms": 670640,
+      "text": "就体现在那种口风的转变上。到时候数学家们会说，他们不只是"
+    },
+    {
+      "end_ms": 679040,
+      "source_event_index": 147,
+      "start_ms": 675120,
+      "text": "用 AI 来解手头的题，而是当他们退后一步、思考自己的研究方向"
+    },
+    {
+      "end_ms": 684480,
+      "source_event_index": 148,
+      "start_ms": 679040,
+      "text": "究竟该往哪走时，和某某模型的一番对话竟然真的帮上了大忙。"
+    },
+    {
+      "end_ms": 689600,
+      "source_event_index": 149,
+      "start_ms": 684480,
+      "text": "我觉得这件事不太可能以头条新闻的方式出现，宣布"
+    },
+    {
+      "end_ms": 694560,
+      "source_event_index": 150,
+      "start_ms": 689600,
+      "text": "“又一个基准测试被攻克了”。这非常有意思。那些你没法"
+    },
+    {
+      "end_ms": 698720,
+      "source_event_index": 151,
+      "start_ms": 694560,
+      "text": "做成基准测试的能力，至少在当前的范式下，"
+    },
+    {
+      "end_ms": 702560,
+      "source_event_index": 152,
+      "start_ms": 698720,
+      "text": "也恰恰是你没法轻易拿来训练的能力。本质上，"
+    },
+    {
+      "end_ms": 710400,
+      "source_event_index": 153,
+      "start_ms": 702560,
+      "text": "基准测试和训练环境之间并没有根本区别。人很容易构造出某种二分法，"
+    },
+    {
+      "end_ms": 713680,
+      "source_event_index": 154,
+      "start_ms": 710400,
+      "text": "说“这里有个深层原因导致 AI 做不到某件事”，结果后来发现"
+    },
+    {
+      "end_ms": 717040,
+      "source_event_index": 155,
+      "start_ms": 713680,
+      "text": "只是自己想错了方向，AI 没过多久就做到了。"
+    },
+    {
+      "end_ms": 721520,
+      "source_event_index": 156,
+      "start_ms": 717040,
+      "text": "不过我还是要提出一个——你反正总归会提一两个的。"
+    },
+    {
+      "end_ms": 727280,
+      "source_event_index": 157,
+      "start_ms": 724000,
+      "text": "也许事实会证明，在相对较近的未来，我们确实能找到办法训练 AI 去做这类事。"
+    },
+    {
+      "end_ms": 730480,
+      "source_event_index": 158,
+      "start_ms": 727280,
+      "text": "但它看起来必须和目前的 RLVR 训练有所不同。"
+    },
+    {
+      "end_ms": 733680,
+      "source_event_index": 159,
+      "start_ms": 730480,
+      "text": "我很好奇的一点——而且在我看来，"
+    },
+    {
+      "end_ms": 738240,
+      "source_event_index": 160,
+      "start_ms": 733680,
+      "text": "也是推动数学乃至整个科学界大量重大突破的核心动力——"
+    },
+    {
+      "end_ms": 745840,
+      "source_event_index": 161,
+      "start_ms": 738240,
+      "text": "就是提出一种思考问题的新视角，或一种理解世界的新方式，"
+    },
+    {
+      "end_ms": 751760,
+      "source_event_index": 162,
+      "start_ms": 745840,
+      "text": "它能统一不同的领域，催生出全新的学科，甚至顺带解决那些"
+    },
+    {
+      "end_ms": 758080,
+      "source_event_index": 163,
+      "start_ms": 751760,
+      "text": "我们一开始压根没打算解决的问题。爱因斯坦思考广义相对论的原因，"
+    },
+    {
+      "end_ms": 761200,
+      "source_event_index": 164,
+      "start_ms": 758080,
+      "text": "并不是为了解释为什么光线会弯曲，或者为什么存在黑洞。"
+    },
+    {
+      "end_ms": 765040,
+      "source_event_index": 165,
+      "start_ms": 761200,
+      "text": "这些现象他一开始根本没打算去解释。"
+    },
+    {
+      "end_ms": 770400,
+      "source_event_index": 166,
+      "start_ms": 765040,
+      "text": "在数学中——我完全是个门外汉，甚至都不知道自己在说什么——"
+    },
+    {
+      "end_ms": 776880,
+      "source_event_index": 167,
+      "start_ms": 771520,
+      "text": "似乎经常存在这样的情况：证明同一个具体问题，有的证法能催生出一种"
+    },
+    {
+      "end_ms": 782720,
+      "source_event_index": 168,
+      "start_ms": 776880,
+      "text": "全新的概念体系，进而开辟出一个全新的领域、一种极具生产力的全新思维方式；"
+    },
+    {
+      "end_ms": 786800,
+      "source_event_index": 169,
+      "start_ms": 782720,
+      "text": "而另一些证法则不会。我很想听你聊聊"
+    },
+    {
+      "end_ms": 793680,
+      "source_event_index": 170,
+      "start_ms": 788160,
+      "text": "伽罗瓦创立群论的故事，对比一下他证明五次方程没有求根公式的思路，"
+    },
+    {
+      "end_ms": 797280,
+      "source_event_index": 171,
+      "start_ms": 793680,
+      "text": "以及阿贝尔早几年给出的另一种证明，"
+    },
+    {
+      "end_ms": 799680,
+      "source_event_index": 172,
+      "start_ms": 797280,
+      "text": "后者并没有发展出群论。如果你想建立一个验证闭环"
+    },
+    {
+      "end_ms": 804240,
+      "source_event_index": 173,
+      "start_ms": 799680,
+      "text": "来判断“群论是不是一个有趣的概念——这里是不是做出了有用的东西，或者为什么"
+    },
+    {
+      "end_ms": 808080,
+      "source_event_index": 174,
+      "start_ms": 804240,
+      "text": "这个证明更好？”，这个验证闭环可能长达一百年。"
+    },
+    {
+      "end_ms": 812720,
+      "source_event_index": 175,
+      "start_ms": 808080,
+      "text": "它要等到密码学兴起、等到物理学取得进展，"
+    },
+    {
+      "end_ms": 817200,
+      "source_event_index": 176,
+      "start_ms": 812720,
+      "text": "等到群论的思想被证明对理解物理学中的对称性至关重要。"
+    },
+    {
+      "end_ms": 821920,
+      "source_event_index": 177,
+      "start_ms": 817200,
+      "text": "要验证这最初是不是一个富有成效的概念，反馈周期竟然长达一百年。"
+    },
+    {
+      "end_ms": 829120,
+      "source_event_index": 178,
+      "start_ms": 824560,
+      "text": "你可戳中我的心头好了，因为我 2022 年原本打算做一个关于伽罗瓦的项目，后来"
+    },
+    {
+      "end_ms": 832640,
+      "source_event_index": 179,
+      "start_ms": 829120,
+      "text": "暂时搁置了，但我曾花了一整年的时间深入思考他的工作。"
+    },
+    {
+      "end_ms": 838800,
+      "source_event_index": 180,
+      "start_ms": 833760,
+      "text": "我一不小心可能会在细节上聊太久，到时候你记得拦着我点。"
+    },
+    {
+      "end_ms": 846560,
+      "source_event_index": 181,
+      "start_ms": 839680,
+      "text": "这简直是你论点的完美例证，因为解释为什么他的洞察如此有价值，"
+    },
+    {
+      "end_ms": 851920,
+      "source_event_index": 182,
+      "start_ms": 847280,
+      "text": "根本没法从眼前的实用性来说明。当然，如果你在考虑"
+    },
+    {
+      "end_ms": 855120,
+      "source_event_index": 183,
+      "start_ms": 851920,
+      "text": "RLVR 环境，这将会极其难以构建。"
+    },
+    {
+      "end_ms": 860480,
+      "source_event_index": 184,
+      "start_ms": 855120,
+      "text": "但有趣的是，即便对当时的人类评审者来说，也花了非常长的时间"
+    },
+    {
+      "end_ms": 865360,
+      "source_event_index": 185,
+      "start_ms": 860480,
+      "text": "才意识到它的用处。像爱因斯坦和广义相对论，人们几乎立刻就能"
+    },
+    {
+      "end_ms": 869920,
+      "source_event_index": 186,
+      "start_ms": 865360,
+      "text": "感受到这是个好理论。而伽罗瓦理论之所以是如此耐人寻味的例子，"
+    },
+    {
+      "end_ms": 875760,
+      "source_event_index": 187,
+      "start_ms": 869920,
+      "text": "是因为一个想法实实在在地跨越了一百年的时间，在无数不同人的脑海里流转，"
+    },
+    {
+      "end_ms": 880880,
+      "source_event_index": 188,
+      "start_ms": 875760,
+      "text": "最终才沉淀为数学界公认的好东西。"
+    },
+    {
+      "end_ms": 886080,
+      "source_event_index": 189,
+      "start_ms": 881920,
+      "text": "稍微退后一步讲……你需要我稍微介绍一下这个问题的背景吗？"
+    },
+    {
+      "end_ms": 891200,
+      "source_event_index": 190,
+      "start_ms": 888160,
+      "text": "我们在学校里都学过二次方程求根公式。"
+    },
+    {
+      "end_ms": 894400,
+      "source_event_index": 191,
+      "start_ms": 891200,
+      "text": "我还以为你要说我们在学校里都学过群论呢，我还心想我怎么漏了这节课。"
+    },
+    {
+      "end_ms": 897200,
+      "source_event_index": 192,
+      "start_ms": 894400,
+      "text": "我们都学过群论……不，是二次方程求根公式。"
+    },
+    {
+      "end_ms": 901680,
+      "source_event_index": 193,
+      "start_ms": 898320,
+      "text": "这早就为人所知了。某种意义上，古希腊人就能解二次方程，"
+    },
+    {
+      "end_ms": 907440,
+      "source_event_index": 194,
+      "start_ms": 901680,
+      "text": "但他们并没有真正用代数符号来写。真正写出那个公式的是阿拉伯人。"
+    },
+    {
+      "end_ms": 913600,
+      "source_event_index": 195,
+      "start_ms": 907440,
+      "text": "后来还有一段关于意大利数学家“决斗”的精彩故事——不是真刀真枪的决斗，而是"
+    },
+    {
+      "end_ms": 920000,
+      "source_event_index": 196,
+      "start_ms": 914560,
+      "text": "学术擂台赛——他们秘密找到了三次方程的求根公式，"
+    },
+    {
+      "end_ms": 924400,
+      "source_event_index": 197,
+      "start_ms": 920000,
+      "text": "紧接着没过多久，又找到了四次多项式方程的求根公式。"
+    },
+    {
+      "end_ms": 927360,
+      "source_event_index": 198,
+      "start_ms": 924400,
+      "text": "于是数学家们自然而然就面临一个开放问题："
+    },
+    {
+      "end_ms": 930080,
+      "source_event_index": 199,
+      "start_ms": 927360,
+      "text": "能不能找到一个公式来解五次方程？"
+    },
+    {
+      "end_ms": 935200,
+      "source_event_index": 200,
+      "start_ms": 930800,
+      "text": "四次方程的求根公式简直是个庞然大物，真要把它写出来会非常疯狂。"
+    },
+    {
+      "end_ms": 939440,
+      "source_event_index": 201,
+      "start_ms": 935200,
+      "text": "通常大家不会把它完整写出来，而是拆成一套按步骤求解的流程。"
+    },
+    {
+      "end_ms": 942640,
+      "source_event_index": 202,
+      "start_ms": 939440,
+      "text": "你可能会以为，这类公式的复杂度是呈指数级暴涨的。"
+    },
+    {
+      "end_ms": 945920,
+      "source_event_index": 203,
+      "start_ms": 942640,
+      "text": "所以在长达数百年的时间里，没人真正回答得了这个问题。"
+    },
+    {
+      "end_ms": 950480,
+      "source_event_index": 204,
+      "start_ms": 945920,
+      "text": "通常我们说，阿贝尔是第一个证明它的人。他是位年轻、"
+    },
+    {
+      "end_ms": 954320,
+      "source_event_index": 205,
+      "start_ms": 950480,
+      "text": "早慧的挪威数学家，他证明了这根本就是不可能的。"
+    },
+    {
+      "end_ms": 956880,
+      "source_event_index": 206,
+      "start_ms": 954320,
+      "text": "并不存在五次方程求根公式。他最初也以为自己找到了一个，但后来"
+    },
+    {
+      "end_ms": 959840,
+      "source_event_index": 207,
+      "start_ms": 956880,
+      "text": "证明了这是不可能的。不过我觉得真正的功劳，"
+    },
+    {
+      "end_ms": 965600,
+      "source_event_index": 208,
+      "start_ms": 959840,
+      "text": "得再往前倒一点，聊聊拉格朗日。他找到了研究这个问题"
+    },
+    {
+      "end_ms": 972320,
+      "source_event_index": 209,
+      "start_ms": 965600,
+      "text": "该问的正确方式。我就非常宏观地讲一下。"
+    },
+    {
+      "end_ms": 978000,
+      "source_event_index": 210,
+      "start_ms": 973920,
+      "text": "他在研究这个问题时意识到，能否求解这些多项式方程，"
+    },
+    {
+      "end_ms": 983040,
+      "source_event_index": 211,
+      "start_ms": 978000,
+      "text": "与理解某些代数表达式的对称性密切相关。"
+    },
+    {
+      "end_ms": 989120,
+      "source_event_index": 212,
+      "start_ms": 984240,
+      "text": "如果我写下 a + b + c + d，就是四个变量相加，不管我怎么置换它们的位置，"
+    },
+    {
+      "end_ms": 995040,
+      "source_event_index": 213,
+      "start_ms": 989120,
+      "text": "这个表达式的值都不会变。但如果我写 a + b * c + d，有些置换"
+    },
+    {
+      "end_ms": 1000160,
+      "source_event_index": 214,
+      "start_ms": 995040,
+      "text": "不会改变它的值，但另一些置换就会改变。他有一个非常巧妙的洞察：如果你能"
+    },
+    {
+      "end_ms": 1004000,
+      "source_event_index": 215,
+      "start_ms": 1000160,
+      "text": "找到一个包含四个自由变量的表达式，使得对变量做所有置换时，它总共只取"
+    },
+    {
+      "end_ms": 1007680,
+      "source_event_index": 216,
+      "start_ms": 1004000,
+      "text": "三个不同的值，那么这件事竟然和把四次方程降阶为三次方程"
+    },
+    {
+      "end_ms": 1011280,
+      "source_event_index": 217,
+      "start_ms": 1007680,
+      "text": "有着意想不到的联系。于是他开始着手研究"
+    },
+    {
+      "end_ms": 1016240,
+      "source_event_index": 218,
+      "start_ms": 1011280,
+      "text": "能不能解五次多项式方程，心想能不能把这套方法推广过去。"
+    },
+    {
+      "end_ms": 1020000,
+      "source_event_index": 219,
+      "start_ms": 1016240,
+      "text": "要推广这个方法，你就得找到一个包含五个自由变量的表达式，"
+    },
+    {
+      "end_ms": 1024160,
+      "source_event_index": 220,
+      "start_ms": 1020000,
+      "text": "使得在遍历所有 5 的阶乘种置换之后，"
+    },
+    {
+      "end_ms": 1028480,
+      "source_event_index": 221,
+      "start_ms": 1024160,
+      "text": "它最多只取四个或更少的值。这题完全可以放进益智题集里，"
+    },
+    {
+      "end_ms": 1032000,
+      "source_event_index": 222,
+      "start_ms": 1028480,
+      "text": "放进那种十二岁孩子都能上手琢磨的脑筋急转弯里。"
+    },
+    {
+      "end_ms": 1037760,
+      "source_event_index": 223,
+      "start_ms": 1033120,
+      "text": "而且你很快就会觉得，这似乎是个不可能完成的任务。"
+    },
+    {
+      "end_ms": 1041840,
+      "source_event_index": 224,
+      "start_ms": 1037760,
+      "text": "拉格朗日就坐在那里说：“这就是求解五次多项式方程"
+    },
+    {
+      "end_ms": 1046560,
+      "source_event_index": 225,
+      "start_ms": 1041840,
+      "text": "的一条思路。至少顺着这条思路看，"
+    },
+    {
+      "end_ms": 1049360,
+      "source_event_index": 226,
+      "start_ms": 1046560,
+      "text": "它似乎是不可能的。”但那是人类历史上第一次，"
+    },
+    {
+      "end_ms": 1054240,
+      "source_event_index": 227,
+      "start_ms": 1049360,
+      "text": "有人凭直觉意识到，某种关于对称性的问题才是研究这些多项式的正确切入点。"
+    },
+    {
+      "end_ms": 1057360,
+      "source_event_index": 228,
+      "start_ms": 1054240,
+      "text": "在他心里，这只是众多方法中的一种。"
+    },
+    {
+      "end_ms": 1060560,
+      "source_event_index": 229,
+      "start_ms": 1057360,
+      "text": "人们当时还没发现，这背后其实藏着更紧密的必然联系。"
+    },
+    {
+      "end_ms": 1064880,
+      "source_event_index": 230,
+      "start_ms": 1060560,
+      "text": "而且，或许与其苦苦寻找求根公式，我们应该反过来问："
+    },
+    {
+      "end_ms": 1068560,
+      "source_event_index": 231,
+      "start_ms": 1064880,
+      "text": "你能不能证明它是不可能的？他算是埋下了这颗种子。"
+    },
+    {
+      "end_ms": 1072720,
+      "source_event_index": 232,
+      "start_ms": 1068560,
+      "text": "大约五十年后，阿贝尔显然读过拉格朗日的著作并深受启发。"
+    },
+    {
+      "end_ms": 1076720,
+      "source_event_index": 233,
+      "start_ms": 1073520,
+      "text": "我们也知道，伽罗瓦当年爱上数学时，就极度推崇拉格朗日。"
+    },
+    {
+      "end_ms": 1082000,
+      "source_event_index": 234,
+      "start_ms": 1076720,
+      "text": "很难想象这两位年轻天才围绕同一问题迸发出如此相似的洞察，"
+    },
+    {
+      "end_ms": 1087360,
+      "source_event_index": 235,
+      "start_ms": 1082000,
+      "text": "不是脱胎于拉格朗日的工作。但回到你的问题——你能不能"
+    },
+    {
+      "end_ms": 1092880,
+      "source_event_index": 236,
+      "start_ms": 1087360,
+      "text": "验证这是个好主意？拉格朗日当时其实并没有得出什么决定性的结果。"
+    },
+    {
+      "end_ms": 1096560,
+      "source_event_index": 237,
+      "start_ms": 1093520,
+      "text": "他没有解决这个问题，所以并不是因为拿到了答案才知道"
+    },
+    {
+      "end_ms": 1099680,
+      "source_event_index": 238,
+      "start_ms": 1096560,
+      "text": "这是个正确的问题。他只是提出了它，因为这件事本身就蕴含着某种内在的趣味。"
+    },
+    {
+      "end_ms": 1101200,
+      "source_event_index": 239,
+      "start_ms": 1099680,
+      "text": "而且在当时的数学界，这问题也算不上多重要。"
+    },
+    {
+      "end_ms": 1104320,
+      "source_event_index": 240,
+      "start_ms": 1101200,
+      "text": "大多数人更关心数学在物理学中的应用。"
+    },
+    {
+      "end_ms": 1108160,
+      "source_event_index": 241,
+      "start_ms": 1104320,
+      "text": "五次方程这事几乎就是个业余消遣、"
+    },
+    {
+      "end_ms": 1112800,
+      "source_event_index": 242,
+      "start_ms": 1108160,
+      "text": "偏门爱好性质的课题。阿贝尔一开始研究五次方程，"
+    },
+    {
+      "end_ms": 1118000,
+      "source_event_index": 243,
+      "start_ms": 1112800,
+      "text": "后来别人建议他把更多精力放在研究椭圆函数上，所以在他英年早逝之前，"
+    },
+    {
+      "end_ms": 1122800,
+      "source_event_index": 244,
+      "start_ms": 1118000,
+      "text": "他更多的成果都在椭圆函数上。他二十六岁就因肺结核去世了。"
+    },
+    {
+      "end_ms": 1131600,
+      "source_event_index": 245,
+      "start_ms": 1122800,
+      "text": "接着，伽罗瓦把这两条线索都推向了正确的方向，他真正领悟了"
+    },
+    {
+      "end_ms": 1134240,
+      "source_event_index": 246,
+      "start_ms": 1131600,
+      "text": "抽象的本质。他在狱中写下过一段非常精彩的文字。"
+    },
+    {
+      "end_ms": 1138320,
+      "source_event_index": 247,
+      "start_ms": 1134240,
+      "text": "他的生平故事我们完全可以单开一期聊，"
+    },
+    {
+      "end_ms": 1142560,
+      "source_event_index": 248,
+      "start_ms": 1138320,
+      "text": "实在太跌宕起伏了。总之他当时还是个十几岁的少年，身陷囹圄，此前尝试提交"
+    },
+    {
+      "end_ms": 1146640,
+      "source_event_index": 249,
+      "start_ms": 1142560,
+      "text": "数学论文却屡遭拒稿。所以再想想“可验证奖励”："
+    },
+    {
+      "end_ms": 1151200,
+      "source_event_index": 250,
+      "start_ms": 1146640,
+      "text": "当时扮演验证器角色的法兰西科学院，直接否决了他的手稿。"
+    },
+    {
+      "end_ms": 1153920,
+      "source_event_index": 251,
+      "start_ms": 1151200,
+      "text": "坦白讲，他写得确实不太连贯，也不算一个完整的证明。"
+    },
+    {
+      "end_ms": 1156960,
+      "source_event_index": 252,
+      "start_ms": 1153920,
+      "text": "他没能清晰地把这套理论究竟是什么讲明白。"
+    },
+    {
+      "end_ms": 1160160,
+      "source_event_index": 253,
+      "start_ms": 1156960,
+      "text": "他那时还只是个初出茅庐、正在摸索方向的年轻数学家。"
+    },
+    {
+      "end_ms": 1164800,
+      "source_event_index": 254,
+      "start_ms": 1160720,
+      "text": "所以当时的可验证奖励就是：“不行。”但他凭直觉坚信，这里面"
+    },
+    {
+      "end_ms": 1165680,
+      "source_event_index": 255,
+      "start_ms": 1164800,
+      "text": "一定藏着了不得的东西。于是他写下了这篇"
+    },
+    {
+      "end_ms": 1173040,
+      "source_event_index": 256,
+      "start_ms": 1166240,
+      "text": "慷慨激昂的长文，论述数学的本质就是随着时间不断经历范式跃迁。"
+    },
+    {
+      "end_ms": 1179440,
+      "source_event_index": 257,
+      "start_ms": 1173040,
+      "text": "他谈到代数学本身的诞生，人类如何从只关注具体的数字，"
+    },
+    {
+      "end_ms": 1183760,
+      "source_event_index": 258,
+      "start_ms": 1179440,
+      "text": "演进到能够自如地操纵纯粹的代数表达式，不再受限于"
+    },
+    {
+      "end_ms": 1187440,
+      "source_event_index": 259,
+      "start_ms": 1183760,
+      "text": "必须给每个表达式赋予具体解释。而他凭直觉感到，"
+    },
+    {
+      "end_ms": 1191280,
+      "source_event_index": 260,
+      "start_ms": 1187440,
+      "text": "我们似乎还应该再往上抽象一层：不再仅仅盯着公式本身，"
+    },
+    {
+      "end_ms": 1196480,
+      "source_event_index": 261,
+      "start_ms": 1191280,
+      "text": "而是去思考隐藏在这些公式背后的对称性。"
+    },
+    {
+      "end_ms": 1200320,
+      "source_event_index": 262,
+      "start_ms": 1196480,
+      "text": "但当时这仍然是一套定义相当模糊的理论。如果你非要说可验证奖励"
+    },
+    {
+      "end_ms": 1204400,
+      "source_event_index": 263,
+      "start_ms": 1200320,
+      "text": "在于“解决了别人没解决的问题”，那阿贝尔早就证明了"
+    },
+    {
+      "end_ms": 1207440,
+      "source_event_index": 264,
+      "start_ms": 1204400,
+      "text": "五次方程没有通用求根公式。那伽罗瓦到底在干什么？"
+    },
+    {
+      "end_ms": 1212240,
+      "source_event_index": 265,
+      "start_ms": 1208000,
+      "text": "原则上，伽罗瓦理论让你可以随便拿来一个具体的多项式，"
+    },
+    {
+      "end_ms": 1216240,
+      "source_event_index": 266,
+      "start_ms": 1212240,
+      "text": "并给出一套判据，告诉你这个具体的多项式的根能不能写成根式形式。"
+    },
+    {
+      "end_ms": 1220480,
+      "source_event_index": 267,
+      "start_ms": 1216240,
+      "text": "比如 x⁵ - 1，你知道 1 就是一个解；"
+    },
+    {
+      "end_ms": 1223120,
+      "source_event_index": 268,
+      "start_ms": 1220480,
+      "text": "或者 x⁵ - 2，你可以直接写出 2 的五次方根。"
+    },
+    {
+      "end_ms": 1226640,
+      "source_event_index": 269,
+      "start_ms": 1223120,
+      "text": "所以并不是所有五次多项式都写不出根式解，而是"
+    },
+    {
+      "end_ms": 1230640,
+      "source_event_index": 270,
+      "start_ms": 1226640,
+      "text": "你能不能针对某一个具体方程，证明它的解没法用根式表达出来？"
+    },
+    {
+      "end_ms": 1236080,
+      "source_event_index": 271,
+      "start_ms": 1230640,
+      "text": "可他甚至连这一点也没完全做完。他并没有给出一个具体例子"
+    },
+    {
+      "end_ms": 1237760,
+      "source_event_index": 272,
+      "start_ms": 1236080,
+      "text": "并证明它无根式解。甚至连说清楚"
+    },
+    {
+      "end_ms": 1242320,
+      "source_event_index": 273,
+      "start_ms": 1237760,
+      "text": "他到底解决了什么问题都非常棘手。随后他就去世了，留下了那段极其浪漫的"
+    },
+    {
+      "end_ms": 1247440,
+      "source_event_index": 274,
+      "start_ms": 1242320,
+      "text": "决斗故事。关于他据说在决斗前夜通宵写下所有思想，"
+    },
+    {
+      "end_ms": 1250160,
+      "source_event_index": 275,
+      "start_ms": 1247440,
+      "text": "流传着很多神话般的传说，但实际上，他之前已经"
+    },
+    {
+      "end_ms": 1251840,
+      "source_event_index": 276,
+      "start_ms": 1250160,
+      "text": "五次尝试发表这些成果了。看来研究五次方程对健康真不太友好。"
+    },
+    {
+      "end_ms": 1254480,
+      "source_event_index": 277,
+      "start_ms": 1251840,
+      "text": "太不友好了。如果你是位年轻天才，"
+    },
+    {
+      "end_ms": 1259520,
+      "source_event_index": 278,
+      "start_ms": 1254480,
+      "text": "千万别去碰五次方程。临终前，他托付弟弟和挚友"
+    },
+    {
+      "end_ms": 1263440,
+      "source_event_index": 279,
+      "start_ms": 1259520,
+      "text": "把手稿转交给高斯，交给当时最重要的数学家们，"
+    },
+    {
+      "end_ms": 1266880,
+      "source_event_index": 280,
+      "start_ms": 1263440,
+      "text": "因为他坚信里面有真东西。可即便如此，事情也没立刻起色。"
+    },
+    {
+      "end_ms": 1271520,
+      "source_event_index": 281,
+      "start_ms": 1267920,
+      "text": "他的弟弟和朋友四处奔走，却又过了整整二十年，才等到"
+    },
+    {
+      "end_ms": 1275600,
+      "source_event_index": 282,
+      "start_ms": 1271520,
+      "text": "刘维尔看到这些手稿，察觉里面或许大有文章，并试着整理"
+    },
+    {
+      "end_ms": 1280960,
+      "source_event_index": 283,
+      "start_ms": 1275600,
+      "text": "和弄懂伽罗瓦到底想表达什么。即便如此，又过了大约二十年，才等到"
+    },
+    {
+      "end_ms": 1287360,
+      "source_event_index": 284,
+      "start_ms": 1281840,
+      "text": "若尔当真正整理出接近现代面貌的群论体系，"
+    },
+    {
+      "end_ms": 1292000,
+      "source_event_index": 285,
+      "start_ms": 1287360,
+      "text": "并将其归功于伽罗瓦。你完全可以想象历史走向另一种可能："
+    },
+    {
+      "end_ms": 1295200,
+      "source_event_index": 286,
+      "start_ms": 1292000,
+      "text": "这些思想从数学的其他分支里生长出来，"
+    },
+    {
+      "end_ms": 1299680,
+      "source_event_index": 287,
+      "start_ms": 1295200,
+      "text": "如果伽罗瓦的生平没那么富于戏剧性，他甚至可能被历史彻底遗忘。"
+    },
+    {
+      "end_ms": 1305040,
+      "source_event_index": 288,
+      "start_ms": 1299680,
+      "text": "但从拉格朗日隐约觉得“也许根的对称性是正确方向”那一刻起，"
+    },
+    {
+      "end_ms": 1310000,
+      "source_event_index": 289,
+      "start_ms": 1305040,
+      "text": "到最终演化成现代群论的模样，中间跨越了如此漫长的时间。"
+    },
+    {
+      "end_ms": 1314320,
+      "source_event_index": 290,
+      "start_ms": 1310000,
+      "text": "在很长一段时期里，它甚至连人类评审的“可验证奖励”都通不过。"
+    },
+    {
+      "end_ms": 1317120,
+      "source_event_index": 291,
+      "start_ms": 1314320,
+      "text": "摆到别人桌上，人家只说：“我真看不出这里面有什么名堂。”"
+    },
+    {
+      "end_ms": 1324000,
+      "source_event_index": 292,
+      "start_ms": 1318320,
+      "text": "非得等到某一个人慧眼识珠才行。而且即便到了那一步，它当时也并没有解决什么"
+    },
+    {
+      "end_ms": 1326240,
+      "source_event_index": 293,
+      "start_ms": 1324000,
+      "text": "实际问题。你刚才提到了密码学"
+    },
+    {
+      "end_ms": 1329440,
+      "source_event_index": 294,
+      "start_ms": 1326240,
+      "text": "和物理学之类的领域。那得一直等到二十世纪，"
+    },
+    {
+      "end_ms": 1336640,
+      "source_event_index": 295,
+      "start_ms": 1329440,
+      "text": "盖尔曼才想到，也许理解某些群如何分解的本质，"
+    },
+    {
+      "end_ms": 1340560,
+      "source_event_index": 296,
+      "start_ms": 1336640,
+      "text": "与基本粒子究竟由什么构成之间存在关联。"
+    },
+    {
+      "end_ms": 1345600,
+      "source_event_index": 297,
+      "start_ms": 1341760,
+      "text": "他纯粹基于一个群论问题，预言了夸克的存在。"
+    },
+    {
+      "end_ms": 1350240,
+      "source_event_index": 298,
+      "start_ms": 1345600,
+      "text": "那是群论最精彩的应用之一：连预言夸克的存在"
+    },
+    {
+      "end_ms": 1355120,
+      "source_event_index": 299,
+      "start_ms": 1350240,
+      "text": "本质上都是一个群论问题。但这距离拉格朗日提出最初的想法，"
+    },
+    {
+      "end_ms": 1359440,
+      "source_event_index": 300,
+      "start_ms": 1355120,
+      "text": "已经过去太久太久了。所以我们不得不问："
+    },
+    {
+      "end_ms": 1366080,
+      "source_event_index": 301,
+      "start_ms": 1359440,
+      "text": "有没有一种衡量进步的方式，不是基于“有没有解出某道题”，而是能以某种方式"
+    },
+    {
+      "end_ms": 1370720,
+      "source_event_index": 302,
+      "start_ms": 1366080,
+      "text": "捕捉到伽罗瓦内心说“我觉得这里面有东西”时的那种直觉？"
+    },
+    {
+      "end_ms": 1373200,
+      "source_event_index": 303,
+      "start_ms": 1370720,
+      "text": "拉格朗日说“我觉得这是思考这个问题的正确方式”时，"
+    },
+    {
+      "end_ms": 1376400,
+      "source_event_index": 304,
+      "start_ms": 1373200,
+      "text": "他心里是什么直觉？刘维尔说"
+    },
+    {
+      "end_ms": 1381840,
+      "source_event_index": 305,
+      "start_ms": 1376400,
+      "text": "“这个早逝少年留下的零散手稿里可能藏着真东西”时，他心里又是什么直觉？"
+    },
+    {
+      "end_ms": 1387600,
+      "source_event_index": 306,
+      "start_ms": 1381840,
+      "text": "这实在太难精准概括了。我现在正在做的另一个系列视频，"
+    },
+    {
+      "end_ms": 1391600,
+      "source_event_index": 307,
+      "start_ms": 1387600,
+      "text": "讲的正是“压缩即智能”这个理念。"
+    },
+    {
+      "end_ms": 1395280,
+      "source_event_index": 308,
+      "start_ms": 1392160,
+      "text": "虽然那期视频我并不打算完全从这个角度切入，但这个想法确实有点道理："
+    },
+    {
+      "end_ms": 1402400,
+      "source_event_index": 309,
+      "start_ms": 1395280,
+      "text": "越简短、预测力越强的表达，给人的感觉就越“智能”。"
+    },
+    {
+      "end_ms": 1407920,
+      "source_event_index": 310,
+      "start_ms": 1402400,
+      "text": "所以我很好奇，我们能在多大程度上设计一种可验证奖励，不只看"
+    },
+    {
+      "end_ms": 1413280,
+      "source_event_index": 311,
+      "start_ms": 1407920,
+      "text": "你有没有解出题、解了什么题，还看你用来解题的概念有多精炼。"
+    },
+    {
+      "end_ms": 1417920,
+      "source_event_index": 312,
+      "start_ms": 1414000,
+      "text": "再回到黎曼猜想的解法，如果由 AI 来解决，会是什么样子？"
+    },
+    {
+      "end_ms": 1421520,
+      "source_event_index": 313,
+      "start_ms": 1417920,
+      "text": "我觉得第三种可能就是，AI 纯粹靠“硬肝”。"
+    },
+    {
+      "end_ms": 1424640,
+      "source_event_index": 314,
+      "start_ms": 1421520,
+      "text": "就像也许存在一个费马大定理的初等证明，"
+    },
+    {
+      "end_ms": 1428560,
+      "source_event_index": 315,
+      "start_ms": 1424640,
+      "text": "但它洋洋洒洒写上几千页，根本没人读得懂。"
+    },
+    {
+      "end_ms": 1431840,
+      "source_event_index": 316,
+      "start_ms": 1428560,
+      "text": "而更优雅的视角是通过椭圆曲线之类的理论来理解它。"
+    },
+    {
+      "end_ms": 1436160,
+      "source_event_index": 317,
+      "start_ms": 1431840,
+      "text": "说不定黎曼猜想也存在某种长达千页、谁也从中得不到任何启发的证明，"
+    },
+    {
+      "end_ms": 1439440,
+      "source_event_index": 318,
+      "start_ms": 1436160,
+      "text": "但我们真正想要的，是那些凝练、"
+    },
+    {
+      "end_ms": 1445120,
+      "source_event_index": 319,
+      "start_ms": 1439440,
+      "text": "高度压缩的思想版本，这样人类才能真正理解它。"
+    },
+    {
+      "end_ms": 1453680,
+      "source_event_index": 320,
+      "start_ms": 1447520,
+      "text": "也许你可以把柯尔莫哥洛夫复杂度引入进来，试着量化我们所谓的“优雅”。"
+    },
+    {
+      "end_ms": 1457680,
+      "source_event_index": 321,
+      "start_ms": 1454240,
+      "text": "我觉得这绝非易事，但如果你想要奖励那种伽罗瓦式的直觉，"
+    },
+    {
+      "end_ms": 1463520,
+      "source_event_index": 322,
+      "start_ms": 1458400,
+      "text": "而不只是奖励“把题解出来”，这似乎就是必须去做的事。"
+    },
+    {
+      "end_ms": 1467840,
+      "source_event_index": 323,
+      "start_ms": 1463520,
+      "text": "想为科学研究提炼出一套启发式准则，实在太难了。"
+    },
+    {
+      "end_ms": 1471760,
+      "source_event_index": 324,
+      "start_ms": 1467840,
+      "text": "但显然人类不知怎么地一直在做到这一点，而且显然，"
+    },
+    {
+      "end_ms": 1474720,
+      "source_event_index": 325,
+      "start_ms": 1471760,
+      "text": "AI 终有一天也会做到。这不仅关乎"
+    },
+    {
+      "end_ms": 1480480,
+      "source_event_index": 326,
+      "start_ms": 1474720,
+      "text": "可验证奖励，而且说到底，最终目标应该是理解——人类的理解。"
+    },
+    {
+      "end_ms": 1484640,
+      "source_event_index": 327,
+      "start_ms": 1480480,
+      "text": "哪怕你真的拿到了某个数学难题长达千页的证明，或者某种宏大的"
+    },
+    {
+      "end_ms": 1489600,
+      "source_event_index": 328,
+      "start_ms": 1484640,
+      "text": "新物理理论，我们的目标依然是理解。当然，如果目标只是预测能力，那你可以"
+    },
+    {
+      "end_ms": 1494800,
+      "source_event_index": 329,
+      "start_ms": 1489600,
+      "text": "直接让自动化工程师去造宇宙飞船，我们完全不懂原理，"
+    },
+    {
+      "end_ms": 1497120,
+      "source_event_index": 330,
+      "start_ms": 1494800,
+      "text": "但照样能星际航行。可这个世界上依然会有很多人"
+    },
+    {
+      "end_ms": 1501280,
+      "source_event_index": 331,
+      "start_ms": 1497120,
+      "text": "渴望去理解。你依然会需要某种“精炼函数”，"
+    },
+    {
+      "end_ms": 1506160,
+      "source_event_index": 332,
+      "start_ms": 1501280,
+      "text": "把这套复杂的思维方式提纯成最恰当的形式，"
+    },
+    {
+      "end_ms": 1510080,
+      "source_event_index": 333,
+      "start_ms": 1506160,
+      "text": "就像牛顿的万有引力定律那样。"
+    },
+    {
+      "end_ms": 1516720,
+      "source_event_index": 334,
+      "start_ms": 1510080,
+      "text": "你依然会希望训练 AI 具备这种能力，去找到那种高度压缩的表达。"
+    },
+    {
+      "end_ms": 1521360,
+      "source_event_index": 335,
+      "start_ms": 1516720,
+      "text": "我八岁之前都在印度长大，所以除了英语，我还会说古吉拉特语。"
+    },
+    {
+      "end_ms": 1525360,
+      "source_event_index": 336,
+      "start_ms": 1521360,
+      "text": "既然 Google 刚刚发布了 Gemini 3.5 Live Translate，我觉得在这个中插广告里"
+    },
+    {
+      "end_ms": 1531200,
+      "source_event_index": 337,
+      "start_ms": 1525360,
+      "text": "拿它来实测一下肯定很有意思。（古吉拉特语）Gemini 3.5 Live Translate"
+    },
+    {
+      "end_ms": 1536880,
+      "source_event_index": 338,
+      "start_ms": 1531200,
+      "text": "能自动检测超过 70 种不同语言，并以接近实时的速度"
+    },
+    {
+      "end_ms": 1540480,
+      "source_event_index": 339,
+      "start_ms": 1536880,
+      "text": "翻译成目标语言。在你说话的同时，实时保留你原本的"
+    },
+    {
+      "end_ms": 1545040,
+      "source_event_index": 340,
+      "start_ms": 1540480,
+      "text": "语速和表达风格进行翻译，就像现在这样。"
+    },
+    {
+      "end_ms": 1549600,
+      "source_event_index": 341,
+      "start_ms": 1545040,
+      "text": "我 2024 年去过一次中国，当时我就记得心里一直在想，"
+    },
+    {
+      "end_ms": 1554000,
+      "source_event_index": 342,
+      "start_ms": 1549600,
+      "text": "如果那会儿我能实时翻译我和当地研究员、"
+    },
+    {
+      "end_ms": 1557440,
+      "source_event_index": 343,
+      "start_ms": 1554000,
+      "text": "以及街上偶遇的普通人之间的对话，那趟行程该有多高效啊。现在我们真的有了这项技术。"
+    },
+    {
+      "end_ms": 1561120,
+      "source_event_index": 344,
+      "start_ms": 1557440,
+      "text": "所以如果你正在开发一款需要实时翻译功能的应用，你绝对应该去试试"
+    },
+    {
+      "end_ms": 1564800,
+      "source_event_index": 345,
+      "start_ms": 1561120,
+      "text": "Gemini 3.5 Live Translate。它现在已经通过"
+    },
+    {
+      "end_ms": 1571760,
+      "source_event_index": 346,
+      "start_ms": 1564800,
+      "text": "Gemini Live API 和 AI Studio 开放使用。访问 ai.studio/live 即可开始体验。"
+    },
+    {
+      "end_ms": 1576400,
+      "source_event_index": 347,
+      "start_ms": 1572400,
+      "text": "大家对数学领域尤其有一种担忧：万一 AI 证明了"
+    },
+    {
+      "end_ms": 1581120,
+      "source_event_index": 348,
+      "start_ms": 1576400,
+      "text": "黎曼猜想，我们对数学的理解却丝毫没有因此加深，怎么办？"
+    },
+    {
+      "end_ms": 1583920,
+      "source_event_index": 349,
+      "start_ms": 1581120,
+      "text": "关于这一点我有两个问题。第一个问题是，我们真的应该预期"
+    },
+    {
+      "end_ms": 1589360,
+      "source_event_index": 350,
+      "start_ms": 1584960,
+      "text": "会发生这种情况吗？人类在攻克大难题时之所以会提出"
+    },
+    {
+      "end_ms": 1596560,
+      "source_event_index": 351,
+      "start_ms": 1589360,
+      "text": "通用、自然的概念对象和子目标，难道不正是因为"
+    },
+    {
+      "end_ms": 1600800,
+      "source_event_index": 352,
+      "start_ms": 1596560,
+      "text": "在面对一个复杂而重要的问题时，这么做本身就更管用吗？"
+    },
+    {
+      "end_ms": 1606560,
+      "source_event_index": 353,
+      "start_ms": 1602800,
+      "text": "从理论上讲，与其提出贴合问题本质的自然抽象，"
+    },
+    {
+      "end_ms": 1610000,
+      "source_event_index": 354,
+      "start_ms": 1606560,
+      "text": "那种暴力硬凑的证法真的会是解决黎曼猜想更简单的路径吗？"
+    },
+    {
+      "end_ms": 1614640,
+      "source_event_index": 355,
+      "start_ms": 1610000,
+      "text": "第二，从经验上看，如今 AI 在数学问题上取得进展时，我们观察到的是这样吗？"
+    },
+    {
+      "end_ms": 1620560,
+      "source_event_index": 356,
+      "start_ms": 1614640,
+      "text": "当 AI 找出单位距离猜想的那个反例时，"
+    },
+    {
+      "end_ms": 1624480,
+      "source_event_index": 357,
+      "start_ms": 1620560,
+      "text": "你是可以直接读它的思维链的。我当然看不懂，因为我对数学"
+    },
+    {
+      "end_ms": 1628320,
+      "source_event_index": 358,
+      "start_ms": 1624480,
+      "text": "一窍不通，但看起来其他数学家是完全能看懂的。"
+    },
+    {
+      "end_ms": 1632960,
+      "source_event_index": 359,
+      "start_ms": 1629440,
+      "text": "它运用了已知的数学概念，并证明了它们之间的关系，"
+    },
+    {
+      "end_ms": 1635760,
+      "source_event_index": 360,
+      "start_ms": 1632960,
+      "text": "全程都是用自然语言写的。结果是，它反倒加速了"
+    },
+    {
+      "end_ms": 1640400,
+      "source_event_index": 361,
+      "start_ms": 1635760,
+      "text": "我们对这个数学对象与该猜想之间联系的理解。"
+    },
+    {
+      "end_ms": 1644160,
+      "source_event_index": 362,
+      "start_ms": 1642000,
+      "text": "从实际经验来看，这真的是我们需要担心的事吗？"
+    },
+    {
+      "end_ms": 1650880,
+      "source_event_index": 363,
+      "start_ms": 1644160,
+      "text": "我觉得这取决于解法的性质……如果我们回顾刚才说的解决黎曼猜想的"
+    },
+    {
+      "end_ms": 1657360,
+      "source_event_index": 364,
+      "start_ms": 1650880,
+      "text": "三种可能路径……今年另一个大成果是一道编号为 1196 的埃尔德什问题，"
+    },
+    {
+      "end_ms": 1663440,
+      "source_event_index": 365,
+      "start_ms": 1658720,
+      "text": "涉及所谓“本原集”的概念。它就具备这种特点：把一个看似来自"
+    },
+    {
+      "end_ms": 1667280,
+      "source_event_index": 366,
+      "start_ms": 1663440,
+      "text": "完全不同领域的想法引入进来。只要你把核心思路讲给数学家听……"
+    },
+    {
+      "end_ms": 1674960,
+      "source_event_index": 367,
+      "start_ms": 1667280,
+      "text": "你跟他说：“要不我们试试马尔可夫链过程，用概率的方法自底向上"
+    },
+    {
+      "end_ms": 1679280,
+      "source_event_index": 368,
+      "start_ms": 1674960,
+      "text": "而不是自顶向下地证明这个量等于 1，再结合冯·曼戈尔特函数？”"
+    },
+    {
+      "end_ms": 1682560,
+      "source_event_index": 369,
+      "start_ms": 1679280,
+      "text": "懂行的人一听这话，马上就知道该怎么顺着往下做了。"
+    },
+    {
+      "end_ms": 1688080,
+      "source_event_index": 370,
+      "start_ms": 1682560,
+      "text": "它本质上是一个非常小巧的想法，形式上就是在精通领域 A 和精通领域 B 的基础上，"
+    },
+    {
+      "end_ms": 1693360,
+      "source_event_index": 371,
+      "start_ms": 1688080,
+      "text": "在两者之间划出一道小小的灵感闪电。这类成果对人类来说会非常好理解，"
+    },
+    {
+      "end_ms": 1697280,
+      "source_event_index": 372,
+      "start_ms": 1693360,
+      "text": "因为你只需要指明这条连接的起点和终点在哪里就够了。"
+    },
+    {
+      "end_ms": 1702800,
+      "source_event_index": 373,
+      "start_ms": 1697280,
+      "text": "但如果它的性质是“筑山”，那你就得花多得多的时间去理解"
+    },
+    {
+      "end_ms": 1706800,
+      "source_event_index": 374,
+      "start_ms": 1702800,
+      "text": "那座新筑起来的大山，因为它是一套全新的脉络，而不只是两个已知领域之间的一道闪电。"
+    },
+    {
+      "end_ms": 1714960,
+      "source_event_index": 375,
+      "start_ms": 1706800,
+      "text": "而如果进展的性质纯粹是“硬肝”——一条极其漫长、没有任何新理论的"
+    },
+    {
+      "end_ms": 1718960,
+      "source_event_index": 376,
+      "start_ms": 1715760,
+      "text": "推理链条——那你就会面临那种“难以消化”的担忧。"
+    },
+    {
+      "end_ms": 1723600,
+      "source_event_index": 377,
+      "start_ms": 1718960,
+      "text": "所以我认为没有单一的明确答案，要看具体解法长什么样。"
+    },
+    {
+      "end_ms": 1728240,
+      "source_event_index": 378,
+      "start_ms": 1724320,
+      "text": "在“筑山”这一侧，其实会非常值得观察："
+    },
+    {
+      "end_ms": 1734800,
+      "source_event_index": 379,
+      "start_ms": 1728240,
+      "text": "AI 筑起的新山，默认会像伟大数学家的新理论那样易于人类理解吗？"
+    },
+    {
+      "end_ms": 1740320,
+      "source_event_index": 380,
+      "start_ms": 1734800,
+      "text": "还是说它会筑起一座充满异域感、截然不同的山，逼着我们不得不重新消化"
+    },
+    {
+      "end_ms": 1745840,
+      "source_event_index": 381,
+      "start_ms": 1740320,
+      "text": "我们所打交道的抽象概念？这里最贴近的例子大概要数"
+    },
+    {
+      "end_ms": 1750800,
+      "source_event_index": 382,
+      "start_ms": 1745840,
+      "text": "对 abc 猜想的证明尝试。我们也许不该展开细聊那个，"
+    },
+    {
+      "end_ms": 1758320,
+      "source_event_index": 383,
+      "start_ms": 1750800,
+      "text": "但它大概率并不是一个正确的证明。本质上，那是一位原本声誉卓著的"
+    },
+    {
+      "end_ms": 1763040,
+      "source_event_index": 384,
+      "start_ms": 1758320,
+      "text": "日本数学家提出的一整套全新思维体系。"
+    },
+    {
+      "end_ms": 1767280,
+      "source_event_index": 385,
+      "start_ms": 1763040,
+      "text": "数学家们花了极长时间甚至连他在说什么都读不懂，它给人的感觉"
+    },
+    {
+      "end_ms": 1772800,
+      "source_event_index": 386,
+      "start_ms": 1767280,
+      "text": "就像是一种外星数学——它在构建一整套理论，而不只是拉长推理链条。"
+    },
+    {
+      "end_ms": 1781120,
+      "source_event_index": 387,
+      "start_ms": 1774080,
+      "text": "他称之为“宇宙际几何”。最让人害怕的情况就是，某天 AI 也搞出这么一套东西，"
+    },
+    {
+      "end_ms": 1784800,
+      "source_event_index": 388,
+      "start_ms": 1781120,
+      "text": "然后就像 abc 猜想那样，人类辛辛苦苦花了好几年爬上这座山，"
+    },
+    {
+      "end_ms": 1788240,
+      "source_event_index": 389,
+      "start_ms": 1784800,
+      "text": "结果发现：“见鬼，这根本不对。”万一它最后被证明是错的，"
+    },
+    {
+      "end_ms": 1792240,
+      "source_event_index": 390,
+      "start_ms": 1788240,
+      "text": "却又看起来极其像对的呢？就算它是对的，"
+    },
+    {
+      "end_ms": 1795840,
+      "source_event_index": 391,
+      "start_ms": 1792240,
+      "text": "要攀登一座全新的理论大山本身也需要付出巨大努力。如果我们真走到那一步，"
+    },
+    {
+      "end_ms": 1801920,
+      "source_event_index": 392,
+      "start_ms": 1795840,
+      "text": "David Bessis 写过一篇很棒的博客文章，叫《定理经济的衰落》（The Fall of the Theorem Economy）。"
+    },
+    {
+      "end_ms": 1808480,
+      "source_event_index": 393,
+      "start_ms": 1801920,
+      "text": "他在文章里讲，正如你刚才所说，历史上数学既包括提出"
+    },
+    {
+      "end_ms": 1812320,
+      "source_event_index": 394,
+      "start_ms": 1808480,
+      "text": "定义和问题，也包括围绕它们证明定理。"
+    },
+    {
+      "end_ms": 1817120,
+      "source_event_index": 395,
+      "start_ms": 1813600,
+      "text": "真正拿走所有荣誉的往往是定理证明，但它其实寄生在"
+    },
+    {
+      "end_ms": 1820720,
+      "source_event_index": 396,
+      "start_ms": 1817120,
+      "text": "“提出定义”这件事之上。历史上这在荣誉分配上"
+    },
+    {
+      "end_ms": 1825280,
+      "source_event_index": 397,
+      "start_ms": 1820720,
+      "text": "不算什么问题，因为提出定义的人，通常也就是"
+    },
+    {
+      "end_ms": 1829120,
+      "source_event_index": 398,
+      "start_ms": 1825280,
+      "text": "顺手把定理证明出来的那个人。但现在我们面临的局面是，"
+    },
+    {
+      "end_ms": 1836720,
+      "source_event_index": 399,
+      "start_ms": 1830080,
+      "text": "如果真正有价值的工作在于提出洞察，而 AI 把后半段给自动化了……"
+    },
+    {
+      "end_ms": 1843680,
+      "source_event_index": 400,
+      "start_ms": 1838640,
+      "text": "设想这样一种情景：AI 对世界上许多重要猜想"
+    },
+    {
+      "end_ms": 1846880,
+      "source_event_index": 401,
+      "start_ms": 1843680,
+      "text": "都给出了类似阿贝尔式的直接证明，于是我们手里就攒了一大堆证明。"
+    },
+    {
+      "end_ms": 1853520,
+      "source_event_index": 402,
+      "start_ms": 1847680,
+      "text": "接下来就轮到人类或者未来的 AI 去整合、消化它们了。"
+    },
+    {
+      "end_ms": 1858480,
+      "source_event_index": 403,
+      "start_ms": 1855120,
+      "text": "再次声明，我对这个论证的底层细节一窍不通，但我敢肯定，如果手里"
+    },
+    {
+      "end_ms": 1862960,
+      "source_event_index": 404,
+      "start_ms": 1858480,
+      "text": "已经有了这样一个证明，你再去思考背后到底发生了什么，肯定会容易得多。"
+    },
+    {
+      "end_ms": 1867120,
+      "source_event_index": 405,
+      "start_ms": 1863840,
+      "text": "是不是存在某种更深层的方式去理解这个证明为什么有效，"
+    },
+    {
+      "end_ms": 1871120,
+      "source_event_index": 406,
+      "start_ms": 1867120,
+      "text": "从而让你更容易提炼出群论背后的那些核心思想？"
+    },
+    {
+      "end_ms": 1876640,
+      "source_event_index": 407,
+      "start_ms": 1871840,
+      "text": "我觉得那肯定会帮上大忙。探索新数学的过程中，"
+    },
+    {
+      "end_ms": 1880240,
+      "source_event_index": 408,
+      "start_ms": 1876640,
+      "text": "绝大多数时候其实都是在犯错。你在解一道题时，"
+    },
+    {
+      "end_ms": 1885120,
+      "source_event_index": 409,
+      "start_ms": 1880240,
+      "text": "感觉绝不是一步一个脚印稳步登顶。"
+    },
+    {
+      "end_ms": 1888640,
+      "source_event_index": 410,
+      "start_ms": 1885120,
+      "text": "大部分时候它更像醉汉的随机漫步——你试了一个方向，"
+    },
+    {
+      "end_ms": 1892640,
+      "source_event_index": 411,
+      "start_ms": 1888640,
+      "text": "发现走不通，然后不断碰壁。如果至少你能确定，"
+    },
+    {
+      "end_ms": 1897680,
+      "source_event_index": 412,
+      "start_ms": 1892640,
+      "text": "你正在努力消化的东西最终确实通向一个正确的解，那感觉就已经像在稳步推进了，"
+    },
+    {
+      "end_ms": 1903040,
+      "source_event_index": 413,
+      "start_ms": 1897680,
+      "text": "仅仅是因为你知道它终点有解。"
+    },
+    {
+      "end_ms": 1907520,
+      "source_event_index": 414,
+      "start_ms": 1903040,
+      "text": "在近代数学史上，有很多时候给人的感觉就是“触及的范围"
+    },
+    {
+      "end_ms": 1912720,
+      "source_event_index": 415,
+      "start_ms": 1907520,
+      "text": "超出了真正把握的范围”——很多结论在被真正理解之前很久就已经被证明了。"
+    },
+    {
+      "end_ms": 1918480,
+      "source_event_index": 416,
+      "start_ms": 1913760,
+      "text": "我最喜欢的论文开头之一——它甚至不算一篇研究论文，"
+    },
+    {
+      "end_ms": 1923840,
+      "source_event_index": 417,
+      "start_ms": 1918480,
+      "text": "更像是一篇阐释性文章——出自数学家 Timothy Chow 之手，他当时"
+    },
+    {
+      "end_ms": 1928000,
+      "source_event_index": 418,
+      "start_ms": 1923840,
+      "text": "正试图理解一个叫“力迫法”（forcing）的概念。数学里有个著名问题叫连续统假设，"
+    },
+    {
+      "end_ms": 1933360,
+      "source_event_index": 419,
+      "start_ms": 1928000,
+      "text": "大意是问：自然数有一种无穷大的规模，"
+    },
+    {
+      "end_ms": 1936720,
+      "source_event_index": 420,
+      "start_ms": 1933360,
+      "text": "实数有另一种更大的无穷大规模，两者之间还有没有介于中间的无穷大？"
+    },
+    {
+      "end_ms": 1939760,
+      "source_event_index": 421,
+      "start_ms": 1936720,
+      "text": "答案是既“有”也“没有”，取决于你采用什么公理体系。"
+    },
+    {
+      "end_ms": 1943680,
+      "source_event_index": 422,
+      "start_ms": 1939760,
+      "text": "它超出了我们常用公理系统的判定范围，这本身就是个很有意思的答案。"
+    },
+    {
+      "end_ms": 1947760,
+      "source_event_index": 423,
+      "start_ms": 1943680,
+      "text": "但用来证明并说明这一结论的方法非常晦涩难懂，"
+    },
+    {
+      "end_ms": 1950480,
+      "source_event_index": 424,
+      "start_ms": 1947760,
+      "text": "就是这个叫“力迫法”的工具。在那篇文章的开头，"
+    },
+    {
+      "end_ms": 1954960,
+      "source_event_index": 425,
+      "start_ms": 1950480,
+      "text": "他写道：人人都知道什么是“未解决的研究问题”，"
+    },
+    {
+      "end_ms": 1958000,
+      "source_event_index": 426,
+      "start_ms": 1954960,
+      "text": "但我想提出一个新概念，叫“未解决的阐释问题”。"
+    },
+    {
+      "end_ms": 1961920,
+      "source_event_index": 427,
+      "start_ms": 1958880,
+      "text": "没错，我们已经证明了它，但我们其实并不真正明白它为什么成立。"
+    },
+    {
+      "end_ms": 1965760,
+      "source_event_index": 428,
+      "start_ms": 1961920,
+      "text": "接着他为这个阐释问题给出了一个部分解答。"
+    },
+    {
+      "end_ms": 1969440,
+      "source_event_index": 429,
+      "start_ms": 1965760,
+      "text": "你完全可以想象我有多喜欢这个提法，因为这正是我毕生所做的事。"
+    },
+    {
+      "end_ms": 1973040,
+      "source_event_index": 430,
+      "start_ms": 1969440,
+      "text": "我不做前沿研究数学，我所关心的全部就是：即便一件事已经被证明了，"
+    },
+    {
+      "end_ms": 1977520,
+      "source_event_index": 431,
+      "start_ms": 1973040,
+      "text": "理解它最清晰的方式究竟是什么？证明和解释之间"
+    },
+    {
+      "end_ms": 1984480,
+      "source_event_index": 432,
+      "start_ms": 1977520,
+      "text": "是有区别的，而我觉得你刚才正好点出了这种区别的重要性。"
+    },
+    {
+      "end_ms": 1989920,
+      "source_event_index": 433,
+      "start_ms": 1984480,
+      "text": "是的，那将成为主要的激励方向。或者说，不仅在数学界，"
+    },
+    {
+      "end_ms": 1996400,
+      "source_event_index": 434,
+      "start_ms": 1989920,
+      "text": "在科学的其他领域，激励机制也不得不发生转变——从证明关于世界的命题，"
+    },
+    {
+      "end_ms": 2002880,
+      "source_event_index": 435,
+      "start_ms": 1996400,
+      "text": "转向把这些证明整合成新的问题或更高层次的洞察。刚才吃午饭时我们还在聊"
+    },
+    {
+      "end_ms": 2010080,
+      "source_event_index": 436,
+      "start_ms": 2004640,
+      "text": "你最近做的一场关于设计的演讲，聊设计如何帮助我们理解事物。"
+    },
+    {
+      "end_ms": 2016080,
+      "source_event_index": 437,
+      "start_ms": 2011840,
+      "text": "推到极致来看，对一个思想的概念化表达，"
+    },
+    {
+      "end_ms": 2019760,
+      "source_event_index": 438,
+      "start_ms": 2016080,
+      "text": "和这个思想本身之间，真的有区别吗？如果你想想狭义相对论、"
+    },
+    {
+      "end_ms": 2026480,
+      "source_event_index": 439,
+      "start_ms": 2019760,
+      "text": "时空图以及闵可夫斯基时空，它们固然是我们用来直观展示"
+    },
+    {
+      "end_ms": 2036000,
+      "source_event_index": 440,
+      "start_ms": 2027520,
+      "text": "长度收缩和时间膨胀的工具，但那本身就是物理现实……所以在这里，"
+    },
+    {
+      "end_ms": 2040480,
+      "source_event_index": 441,
+      "start_ms": 2036000,
+      "text": "好的阐释在某种意义上就是解释本身。这里面有几点很有意思。"
+    },
+    {
+      "end_ms": 2045840,
+      "source_event_index": 442,
+      "start_ms": 2040480,
+      "text": "第一点是，那些提出真正原创性洞察的人，"
+    },
+    {
+      "end_ms": 2050880,
+      "source_event_index": 443,
+      "start_ms": 2045840,
+      "text": "和那些极其擅长把思想清晰传达出来的人之间，似乎存在非常强的相关性。"
+    },
+    {
+      "end_ms": 2054560,
+      "source_event_index": 444,
+      "start_ms": 2050880,
+      "text": "你原本可能会以为恰恰相反，毕竟大学生的日常体验"
+    },
+    {
+      "end_ms": 2059040,
+      "source_event_index": 445,
+      "start_ms": 2054560,
+      "text": "往往是：给自己上课的大专家未必是最会讲课的人，"
+    },
+    {
+      "end_ms": 2063120,
+      "source_event_index": 446,
+      "start_ms": 2059040,
+      "text": "因为他们太沉浸在自己的专业知识里了。但至少在很多案例中，"
+    },
+    {
+      "end_ms": 2068240,
+      "source_event_index": 447,
+      "start_ms": 2063120,
+      "text": "真正开创出全新思想的人——比如爱因斯坦、克劳德·香农这样的人物——"
+    },
+    {
+      "end_ms": 2072720,
+      "source_event_index": 448,
+      "start_ms": 2068240,
+      "text": "你去读他们的论文，会发现写得极其澄澈明快。"
+    },
+    {
+      "end_ms": 2078240,
+      "source_event_index": 449,
+      "start_ms": 2073440,
+      "text": "你完全不会觉得这只是写给同行专家看的、非得拿把砍刀披荆斩棘才能读下去。"
+    },
+    {
+      "end_ms": 2080080,
+      "source_event_index": 450,
+      "start_ms": 2078240,
+      "text": "他们本身就是极其出色的阐释者。费曼也是这样，他是非常棒的阐释者。"
+    },
+    {
+      "end_ms": 2088080,
+      "source_event_index": 451,
+      "start_ms": 2083600,
+      "text": "也许大脑里那个负责在研究层面提出正确新思维方式的区域，"
+    },
+    {
+      "end_ms": 2092320,
+      "source_event_index": 452,
+      "start_ms": 2088080,
+      "text": "同时也天然具备把事情讲清楚的天赋。"
+    },
+    {
+      "end_ms": 2098080,
+      "source_event_index": 453,
+      "start_ms": 2092320,
+      "text": "我觉得这一点放在 AI 身上也很相关。我以前总觉得，AI 会"
+    },
+    {
+      "end_ms": 2102400,
+      "source_event_index": 454,
+      "start_ms": 2098080,
+      "text": "变成自动化定理证明器，而人类数学家的角色将转向"
+    },
+    {
+      "end_ms": 2108800,
+      "source_event_index": 455,
+      "start_ms": 2102400,
+      "text": "像我这样去向大家解释这些成果。但现在我怀疑，AI 其实也会"
+    },
+    {
+      "end_ms": 2113840,
+      "source_event_index": 456,
+      "start_ms": 2108800,
+      "text": "非常擅长做解释，在阐释和提炼概念方面甚至可能比绝大多数人类都强。"
+    },
+    {
+      "end_ms": 2115200,
+      "source_event_index": 457,
+      "start_ms": 2113840,
+      "text": "所以，按照目前的发展趋势来看，消化和解释前沿成果"
+    },
+    {
+      "end_ms": 2122960,
+      "source_event_index": 458,
+      "start_ms": 2115200,
+      "text": "恐怕并不会成为留给人类数学家的专属领地。"
+    },
+    {
+      "end_ms": 2128240,
+      "source_event_index": 459,
+      "start_ms": 2124000,
+      "text": "我们待会儿可以聊聊这为什么未必成立，但大概率，那个能想出"
+    },
+    {
+      "end_ms": 2133920,
+      "source_event_index": 460,
+      "start_ms": 2128240,
+      "text": "绝妙新点子来解决新问题的智能，本身也就很擅长把那个点子讲明白。"
+    },
+    {
+      "end_ms": 2139520,
+      "source_event_index": 461,
+      "start_ms": 2135440,
+      "text": "这是我观念发生改变的一个地方。那你觉得你最后还会一直在做什么？"
+    },
+    {
+      "end_ms": 2145200,
+      "source_event_index": 462,
+      "start_ms": 2140400,
+      "text": "既包括你自己，也包括整个人类数学共同体。"
+    },
+    {
+      "end_ms": 2150240,
+      "source_event_index": 463,
+      "start_ms": 2145200,
+      "text": "我大概会一直做着和现在类似的事情，直到去世吧。"
+    },
+    {
+      "end_ms": 2158160,
+      "source_event_index": 464,
+      "start_ms": 2153280,
+      "text": "如果 AI 末日论者说对了，那说不定还是出于同一个原因。"
+    },
+    {
+      "end_ms": 2162480,
+      "source_event_index": 465,
+      "start_ms": 2158160,
+      "text": "没错。俗话说，给人点堆火，他能暖和一宿；"
+    },
+    {
+      "end_ms": 2165760,
+      "source_event_index": 466,
+      "start_ms": 2162480,
+      "text": "把人点着了，他能暖和一辈子。"
+    },
+    {
+      "end_ms": 2171840,
+      "source_event_index": 467,
+      "start_ms": 2165760,
+      "text": "我对 AI 的心态大概就是这样。作为一名"
+    },
+    {
+      "end_ms": 2176160,
+      "source_event_index": 468,
+      "start_ms": 2171840,
+      "text": "科普讲解者或老师，一部分职责是帮充满好奇心的人把一件事讲透彻。"
+    },
+    {
+      "end_ms": 2179440,
+      "source_event_index": 469,
+      "start_ms": 2176160,
+      "text": "这是一方面。但另一部分则更偏重人与人的联结，"
+    },
+    {
+      "end_ms": 2187120,
+      "source_event_index": 470,
+      "start_ms": 2181600,
+      "text": "也就是激发动力和提供策展式的筛选。我听过一个关于人类数学家最终定位的有趣观点："
+    },
+    {
+      "end_ms": 2190640,
+      "source_event_index": 471,
+      "start_ms": 2187120,
+      "text": "他们未来的角色，其实更类似于"
+    },
+    {
+      "end_ms": 2196320,
+      "source_event_index": 472,
+      "start_ms": 2190640,
+      "text": "美术馆策展人。AI 把问题解出来了，所以“艺术品”已经诞生了，"
+    },
+    {
+      "end_ms": 2202000,
+      "source_event_index": 473,
+      "start_ms": 2196320,
+      "text": "它们甚至能把作品解说得头头是道。但你依然需要一个人帮你在这片"
+    },
+    {
+      "end_ms": 2205360,
+      "source_event_index": 474,
+      "start_ms": 2202000,
+      "text": "近乎无穷的思想空间里导航，告诉你哪些想法真正值得投入心力去欣赏。"
+    },
+    {
+      "end_ms": 2212240,
+      "source_event_index": 475,
+      "start_ms": 2207840,
+      "text": "哪怕 AI 在某种意义上连策展都做得更好，我想我们依然会偏爱"
+    },
+    {
+      "end_ms": 2216320,
+      "source_event_index": 476,
+      "start_ms": 2212240,
+      "text": "与我们建立了情感联结的人类，因为我们之所以会被激发起对某件事的兴趣，"
+    },
+    {
+      "end_ms": 2221920,
+      "source_event_index": 477,
+      "start_ms": 2216960,
+      "text": "本质上是一种社会性现象。如果你是要研发某项具体技术，"
+    },
+    {
+      "end_ms": 2227760,
+      "source_event_index": 478,
+      "start_ms": 2221920,
+      "text": "情况或许另当别论。但收听你这档播客的听众，"
+    },
+    {
+      "end_ms": 2231360,
+      "source_event_index": 479,
+      "start_ms": 2227760,
+      "text": "本质上是信任你的策展眼光，相信你挑出来聊的话题本身就很有意思。"
+    },
+    {
+      "end_ms": 2234880,
+      "source_event_index": 480,
+      "start_ms": 2231360,
+      "text": "他们点进来，并不是因为你下一期碰巧聊的那个话题"
+    },
+    {
+      "end_ms": 2239120,
+      "source_event_index": 481,
+      "start_ms": 2234880,
+      "text": "正好是他们事先就想搞懂的；他们是把你当作策展人来信任的。"
+    },
+    {
+      "end_ms": 2244240,
+      "source_event_index": 482,
+      "start_ms": 2239120,
+      "text": "所以我自己的角色，以及很大程度上其他数学家的角色，或许都会微妙地转向"
+    },
+    {
+      "end_ms": 2248400,
+      "source_event_index": 483,
+      "start_ms": 2244240,
+      "text": "策展的方向——判断究竟哪些思想值得去追寻。"
+    },
+    {
+      "end_ms": 2252560,
+      "source_event_index": 484,
+      "start_ms": 2248400,
+      "text": "其实这在我现在的工作中就已经占了很大比重。大家可能以为我做一期视频，"
+    },
+    {
+      "end_ms": 2258560,
+      "source_event_index": 485,
+      "start_ms": 2252560,
+      "text": "大部分时间都花在动画视觉效果上。当然，做视觉确实很花时间，没法一蹴而就。但实际上，"
+    },
+    {
+      "end_ms": 2262560,
+      "source_event_index": 486,
+      "start_ms": 2258560,
+      "text": "有很大一部分精力都花在了决定“一开始到底什么值得讲、什么值得放进视频里”。"
+    },
+    {
+      "end_ms": 2269360,
+      "source_event_index": 487,
+      "start_ms": 2266560,
+      "text": "我很享受做这件事，而且我觉得我和一部分观众之间建立了信任，"
+    },
+    {
+      "end_ms": 2273600,
+      "source_event_index": 488,
+      "start_ms": 2269360,
+      "text": "哪怕 AI 做得更好，他们依然会好奇“Grant 会挑什么内容来讲”。"
+    },
+    {
+      "end_ms": 2277520,
+      "source_event_index": 489,
+      "start_ms": 2273600,
+      "text": "这就像人类音乐家永远都会有一席之地一样："
+    },
+    {
+      "end_ms": 2282960,
+      "source_event_index": 490,
+      "start_ms": 2277520,
+      "text": "即便某个模型生成的 MP3 文件在客观音质和编曲上都更胜一筹，"
+    },
+    {
+      "end_ms": 2287520,
+      "source_event_index": 491,
+      "start_ms": 2282960,
+      "text": "人类音乐家背后故事所承载的社会情感功能依然无可替代。这就是我对自己这份工作未来的看法。"
+    },
+    {
+      "end_ms": 2295040,
+      "source_event_index": 492,
+      "start_ms": 2288240,
+      "text": "我想回到刚才的一个问题。就在 AI 刚刚跨过这道门槛——"
+    },
+    {
+      "end_ms": 2299360,
+      "source_event_index": 493,
+      "start_ms": 2295040,
+      "text": "也就是能够把已有思想连接起来，从而做出新发现"
+    },
+    {
+      "end_ms": 2305440,
+      "source_event_index": 494,
+      "start_ms": 2299360,
+      "text": "或证明、推翻某个猜想这个重要基准——我们立刻就问：“好，那下一步是什么？”"
+    },
+    {
+      "end_ms": 2311200,
+      "source_event_index": 495,
+      "start_ms": 2307120,
+      "text": "顺便说一句，其实在这一步上也还有极其广阔的空间。仅仅因为刚擦出了几道灵感闪电……"
+    },
+    {
+      "end_ms": 2315920,
+      "source_event_index": 496,
+      "start_ms": 2311200,
+      "text": "我觉得未来几年在“跨界连接”这件事上还会迎来一场大爆发。"
+    },
+    {
+      "end_ms": 2320480,
+      "source_event_index": 497,
+      "start_ms": 2315920,
+      "text": "没错。而且推到极致，你甚至可以说——我不知道这么说准不准确，"
+    },
+    {
+      "end_ms": 2326400,
+      "source_event_index": 498,
+      "start_ms": 2320480,
+      "text": "但至少有可能——很多最重大的突破，在某种层面上看起来就是这种连接。"
+    },
+    {
+      "end_ms": 2332000,
+      "source_event_index": 499,
+      "start_ms": 2326400,
+      "text": "比如广义相对论，本质上就是把"
+    },
+    {
+      "end_ms": 2336480,
+      "source_event_index": 500,
+      "start_ms": 2332000,
+      "text": "黎曼几何和狭义相对论连接在了一起。所以随着 AI 在这种"
+    },
+    {
+      "end_ms": 2342000,
+      "source_event_index": 501,
+      "start_ms": 2336480,
+      "text": "连接能力上越来越强，也许许多重大突破在性质上并没有那么截然不同。"
+    },
+    {
+      "end_ms": 2347120,
+      "source_event_index": 502,
+      "start_ms": 2342000,
+      "text": "不知道你对此怎么看？目前很多讨论都聚焦在"
+    },
+    {
+      "end_ms": 2351280,
+      "source_event_index": 503,
+      "start_ms": 2347120,
+      "text": "“解题”这一面，比如一个个勾掉埃尔德什问题清单上的题目。"
+    },
+    {
+      "end_ms": 2355520,
+      "source_event_index": 504,
+      "start_ms": 2351280,
+      "text": "但我觉得，甚至连多数数学家都不会把自己的工作形容为"
+    },
+    {
+      "end_ms": 2360320,
+      "source_event_index": 505,
+      "start_ms": 2355520,
+      "text": "“盯着下一道悬而未决的题去攻克”。你听说过朗兰兹纲领吗？"
+    },
+    {
+      "end_ms": 2363600,
+      "source_event_index": 506,
+      "start_ms": 2361120,
+      "text": "没听说过。它甚至算不上"
+    },
+    {
+      "end_ms": 2370560,
+      "source_event_index": 507,
+      "start_ms": 2363600,
+      "text": "数学里的某个具体分支，而更像是一种研究纲领或精神气质。费马大定理就是它的一个缩影。"
+    },
+    {
+      "end_ms": 2376320,
+      "source_event_index": 508,
+      "start_ms": 2370560,
+      "text": "原本看似风马牛不相及的两块领域，建立起联系之后就顺势解开了难题。"
+    },
+    {
+      "end_ms": 2381680,
+      "source_event_index": 509,
+      "start_ms": 2377920,
+      "text": "朗兰兹是一位数学家，他写过一封著名的信，核心内容就是阐明"
+    },
+    {
+      "end_ms": 2386000,
+      "source_event_index": 510,
+      "start_ms": 2381680,
+      "text": "数学世界里极有可能存在着大量类似的深层联系。"
+    },
+    {
+      "end_ms": 2389840,
+      "source_event_index": 511,
+      "start_ms": 2386000,
+      "text": "他甚至更具体地勾勒了这些联系的性质，"
+    },
+    {
+      "end_ms": 2392880,
+      "source_event_index": 512,
+      "start_ms": 2389840,
+      "text": "让你可以想象出一张宏大的地图：这边是一片山谷，"
+    },
+    {
+      "end_ms": 2397120,
+      "source_event_index": 513,
+      "start_ms": 2392880,
+      "text": "那边是一座高山，远处还有一片平原。"
+    },
+    {
+      "end_ms": 2400560,
+      "source_event_index": 514,
+      "start_ms": 2397120,
+      "text": "有很多数学家都会把自己的研究描述为"
+    },
+    {
+      "end_ms": 2405840,
+      "source_event_index": 515,
+      "start_ms": 2400560,
+      "text": "试图理清这张大地图上错综复杂的脉络。那里的进展，甚至不在于“看，"
+    },
+    {
+      "end_ms": 2408880,
+      "source_event_index": 516,
+      "start_ms": 2405840,
+      "text": "我们知道这条联系能解开某一道具体难题”。"
+    },
+    {
+      "end_ms": 2413920,
+      "source_event_index": 517,
+      "start_ms": 2408880,
+      "text": "而更多是因为历史上一次又一次地证明，重大难题往往是通过发现跨界联系被攻克的，"
+    },
+    {
+      "end_ms": 2417520,
+      "source_event_index": 518,
+      "start_ms": 2413920,
+      "text": "所以他们几乎是在预先绘制这些联系网络。"
+    },
+    {
+      "end_ms": 2425680,
+      "source_event_index": 519,
+      "start_ms": 2419360,
+      "text": "这其实特别有意思。以后你只要碰到数学家，"
+    },
+    {
+      "end_ms": 2430160,
+      "source_event_index": 520,
+      "start_ms": 2425680,
+      "text": "都可以问问他们：你的研究风格更接近朗兰兹纲领，"
+    },
+    {
+      "end_ms": 2435520,
+      "source_event_index": 521,
+      "start_ms": 2430160,
+      "text": "还是更倾向于盯着某一道具体难题死磕？你会发现数学界在这上面明显分成两派。"
+    },
+    {
+      "end_ms": 2443600,
+      "source_event_index": 522,
+      "start_ms": 2436800,
+      "text": "让 AI 成为超级连接器的前景，听起来就像能为这项事业提供"
+    },
+    {
+      "end_ms": 2448080,
+      "source_event_index": 523,
+      "start_ms": 2443600,
+      "text": "极具威力的放大器。不过，这同样很难量化衡量。"
+    },
+    {
+      "end_ms": 2455360,
+      "source_event_index": 524,
+      "start_ms": 2449520,
+      "text": "这又切回我们前面聊的：你怎么给它打分，说“没错，你做成了”？"
+    },
+    {
+      "end_ms": 2459200,
+      "source_event_index": 525,
+      "start_ms": 2455920,
+      "text": "如果是攻克了一道具体难题，你可以清清楚楚地说：“成了。”"
+    },
+    {
+      "end_ms": 2461440,
+      "source_event_index": 526,
+      "start_ms": 2459200,
+      "text": "你可以发头条新闻，AI 公司可以借此做一波公关宣传，"
+    },
+    {
+      "end_ms": 2465200,
+      "source_event_index": 527,
+      "start_ms": 2461440,
+      "text": "宣布“我们做到了”。但如果是感觉“这条联系架得非常对”，"
+    },
+    {
+      "end_ms": 2468480,
+      "source_event_index": 528,
+      "start_ms": 2465200,
+      "text": "你可以围绕它写出一堆定理——"
+    },
+    {
+      "end_ms": 2470960,
+      "source_event_index": 529,
+      "start_ms": 2468480,
+      "text": "那个领域的论文原本就是这种形态——"
+    },
+    {
+      "end_ms": 2476400,
+      "source_event_index": 530,
+      "start_ms": 2470960,
+      "text": "但我觉得这会需要多得多的“人在回路”（human in the loop）去判断：“我们原本到底想找"
+    },
+    {
+      "end_ms": 2482800,
+      "source_event_index": 531,
+      "start_ms": 2476400,
+      "text": "什么样的联系？”这就是我对未来五年这些模型所能带来的"
+    },
+    {
+      "end_ms": 2486080,
+      "source_event_index": 532,
+      "start_ms": 2482800,
+      "text": "绝大多数实用进展的猜测："
+    },
+    {
+      "end_ms": 2489920,
+      "source_event_index": 533,
+      "start_ms": 2486080,
+      "text": "它们会极大地填补那张跨领域联系的版图——那种只有同时精通多个领域"
+    },
+    {
+      "end_ms": 2493680,
+      "source_event_index": 534,
+      "start_ms": 2489920,
+      "text": "才能画出来的联系。正如你指出的，其实我们到现在才刚开始看到苗头，"
+    },
+    {
+      "end_ms": 2498880,
+      "source_event_index": 535,
+      "start_ms": 2493680,
+      "text": "本身就有点令人意外。我很好奇，在技术层面上，"
+    },
+    {
+      "end_ms": 2506240,
+      "source_event_index": 536,
+      "start_ms": 2498880,
+      "text": "到底是什么解锁了这种能力。一方面，你脑海里很容易想出一种解释，"
+    },
+    {
+      "end_ms": 2510800,
+      "source_event_index": 537,
+      "start_ms": 2506240,
+      "text": "说明为什么一个精通所有领域的模型反而画不出这些联系。"
+    },
+    {
+      "end_ms": 2518080,
+      "source_event_index": 538,
+      "start_ms": 2511440,
+      "text": "当它的推理方式是这种自回归思维链的时候……"
+    },
+    {
+      "end_ms": 2524480,
+      "source_event_index": 539,
+      "start_ms": 2518080,
+      "text": "仔细想想，自回归其实是一种非常怪异的内容生成方式。"
+    },
+    {
+      "end_ms": 2531680,
+      "source_event_index": 540,
+      "start_ms": 2526160,
+      "text": "你是个聪明人。想象我把你关在一个盒子里，你与外界互动的唯一方式"
+    },
+    {
+      "end_ms": 2535600,
+      "source_event_index": 541,
+      "start_ms": 2531680,
+      "text": "就是收到一张纸条，有人问你："
+    },
+    {
+      "end_ms": 2538880,
+      "source_event_index": 542,
+      "start_ms": 2535600,
+      "text": "“你能预测接下来会出现什么吗？”你写下你的预测，"
+    },
+    {
+      "end_ms": 2541920,
+      "source_event_index": 543,
+      "start_ms": 2538880,
+      "text": "然后你的记忆就被清除了。接着你又收到下一张纸条。"
+    },
+    {
+      "end_ms": 2546560,
+      "source_event_index": 544,
+      "start_ms": 2543680,
+      "text": "想象这个过程重复了无数次，最后在另一端拼出了一篇成品。"
+    },
+    {
+      "end_ms": 2550000,
+      "source_event_index": 545,
+      "start_ms": 2546560,
+      "text": "别人拿着它对你说：“看看你写的这篇文章。”你可能看一眼就会说：“写得太烂了，"
+    },
+    {
+      "end_ms": 2554320,
+      "source_event_index": 546,
+      "start_ms": 2550000,
+      "text": "这根本不是我本人会写出来的文章。”不断预测下一个词的过程，"
+    },
+    {
+      "end_ms": 2558480,
+      "source_event_index": 547,
+      "start_ms": 2554320,
+      "text": "和你作为一名作者通盘构思、反复推敲着写文章的方式截然不同。"
+    },
+    {
+      "end_ms": 2563440,
+      "source_event_index": 548,
+      "start_ms": 2560240,
+      "text": "尤其是，这样做的结果很可能是你会彻底沦为上下文的奴隶。"
+    },
+    {
+      "end_ms": 2569120,
+      "source_event_index": 549,
+      "start_ms": 2565280,
+      "text": "你正在回答某个特定领域的问题，所以你顺理成章地调动起"
+    },
+    {
+      "end_ms": 2574000,
+      "source_event_index": 550,
+      "start_ms": 2569120,
+      "text": "那个领域周围的所有上下文。但真正能带来实质性突破的跨界连接，"
+    },
+    {
+      "end_ms": 2578240,
+      "source_event_index": 551,
+      "start_ms": 2574000,
+      "text": "从本质上讲，恰恰是一个极低概率的跳跃。"
+    },
+    {
+      "end_ms": 2583200,
+      "source_event_index": 552,
+      "start_ms": 2579360,
+      "text": "你可以随便做各种强化学习（RL）来尝试提升表现，但究竟是什么机制"
+    },
+    {
+      "end_ms": 2587440,
+      "source_event_index": 553,
+      "start_ms": 2583200,
+      "text": "在专门提高权重、激励模型去做出这些低概率的连接呢？毕竟绝大多数"
+    },
+    {
+      "end_ms": 2592800,
+      "source_event_index": 554,
+      "start_ms": 2587440,
+      "text": "这类连接，根本不是顺着上下文最容易预测出来的下一个 token。"
+    },
+    {
+      "end_ms": 2597680,
+      "source_event_index": 555,
+      "start_ms": 2592800,
+      "text": "所以情况很可能是：你盒子里确实关着一个极其聪明的智能，"
+    },
+    {
+      "end_ms": 2600800,
+      "source_event_index": 556,
+      "start_ms": 2597680,
+      "text": "只是我们和它互动的方式太别扭了。我很好奇的是："
+    },
+    {
+      "end_ms": 2608320,
+      "source_event_index": 557,
+      "start_ms": 2601680,
+      "text": "如果我们去质疑 token 生成的底层前提，能不能结出硕果？"
+    },
+    {
+      "end_ms": 2613440,
+      "source_event_index": 558,
+      "start_ms": 2610960,
+      "text": "我觉得这肯定不会简单到调一调 temperature 参数就能解决，"
+    },
+    {
+      "end_ms": 2620240,
+      "source_event_index": 559,
+      "start_ms": 2614480,
+      "text": "但有没有什么方法，在模型现有智能水平的基础上，找到"
+    },
+    {
+      "end_ms": 2626080,
+      "source_event_index": 560,
+      "start_ms": 2620240,
+      "text": "激发这些跨界连接的正确方式，从而解锁我们刚才看到的那些成果？"
+    },
+    {
+      "end_ms": 2630480,
+      "source_event_index": 561,
+      "start_ms": 2626080,
+      "text": "还是说，你其实只需要把智能水平再往上提一点，就能让它在预测层面"
+    },
+    {
+      "end_ms": 2635120,
+      "source_event_index": 562,
+      "start_ms": 2630480,
+      "text": "自然而然地预测出“此处应该划出一道通往另一个领域的闪电”？"
+    },
+    {
+      "end_ms": 2644160,
+      "source_event_index": 563,
+      "start_ms": 2635120,
+      "text": "我觉得比起讨论架构甚至损失函数，从数据的角度去思考会更有成效。"
+    },
+    {
+      "end_ms": 2651200,
+      "source_event_index": 564,
+      "start_ms": 2646080,
+      "text": "我们现在也有用来生成文本的扩散模型，它们生成出来的内容"
+    },
+    {
+      "end_ms": 2654160,
+      "source_event_index": 565,
+      "start_ms": 2651200,
+      "text": "在特质上并没有发生翻天覆地的变化，只是目前探索得还没那么多而已。"
+    },
+    {
+      "end_ms": 2660640,
+      "source_event_index": 566,
+      "start_ms": 2654160,
+      "text": "我觉得更关键的问题在于：无论你用什么架构或损失函数，"
+    },
+    {
+      "end_ms": 2666960,
+      "source_event_index": 567,
+      "start_ms": 2660640,
+      "text": "你的训练数据究竟在激励模型产出什么？而且模型看起来确实正在这方面变强。"
+    },
+    {
+      "end_ms": 2672560,
+      "source_event_index": 568,
+      "start_ms": 2667680,
+      "text": "先别说数学了。虽然数学里确实有几个这类例子，但只要看看"
+    },
+    {
+      "end_ms": 2679920,
+      "source_event_index": 569,
+      "start_ms": 2672560,
+      "text": "它们为什么越来越擅长充当自主 Agent……它们身处一个这样的环境中："
+    },
+    {
+      "end_ms": 2684080,
+      "source_event_index": 570,
+      "start_ms": 2679920,
+      "text": "自回归地生成“让我退后一步，把整个代码库搜一遍”，"
+    },
+    {
+      "end_ms": 2690800,
+      "source_event_index": 571,
+      "start_ms": 2684080,
+      "text": "以及“让我退后一步，复盘一下自己错在哪里”这样的步骤，恰恰是最管用的策略。"
+    },
+    {
+      "end_ms": 2695600,
+      "source_event_index": 572,
+      "start_ms": 2690800,
+      "text": "我猜在科学进步或者数学领域发生的事情也是类似的："
+    },
+    {
+      "end_ms": 2702080,
+      "source_event_index": 573,
+      "start_ms": 2695600,
+      "text": "你有一批类似 FrontierMath 级别的前沿数学题，数学家们专门设计这些题，"
+    },
+    {
+      "end_ms": 2706000,
+      "source_event_index": 574,
+      "start_ms": 2702080,
+      "text": "就是因为它们需要把两个不同的领域连接起来。"
+    },
+    {
+      "end_ms": 2710880,
+      "source_event_index": 575,
+      "start_ms": 2707120,
+      "text": "我猜肯定还有各种巧妙的、半合成的方法，可以造出越来越难的"
+    },
+    {
+      "end_ms": 2714160,
+      "source_event_index": 576,
+      "start_ms": 2710880,
+      "text": "需要这种跨界连接的题目——比如，"
+    },
+    {
+      "end_ms": 2721200,
+      "source_event_index": 577,
+      "start_ms": 2714160,
+      "text": "刻意去掉某些已知假设，但仍要求 AI 得出答案——到了那一步，"
+    },
+    {
+      "end_ms": 2726080,
+      "source_event_index": 578,
+      "start_ms": 2721200,
+      "text": "损失函数具体长什么样其实就没那么重要了。真正核心的问题是，你能不能搭建出一个"
+    },
+    {
+      "end_ms": 2731200,
+      "source_event_index": 579,
+      "start_ms": 2726080,
+      "text": "激励这种能力的训练环境？听起来你完全应该能做到。"
+    },
+    {
+      "end_ms": 2736480,
+      "source_event_index": 580,
+      "start_ms": 2732000,
+      "text": "我当然说不好具体该怎么做才能彻底解锁这一切，"
+    },
+    {
+      "end_ms": 2740000,
+      "source_event_index": 581,
+      "start_ms": 2736480,
+      "text": "但要是做不到反倒挺让人意外的。你不觉得，如果未来三年里"
+    },
+    {
+      "end_ms": 2743120,
+      "source_event_index": 582,
+      "start_ms": 2740000,
+      "text": "没有涌现出大量这样的跨界灵感闪电，那反倒很令人意外吗？"
+    },
+    {
+      "end_ms": 2748960,
+      "source_event_index": 583,
+      "start_ms": 2743680,
+      "text": "我觉得有一点很值得深思。我们常常只盯着单个系统有多聪明，"
+    },
+    {
+      "end_ms": 2754160,
+      "source_event_index": 584,
+      "start_ms": 2748960,
+      "text": "却忽略了 AI 还拥有另一些优势，这些优势更多源于"
+    },
+    {
+      "end_ms": 2759040,
+      "source_event_index": 585,
+      "start_ms": 2754160,
+      "text": "它们身上的其他特质。在这个语境下，"
+    },
+    {
+      "end_ms": 2764160,
+      "source_event_index": 586,
+      "start_ms": 2759040,
+      "text": "关于它们最关键的一点在于：我们可以将它们并行化，并任意扩展规模。"
+    },
+    {
+      "end_ms": 2769680,
+      "source_event_index": 587,
+      "start_ms": 2764160,
+      "text": "无论它们处于什么能力水平，它都不是只有一个特立独行的天才"
+    },
+    {
+      "end_ms": 2773600,
+      "source_event_index": 588,
+      "start_ms": 2769680,
+      "text": "数学史上那种灵光乍现做出几个联系、随后却在决斗中丧命的天才。"
+    },
+    {
+      "end_ms": 2778320,
+      "source_event_index": 589,
+      "start_ms": 2773600,
+      "text": "而是把这条能力基准线普遍应用到所有在当前能力水平下"
+    },
+    {
+      "end_ms": 2782320,
+      "source_event_index": 590,
+      "start_ms": 2778320,
+      "text": "可以攻克的问题上。这是数字心智天生具备的众多优势之一，"
+    },
+    {
+      "end_ms": 2786720,
+      "source_event_index": 591,
+      "start_ms": 2782320,
+      "text": "而我们对这些优势思考得还远远不够。"
+    },
+    {
+      "end_ms": 2792000,
+      "source_event_index": 592,
+      "start_ms": 2786720,
+      "text": "另一些优势在于，它们可以把所有知识合并在一起——或者至少"
+    },
+    {
+      "end_ms": 2796800,
+      "source_event_index": 593,
+      "start_ms": 2792000,
+      "text": "未来会有实现这一点的技术——而且你可以复制出无数个"
+    },
+    {
+      "end_ms": 2800800,
+      "source_event_index": 594,
+      "start_ms": 2796800,
+      "text": "拥有完全相同知识水平的副本。这种并行化"
+    },
+    {
+      "end_ms": 2802800,
+      "source_event_index": 595,
+      "start_ms": 2800800,
+      "text": "是一个相当重要的特性。我很好奇你的预测。"
+    },
+    {
+      "end_ms": 2809920,
+      "source_event_index": 596,
+      "start_ms": 2803360,
+      "text": "即使它们不如人类数学家聪明，但仅仅出于公关原因，"
+    },
+    {
+      "end_ms": 2814000,
+      "source_event_index": 597,
+      "start_ms": 2809920,
+      "text": "AI公司就在这上面砸下了成百上千亿美元，这意味着"
+    },
+    {
+      "end_ms": 2819280,
+      "source_event_index": 598,
+      "start_ms": 2815360,
+      "text": "量变本身就会引发质变。这个方向看起来是对的。"
+    },
+    {
+      "end_ms": 2827520,
+      "source_event_index": 599,
+      "start_ms": 2820880,
+      "text": "如果我们回看蒙哥马利和戴森在普林斯顿高等研究院的那次交谈，那次交谈揭示了"
+    },
+    {
+      "end_ms": 2832240,
+      "source_event_index": 600,
+      "start_ms": 2827520,
+      "text": "黎曼猜想——或者说黎曼zeta函数零点——与随机矩阵之间的某种联系，"
+    },
+    {
+      "end_ms": 2836320,
+      "source_event_index": 601,
+      "start_ms": 2832240,
+      "text": "这种事情感觉就像是可以尝试自动化的。"
+    },
+    {
+      "end_ms": 2840320,
+      "source_event_index": 602,
+      "start_ms": 2836320,
+      "text": "你可以让不同的智能体分别代表各个领域的专业知识。"
+    },
+    {
+      "end_ms": 2844400,
+      "source_event_index": 603,
+      "start_ms": 2841680,
+      "text": "我们都知道，一个研究所比单个人更聪明。"
+    },
+    {
+      "end_ms": 2850400,
+      "source_event_index": 604,
+      "start_ms": 2844960,
+      "text": "把所有人聚集在同一个地理位置的原因，就是希望促成那些"
+    },
+    {
+      "end_ms": 2854080,
+      "source_event_index": 605,
+      "start_ms": 2850400,
+      "text": "不期而遇的灵感碰撞。那么，在智能体之间人为设计出"
+    },
+    {
+      "end_ms": 2857280,
+      "source_event_index": 606,
+      "start_ms": 2854080,
+      "text": "这种碰撞会是什么样子呢？这很有意思，因为你"
+    },
+    {
+      "end_ms": 2861360,
+      "source_event_index": 607,
+      "start_ms": 2857280,
+      "text": "指出可以把所有知识汇集起来，但我其实很想知道，其中一个优势会不会恰恰是"
+    },
+    {
+      "end_ms": 2867440,
+      "source_event_index": 608,
+      "start_ms": 2861360,
+      "text": "反其道而行之。有时候AI之所以失败，"
+    },
+    {
+      "end_ms": 2870320,
+      "source_event_index": 609,
+      "start_ms": 2867440,
+      "text": "是因为它陷入了一条糟糕的思维链，而且很难从中跳出来。"
+    },
+    {
+      "end_ms": 2874880,
+      "source_event_index": 610,
+      "start_ms": 2871280,
+      "text": "所以你会说：“我还是重头再来吧。”人类也是如此。有时候你"
+    },
+    {
+      "end_ms": 2879840,
+      "source_event_index": 611,
+      "start_ms": 2874880,
+      "text": "一开始就按某种固定思路去想问题，而真正需要做的只是退后一步。"
+    },
+    {
+      "end_ms": 2884880,
+      "source_event_index": 612,
+      "start_ms": 2882000,
+      "text": "有很多故事讲到，人们花很长时间试图证明某个命题，"
+    },
+    {
+      "end_ms": 2888560,
+      "source_event_index": 613,
+      "start_ms": 2884880,
+      "text": "结果在某个时刻他们说：“等一下，如果我试着证明它是不可能的，"
+    },
+    {
+      "end_ms": 2892240,
+      "source_event_index": 614,
+      "start_ms": 2888560,
+      "text": "或者证明它的反面会怎么样？”清空自己的上下文，"
+    },
+    {
+      "end_ms": 2896240,
+      "source_event_index": 615,
+      "start_ms": 2892240,
+      "text": "带着全新的头脑重新切入……你可以想象把这种做法系统化，或者让多个不同的"
+    },
+    {
+      "end_ms": 2900880,
+      "source_event_index": 616,
+      "start_ms": 2896240,
+      "text": "智能体刻意接收不同的上下文片段，然后去对比和对照。"
+    },
+    {
+      "end_ms": 2904560,
+      "source_event_index": 617,
+      "start_ms": 2901440,
+      "text": "我们对自己的上下文可做不到这种程度的操控。"
+    },
+    {
+      "end_ms": 2912080,
+      "source_event_index": 618,
+      "start_ms": 2906400,
+      "text": "在这个AI与数学的系列视频中，我们做的第一期会讲到AI攻克IMO的那件事。"
+    },
+    {
+      "end_ms": 2916240,
+      "source_event_index": 619,
+      "start_ms": 2912080,
+      "text": "我想重点讲一道它们没做出来的IMO题目，其实很多"
+    },
+    {
+      "end_ms": 2919360,
+      "source_event_index": 620,
+      "start_ms": 2916240,
+      "text": "非常聪明的学生也没做出来。陶哲轩也没做出来。"
+    },
+    {
+      "end_ms": 2927120,
+      "source_event_index": 621,
+      "start_ms": 2923760,
+      "text": "大家对这道题气坏了，都管它叫“恶搞题”。"
+    },
+    {
+      "end_ms": 2931680,
+      "source_event_index": 622,
+      "start_ms": 2927120,
+      "text": "我几乎不想剧透，因为我想把这期视频构思成把观众"
+    },
+    {
+      "end_ms": 2936960,
+      "source_event_index": 623,
+      "start_ms": 2931680,
+      "text": "一步步带进坑里，不让他们提前知道它其实有一个极其简单的解法。"
+    },
+    {
+      "end_ms": 2941600,
+      "source_event_index": 624,
+      "start_ms": 2936960,
+      "text": "你真的能切身体会到学生在考场上解这道题是什么感受。"
+    },
+    {
+      "end_ms": 2945280,
+      "source_event_index": 625,
+      "start_ms": 2941600,
+      "text": "基本上，基于这是一道国际数学奥林匹克竞赛题的语境，"
+    },
+    {
+      "end_ms": 2950240,
+      "source_event_index": 626,
+      "start_ms": 2945280,
+      "text": "存在一条非常优雅的思路，会让你深信不疑那就是正解的方向。"
+    },
+    {
+      "end_ms": 2955600,
+      "source_event_index": 627,
+      "start_ms": 2951440,
+      "text": "那种解法的特质极其诱人，但你很难证明它是最优的。"
+    },
+    {
+      "end_ms": 2957840,
+      "source_event_index": 628,
+      "start_ms": 2955600,
+      "text": "原因在于它根本不是最优的。其实有一个近乎无脑的"
+    },
+    {
+      "end_ms": 2961680,
+      "source_event_index": 629,
+      "start_ms": 2957840,
+      "text": "解法才是最佳答案。这件事和整个"
+    },
+    {
+      "end_ms": 2967680,
+      "source_event_index": 630,
+      "start_ms": 2961680,
+      "text": "AI故事的关联在于，对人类来说，解出这道题需要跳出你的上下文。"
+    },
+    {
+      "end_ms": 2970960,
+      "source_event_index": 631,
+      "start_ms": 2967680,
+      "text": "跳出你正在考IMO的语境，跳出你一直以来接受的"
+    },
+    {
+      "end_ms": 2976960,
+      "source_event_index": 632,
+      "start_ms": 2970960,
+      "text": "竞赛数学解题训练的思维定式。如果你只是把它当成一道"
+    },
+    {
+      "end_ms": 2980320,
+      "source_event_index": 633,
+      "start_ms": 2976960,
+      "text": "在街上随便找个人来做的脑筋急转弯，他们反而很可能会答得不错。"
+    },
+    {
+      "end_ms": 2990240,
+      "source_event_index": 634,
+      "start_ms": 2980320,
+      "text": "人类在其他领域做研究时，有时也需要这种能力，就是能够刷新自己的"
+    },
+    {
+      "end_ms": 2995120,
+      "source_event_index": 635,
+      "start_ms": 2990240,
+      "text": "思维，从完全不同的角度切入。在数字心智拥有的所有优势中，"
+    },
+    {
+      "end_ms": 3000640,
+      "source_event_index": 636,
+      "start_ms": 2995120,
+      "text": "这或许正是其中之一：一种更系统化的刷新思维的方法。"
+    },
+    {
+      "end_ms": 3005920,
+      "source_event_index": 637,
+      "start_ms": 3002640,
+      "text": "同时派出两个智能体，一个试图证明它，一个试图证伪它；一个用"
+    },
+    {
+      "end_ms": 3010240,
+      "source_event_index": 638,
+      "start_ms": 3005920,
+      "text": "这种方法试，一个用另一种方法试。刻意给它们不同的上下文。"
+    },
+    {
+      "end_ms": 3013680,
+      "source_event_index": 639,
+      "start_ms": 3010240,
+      "text": "我很好奇，如果三年后我们再进行这场对话，"
+    },
+    {
+      "end_ms": 3018160,
+      "source_event_index": 640,
+      "start_ms": 3013680,
+      "text": "那些登上头条的重大成果中，有多少在本质上是靠"
+    },
+    {
+      "end_ms": 3023440,
+      "source_event_index": 641,
+      "start_ms": 3019200,
+      "text": "擦除先前的上下文、尝试各种不同思路得来的，而不是靠合并"
+    },
+    {
+      "end_ms": 3027760,
+      "source_event_index": 642,
+      "start_ms": 3023440,
+      "text": "一堆不同智能体的结果得来的。这非常有意思，因为大家对AI"
+    },
+    {
+      "end_ms": 3032400,
+      "source_event_index": 643,
+      "start_ms": 3027760,
+      "text": "一个普遍的担忧是“熵坍缩”，也就是它们思考方式都千篇一律，"
+    },
+    {
+      "end_ms": 3035440,
+      "source_event_index": 644,
+      "start_ms": 3032400,
+      "text": "因为它们的训练方式都很相似。这也是它们不擅长写作的原因。"
+    },
+    {
+      "end_ms": 3040240,
+      "source_event_index": 645,
+      "start_ms": 3035440,
+      "text": "它们总是沿着同样的路径走，有着相似的说话模式等等。"
+    },
+    {
+      "end_ms": 3048480,
+      "source_event_index": 646,
+      "start_ms": 3040240,
+      "text": "但也许AI的关键优势在于你可以系统化地……听起来"
+    },
+    {
+      "end_ms": 3053680,
+      "source_event_index": 647,
+      "start_ms": 3048480,
+      "text": "单位距离问题猜想之所以花了这么久才被证伪，原因之一就是大家都默认"
+    },
+    {
+      "end_ms": 3057520,
+      "source_event_index": 648,
+      "start_ms": 3053680,
+      "text": "这个猜想是真的，所以大多在想办法去证明它。"
+    },
+    {
+      "end_ms": 3066160,
+      "source_event_index": 649,
+      "start_ms": 3058320,
+      "text": "也许AI拥有的关键优势之一，就是通过系统化地"
+    },
+    {
+      "end_ms": 3071840,
+      "source_event_index": 650,
+      "start_ms": 3066880,
+      "text": "同时尝试任何给定命题的否定面和正面证明来增加熵，"
+    },
+    {
+      "end_ms": 3076480,
+      "source_event_index": 651,
+      "start_ms": 3071840,
+      "text": "或者能够系统化地赋予不同智能体不同的思维偏向。"
+    },
+    {
+      "end_ms": 3080960,
+      "source_event_index": 652,
+      "start_ms": 3077200,
+      "text": "在人类科学史上，似乎有一件很重要的事：爱因斯坦深受"
+    },
+    {
+      "end_ms": 3086080,
+      "source_event_index": 653,
+      "start_ms": 3080960,
+      "text": "这样一种偏向的驱动，即物理规律在不同参考系下应该看起来是一样的。"
+    },
+    {
+      "end_ms": 3090000,
+      "source_event_index": 654,
+      "start_ms": 3086080,
+      "text": "他还有其他许多类似的直觉偏向，但那一条对他的思想形成起到了决定性作用。"
+    },
+    {
+      "end_ms": 3094000,
+      "source_event_index": 655,
+      "start_ms": 3090000,
+      "text": "你可以系统化地遍历一大堆启发式策略，看看哪些"
+    },
+    {
+      "end_ms": 3096240,
+      "source_event_index": 656,
+      "start_ms": 3094000,
+      "text": "在特定问题上能产出成果。"
+    },
+    {
+      "end_ms": 3103280,
+      "source_event_index": 657,
+      "start_ms": 3096800,
+      "text": "所以你是建议在提示词层面系统化地增加熵，"
+    },
+    {
+      "end_ms": 3107760,
+      "source_event_index": 658,
+      "start_ms": 3103280,
+      "text": "尽管在自回归层面存在着不可避免的坍缩？"
+    },
+    {
+      "end_ms": 3113360,
+      "source_event_index": 659,
+      "start_ms": 3109200,
+      "text": "爱因斯坦是个很有意思的例子，因为他有万物相对的思维偏向，"
+    },
+    {
+      "end_ms": 3115920,
+      "source_event_index": 660,
+      "start_ms": 3113360,
+      "text": "同时他也有“上帝不掷骰子”的偏见。"
+    },
+    {
+      "end_ms": 3121360,
+      "source_event_index": 661,
+      "start_ms": 3117440,
+      "text": "你得确保别不小心让你所有的LLM都变成爱因斯坦，因为那样你"
+    },
+    {
+      "end_ms": 3125360,
+      "source_event_index": 662,
+      "start_ms": 3121360,
+      "text": "可能会阻碍量子力学的进展。这恰恰说明，科学界并不存在"
+    },
+    {
+      "end_ms": 3128960,
+      "source_event_index": 663,
+      "start_ms": 3125360,
+      "text": "唯一正确的启发式方法。你只需要多个独立的"
+    },
+    {
+      "end_ms": 3133520,
+      "source_event_index": 664,
+      "start_ms": 3128960,
+      "text": "研究纲领，各自带着自己的启发式策略。这听起来很像传统软件工程的做法。"
+    },
+    {
+      "end_ms": 3135760,
+      "source_event_index": 665,
+      "start_ms": 3133520,
+      "text": "只要你能用某种方式把这些描述出来。"
+    },
+    {
+      "end_ms": 3138880,
+      "source_event_index": 666,
+      "start_ms": 3135760,
+      "text": "你可以用传统软件来放大这种熵。"
+    },
+    {
+      "end_ms": 3146080,
+      "source_event_index": 667,
+      "start_ms": 3139920,
+      "text": "如果你能为想要提示的不同思维方式建立一套清晰的分类体系，"
+    },
+    {
+      "end_ms": 3151600,
+      "source_event_index": 668,
+      "start_ms": 3146080,
+      "text": "你就可以遍历整个分类体系，然后让每个个体各自去执行它的任务。"
+    },
+    {
+      "end_ms": 3158240,
+      "source_event_index": 669,
+      "start_ms": 3153360,
+      "text": "这里存在一个设计上的问题：你究竟该如何准确描述这些不同的方法。"
+    },
+    {
+      "end_ms": 3160640,
+      "source_event_index": 670,
+      "start_ms": 3158240,
+      "text": "简单的是：你是要证明它还是证伪它？"
+    },
+    {
+      "end_ms": 3164240,
+      "source_event_index": 671,
+      "start_ms": 3160640,
+      "text": "更难的是：要证明这个命题，所有可能的策略有哪些，"
+    },
+    {
+      "end_ms": 3170240,
+      "source_event_index": 672,
+      "start_ms": 3164240,
+      "text": "并确保你以足够的广度去探索它们。"
+    },
+    {
+      "end_ms": 3173520,
+      "source_event_index": 673,
+      "start_ms": 3170240,
+      "text": "我觉得人们还没有充分意识到，当你给这些模型配上一个像Cursor这样的好框架时，"
+    },
+    {
+      "end_ms": 3177760,
+      "source_event_index": 674,
+      "start_ms": 3173520,
+      "text": "它们能直接帮你搞定多少事情。"
+    },
+    {
+      "end_ms": 3182480,
+      "source_event_index": 675,
+      "start_ms": 3177760,
+      "text": "举个例子，我开始把我的播客节目发布到B站，希望能吸引日益增长的中国"
+    },
+    {
+      "end_ms": 3186800,
+      "source_event_index": 676,
+      "start_ms": 3182480,
+      "text": "观众——但我上传到那里的所有视频都需要把赞助广告片段剪掉。"
+    },
+    {
+      "end_ms": 3190400,
+      "source_event_index": 677,
+      "start_ms": 3186800,
+      "text": "通常这意味着我要让剪辑师回头翻遍所有旧"
+    },
+    {
+      "end_ms": 3195440,
+      "source_event_index": 678,
+      "start_ms": 3190400,
+      "text": "节目，剪掉广告，再全部重新导出。但现在，大概只花我"
+    },
+    {
+      "end_ms": 3199920,
+      "source_event_index": 679,
+      "start_ms": 3195440,
+      "text": "给他们发一条Slack消息的时间，我直接让Cursor去做就行了，省了他们不少事。而且"
+    },
+    {
+      "end_ms": 3205840,
+      "source_event_index": 680,
+      "start_ms": 3199920,
+      "text": "在做播客调研时，我有一个专门的代码仓库，里面放了我为筹备最近几期节目"
+    },
+    {
+      "end_ms": 3209760,
+      "source_event_index": 681,
+      "start_ms": 3205840,
+      "text": "用到的每一本书和每一篇论文。我可以直接把所有资料都扔进去，"
+    },
+    {
+      "end_ms": 3214560,
+      "source_event_index": 682,
+      "start_ms": 3209760,
+      "text": "因为Cursor的运行框架非常擅长帮模型精准找出该提取什么内容——"
+    },
+    {
+      "end_ms": 3220240,
+      "source_event_index": 683,
+      "start_ms": 3214560,
+      "text": "无论是从我的仓库里还是从网上——来回答我调研时遇到的问题。"
+    },
+    {
+      "end_ms": 3224160,
+      "source_event_index": 684,
+      "start_ms": 3220240,
+      "text": "所以无论你现在正在忙什么项目，不妨试着把Cursor用上去。"
+    },
+    {
+      "end_ms": 3230880,
+      "source_event_index": 685,
+      "start_ms": 3224160,
+      "text": "访问 cursor.com/dwarkesh 即可开始使用。很明显，AI在数学领域的进展"
+    },
+    {
+      "end_ms": 3233920,
+      "source_event_index": 686,
+      "start_ms": 3230880,
+      "text": "比其他任何领域都要快得多，人们通常把这一领域的"
+    },
+    {
+      "end_ms": 3239280,
+      "source_event_index": 687,
+      "start_ms": 3233920,
+      "text": "可验证性视为主要原因。我认为这是两个重要原因之一，"
+    },
+    {
+      "end_ms": 3245120,
+      "source_event_index": 688,
+      "start_ms": 3239280,
+      "text": "但人们其实忽略了另一个原因。我不在实验室内部，所以我并不知道"
+    },
+    {
+      "end_ms": 3252240,
+      "source_event_index": 689,
+      "start_ms": 3245120,
+      "text": "里面到底发生了什么。这完全是一个外行的朴素理论。"
+    },
+    {
+      "end_ms": 3256240,
+      "source_event_index": 690,
+      "start_ms": 3252240,
+      "text": "顺着“为什么AI在数学上进展如此之快”这个问题，我想引申出一个相关问题："
+    },
+    {
+      "end_ms": 3261040,
+      "source_event_index": 691,
+      "start_ms": 3256240,
+      "text": "为什么它在操作电脑（computer use）上进展这么慢？电脑也是高度可验证的啊。"
+    },
+    {
+      "end_ms": 3265680,
+      "source_event_index": 692,
+      "start_ms": 3261600,
+      "text": "我的Etsy包裹到了吗？我的活动预订好了吗？这些"
+    },
+    {
+      "end_ms": 3271120,
+      "source_event_index": 693,
+      "start_ms": 3265680,
+      "text": "都是极其容易验证的事情。操作电脑所缺乏的是“可刷性”。"
+    },
+    {
+      "end_ms": 3277680,
+      "source_event_index": 694,
+      "start_ms": 3272000,
+      "text": "因为网站都有反机器人检测——而且并行运行推演需要消耗巨大的算力——"
+    },
+    {
+      "end_ms": 3283920,
+      "source_event_index": 695,
+      "start_ms": 3277680,
+      "text": "你很难在亚马逊上同时并行跑一千次相同的结账流程。"
+    },
+    {
+      "end_ms": 3290400,
+      "source_event_index": 696,
+      "start_ms": 3284480,
+      "text": "安迪·贾西会把你封掉的。他亲自出手。他会按下那个"
+    },
+    {
+      "end_ms": 3294400,
+      "source_event_index": 697,
+      "start_ms": 3290400,
+      "text": "把Dwarkesh打上红叉的按钮。没错。你也可以试着"
+    },
+    {
+      "end_ms": 3298880,
+      "source_event_index": 698,
+      "start_ms": 3294400,
+      "text": "给每个网站都建一个克隆副本，但这太耗费人力了，会拖慢你的进度。"
+    },
+    {
+      "end_ms": 3303840,
+      "source_event_index": 699,
+      "start_ms": 3299920,
+      "text": "你目前之所以需要跑这么多并行推演才能用深度学习学会一项技能，"
+    },
+    {
+      "end_ms": 3308000,
+      "source_event_index": 700,
+      "start_ms": 3304480,
+      "text": "是因为我们还没有解决样本效率问题。"
+    },
+    {
+      "end_ms": 3310551,
+      "source_event_index": 701,
+      "start_ms": 3308000,
+      "text": "就像卡帕西说的，像用吸管吸取监督信号一样？"
+    },
+    {
+      "end_ms": 3313600,
+      "source_event_index": 702,
+      "start_ms": 3310551,
+      "text": "完全正确。当然人们正在研究各种不同的技术，但从根本上说，"
+    },
+    {
+      "end_ms": 3321920,
+      "source_event_index": 703,
+      "start_ms": 3313600,
+      "text": "我们训练AI的方式存在这个巨大的瓶颈。在代码领域，你可以把代码库"
+    },
+    {
+      "end_ms": 3328400,
+      "source_event_index": 704,
+      "start_ms": 3321920,
+      "text": "在某个进度节点容器化，然后瞬间启动几百个并行容器，说："
+    },
+    {
+      "end_ms": 3331520,
+      "source_event_index": 705,
+      "start_ms": 3328400,
+      "text": "“试着实现这个功能。”而且这一切是完全确定性的。"
+    },
+    {
+      "end_ms": 3335360,
+      "source_event_index": 706,
+      "start_ms": 3331520,
+      "text": "正因为它是确定性的，你就能解决信用分配问题，因为你知道"
+    },
+    {
+      "end_ms": 3339680,
+      "source_event_index": 707,
+      "start_ms": 3335360,
+      "text": "不管是什么导致这次推演成功而那次失败，两者之间的代码差异（diff）就是起作用的关键。"
+    },
+    {
+      "end_ms": 3346000,
+      "source_event_index": 708,
+      "start_ms": 3341440,
+      "text": "如果你的各种场景是从不同的起点出发的，这个信用分配"
+    },
+    {
+      "end_ms": 3350000,
+      "source_event_index": 709,
+      "start_ms": 3346000,
+      "text": "问题就会变得难解得多。现实世界中的大多数事情"
+    },
+    {
+      "end_ms": 3355360,
+      "source_event_index": 710,
+      "start_ms": 3350000,
+      "text": "都很难用同样的方式容器化。编程和数学是这个规律的例外。"
+    },
+    {
+      "end_ms": 3358160,
+      "source_event_index": 711,
+      "start_ms": 3355360,
+      "text": "但如果你是想弄明白如何创办一家成功的企业，或者如何"
+    },
+    {
+      "end_ms": 3363520,
+      "source_event_index": 712,
+      "start_ms": 3358160,
+      "text": "在金融市场上交易一天并赚到钱，你必须与现实世界打交道，"
+    },
+    {
+      "end_ms": 3368720,
+      "source_event_index": 713,
+      "start_ms": 3363520,
+      "text": "而且情况每天都在变，这意味着你无法反复重放、"
+    },
+    {
+      "end_ms": 3372800,
+      "source_event_index": 714,
+      "start_ms": 3368720,
+      "text": "靠刷模拟器来积累经验。数学当然是个例外，"
+    },
+    {
+      "end_ms": 3380720,
+      "source_event_index": 715,
+      "start_ms": 3372800,
+      "text": "我觉得这是推动数学以及编程领域快速进步的一个重要驱动力。"
+    },
+    {
+      "end_ms": 3383920,
+      "source_event_index": 716,
+      "start_ms": 3380720,
+      "text": "光有可验证性还不够，它还必须具备可刷性。"
+    },
+    {
+      "end_ms": 3389200,
+      "source_event_index": 717,
+      "start_ms": 3383920,
+      "text": "人们指出的AI进展迅速的第三个原因，是他们把大量注意力放在了"
+    },
+    {
+      "end_ms": 3391840,
+      "source_event_index": 718,
+      "start_ms": 3389200,
+      "text": "Lean和形式化验证上。再说一次，我完全"
+    },
+    {
+      "end_ms": 3395120,
+      "source_event_index": 719,
+      "start_ms": 3391840,
+      "text": "不知道实验室内部在干什么。但我觉得Lean对于目前AI的进展水平来说，"
+    },
+    {
+      "end_ms": 3402000,
+      "source_event_index": 720,
+      "start_ms": 3395120,
+      "text": "其实并没有那么重要。为什么AI能够证伪关于"
+    },
+    {
+      "end_ms": 3404640,
+      "source_event_index": 721,
+      "start_ms": 3402000,
+      "text": "单位距离问题的猜想？他们公开了思维链，或者至少是"
+    },
+    {
+      "end_ms": 3410000,
+      "source_event_index": 722,
+      "start_ms": 3406400,
+      "text": "改写后的思维链。里面根本没有用到任何Lean。"
+    },
+    {
+      "end_ms": 3415200,
+      "source_event_index": 723,
+      "start_ms": 3410000,
+      "text": "我认为Lean所提供的基于过程的监督——即你知道每一步都是正确的——"
+    },
+    {
+      "end_ms": 3419440,
+      "source_event_index": 724,
+      "start_ms": 3415200,
+      "text": "似乎不如直接拥有一个可验证、可反复刷的最终结果来得重要。"
+    },
+    {
+      "end_ms": 3424400,
+      "source_event_index": 725,
+      "start_ms": 3419440,
+      "text": "“可刷性更重要”这是一个很有意思的观点。"
+    },
+    {
+      "end_ms": 3429760,
+      "source_event_index": 726,
+      "start_ms": 3426160,
+      "text": "凭直觉你可能会觉得，Lean为数学提供了一种独一无二的东西，"
+    },
+    {
+      "end_ms": 3434560,
+      "source_event_index": 727,
+      "start_ms": 3429760,
+      "text": "因为你能检验它到底能不能证出来。你有一套传统软件可以明确告诉你"
+    },
+    {
+      "end_ms": 3439040,
+      "source_event_index": 728,
+      "start_ms": 3434560,
+      "text": "对还是错，然后你用它作为你的可验证奖励（VR）。能够印证你"
+    },
+    {
+      "end_ms": 3442880,
+      "source_event_index": 729,
+      "start_ms": 3439040,
+      "text": "这一观点的，正是早期的尝试。我再绕回IMO的例子。"
+    },
+    {
+      "end_ms": 3446240,
+      "source_event_index": 730,
+      "start_ms": 3442880,
+      "text": "一开始，DeepMind基本就是这么干的。所有东西都用Lean写，结果到了第二年，"
+    },
+    {
+      "end_ms": 3449520,
+      "source_event_index": 731,
+      "start_ms": 3446240,
+      "text": "就全变成自然语言了。所以如你所说，它并不是必需的。"
+    },
+    {
+      "end_ms": 3456640,
+      "source_event_index": 732,
+      "start_ms": 3449520,
+      "text": "不过我确实认为形式化领域还有一个尚未被充分发掘的好处，"
+    },
+    {
+      "end_ms": 3463680,
+      "source_event_index": 733,
+      "start_ms": 3456640,
+      "text": "那就是在目前阶段，你仍然需要人类去审阅单位距离猜想的那个反例，"
+    },
+    {
+      "end_ms": 3468400,
+      "source_event_index": 734,
+      "start_ms": 3463680,
+      "text": "然后说：“看起来没问题。”这其实给系统能够无休止探索的程度"
+    },
+    {
+      "end_ms": 3473680,
+      "source_event_index": 735,
+      "start_ms": 3468400,
+      "text": "设下了一定的上限。如果你看看AlphaGo或AlphaZero这类"
+    },
+    {
+      "end_ms": 3478800,
+      "source_event_index": 736,
+      "start_ms": 3473680,
+      "text": "系统，它们沉浸在自己的宇宙里疯狂下围棋、自我探索，"
+    },
+    {
+      "end_ms": 3483360,
+      "source_event_index": 737,
+      "start_ms": 3480000,
+      "text": "甚至可能完全偏离人类需要关注的轨道，但它们依然"
+    },
+    {
+      "end_ms": 3489680,
+      "source_event_index": 738,
+      "start_ms": 3483360,
+      "text": "拥有自动化的可验证奖励。这不仅仅意味着你可以在上面做强化学习，"
+    },
+    {
+      "end_ms": 3493120,
+      "source_event_index": 739,
+      "start_ms": 3489680,
+      "text": "更意味着你基本上永远不需要中途去查看，只需要不断往里"
+    },
+    {
+      "end_ms": 3498320,
+      "source_event_index": 740,
+      "start_ms": 3493120,
+      "text": "砸算力，让它们去探索围棋的宇宙就行了。接下来值得关注的一点是——也许这最终"
+    },
+    {
+      "end_ms": 3505600,
+      "source_event_index": 741,
+      "start_ms": 3498320,
+      "text": "不会成真，但现在下结论还为时过早——有了Lean之后，"
+    },
+    {
+      "end_ms": 3511120,
+      "source_event_index": 742,
+      "start_ms": 3505600,
+      "text": "你可以想象运行一个几乎永不停歇的程序，"
+    },
+    {
+      "end_ms": 3515440,
+      "source_event_index": 743,
+      "start_ms": 3511120,
+      "text": "持续不断地尝试扩展Mathlib。Mathlib是一个GitHub仓库，"
+    },
+    {
+      "end_ms": 3519920,
+      "source_event_index": 744,
+      "start_ms": 3515440,
+      "text": "基本上就是用代码写成的全部数学。当然离“全部数学”还差得远，但他们"
+    },
+    {
+      "end_ms": 3521920,
+      "source_event_index": 745,
+      "start_ms": 3519920,
+      "text": "的愿景就是囊括所有数学。它是用代码写成的，"
+    },
+    {
+      "end_ms": 3525920,
+      "source_event_index": 746,
+      "start_ms": 3521920,
+      "text": "你可以直接问：“这个证明对吗？”手写这些证明极其耗费人力，"
+    },
+    {
+      "end_ms": 3531760,
+      "source_event_index": 747,
+      "start_ms": 3525920,
+      "text": "围绕它甚至形成了一整个细分社区。但你可以想象有一个AI，"
+    },
+    {
+      "end_ms": 3535840,
+      "source_event_index": 748,
+      "start_ms": 3531760,
+      "text": "你对它说：“你就一直试着扩展Mathlib吧。”也许是建一个分支，免得把原仓库弄得"
+    },
+    {
+      "end_ms": 3541040,
+      "source_event_index": 749,
+      "start_ms": 3536800,
+      "text": "满是垃圾，因为人类对于主仓库里该收什么内容还是有品味要求的。"
+    },
+    {
+      "end_ms": 3545760,
+      "source_event_index": 750,
+      "start_ms": 3541040,
+      "text": "于是你有了一个纯AI驱动的Mathlib分支，它就这么一直跑下去，永不停止。"
+    },
+    {
+      "end_ms": 3549920,
+      "source_event_index": 751,
+      "start_ms": 3545760,
+      "text": "它不需要任何人去监督检查，可以一直向前推进。"
+    },
+    {
+      "end_ms": 3552880,
+      "source_event_index": 752,
+      "start_ms": 3549920,
+      "text": "它可能会提出自己的猜想，可能会创立自己的"
+    },
+    {
+      "end_ms": 3555840,
+      "source_event_index": 753,
+      "start_ms": 3552880,
+      "text": "理论和不同的定义。也许其中很多都没什么用，但它"
+    },
+    {
+      "end_ms": 3560320,
+      "source_event_index": 754,
+      "start_ms": 3555840,
+      "text": "就拥有了这样一棵可以无限生长的大树。这是数学独有的特质，"
+    },
+    {
+      "end_ms": 3566560,
+      "source_event_index": 755,
+      "start_ms": 3560320,
+      "text": "其他任何领域都没有：你可以按下开始键，不断往里砸算力，十年不看它，"
+    },
+    {
+      "end_ms": 3570400,
+      "source_event_index": 756,
+      "start_ms": 3566560,
+      "text": "然后回来问：“你都做出了些什么？”里面肯定会有些东西的。"
+    },
+    {
+      "end_ms": 3573360,
+      "source_event_index": 757,
+      "start_ms": 3570400,
+      "text": "接下来才是一个问题：它到底有没有用？你怎么把有用的筛出来？"
+    },
+    {
+      "end_ms": 3577360,
+      "source_event_index": 758,
+      "start_ms": 3573360,
+      "text": "能够做到这件事本身就已经很有意思了。如果这十年里连一点"
+    },
+    {
+      "end_ms": 3580960,
+      "source_event_index": 759,
+      "start_ms": 3577360,
+      "text": "有价值的数学洞见都没产生，那反而会让人非常惊讶。"
+    },
+    {
+      "end_ms": 3588320,
+      "source_event_index": 760,
+      "start_ms": 3584720,
+      "text": "在这件事里，Lean在两个不同的层面上都很重要。"
+    },
+    {
+      "end_ms": 3594480,
+      "source_event_index": 761,
+      "start_ms": 3588320,
+      "text": "第一个层面是你可以彻底放手，连看都不用看，它依然能不断取得进展。"
+    },
+    {
+      "end_ms": 3596400,
+      "source_event_index": 762,
+      "start_ms": 3594480,
+      "text": "围棋可以做到这一点，但我觉得"
+    },
+    {
+      "end_ms": 3600400,
+      "source_event_index": 763,
+      "start_ms": 3596400,
+      "text": "自然语言数学做不到。这非常有意思。你有"
+    },
+    {
+      "end_ms": 3607440,
+      "source_event_index": 764,
+      "start_ms": 3600400,
+      "text": "看到卡帕西那个“自动化研究”（auto research）的想法吗？他写了这么一个Python文件，"
+    },
+    {
+      "end_ms": 3613360,
+      "source_event_index": 765,
+      "start_ms": 3607440,
+      "text": "用来做基础的LLM训练，然后建了一个仓库，让LLM智能体尝试去"
+    },
+    {
+      "end_ms": 3618320,
+      "source_event_index": 766,
+      "start_ms": 3613360,
+      "text": "修改这个文件，只要改完后能加快训练速通时间，这个改动就保留下来。"
+    },
+    {
+      "end_ms": 3622640,
+      "source_event_index": 767,
+      "start_ms": 3618320,
+      "text": "之前来做客讲解AlphaGo原理的Eric Jang，在尝试打造一个超强围棋机器人时"
+    },
+    {
+      "end_ms": 3629760,
+      "source_event_index": 768,
+      "start_ms": 3622640,
+      "text": "也做过类似的事。他有一些很有意思的观察：AI非常"
+    },
+    {
+      "end_ms": 3634880,
+      "source_event_index": 769,
+      "start_ms": 3629760,
+      "text": "擅长执行一个实验并顺着这条路往下走，但不擅长在"
+    },
+    {
+      "end_ms": 3641760,
+      "source_event_index": 770,
+      "start_ms": 3634880,
+      "text": "死胡同前及时止损，也不擅长高度并行地多线推进。不过，这以后可能会改变。"
+    },
+    {
+      "end_ms": 3644960,
+      "source_event_index": 771,
+      "start_ms": 3641760,
+      "text": "想想这件事推向极限会是什么样子，真的很有意思。"
+    },
+    {
+      "end_ms": 3649440,
+      "source_event_index": 772,
+      "start_ms": 3644960,
+      "text": "这从根本上来说正是人类数学研究体制的本质："
+    },
+    {
+      "end_ms": 3653920,
+      "source_event_index": 773,
+      "start_ms": 3650640,
+      "text": "以有趣且有用的方式不断扩展一座知识库。"
+    },
+    {
+      "end_ms": 3657120,
+      "source_event_index": 774,
+      "start_ms": 3654880,
+      "text": "在这种模式下，你没有任何基于结果的监督。"
+    },
+    {
+      "end_ms": 3659920,
+      "source_event_index": 775,
+      "start_ms": 3657120,
+      "text": "没有一个特定的最终结果供你去激励，但你有一个可靠的过程。"
+    },
+    {
+      "end_ms": 3664160,
+      "source_event_index": 776,
+      "start_ms": 3660560,
+      "text": "你知道每一步都是正确的，只是不知道它是否正朝着有趣的方向发展。"
+    },
+    {
+      "end_ms": 3667840,
+      "source_event_index": 777,
+      "start_ms": 3664960,
+      "text": "如果你真要这么做，你肯定不希望它彻底跑偏，只是在逻辑空间里"
+    },
+    {
+      "end_ms": 3671440,
+      "source_event_index": 778,
+      "start_ms": 3667840,
+      "text": "做随机漫步。你大概会需要某种监督模型，"
+    },
+    {
+      "end_ms": 3674240,
+      "source_event_index": 779,
+      "start_ms": 3671440,
+      "text": "来提供启发式判断，评估这些探索到底有没有用。"
+    },
+    {
+      "end_ms": 3681200,
+      "source_event_index": 780,
+      "start_ms": 3677360,
+      "text": "你也知道肯定有人正在研究这个。这属于那种“五年后”的话题，"
+    },
+    {
+      "end_ms": 3686080,
+      "source_event_index": 781,
+      "start_ms": 3681200,
+      "text": "我很想看看五年后的我们再来聊这件事会是什么光景。"
+    },
+    {
+      "end_ms": 3692000,
+      "source_event_index": 782,
+      "start_ms": 3686080,
+      "text": "也许这条路走不通，不过陶哲轩曾谈到过一个研究项目，"
+    },
+    {
+      "end_ms": 3696640,
+      "source_event_index": 783,
+      "start_ms": 3692000,
+      "text": "试图穷举搜索所有可能的代数结构空间。"
+    },
+    {
+      "end_ms": 3699360,
+      "source_event_index": 784,
+      "start_ms": 3696640,
+      "text": "你可以想象把不同的公理施加到代数系统上。"
+    },
+    {
+      "end_ms": 3705520,
+      "source_event_index": 785,
+      "start_ms": 3700000,
+      "text": "当初我们提出群论时，如果你不知道背后的动机，那套公理系统看起来就像一堆"
+    },
+    {
+      "end_ms": 3709520,
+      "source_event_index": 786,
+      "start_ms": 3705520,
+      "text": "随意的规则。那如果你把所有公理组合都试一遍会怎样？"
+    },
+    {
+      "end_ms": 3712160,
+      "source_event_index": 787,
+      "start_ms": 3709520,
+      "text": "它们当中会产生有用的东西吗？绝大多数公理组合"
+    },
+    {
+      "end_ms": 3715680,
+      "source_event_index": 788,
+      "start_ms": 3712160,
+      "text": "在某种意义上都是垃圾，最终都坍缩不出任何有意思的结果。"
+    },
+    {
+      "end_ms": 3720400,
+      "source_event_index": 789,
+      "start_ms": 3715680,
+      "text": "但时不时地，会出现一座孤岛——一种截然不同的公理"
+    },
+    {
+      "end_ms": 3725120,
+      "source_event_index": 790,
+      "start_ms": 3720400,
+      "text": "系统，至少从它能推导出的定理数量来看，显得非常丰富。"
+    },
+    {
+      "end_ms": 3729120,
+      "source_event_index": 791,
+      "start_ms": 3725120,
+      "text": "这正是你所能想象的自动定理证明器最拿手的活儿："
+    },
+    {
+      "end_ms": 3732240,
+      "source_event_index": 792,
+      "start_ms": 3729120,
+      "text": "去探索那个空间，看看其中哪一个能真正演化出有价值的东西。"
+    },
+    {
+      "end_ms": 3736480,
+      "source_event_index": 793,
+      "start_ms": 3733280,
+      "text": "也许其中某座孤岛最终真的能让你事后"
+    },
+    {
+      "end_ms": 3739920,
+      "source_event_index": 794,
+      "start_ms": 3736480,
+      "text": "赋予它动机，发现“原来它想刻画的就是这种结构”。"
+    },
+    {
+      "end_ms": 3743840,
+      "source_event_index": 795,
+      "start_ms": 3739920,
+      "text": "就像你可以想象，盯着群的公理看，一开始并不知道它关乎"
+    },
+    {
+      "end_ms": 3748640,
+      "source_event_index": 796,
+      "start_ms": 3743840,
+      "text": "对称性，但事后突然意识到它与研究对称性高度相关。"
+    },
+    {
+      "end_ms": 3753200,
+      "source_event_index": 797,
+      "start_ms": 3749440,
+      "text": "你可以想象出现类似味道的成果，只不过不再仅仅是探索可能的"
+    },
+    {
+      "end_ms": 3759280,
+      "source_event_index": 798,
+      "start_ms": 3753200,
+      "text": "代数系统，而是探索任意公理所能推出的一切可能逻辑后果。"
+    },
+    {
+      "end_ms": 3764320,
+      "source_event_index": 799,
+      "start_ms": 3759280,
+      "text": "关于“没有Lean是否也能提供基于过程的监督”这一点，"
+    },
+    {
+      "end_ms": 3771120,
+      "source_event_index": 800,
+      "start_ms": 3764320,
+      "text": "DeepSeek推出了他们的DeepSeek Math模型。他们发表了一篇关于训练方法的论文，"
+    },
+    {
+      "end_ms": 3774800,
+      "source_event_index": 801,
+      "start_ms": 3771120,
+      "text": "非常有意思。自然语言证明的问题在于，"
+    },
+    {
+      "end_ms": 3779440,
+      "source_event_index": 802,
+      "start_ms": 3774800,
+      "text": "你不知道它到底对不对。于是他们训练了一个验证器，而这个验证器又是由"
+    },
+    {
+      "end_ms": 3784720,
+      "source_event_index": 803,
+      "start_ms": 3779440,
+      "text": "一个元验证器训练出来的，用来确保在Art of Problem Solving题库上训练模型"
+    },
+    {
+      "end_ms": 3788160,
+      "source_event_index": 804,
+      "start_ms": 3784720,
+      "text": "解题的所有题目中，验证器都能给出高质量的反馈。"
+    },
+    {
+      "end_ms": 3794160,
+      "source_event_index": 805,
+      "start_ms": 3789040,
+      "text": "而且这招真的管用。很有意思的是，带有某种元验证机制的自然语言验证，"
+    },
+    {
+      "end_ms": 3799920,
+      "source_event_index": 806,
+      "start_ms": 3795200,
+      "text": "在目前已发表的文献中似乎是行得通的。在我们正在使用的"
+    },
+    {
+      "end_ms": 3803120,
+      "source_event_index": 807,
+      "start_ms": 3799920,
+      "text": "公开产品中似乎也同样有效。看看现在的编程智能体，"
+    },
+    {
+      "end_ms": 3807120,
+      "source_event_index": 808,
+      "start_ms": 3803760,
+      "text": "它们在编写整洁代码和重构代码方面正变得越来越出色。"
+    },
+    {
+      "end_ms": 3815280,
+      "source_event_index": 809,
+      "start_ms": 3808320,
+      "text": "我敢肯定背后有基于过程的“LLM作为评判者”（LLM-as-a-judge）系统在提供代码品味，评估“这种"
+    },
+    {
+      "end_ms": 3819360,
+      "source_event_index": 810,
+      "start_ms": 3815280,
+      "text": "函数写法干不干净？有没有重复的"
+    },
+    {
+      "end_ms": 3825760,
+      "source_event_index": 811,
+      "start_ms": 3819360,
+      "text": "同类模块化结构？”那这套方法在数学上应该也能行得通，对吧？"
+    },
+    {
+      "end_ms": 3832400,
+      "source_event_index": 812,
+      "start_ms": 3826720,
+      "text": "相比其他任何领域，数学似乎更有可能让你即使只用自然"
+    },
+    {
+      "end_ms": 3835840,
+      "source_event_index": 813,
+      "start_ms": 3832400,
+      "text": "语言工作，也能信任一个验证器。我们之前聊过"
+    },
+    {
+      "end_ms": 3840960,
+      "source_event_index": 814,
+      "start_ms": 3835840,
+      "text": "为什么AI不擅长写作。但它们似乎是很不错的评判者。"
+    },
+    {
+      "end_ms": 3843520,
+      "source_event_index": 815,
+      "start_ms": 3840960,
+      "text": "如果我给它们两篇学生写的文章，它们能够"
+    },
+    {
+      "end_ms": 3848480,
+      "source_event_index": 816,
+      "start_ms": 3843520,
+      "text": "判断哪一篇更准确、更有洞察力。那为什么不能直接用一个验证器来判断"
+    },
+    {
+      "end_ms": 3852400,
+      "source_event_index": 817,
+      "start_ms": 3848480,
+      "text": "“这篇文章写得好不好”呢？也许最终失败的原因在于，"
+    },
+    {
+      "end_ms": 3857920,
+      "source_event_index": 818,
+      "start_ms": 3852400,
+      "text": "即便它们擅长区分B级文章和A级文章，它们其实并不擅长"
+    },
+    {
+      "end_ms": 3862960,
+      "source_event_index": 819,
+      "start_ms": 3857920,
+      "text": "区分A级文章和那种你真正想读的文章——那种值得在"
+    },
+    {
+      "end_ms": 3867600,
+      "source_event_index": 820,
+      "start_ms": 3862960,
+      "text": "Substack上订阅追更、充满洞见的文章。它们最终反而会偏爱"
+    },
+    {
+      "end_ms": 3875280,
+      "source_event_index": 821,
+      "start_ms": 3868160,
+      "text": "缺乏洞见的平庸文章。而在数学方面，仅仅需要"
+    },
+    {
+      "end_ms": 3882240,
+      "source_event_index": 822,
+      "start_ms": 3875280,
+      "text": "判断一个证明是否正确这一步，天生就适合自动化验证器，哪怕是在自然语言里。"
+    },
+    {
+      "end_ms": 3888320,
+      "source_event_index": 823,
+      "start_ms": 3882240,
+      "text": "你大概依然能取得巨大的进展。但我还是喜欢Lean所构建的那棵逻辑之树，"
+    },
+    {
+      "end_ms": 3892880,
+      "source_event_index": 824,
+      "start_ms": 3888320,
+      "text": "原因就在于它可以彻底跳出常规。它不受人类以往"
+    },
+    {
+      "end_ms": 3899920,
+      "source_event_index": 825,
+      "start_ms": 3892880,
+      "text": "表述方式的束缚。大家总爱提AlphaGo的第37手。"
+    },
+    {
+      "end_ms": 3905120,
+      "source_event_index": 826,
+      "start_ms": 3900640,
+      "text": "究竟是什么让系统能够跳出既有的先验启发式规则？"
+    },
+    {
+      "end_ms": 3912240,
+      "source_event_index": 827,
+      "start_ms": 3905840,
+      "text": "在探索过程中与外界保持一定程度的隔绝，似乎是很有成效的，"
+    },
+    {
+      "end_ms": 3915920,
+      "source_event_index": 828,
+      "start_ms": 3912240,
+      "text": "它可以作为自然语言数学路线之外的互补研究方向。"
+    },
+    {
+      "end_ms": 3921440,
+      "source_event_index": 829,
+      "start_ms": 3917280,
+      "text": "Lean的另一层重要意义在于，假设你现在有了一套"
+    },
+    {
+      "end_ms": 3928080,
+      "source_event_index": 830,
+      "start_ms": 3921440,
+      "text": "纯自然语言的强化学习环境和纯自然语言的证明体系。"
+    },
+    {
+      "end_ms": 3934080,
+      "source_event_index": 831,
+      "start_ms": 3928720,
+      "text": "大家说：“放手去干吧，AI数学家们。”于是它们每天生成十篇论文。"
+    },
+    {
+      "end_ms": 3943120,
+      "source_event_index": 832,
+      "start_ms": 3938240,
+      "text": "只要这其中存在哪怕一点点错误率……亚历克斯·康托罗维奇（Alex Kontorovich）就谈到过这个问题。"
+    },
+    {
+      "end_ms": 3949760,
+      "source_event_index": 833,
+      "start_ms": 3943120,
+      "text": "作为一名数学家，这会让人无法忍受。每次你看到这样一篇论文，"
+    },
+    {
+      "end_ms": 3954160,
+      "source_event_index": 834,
+      "start_ms": 3949760,
+      "text": "你都不知道它值不值得花时间去读。哪怕100篇里有99篇是对的，我也"
+    },
+    {
+      "end_ms": 3959280,
+      "source_event_index": 835,
+      "start_ms": 3954160,
+      "text": "不知道它值不值得我投入精力，因为要找出那唯一一个错误极其耗时耗力。"
+    },
+    {
+      "end_ms": 3963280,
+      "source_event_index": 836,
+      "start_ms": 3959280,
+      "text": "把大把时间花在一篇实则是垃圾的论文上，那种挫败感太强了。"
+    },
+    {
+      "end_ms": 3967840,
+      "source_event_index": 837,
+      "start_ms": 3964400,
+      "text": "如果有一个工具能给你打上那个绿色对勾，告诉你："
+    },
+    {
+      "end_ms": 3971600,
+      "source_event_index": 838,
+      "start_ms": 3967840,
+      "text": "“哪怕这东西理解起来非常复杂，哪怕读起来非常痛苦，"
+    },
+    {
+      "end_ms": 3976080,
+      "source_event_index": 839,
+      "start_ms": 3971600,
+      "text": "但至少你能百分百确定它是正确的。”其他所有学科都会为了这个功能拼命。"
+    },
+    {
+      "end_ms": 3982720,
+      "source_event_index": 840,
+      "start_ms": 3976640,
+      "text": "而数学恰恰拥有它。如果模型还能把自己的自然语言证明转化为形式化代码，"
+    },
+    {
+      "end_ms": 3986000,
+      "source_event_index": 841,
+      "start_ms": 3982720,
+      "text": "那意义就太重大了。每个学科都会"
+    },
+    {
+      "end_ms": 3992240,
+      "source_event_index": 842,
+      "start_ms": 3986000,
+      "text": "梦寐以求这样的工具。所以我同意你的看法，把Lean当成推动数学整体进步的"
+    },
+    {
+      "end_ms": 4000880,
+      "source_event_index": 843,
+      "start_ms": 3992240,
+      "text": "可验证奖励（VR）环境，其重要性或许确实被高估了。"
+    },
+    {
+      "end_ms": 4003600,
+      "source_event_index": 844,
+      "start_ms": 4000880,
+      "text": "但我绝对不会把Lean排除在未来的图景之外。"
+    },
+    {
+      "end_ms": 4010000,
+      "source_event_index": 845,
+      "start_ms": 4004800,
+      "text": "我也很喜欢把扩展Mathlib当作一个隐喻，它预示着"
+    },
+    {
+      "end_ms": 4017040,
+      "source_event_index": 846,
+      "start_ms": 4010000,
+      "text": "我们人类文明很快将要发生的事情。几千年来，人类积累了这座"
+    },
+    {
+      "end_ms": 4022400,
+      "source_event_index": 847,
+      "start_ms": 4017040,
+      "text": "知识与理解的宝库，而我们所拥有的一切如今都被蒸馏进了这些模型里。"
+    },
+    {
+      "end_ms": 4026320,
+      "source_event_index": 848,
+      "start_ms": 4022400,
+      "text": "到了某个节点，模型将会在此基础上任意地向外拓展。"
+    },
+    {
+      "end_ms": 4033200,
+      "source_event_index": 849,
+      "start_ms": 4027600,
+      "text": "顺便说一句，在写作方面，我有一个理论，可以解释为什么AI写作的进展"
+    },
+    {
+      "end_ms": 4036880,
+      "source_event_index": 850,
+      "start_ms": 4033200,
+      "text": "比其他领域都要慢。一个原因就是你刚才说的，"
+    },
+    {
+      "end_ms": 4042320,
+      "source_event_index": 851,
+      "start_ms": 4036880,
+      "text": "它们不仅不擅长评判A和B，还会彻底被B*带偏——"
+    },
+    {
+      "end_ms": 4049840,
+      "source_event_index": 852,
+      "start_ms": 4043280,
+      "text": "也就是那种把A级文章该有的各种花哨套路都堆砌齐全的糟糕文章。"
+    },
+    {
+      "end_ms": 4054640,
+      "source_event_index": 853,
+      "start_ms": 4049840,
+      "text": "奖励黑客（reward hacking）在这里彻底失控了。但另一个重要原因是，写作"
+    },
+    {
+      "end_ms": 4059040,
+      "source_event_index": 854,
+      "start_ms": 4054640,
+      "text": "不像代码和数学那样具有模块化特性。"
+    },
+    {
+      "end_ms": 4063280,
+      "source_event_index": 855,
+      "start_ms": 4060400,
+      "text": "你可以用很多种不同的方式写一个函数，只要它们实现的功能一样就行。"
+    },
+    {
+      "end_ms": 4066880,
+      "source_event_index": 856,
+      "start_ms": 4063280,
+      "text": "当然你希望代码写得干净，但归根结底，只要能跑通，它就管用。"
+    },
+    {
+      "end_ms": 4068640,
+      "source_event_index": 857,
+      "start_ms": 4066880,
+      "text": "数学里的引理也是同样的道理。"
+    },
+    {
+      "end_ms": 4074160,
+      "source_event_index": 858,
+      "start_ms": 4069280,
+      "text": "你可以得到一个与生产过程相互独立的最终产物。"
+    },
+    {
+      "end_ms": 4079040,
+      "source_event_index": 859,
+      "start_ms": 4074160,
+      "text": "代码是用来生成某个最终产物的工具，你要的是一个功能正常的最终产物。"
+    },
+    {
+      "end_ms": 4084880,
+      "source_event_index": 860,
+      "start_ms": 4080160,
+      "text": "而在写作中，最终产物直接就是AI正在生成的文字本身。"
+    },
+    {
+      "end_ms": 4093520,
+      "source_event_index": 861,
+      "start_ms": 4085520,
+      "text": "每一段、每一句、每一个词都至关重要，因为它们本身就是实质内容，"
+    },
+    {
+      "end_ms": 4096320,
+      "source_event_index": 862,
+      "start_ms": 4093520,
+      "text": "而不是从文字之外衍生出的某个独立产物。"
+    },
+    {
+      "end_ms": 4105440,
+      "source_event_index": 863,
+      "start_ms": 4098960,
+      "text": "它不能像代码那样，哪怕内部一团糟却依然能产出你想要的结果。"
+    },
+    {
+      "end_ms": 4109520,
+      "source_event_index": 864,
+      "start_ms": 4105440,
+      "text": "不过你刚才也提到，我们在让智能体不仅写出能跑的代码、而且写出"
+    },
+    {
+      "end_ms": 4114000,
+      "source_event_index": 865,
+      "start_ms": 4109520,
+      "text": "整洁代码方面已经进步神速了。为什么同样的进步"
+    },
+    {
+      "end_ms": 4122240,
+      "source_event_index": 866,
+      "start_ms": 4114000,
+      "text": "能把代码从“勉强能跑”提升到“整洁且可合并的PR”，却没有带来更清晰出色的写作呢？"
+    },
+    {
+      "end_ms": 4126560,
+      "source_event_index": 867,
+      "start_ms": 4122240,
+      "text": "这问得很有道理。而且，真的没有进步吗？我承认它们在很多方面"
+    },
+    {
+      "end_ms": 4130320,
+      "source_event_index": 868,
+      "start_ms": 4126560,
+      "text": "确实是很糟糕的写手。但对于我日常阅读的大量文章，"
+    },
+    {
+      "end_ms": 4136240,
+      "source_event_index": 869,
+      "start_ms": 4130320,
+      "text": "我发现直接复制粘贴给LLM，让它“给我解释一下”，效果反而更好。"
+    },
+    {
+      "end_ms": 4140800,
+      "source_event_index": 870,
+      "start_ms": 4136240,
+      "text": "它的解释往往比人类原作者写出来的还要清楚。"
+    },
+    {
+      "end_ms": 4144800,
+      "source_event_index": 871,
+      "start_ms": 4140800,
+      "text": "挺讽刺的，我们嘴上说它们是糟糕的写手，但我用脚投票展现出的"
+    },
+    {
+      "end_ms": 4149200,
+      "source_event_index": 872,
+      "start_ms": 4144800,
+      "text": "真实偏好却是让LLM来给我讲明白。哪怕我正和一位人类专家实时"
+    },
+    {
+      "end_ms": 4155680,
+      "source_event_index": 873,
+      "start_ms": 4149200,
+      "text": "通话，如果涉及某个只有他知道、模型知识分布里没有的独门见解，"
+    },
+    {
+      "end_ms": 4158640,
+      "source_event_index": 874,
+      "start_ms": 4155680,
+      "text": "我当然希望听他讲。但如果为了听懂那个见解，"
+    },
+    {
+      "end_ms": 4162880,
+      "source_event_index": 875,
+      "start_ms": 4158640,
+      "text": "我得先补一个更基础的概念，要是社交礼仪允许的话，我宁愿"
+    },
+    {
+      "end_ms": 4166880,
+      "source_event_index": 876,
+      "start_ms": 4162880,
+      "text": "直接说：“咱们先暂停一下，我去问下LLM那玩意儿怎么运作，"
+    },
+    {
+      "end_ms": 4171200,
+      "source_event_index": 877,
+      "start_ms": 4166880,
+      "text": "等弄明白了我们再回来聊你的独门见解。”"
+    },
+    {
+      "end_ms": 4179440,
+      "source_event_index": 878,
+      "start_ms": 4172960,
+      "text": "那属于提炼和讲解。如果我衡量的是你作为一名"
+    },
+    {
+      "end_ms": 4184880,
+      "source_event_index": 879,
+      "start_ms": 4179440,
+      "text": "专栏作家的水平——假设我给你一本书让你写篇读书报告——我或许会相信"
+    },
+    {
+      "end_ms": 4191680,
+      "source_event_index": 880,
+      "start_ms": 4184880,
+      "text": "LLM能给我写出更好的读书报告。但人们说它写作不行时，真正想表达的是："
+    },
+    {
+      "end_ms": 4194320,
+      "source_event_index": 881,
+      "start_ms": 4191680,
+      "text": "写作究竟是什么？它不仅仅是对既有观点的提炼，"
+    },
+    {
+      "end_ms": 4197120,
+      "source_event_index": 882,
+      "start_ms": 4194320,
+      "text": "也不仅仅是如何把事情讲清楚，"
+    },
+    {
+      "end_ms": 4200720,
+      "source_event_index": 883,
+      "start_ms": 4197120,
+      "text": "因为它们确实是很棒的讲解者。写作的核心在于洞见本身。"
+    },
+    {
+      "end_ms": 4205280,
+      "source_event_index": 884,
+      "start_ms": 4201520,
+      "text": "正是在这一点上，自回归成了一种非常奇怪的生成方式。"
+    },
+    {
+      "end_ms": 4211600,
+      "source_event_index": 885,
+      "start_ms": 4206160,
+      "text": "你在写作时心里其实很清楚，要想写得好，就必须包含某种"
+    },
+    {
+      "end_ms": 4214160,
+      "source_event_index": 886,
+      "start_ms": 4211600,
+      "text": "不可预测的元素。这绝不仅仅是"
+    },
+    {
+      "end_ms": 4218240,
+      "source_event_index": 887,
+      "start_ms": 4214160,
+      "text": "在脑子里调高采样温度那么简单，而是精准地知道在哪个节点"
+    },
+    {
+      "end_ms": 4222320,
+      "source_event_index": 888,
+      "start_ms": 4218240,
+      "text": "应该出人意料地转折，并且知道那样做才会更有洞察力。"
+    },
+    {
+      "end_ms": 4227760,
+      "source_event_index": 889,
+      "start_ms": 4223040,
+      "text": "就算AI更擅长解释已有的东西，可最初又是谁写出了那本你想让它"
+    },
+    {
+      "end_ms": 4231120,
+      "source_event_index": 890,
+      "start_ms": 4227760,
+      "text": "提炼的书呢？那可不是由LLM写出来"
+    },
+    {
+      "end_ms": 4234000,
+      "source_event_index": 891,
+      "start_ms": 4231120,
+      "text": "等着你去提炼的。而是某位人类作者，"
+    },
+    {
+      "end_ms": 4238880,
+      "source_event_index": 892,
+      "start_ms": 4234000,
+      "text": "通过对现实世界中各种思想的大量探索，判断出哪些方面真正有趣，"
+    },
+    {
+      "end_ms": 4245360,
+      "source_event_index": 893,
+      "start_ms": 4238880,
+      "text": "以及用什么方式呈现才能构成一段连贯、动机充分的叙事。"
+    },
+    {
+      "end_ms": 4250480,
+      "source_event_index": 894,
+      "start_ms": 4245360,
+      "text": "他们以某种方式把这一切融会贯通。如果这位作者功力深厚，你大概"
+    },
+    {
+      "end_ms": 4253520,
+      "source_event_index": 895,
+      "start_ms": 4250480,
+      "text": "宁愿去读原著，而不是读AI的提炼版。"
+    },
+    {
+      "end_ms": 4258880,
+      "source_event_index": 896,
+      "start_ms": 4253520,
+      "text": "说到底，是什么让一个话题从一开始就值得去探索、值得你去上传研读？"
+    },
+    {
+      "end_ms": 4264080,
+      "source_event_index": 897,
+      "start_ms": 4259520,
+      "text": "人们说LLM不擅长写作，指的正是这一面。"
+    },
+    {
+      "end_ms": 4268240,
+      "source_event_index": 898,
+      "start_ms": 4264080,
+      "text": "是那种不可预测性，是有意识地选择某种新颖的视角，"
+    },
+    {
+      "end_ms": 4273280,
+      "source_event_index": 899,
+      "start_ms": 4268240,
+      "text": "而这与模型通常的生成方式恰恰背道而驰。"
+    },
+    {
+      "end_ms": 4276000,
+      "source_event_index": 900,
+      "start_ms": 4273280,
+      "text": "说得很有道理。我觉得它们也非常不擅长为读者建立精准的"
+    },
+    {
+      "end_ms": 4280400,
+      "source_event_index": 901,
+      "start_ms": 4276000,
+      "text": "心智模型，而这在写作中是一项至关重要的技能。"
+    },
+    {
+      "end_ms": 4284640,
+      "source_event_index": 902,
+      "start_ms": 4281360,
+      "text": "Andy Matuschak和另一位合作者——我现在忘了他的名字——曾发表过"
+    },
+    {
+      "end_ms": 4289680,
+      "source_event_index": 903,
+      "start_ms": 4284640,
+      "text": "一份很有意思的报告，他们试图教LLM写出高质量的间隔重复记忆卡片。"
+    },
+    {
+      "end_ms": 4294560,
+      "source_event_index": 904,
+      "start_ms": 4289680,
+      "text": "我特别喜欢这个案例，因为尽管它听起来像个冷门到不行的技能……"
+    },
+    {
+      "end_ms": 4298320,
+      "source_event_index": 905,
+      "start_ms": 4294560,
+      "text": "这就好比大家都在谈论一年内实现递归自我改进，可我们连让这些模型"
+    },
+    {
+      "end_ms": 4305840,
+      "source_event_index": 906,
+      "start_ms": 4298320,
+      "text": "写好几张记忆闪卡都做不到。这到底是怎么回事？他们尝试了"
+    },
+    {
+      "end_ms": 4308640,
+      "source_event_index": 907,
+      "start_ms": 4305840,
+      "text": "各种不同的技术，而且他们本身都是非常高明的研究者。"
+    },
+    {
+      "end_ms": 4312080,
+      "source_event_index": 908,
+      "start_ms": 4308640,
+      "text": "他们试过对开源模型做强化学习，试过各种方法，包括"
+    },
+    {
+      "end_ms": 4314880,
+      "source_event_index": 909,
+      "start_ms": 4312080,
+      "text": "思维链，还把精心设计的超长提示词发给最顶尖的闭源模型。"
+    },
+    {
+      "end_ms": 4323600,
+      "source_event_index": 910,
+      "start_ms": 4316640,
+      "text": "在我看来，核心瓶颈在于，写出一张好卡片的关键是预判"
+    },
+    {
+      "end_ms": 4328400,
+      "source_event_index": 911,
+      "start_ms": 4323600,
+      "text": "三个月后某个人的大脑状态。到时候他们会以什么方式"
+    },
+    {
+      "end_ms": 4330720,
+      "source_event_index": 912,
+      "start_ms": 4328400,
+      "text": "去联想这个问题？那一刻他们脑子里会浮现出"
+    },
+    {
+      "end_ms": 4335760,
+      "source_event_index": 913,
+      "start_ms": 4330720,
+      "text": "什么样的答案？你设计的提问方式，是否真的能唤起"
+    },
+    {
+      "end_ms": 4341920,
+      "source_event_index": 914,
+      "start_ms": 4335760,
+      "text": "你希望他们从这段材料里记住的那个核心细节？"
+    },
+    {
+      "end_ms": 4345200,
+      "source_event_index": 915,
+      "start_ms": 4341920,
+      "text": "我觉得写作也是类似的。当你动笔写东西时，"
+    },
+    {
+      "end_ms": 4351040,
+      "source_event_index": 916,
+      "start_ms": 4345920,
+      "text": "之所以过程如此耗费心神、耗时漫长，是因为每写一个词、"
+    },
+    {
+      "end_ms": 4355600,
+      "source_event_index": 917,
+      "start_ms": 4351040,
+      "text": "每一句话，你都必须不断揣摩：此时此刻，读者的脑海里正在发生什么？"
+    },
+    {
+      "end_ms": 4358800,
+      "source_event_index": 918,
+      "start_ms": 4355600,
+      "text": "哪怕只是把语序调换一下，把句尾的短语挪到开头，"
+    },
+    {
+      "end_ms": 4361600,
+      "source_event_index": 919,
+      "start_ms": 4358800,
+      "text": "让它成为你读完后半句之前脑中浮现的第一个画面……"
+    },
+    {
+      "end_ms": 4368000,
+      "source_event_index": 920,
+      "start_ms": 4361600,
+      "text": "也许自回归天生就不擅长这个。这或许更像是一种扩散模型式的特性，"
+    },
+    {
+      "end_ms": 4371840,
+      "source_event_index": 921,
+      "start_ms": 4368000,
+      "text": "需要通盘考量整体，而不是逐字逐句地往外蹦。"
+    },
+    {
+      "end_ms": 4373600,
+      "source_event_index": 922,
+      "start_ms": 4371840,
+      "text": "但我同时也认为，这需要极强的心智化（mentalizing）能力，"
+    },
+    {
+      "end_ms": 4377200,
+      "source_event_index": 923,
+      "start_ms": 4373600,
+      "text": "而这些模型在这方面莫名地吃力。这是个很有意思的问题：它们在这方面吃力，"
+    },
+    {
+      "end_ms": 4381680,
+      "source_event_index": 924,
+      "start_ms": 4377200,
+      "text": "真的奇怪吗？我可能会把细节讲错——你知道那种情况吧，"
+    },
+    {
+      "end_ms": 4386160,
+      "source_event_index": 925,
+      "start_ms": 4382240,
+      "text": "你引用了一个以前读过的研究，但说不定那研究其实压根不靠谱？"
+    },
+    {
+      "end_ms": 4394240,
+      "source_event_index": 926,
+      "start_ms": 4386880,
+      "text": "不过有一个研究我印象特别深。假设你想测试一个人的情商。"
+    },
+    {
+      "end_ms": 4398590,
+      "source_event_index": 927,
+      "start_ms": 4394240,
+      "text": "你给他看一张人脸表情的卡片，让他"
+    },
+    {
+      "end_ms": 4403440,
+      "source_event_index": 928,
+      "start_ms": 4398590,
+      "text": "说出那是什么情绪。网上有很多很棒的测试，给你看"
+    },
+    {
+      "end_ms": 4409520,
+      "source_event_index": 929,
+      "start_ms": 4403440,
+      "text": "一张脸，配四个可能的情绪选项。要准确说出"
+    },
+    {
+      "end_ms": 4412960,
+      "source_event_index": 930,
+      "start_ms": 4409520,
+      "text": "对应的情绪其实出乎意料地难，但你又能感觉到确实存在一个正确答案。"
+    },
+    {
+      "end_ms": 4416720,
+      "source_event_index": 931,
+      "start_ms": 4412960,
+      "text": "如果你拿这个去测身边的人，你会发现那些社交非常敏锐的人"
+    },
+    {
+      "end_ms": 4421120,
+      "source_event_index": 932,
+      "start_ms": 4416720,
+      "text": "得分特别高，而偏左脑理性思维的人就不太擅长。"
+    },
+    {
+      "end_ms": 4426720,
+      "source_event_index": 933,
+      "start_ms": 4422000,
+      "text": "这就是一种可以做的测试。我隐约记得有一个与此相关的实验，"
+    },
+    {
+      "end_ms": 4433040,
+      "source_event_index": 934,
+      "start_ms": 4426720,
+      "text": "研究人员找了一批刚打完肉毒杆菌的人，分别做了注射前和注射后的测试。"
+    },
+    {
+      "end_ms": 4436720,
+      "source_event_index": 935,
+      "start_ms": 4433040,
+      "text": "结果注射完之后，他们解读他人表情的能力大幅下降。"
+    },
+    {
+      "end_ms": 4439040,
+      "source_event_index": 936,
+      "start_ms": 4436720,
+      "text": "听起来好诡异。等等，是他们自己打了肉毒杆菌？"
+    },
+    {
+      "end_ms": 4443360,
+      "source_event_index": 937,
+      "start_ms": 4439040,
+      "text": "对，是参加测试的人自己打了。你先做一次测试，然后去打肉毒杆菌，"
+    },
+    {
+      "end_ms": 4448080,
+      "source_event_index": 938,
+      "start_ms": 4443360,
+      "text": "整张脸都僵住了，接着你理解眼前他人情绪的能力就变差了。"
+    },
+    {
+      "end_ms": 4455920,
+      "source_event_index": 939,
+      "start_ms": 4448640,
+      "text": "背后的观点是，理解你所看到的情绪，有一部分靠的是你自己亲身去“演”一遍。"
+    },
+    {
+      "end_ms": 4459360,
+      "source_event_index": 940,
+      "start_ms": 4455920,
+      "text": "在面部肌肉层面，你的脸部肌肉会跟着微动。"
+    },
+    {
+      "end_ms": 4464160,
+      "source_event_index": 941,
+      "start_ms": 4459920,
+      "text": "你看到那个表情，下意识模仿它，然后在某种极度潜意识的层面上，"
+    },
+    {
+      "end_ms": 4467600,
+      "source_event_index": 942,
+      "start_ms": 4464160,
+      "text": "你就会反应过来：“哦，那是焦虑。”从这个角度来看，如果"
+    },
+    {
+      "end_ms": 4471200,
+      "source_event_index": 943,
+      "start_ms": 4467600,
+      "text": "大模型确实缺乏良好的心智理论——没错，它们读过人类写的一切，"
+    },
+    {
+      "end_ms": 4476080,
+      "source_event_index": 944,
+      "start_ms": 4471200,
+      "text": "所以什么都知道——但要说到真正能够"
+    },
+    {
+      "end_ms": 4479520,
+      "source_event_index": 945,
+      "start_ms": 4476080,
+      "text": "设身处地地站在你的角度去体会，就像我的面部肌肉模仿你的面部"
+    },
+    {
+      "end_ms": 4483040,
+      "source_event_index": 946,
+      "start_ms": 4479520,
+      "text": "肌肉从而帮我理解你的感受那样，它们做不到其实一点也不奇怪。"
+    },
+    {
+      "end_ms": 4485600,
+      "source_event_index": 947,
+      "start_ms": 4483040,
+      "text": "它们没有面部肌肉，它们的大脑运作机制和我们完全不同。"
+    },
+    {
+      "end_ms": 4490080,
+      "source_event_index": 948,
+      "start_ms": 4485600,
+      "text": "这就像让一个外星人试着共情人类。它怎么可能天生具备人类的心智理论？"
+    },
+    {
+      "end_ms": 4495120,
+      "source_event_index": 949,
+      "start_ms": 4490080,
+      "text": "要拥有这种能力，那得是非常高阶的涌现现象才行。而我们人类只要直接套用自己的大脑就行了，"
+    },
+    {
+      "end_ms": 4498800,
+      "source_event_index": 950,
+      "start_ms": 4495840,
+      "text": "我们天生就有现成的硬件可以直接把别人的处境代入进去。"
+    },
+    {
+      "end_ms": 4506400,
+      "source_event_index": 951,
+      "start_ms": 4500960,
+      "text": "从这个视角来看，这其实并不令人意外。好了，Grant，我们俩都是Jane Street的合作伙伴。"
+    },
+    {
+      "end_ms": 4509600,
+      "source_event_index": 952,
+      "start_ms": 4506400,
+      "text": "我相信这些年来你和不少Jane Street的员工打过交道——你觉得他们或者他们的企业文化"
+    },
+    {
+      "end_ms": 4513440,
+      "source_event_index": 953,
+      "start_ms": 4509600,
+      "text": "有什么独特之处？我今年和他们做了一次访谈，"
+    },
+    {
+      "end_ms": 4517040,
+      "source_event_index": 954,
+      "start_ms": 4513440,
+      "text": "那次访谈之所以挺有意思，部分原因在于他们平时很少对外发声。"
+    },
+    {
+      "end_ms": 4521280,
+      "source_event_index": 955,
+      "start_ms": 4517040,
+      "text": "我是说，他们在业内以惊人的员工留存率闻名——大家去了就一直待在那里——"
+    },
+    {
+      "end_ms": 4525280,
+      "source_event_index": 956,
+      "start_ms": 4521280,
+      "text": "能从内部视角一探究竟挺难得的。我记得在访谈中有人"
+    },
+    {
+      "end_ms": 4529200,
+      "source_event_index": 957,
+      "start_ms": 4525280,
+      "text": "提到：尽管大家名义上各有头衔——研究员、交易员"
+    },
+    {
+      "end_ms": 4533200,
+      "source_event_index": 958,
+      "start_ms": 4529200,
+      "text": "或者工程师——但他们常常压根不知道同事的正式头衔是什么，因为"
+    },
+    {
+      "end_ms": 4536480,
+      "source_event_index": 959,
+      "start_ms": 4533200,
+      "text": "每个人都在涉猎各种不同的工作。就算你正式职位是交易员，你也会"
+    },
+    {
+      "end_ms": 4540560,
+      "source_event_index": 960,
+      "start_ms": 4536480,
+      "text": "做大量研究；就算你正式职位是研究员，你也会写很多代码。"
+    },
+    {
+      "end_ms": 4544800,
+      "source_event_index": 961,
+      "start_ms": 4540560,
+      "text": "我猜这正是他们留存率高得惊人的部分原因。"
+    },
+    {
+      "end_ms": 4549600,
+      "source_event_index": 962,
+      "start_ms": 4544800,
+      "text": "因为只要你想成长，在那里就有机会尝试各种不同类型的事情。"
+    },
+    {
+      "end_ms": 4551520,
+      "source_event_index": 963,
+      "start_ms": 4549600,
+      "text": "好，Grant，这次就由我来帮你打个广告吧。"
+    },
+    {
+      "end_ms": 4554800,
+      "source_event_index": 964,
+      "start_ms": 4551520,
+      "text": "如果你想观看Grant与Jane Street团队成员的完整深度访谈，"
+    },
+    {
+      "end_ms": 4559520,
+      "source_event_index": 965,
+      "start_ms": 4554800,
+      "text": "请访问 3b1b.co/janestreet。好了，"
+    },
+    {
+      "end_ms": 4567200,
+      "source_event_index": 966,
+      "start_ms": 4559520,
+      "text": "Grant，我们继续聊AI和数学。对于用LLM来学习，你有什么建议？"
+    },
+    {
+      "end_ms": 4573360,
+      "source_event_index": 967,
+      "start_ms": 4568000,
+      "text": "就像我刚才说的，对于很多广为人知的概念，我觉得它们非常有用。"
+    },
+    {
+      "end_ms": 4581280,
+      "source_event_index": 968,
+      "start_ms": 4573360,
+      "text": "但往往再往下追问几轮，当我想深入理解某个东西时，它们自己都"
+    },
+    {
+      "end_ms": 4584240,
+      "source_event_index": 969,
+      "start_ms": 4581280,
+      "text": "糊涂了，结果把我也绕晕了。它们没能用正确的方式把它讲明白。"
+    },
+    {
+      "end_ms": 4590800,
+      "source_event_index": 970,
+      "start_ms": 4586080,
+      "text": "我很清楚，如果去问对的人类专家，三分钟就能把我的困惑解开。"
+    },
+    {
+      "end_ms": 4599882,
+      "source_event_index": 971,
+      "start_ms": 4592080,
+      "text": "今后我们肯定会越来越多地想借助这些工具来学习。"
+    },
+    {
+      "end_ms": 4602480,
+      "source_event_index": 972,
+      "start_ms": 4599882,
+      "text": "大家现在谈论很多关于教育和知识呈现的话题。"
+    },
+    {
+      "end_ms": 4605520,
+      "source_event_index": 973,
+      "start_ms": 4602480,
+      "text": "你有没有发现什么更高效的方法，能利用LLM来理解概念？"
+    },
+    {
+      "end_ms": 4610320,
+      "source_event_index": 974,
+      "start_ms": 4605520,
+      "text": "我也很好奇你的看法。先说说我的吧。其实早在LLM出现之前，"
+    },
+    {
+      "end_ms": 4616480,
+      "source_event_index": 975,
+      "start_ms": 4610320,
+      "text": "我就觉得学习中有一个很重要的洞见：“跟谁学”比“学什么”更重要。"
+    },
+    {
+      "end_ms": 4621680,
+      "source_event_index": 976,
+      "start_ms": 4616480,
+      "text": "我给任何大学生选课的建议都是：别太执着于"
+    },
+    {
+      "end_ms": 4625040,
+      "source_event_index": 977,
+      "start_ms": 4621680,
+      "text": "你现有的兴趣，因为你现在的兴趣其实挺随意的，"
+    },
+    {
+      "end_ms": 4628560,
+      "source_event_index": 978,
+      "start_ms": 4625040,
+      "text": "多关注一下授课老师是不是一位优秀的教育者，"
+    },
+    {
+      "end_ms": 4633200,
+      "source_event_index": 979,
+      "start_ms": 4628560,
+      "text": "以及你能不能和他产生共鸣。选书也是同样的道理，"
+    },
+    {
+      "end_ms": 4636400,
+      "source_event_index": 980,
+      "start_ms": 4633200,
+      "text": "作者是谁，或许比这个主题你之前感不感兴趣更重要。"
+    },
+    {
+      "end_ms": 4639840,
+      "source_event_index": 981,
+      "start_ms": 4636400,
+      "text": "如果你以前喜欢某本书，那就去读这位作者写的其他书，而不是去读"
+    },
+    {
+      "end_ms": 4644720,
+      "source_event_index": 982,
+      "start_ms": 4639840,
+      "text": "同一个主题下别人写的另一本书。我马上就说到LLM了。"
+    },
+    {
+      "end_ms": 4650560,
+      "source_event_index": 983,
+      "start_ms": 4646160,
+      "text": "试着从维基百科页面学一个东西，和在哲学领域去读"
+    },
+    {
+      "end_ms": 4655440,
+      "source_event_index": 984,
+      "start_ms": 4650560,
+      "text": "《斯坦福哲学百科全书》，这两者的阅读体验完全不同。"
+    },
+    {
+      "end_ms": 4659280,
+      "source_event_index": 985,
+      "start_ms": 4655440,
+      "text": "或者如果是数学主题，你会去看《普林斯顿数学指南》。"
+    },
+    {
+      "end_ms": 4664400,
+      "source_event_index": 986,
+      "start_ms": 4660160,
+      "text": "区别在于，后者的词条是由一位作者精心撰写的，他会"
+    },
+    {
+      "end_ms": 4670160,
+      "source_event_index": 987,
+      "start_ms": 4666080,
+      "text": "着力为你铺垫背后的动机。而在维基百科上，它陷入了一种"
+    },
+    {
+      "end_ms": 4676560,
+      "source_event_index": 988,
+      "start_ms": 4671680,
+      "text": "局部最优，每一句话都必须滴水不漏地正确。"
+    },
+    {
+      "end_ms": 4681600,
+      "source_event_index": 989,
+      "start_ms": 4676560,
+      "text": "在一篇优秀的科普讲解中，你在铺垫阶段其实不必过分拘泥于每一步的绝对严谨。"
+    },
+    {
+      "end_ms": 4685200,
+      "source_event_index": 990,
+      "start_ms": 4681600,
+      "text": "你可以刻意先给出一个略有偏差的简化理解，随后在推进过程中再逐步修正，"
+    },
+    {
+      "end_ms": 4687920,
+      "source_event_index": 991,
+      "start_ms": 4685200,
+      "text": "但这种写法在众包编辑的环境里往往会被直接改掉。"
+    },
+    {
+      "end_ms": 4694880,
+      "source_event_index": 992,
+      "start_ms": 4689680,
+      "text": "对我来说，目前LLM的解释给人的感觉非常像维基百科——也就是说，已经非常了不起了。"
+    },
+    {
+      "end_ms": 4700800,
+      "source_event_index": 993,
+      "start_ms": 4695680,
+      "text": "想想没有维基百科之前的世界，查清并弄懂一件事得花多少时间。"
+    },
+    {
+      "end_ms": 4704000,
+      "source_event_index": 994,
+      "start_ms": 4700800,
+      "text": "但即便如此，一个维基百科页面上最有用的部分是什么？"
+    },
+    {
+      "end_ms": 4707600,
+      "source_event_index": 995,
+      "start_ms": 4704000,
+      "text": "往往是页面底部的参考文献。你顺着那些关键文献找过去，"
+    },
+    {
+      "end_ms": 4711440,
+      "source_event_index": 996,
+      "start_ms": 4707600,
+      "text": "直接去读原文。有时候那样反而能给你好得多的全局视野。"
+    },
+    {
+      "end_ms": 4717520,
+      "source_event_index": 997,
+      "start_ms": 4712160,
+      "text": "所以我经常喜欢直接问LLM：“这个话题我该读谁的作品？”"
+    },
+    {
+      "end_ms": 4721600,
+      "source_event_index": 998,
+      "start_ms": 4718960,
+      "text": "我甚至可以具体描述一下我想以什么方式来学。"
+    },
+    {
+      "end_ms": 4726320,
+      "source_event_index": 999,
+      "start_ms": 4721600,
+      "text": "我其实有一次还被它给“忽悠”了，当时我想学半导体之类的知识。"
+    },
+    {
+      "end_ms": 4728720,
+      "source_event_index": 1000,
+      "start_ms": 4726320,
+      "text": "我觉得这是一个非常依赖视觉直观的主题，但找到的资料全是纯文字。"
+    },
+    {
+      "end_ms": 4737040,
+      "source_event_index": 1001,
+      "start_ms": 4728720,
+      "text": "于是我问：“有没有把你说的这些概念做得非常可视化的讲解视频？”"
+    },
+    {
+      "end_ms": 4742480,
+      "source_event_index": 1002,
+      "start_ms": 4737040,
+      "text": "结果Claude说：“有啊，这里有几个。”排在第一个的赫然写着：“这是3Blue1Brown做的一期视频。”"
+    },
+    {
+      "end_ms": 4748640,
+      "source_event_index": 1003,
+      "start_ms": 4742480,
+      "text": "我心想：“我敢打包票绝对没有这期视频。”那确实是个真实存在的视频和有效链接，"
+    },
+    {
+      "end_ms": 4754560,
+      "source_event_index": 1004,
+      "start_ms": 4748640,
+      "text": "只是它把别人的作品张冠李戴安到了我头上。不过那视频做得真不错，我点过去"
+    },
+    {
+      "end_ms": 4760160,
+      "source_event_index": 1005,
+      "start_ms": 4754560,
+      "text": "看视频学，比留在对话框里继续追问的体验好太多了。"
+    },
+    {
+      "end_ms": 4763440,
+      "source_event_index": 1006,
+      "start_ms": 4760160,
+      "text": "从这个意义上讲，我基本是把LLM当成超级增强版的Google来用，"
+    },
+    {
+      "end_ms": 4769840,
+      "source_event_index": 1007,
+      "start_ms": 4763440,
+      "text": "用来精准定位到最合适的人类优质资料。你呢？你平时和这些模型打交道很多。"
+    },
+    {
+      "end_ms": 4771840,
+      "source_event_index": 1008,
+      "start_ms": 4769840,
+      "text": "你觉得使用它们最好的方式是什么？我觉得你一针见血地说到了点子上。"
+    },
+    {
+      "end_ms": 4776880,
+      "source_event_index": 1009,
+      "start_ms": 4771840,
+      "text": "我经历过最高效的学习过程，都是先有一份人类精心创作的"
+    },
+    {
+      "end_ms": 4781680,
+      "source_event_index": 1010,
+      "start_ms": 4776880,
+      "text": "作品——无论是一篇文章、一本书还是一个视频——它以恰当的逻辑组织好了"
+    },
+    {
+      "end_ms": 4786480,
+      "source_event_index": 1011,
+      "start_ms": 4781680,
+      "text": "相关的概念。它一步步建立起动机，让你明白为什么下一个"
+    },
+    {
+      "end_ms": 4789680,
+      "source_event_index": 1012,
+      "start_ms": 4786480,
+      "text": "想法正好能解决你接下来会遇到的问题，"
+    },
+    {
+      "end_ms": 4795840,
+      "source_event_index": 1013,
+      "start_ms": 4789680,
+      "text": "然后再引出下一个想法、再下一个想法。接着你只需要用LLM"
+    },
+    {
+      "end_ms": 4801040,
+      "source_event_index": 1014,
+      "start_ms": 4795840,
+      "text": "沿着这本书已经勾勒出的主干，在旁枝末节上做一点修剪和答疑就行了。"
+    },
+    {
+      "end_ms": 4808480,
+      "source_event_index": 1015,
+      "start_ms": 4802480,
+      "text": "我之前一直在啃——我记得好像是你推荐的——史蒂文·斯特罗加茨（Steven Strogatz）那本关于……"
+    },
+    {
+      "end_ms": 4811680,
+      "source_event_index": 1016,
+      "start_ms": 4808480,
+      "text": "讲混沌的那本？《非线性动力学与混沌》？我超爱那本书。"
+    },
+    {
+      "end_ms": 4818320,
+      "source_event_index": 1017,
+      "start_ms": 4811680,
+      "text": "对，我一路读下来简直是一种享受。它就像是把你的视频写成了书一样，"
+    },
+    {
+      "end_ms": 4823120,
+      "source_event_index": 1018,
+      "start_ms": 4819040,
+      "text": "超级有意思。我当时的学法是，屏幕上三分之一放他的大学公开课视频，"
+    },
+    {
+      "end_ms": 4830640,
+      "source_event_index": 1019,
+      "start_ms": 4823120,
+      "text": "三分之一放对应的教材章节，最后三分之一开着一个LLM。"
+    },
+    {
+      "end_ms": 4834720,
+      "source_event_index": 1020,
+      "start_ms": 4830640,
+      "text": "我当时就在想，如果我还在大学里现场听这门课，"
+    },
+    {
+      "end_ms": 4838880,
+      "source_event_index": 1021,
+      "start_ms": 4834720,
+      "text": "我肯定完全听不懂。班里那些学生一定都聪明绝顶，"
+    },
+    {
+      "end_ms": 4843920,
+      "source_event_index": 1022,
+      "start_ms": 4838880,
+      "text": "因为我现在得不停暂停视频、翻教材、问LLM，然后再继续播放。"
+    },
+    {
+      "end_ms": 4848160,
+      "source_event_index": 1023,
+      "start_ms": 4843920,
+      "text": "但正因为他精心编排了理解概念的最佳顺序，以及用来激发理解动机的"
+    },
+    {
+      "end_ms": 4853600,
+      "source_event_index": 1024,
+      "start_ms": 4848160,
+      "text": "恰当问题……这又是LLM非常不擅长的另一件事。"
+    },
+    {
+      "end_ms": 4858960,
+      "source_event_index": 1025,
+      "start_ms": 4855760,
+      "text": "真正优秀的人类老师在你提问时能做到一件事：他会直接说："
+    },
+    {
+      "end_ms": 4861360,
+      "source_event_index": 1026,
+      "start_ms": 4858960,
+      "text": "“其实，你思考这个话题的切入点本身就不太对。"
+    },
+    {
+      "end_ms": 4866880,
+      "source_event_index": 1027,
+      "start_ms": 4862240,
+      "text": "你真正该问的问题、组织这些概念的正确方式，应该是X。”"
+    },
+    {
+      "end_ms": 4871040,
+      "source_event_index": 1028,
+      "start_ms": 4866880,
+      "text": "LLM就是做不到这一点。它有点太爱顺着你说话了。"
+    },
+    {
+      "end_ms": 4876960,
+      "source_event_index": 1029,
+      "start_ms": 4871040,
+      "text": "归根结底就是那种讨好谄媚的倾向，动不动就说：“哇，真是个有洞察力的问题！”"
+    },
+    {
+      "end_ms": 4882240,
+      "source_event_index": 1030,
+      "start_ms": 4876960,
+      "text": "你得把那层客套剥掉。说得太对了，而且我觉得"
+    },
+    {
+      "end_ms": 4887120,
+      "source_event_index": 1031,
+      "start_ms": 4882240,
+      "text": "这还是触及了心智理论的问题——能够敏锐地察觉到，学生提出某种"
+    },
+    {
+      "end_ms": 4893840,
+      "source_event_index": 1032,
+      "start_ms": 4887120,
+      "text": "特定问题，恰恰暴露出他的认知框架和讲解者的认知框架并不一致。"
+    },
+    {
+      "end_ms": 4898560,
+      "source_event_index": 1033,
+      "start_ms": 4894560,
+      "text": "有时候人类老师在这方面甚至会矫枉过正。设想一位非常优秀的老师，比如在"
+    },
+    {
+      "end_ms": 4903920,
+      "source_event_index": 1034,
+      "start_ms": 4898560,
+      "text": "一间初中数学课堂上。如果一个学生问了一个问题，表明"
+    },
+    {
+      "end_ms": 4908000,
+      "source_event_index": 1035,
+      "start_ms": 4903920,
+      "text": "他正在用一种与众不同的方式思考，其实老师在当下很难真正把那种思路当回事，"
+    },
+    {
+      "end_ms": 4912960,
+      "source_event_index": 1036,
+      "start_ms": 4908000,
+      "text": "先问一句“等等，顺着你的思路能不能得出正确答案？”，而不是直接打断说"
+    },
+    {
+      "end_ms": 4916800,
+      "source_event_index": 1037,
+      "start_ms": 4912960,
+      "text": "“别那么想，咱们按这个方法来”。而真正顶尖的老师能够"
+    },
+    {
+      "end_ms": 4924480,
+      "source_event_index": 1038,
+      "start_ms": 4916800,
+      "text": "像柔术借力打力一样，接住学生充满创意的思路，顺势把它引入正轨。"
+    },
+    {
+      "end_ms": 4929840,
+      "source_event_index": 1039,
+      "start_ms": 4925200,
+      "text": "LLM目前做不到这样。它们不会帮你重构问题，"
+    },
+    {
+      "end_ms": 4933520,
+      "source_event_index": 1040,
+      "start_ms": 4929840,
+      "text": "反而会顺着你的话头直接跑偏。至少在我看来，这其中"
+    },
+    {
+      "end_ms": 4936720,
+      "source_event_index": 1041,
+      "start_ms": 4933520,
+      "text": "似乎存在三个层次：LLM处在第一层，优秀的讲解者"
+    },
+    {
+      "end_ms": 4941040,
+      "source_event_index": 1042,
+      "start_ms": 4936720,
+      "text": "处在第二层，而最顶尖的A+级讲解者能顺势借力你的思维方式，"
+    },
+    {
+      "end_ms": 4947760,
+      "source_event_index": 1043,
+      "start_ms": 4941040,
+      "text": "并告诉你：“你的这个想法恰恰在这里派得上用场。”也许再过一个轮回，"
+    },
+    {
+      "end_ms": 4950640,
+      "source_event_index": 1044,
+      "start_ms": 4947760,
+      "text": "五年之后，LLM也能做到这一点，甚至做得更好。"
+    },
+    {
+      "end_ms": 4959120,
+      "source_event_index": 1045,
+      "start_ms": 4951360,
+      "text": "对于那些肯定经常给你发邮件问这个问题的学生，你有什么建议："
+    },
+    {
+      "end_ms": 4963040,
+      "source_event_index": 1046,
+      "start_ms": 4959840,
+      "text": "“我原本很想学数学，我对这门学科充满热情，"
+    },
+    {
+      "end_ms": 4965760,
+      "source_event_index": 1047,
+      "start_ms": 4963040,
+      "text": "但看到AI现在突飞猛进，我不知道把数学当成职业"
+    },
+    {
+      "end_ms": 4970080,
+      "source_event_index": 1048,
+      "start_ms": 4965760,
+      "text": "对我来说还有没有意义。”这个问题不仅关乎学数学的人，"
+    },
+    {
+      "end_ms": 4979760,
+      "source_event_index": 1049,
+      "start_ms": 4970080,
+      "text": "也关乎所有发现自己所在领域正因AI而获得巨大生产力提升的人。"
+    },
+    {
+      "end_ms": 4986240,
+      "source_event_index": 1050,
+      "start_ms": 4979760,
+      "text": "编程就是紧挨着的一个例子。你对这些人有什么建议？"
+    },
+    {
+      "end_ms": 4991040,
+      "source_event_index": 1051,
+      "start_ms": 4986240,
+      "text": "首先声明，千万别轻信我给出的任何建议。我得先把这话撂在这儿。"
+    },
+    {
+      "end_ms": 4997520,
+      "source_event_index": 1052,
+      "start_ms": 4991040,
+      "text": "但即便在AI出现之前，对于你打算从事的任何一份工作，真正弄明白一件事都至关重要……"
+    },
+    {
+      "end_ms": 5003280,
+      "source_event_index": 1053,
+      "start_ms": 4997520,
+      "text": "如果我们谈的是一份谋生的工作——而不是衣食无忧的绅士科学家把数学当爱好——"
+    },
+    {
+      "end_ms": 5008720,
+      "source_event_index": 1054,
+      "start_ms": 5003280,
+      "text": "你就应该搞清楚钱是从哪儿来的、你究竟创造了什么价值，"
+    },
+    {
+      "end_ms": 5013760,
+      "source_event_index": 1055,
+      "start_ms": 5008720,
+      "text": "以及这两者之间有什么联系。令人惊讶的是，很少有人在这上面"
+    },
+    {
+      "end_ms": 5017920,
+      "source_event_index": 1056,
+      "start_ms": 5013760,
+      "text": "动过脑筋，尤其是学生。在他们所处的环境里，他们之所以"
+    },
+    {
+      "end_ms": 5020480,
+      "source_event_index": 1057,
+      "start_ms": 5017920,
+      "text": "想走数学这条路，多半是因为从小到大一直擅长数学。"
+    },
+    {
+      "end_ms": 5023840,
+      "source_event_index": 1058,
+      "start_ms": 5020480,
+      "text": "他们一路上都是因为漂亮地跨过下一道考核门槛而获得奖励的。"
+    },
+    {
+      "end_ms": 5026960,
+      "source_event_index": 1059,
+      "start_ms": 5024800,
+      "text": "当他们觉得自己想成为一名数学家时，是因为他们以为这能"
+    },
+    {
+      "end_ms": 5031520,
+      "source_event_index": 1060,
+      "start_ms": 5026960,
+      "text": "让他们继续享受那种解题闯关的乐趣。他们想的是“去哪儿还能继续"
+    },
+    {
+      "end_ms": 5036960,
+      "source_event_index": 1061,
+      "start_ms": 5031520,
+      "text": "做这种事？”，而不是去想“我为他人创造了什么价值，以及在多大程度上，"
+    },
+    {
+      "end_ms": 5042320,
+      "source_event_index": 1062,
+      "start_ms": 5036960,
+      "text": "正是这份价值让薪水流向了我的口袋？”不同情况下的底层逻辑其实大相径庭。"
+    },
+    {
+      "end_ms": 5046400,
+      "source_event_index": 1063,
+      "start_ms": 5042320,
+      "text": "有些时候，一位声望极高的数学家待在大学里，"
+    },
+    {
+      "end_ms": 5050320,
+      "source_event_index": 1064,
+      "start_ms": 5046400,
+      "text": "他的存在本身就为学校带来了品牌价值，这就是大学愿意聘请他的原因。"
+    },
+    {
+      "end_ms": 5053244,
+      "source_event_index": 1065,
+      "start_ms": 5050320,
+      "text": "有些时候，美国国家科学基金会（NSF）发放科研经费，是因为社会普遍认同"
+    },
+    {
+      "end_ms": 5059920,
+      "source_event_index": 1066,
+      "start_ms": 5053244,
+      "text": "基础科学属于公共利益。围绕这个共识建立起了一整套体制，"
+    },
+    {
+      "end_ms": 5065680,
+      "source_event_index": 1067,
+      "start_ms": 5059920,
+      "text": "还有一整套官僚评审体系来充当这种“公共利益”的代理指标，"
+    },
+    {
+      "end_ms": 5071920,
+      "source_event_index": 1068,
+      "start_ms": 5065680,
+      "text": "随之而来的还有一整套申请流程，教你如何让评审委员会相信你的研究进展"
+    },
+    {
+      "end_ms": 5075520,
+      "source_event_index": 1069,
+      "start_ms": 5071920,
+      "text": "符合这笔经费的宗旨。而在另一些时候，这份价值就是直截了当的教学。"
+    },
+    {
+      "end_ms": 5080240,
+      "source_event_index": 1070,
+      "start_ms": 5076400,
+      "text": "家长们愿意把孩子送到有专家亲自授课的学府。"
+    },
+    {
+      "end_ms": 5086320,
+      "source_event_index": 1071,
+      "start_ms": 5080960,
+      "text": "你作为专家提供了品牌价值，作为教师提供了直接价值。"
+    },
+    {
+      "end_ms": 5092160,
+      "source_event_index": 1072,
+      "start_ms": 5087280,
+      "text": "不管AI会不会证明定理，也不管现在是2016年还是2026年，"
+    },
+    {
+      "end_ms": 5096880,
+      "source_event_index": 1073,
+      "start_ms": 5092800,
+      "text": "很多心里想着“我要当数学家”的学生，在这件事上思考得都远远不够。"
+    },
+    {
+      "end_ms": 5102400,
+      "source_event_index": 1074,
+      "start_ms": 5096880,
+      "text": "我觉得这非常值得深思。拿我自己来说，我当年其实也没怎么想过这些，"
+    },
+    {
+      "end_ms": 5108400,
+      "source_event_index": 1075,
+      "start_ms": 5102400,
+      "text": "结果误打误撞走上了一条把数学探索当作娱乐内容来变现的职业道路。"
+    },
+    {
+      "end_ms": 5112560,
+      "source_event_index": 1076,
+      "start_ms": 5108960,
+      "text": "我是歪打正着撞进这条路的，我对此心怀感激，但这确实是一场意外，"
+    },
+    {
+      "end_ms": 5119040,
+      "source_event_index": 1077,
+      "start_ms": 5112560,
+      "text": "并非刻意规划。如果我当初能更审慎地思考这些问题，我本可以不必单靠运气，"
+    },
+    {
+      "end_ms": 5127200,
+      "source_event_index": 1078,
+      "start_ms": 5119040,
+      "text": "而是更有意识地去设计自己的道路。回到你的问题——即便未来我们有了近乎自动化的"
+    },
+    {
+      "end_ms": 5132320,
+      "source_event_index": 1079,
+      "start_ms": 5127200,
+      "text": "定理证明系统，而且假设它们也是极其出色的讲解者，连人类层面的理解"
+    },
+    {
+      "end_ms": 5137440,
+      "source_event_index": 1080,
+      "start_ms": 5132320,
+      "text": "都能帮你搞定——我认为数学家所承担的许多社会角色"
+    },
+    {
+      "end_ms": 5145120,
+      "source_event_index": 1081,
+      "start_ms": 5137440,
+      "text": "其实并不会发生太大变化。作为公众，我们依然会认为基础科学"
+    },
+    {
+      "end_ms": 5148160,
+      "source_event_index": 1082,
+      "start_ms": 5145120,
+      "text": "具有价值，并且依然会信任数学家的专业判断，"
+    },
+    {
+      "end_ms": 5153440,
+      "source_event_index": 1083,
+      "start_ms": 5148160,
+      "text": "由他们来决定时间最值得花在哪些方向上。学术声望源自这个共同体内部。"
+    },
+    {
+      "end_ms": 5157040,
+      "source_event_index": 1084,
+      "start_ms": 5153440,
+      "text": "真正决定一项成果是否出色的，是圈内同行的认可，而不是经费审批官"
+    },
+    {
+      "end_ms": 5161280,
+      "source_event_index": 1085,
+      "start_ms": 5157040,
+      "text": "自己有多懂代数数论。这个共同体内部始终会有一套文化，"
+    },
+    {
+      "end_ms": 5166560,
+      "source_event_index": 1086,
+      "start_ms": 5162080,
+      "text": "来界定什么才算有价值的贡献。"
+    },
+    {
+      "end_ms": 5170560,
+      "source_event_index": 1087,
+      "start_ms": 5166560,
+      "text": "也许评价重心会从“证明定理”转向“提出好的定义”，"
+    },
+    {
+      "end_ms": 5174800,
+      "source_event_index": 1088,
+      "start_ms": 5170560,
+      "text": "也许就像我们前面说的博物馆策展人那样。但只要整个社会"
+    },
+    {
+      "end_ms": 5179360,
+      "source_event_index": 1089,
+      "start_ms": 5174800,
+      "text": "依然认可基础科学的立身之本，这个共同体就会一直存在。"
+    },
+    {
+      "end_ms": 5184240,
+      "source_event_index": 1090,
+      "start_ms": 5179360,
+      "text": "而且，如果我们真的进入了AI带来的物质丰裕时代，从某种意义上说，"
+    },
+    {
+      "end_ms": 5189040,
+      "source_event_index": 1091,
+      "start_ms": 5184240,
+      "text": "流向基础科学方向的资金可能反而会更多。至于大学机构对名师授课带来的声望需求，"
+    },
+    {
+      "end_ms": 5195200,
+      "source_event_index": 1092,
+      "start_ms": 5189040,
+      "text": "我其实认为教师是后AGI时代最稳定的职业之一，"
+    },
+    {
+      "end_ms": 5200720,
+      "source_event_index": 1093,
+      "start_ms": 5195200,
+      "text": "因为它高度依赖人与人之间的关系。如果家长们手头变得更加宽裕，"
+    },
+    {
+      "end_ms": 5205600,
+      "source_event_index": 1094,
+      "start_ms": 5200720,
+      "text": "这正是他们最愿意花钱的地方：优质的教育和出色的老师。"
+    },
+    {
+      "end_ms": 5209760,
+      "source_event_index": 1095,
+      "start_ms": 5206320,
+      "text": "教学的意义远远超出知识讲解本身。哪怕LLM已经是很棒的讲解者，"
+    },
+    {
+      "end_ms": 5215040,
+      "source_event_index": 1096,
+      "start_ms": 5209760,
+      "text": "一位老师所扮演的社交陪伴、教练激励和人生导师的角色，"
+    },
+    {
+      "end_ms": 5220640,
+      "source_event_index": 1097,
+      "start_ms": 5215600,
+      "text": "让教师很可能会成为未来五十年里最稳固的职业之一。"
+    },
+    {
+      "end_ms": 5227600,
+      "source_event_index": 1098,
+      "start_ms": 5221840,
+      "text": "既然许多数学家的职责本身就与教学高度重合，那么作为打算入行的准学生，"
+    },
+    {
+      "end_ms": 5230800,
+      "source_event_index": 1099,
+      "start_ms": 5227600,
+      "text": "你完全可以顺势往这个方向发力。我其实觉得，应该有更多学生认真考虑"
+    },
+    {
+      "end_ms": 5236960,
+      "source_event_index": 1100,
+      "start_ms": 5231440,
+      "text": "并重视单纯成为一名数学教育者的可能性，以及这份工作能为"
+    },
+    {
+      "end_ms": 5242400,
+      "source_event_index": 1101,
+      "start_ms": 5236960,
+      "text": "下一代带来的巨大价值。我再叠个甲，我觉得自己并不是"
+    },
+    {
+      "end_ms": 5247600,
+      "source_event_index": 1102,
+      "start_ms": 5242400,
+      "text": "最有资格对有志于数学的年轻人指手画脚、告诉他们“你该怎么规划未来”的人，"
+    },
+    {
+      "end_ms": 5253280,
+      "source_event_index": 1103,
+      "start_ms": 5247600,
+      "text": "因为我本质上是个YouTube博主。我并不身处他们打算进入的那个学术体制之内，"
+    },
+    {
+      "end_ms": 5256400,
+      "source_event_index": 1104,
+      "start_ms": 5253280,
+      "text": "所以我只是站在局外往里看。"
+    },
+    {
+      "end_ms": 5261840,
+      "source_event_index": 1105,
+      "start_ms": 5256400,
+      "text": "但这听起来确实是一条放之四海而皆准的忠告：弄清楚钱从哪儿来，"
+    },
+    {
+      "end_ms": 5266080,
+      "source_event_index": 1106,
+      "start_ms": 5261840,
+      "text": "弄清楚你在这个链条里处于什么位置。只要你开始思考这些问题，"
+    },
+    {
+      "end_ms": 5271040,
+      "source_event_index": 1107,
+      "start_ms": 5266080,
+      "text": "你就已经领先其他绝大多数初出茅庐的准数学家好几步了。"
+    },
+    {
+      "end_ms": 5276800,
+      "source_event_index": 1108,
+      "start_ms": 5271920,
+      "text": "事实上，设想一下那个疯狂的未来：在五到十年内，"
+    },
+    {
+      "end_ms": 5284400,
+      "source_event_index": 1109,
+      "start_ms": 5276800,
+      "text": "AI不仅解决了千禧年大奖难题，甚至从一开始就提出了"
+    },
+    {
+      "end_ms": 5289360,
+      "source_event_index": 1110,
+      "start_ms": 5284400,
+      "text": "全新的待解问题、全新的数学分支和数学对象。"
+    },
+    {
+      "end_ms": 5292400,
+      "source_event_index": 1111,
+      "start_ms": 5289360,
+      "text": "在那样一个世界里，首先，物质将会极其丰裕；"
+    },
+    {
+      "end_ms": 5300160,
+      "source_event_index": 1112,
+      "start_ms": 5292400,
+      "text": "其次，AI心智走得最远、超越人类认知地平线最远的领域，"
+    },
+    {
+      "end_ms": 5305840,
+      "source_event_index": 1113,
+      "start_ms": 5300160,
+      "text": "将会是数学。到那时社会上一定会有巨大的需求："
+    },
+    {
+      "end_ms": 5308800,
+      "source_event_index": 1114,
+      "start_ms": 5306400,
+      "text": "“AI到底看到了什么？你能给我们讲明白吗？”"
+    },
+    {
+      "end_ms": 5314480,
+      "source_event_index": 1115,
+      "start_ms": 5311040,
+      "text": "在那个世界里，如果还有任何人类工作存在的话，把AI学到的东西"
+    },
+    {
+      "end_ms": 5319520,
+      "source_event_index": 1116,
+      "start_ms": 5314480,
+      "text": "提炼并传达给人类，绝对会是其中之一。而且有意思的是，我们刚才这些讨论"
+    },
+    {
+      "end_ms": 5322960,
+      "source_event_index": 1117,
+      "start_ms": 5319520,
+      "text": "好像都默认了新数学没什么实际用处，压根还没谈到这些数学成果"
+    },
+    {
+      "end_ms": 5328960,
+      "source_event_index": 1118,
+      "start_ms": 5322960,
+      "text": "真正的实际应用。只要它具备任何经济效用，"
+    },
+    {
+      "end_ms": 5332240,
+      "source_event_index": 1119,
+      "start_ms": 5328960,
+      "text": "你完全可以想象，那些能看懂这些成果、并且有能力决定"
+    },
+    {
+      "end_ms": 5337200,
+      "source_event_index": 1120,
+      "start_ms": 5332240,
+      "text": "该把它们指向何方的人，将会拥有巨大的经济价值——因为他们能作为策展人"
+    },
+    {
+      "end_ms": 5343440,
+      "source_event_index": 1121,
+      "start_ms": 5337200,
+      "text": "做出关键判断，把这头名为“新数学”的巨兽引导到有用的方向上。"
+    },
+    {
+      "end_ms": 5347040,
+      "source_event_index": 1122,
+      "start_ms": 5343440,
+      "text": "突然之间，这种判断所撬动的杠杆效应，会比以往任何时候都大得多。"
+    },
+    {
+      "end_ms": 5353840,
+      "source_event_index": 1123,
+      "start_ms": 5347040,
+      "text": "关于这一点我能再追问一下吗？显然，AI做数学面临的一个核心问题是："
+    },
+    {
+      "end_ms": 5360320,
+      "source_event_index": 1124,
+      "start_ms": 5353840,
+      "text": "它不仅能不能做出来，更在于做出来的东西好不好？或者说，它到底有没有用？"
+    },
+    {
+      "end_ms": 5362240,
+      "source_event_index": 1125,
+      "start_ms": 5360320,
+      "text": "你之前讲到群论的例子，最初大家只是在研究"
+    },
+    {
+      "end_ms": 5368560,
+      "source_event_index": 1126,
+      "start_ms": 5364000,
+      "text": "各种方程的根的一些看似零散的性质，"
+    },
+    {
+      "end_ms": 5373200,
+      "source_event_index": 1127,
+      "start_ms": 5368560,
+      "text": "结果如今它在许许多多不同领域都有了极为广泛的实际应用。"
+    },
+    {
+      "end_ms": 5378720,
+      "source_event_index": 1128,
+      "start_ms": 5373200,
+      "text": "你有没有一种预感：如果我们真的迎来了人类数学发展"
+    },
+    {
+      "end_ms": 5385840,
+      "source_event_index": 1129,
+      "start_ms": 5378720,
+      "text": "加速10倍甚至100倍的时代，会引发什么惊天动地的变革吗？还是说"
+    },
+    {
+      "end_ms": 5394880,
+      "source_event_index": 1130,
+      "start_ms": 5385840,
+      "text": "我们终究会被其他学科卡住脖子？我觉得有些领域确实会被带动起来。"
+    },
+    {
+      "end_ms": 5400880,
+      "source_event_index": 1131,
+      "start_ms": 5395440,
+      "text": "这非常参差不齐。代数数论方面的突破，似乎"
+    },
+    {
+      "end_ms": 5406080,
+      "source_event_index": 1132,
+      "start_ms": 5400880,
+      "text": "不太可能立刻解锁什么现实应用。但我记得和一位专攻"
+    },
+    {
+      "end_ms": 5416000,
+      "source_event_index": 1133,
+      "start_ms": 5406080,
+      "text": "动力学和偏微分方程（PDE）求解的数学家聊过。他提到他们课题组提出了一些新思路——"
+    },
+    {
+      "end_ms": 5419920,
+      "source_event_index": 1134,
+      "start_ms": 5416960,
+      "text": "我看看能不能准确复述。过去波音造飞机的方式是，"
+    },
+    {
+      "end_ms": 5424160,
+      "source_event_index": 1135,
+      "start_ms": 5419920,
+      "text": "先把飞机造出来，做一大堆测试，然后根据测试结果把飞机拆了"
+    },
+    {
+      "end_ms": 5427440,
+      "source_event_index": 1136,
+      "start_ms": 5424160,
+      "text": "再重新组装。而他的团队本质上找到了一些数学洞见，"
+    },
+    {
+      "end_ms": 5432800,
+      "source_event_index": 1137,
+      "start_ms": 5427440,
+      "text": "能把更多工作放到仿真模拟里完成，从而省去了反复拆解和重建的麻烦。"
+    },
+    {
+      "end_ms": 5437120,
+      "source_event_index": 1138,
+      "start_ms": 5432800,
+      "text": "这帮波音省下了几十亿美元之类的巨款，于是波音直接开始资助他们课题组。"
+    },
+    {
+      "end_ms": 5444560,
+      "source_event_index": 1139,
+      "start_ms": 5437920,
+      "text": "这类数学显然离实际应用近得多，因为偏微分方程天生就是干这个的。"
+    },
+    {
+      "end_ms": 5450560,
+      "source_event_index": 1140,
+      "start_ms": 5445280,
+      "text": "你可以想象，那个领域的数学突破确实能解锁不少现实进步。"
+    },
+    {
+      "end_ms": 5454080,
+      "source_event_index": 1141,
+      "start_ms": 5450560,
+      "text": "我不知道会不会出现颠覆性的阶跃变化，但更可能看到的是"
+    },
+    {
+      "end_ms": 5460400,
+      "source_event_index": 1142,
+      "start_ms": 5455040,
+      "text": "发动机设计变得更流畅高效，或者直接推导出最佳机翼形状，而不用"
+    },
+    {
+      "end_ms": 5464880,
+      "source_event_index": 1143,
+      "start_ms": 5460400,
+      "text": "跑一大堆极其复杂的计算流体力学（CFD）模拟。也许你能把CFD"
+    },
+    {
+      "end_ms": 5469840,
+      "source_event_index": 1144,
+      "start_ms": 5464880,
+      "text": "模拟速度大幅提升，因为某些纯数学上的洞见让计算变得更加高效。"
+    },
+    {
+      "end_ms": 5473920,
+      "source_event_index": 1145,
+      "start_ms": 5469840,
+      "text": "我敢打赌，你在这些方面会看到大量非常棒的渐进式改进。"
+    },
+    {
+      "end_ms": 5480160,
+      "source_event_index": 1146,
+      "start_ms": 5474640,
+      "text": "不太可能出现那种纯数学的重大突破瞬间转化为"
+    },
+    {
+      "end_ms": 5486080,
+      "source_event_index": 1147,
+      "start_ms": 5480160,
+      "text": "巨大经济飞跃的情况——比如你攻克了纳维-斯托克斯方程难题，然后立刻就"
+    },
+    {
+      "end_ms": 5490800,
+      "source_event_index": 1148,
+      "start_ms": 5486080,
+      "text": "解锁了模拟更多物理现象的能力。但在纯数学与其他学科的交界边缘，"
+    },
+    {
+      "end_ms": 5498720,
+      "source_event_index": 1149,
+      "start_ms": 5492800,
+      "text": "你很可能会看到一些非常有意义的洞见外溢到其他领域。"
+    },
+    {
+      "end_ms": 5503040,
+      "source_event_index": 1150,
+      "start_ms": 5499520,
+      "text": "现在有大批人正在从事AI工程、"
+    },
+    {
+      "end_ms": 5510720,
+      "source_event_index": 1151,
+      "start_ms": 5503040,
+      "text": "物理工程和材料科学方面的工作。可以想见，他们正好处在绝佳的位置上，"
+    },
+    {
+      "end_ms": 5515680,
+      "source_event_index": 1152,
+      "start_ms": 5510720,
+      "text": "能够审视AI产出的数学洞见，并判断它们在自己的领域里是否派得上用场。"
+    },
+    {
+      "end_ms": 5520800,
+      "source_event_index": 1153,
+      "start_ms": 5517760,
+      "text": "这又属于那种我不会拍胸脯立下军令状"
+    },
+    {
+      "end_ms": 5523840,
+      "source_event_index": 1154,
+      "start_ms": 5520800,
+      "text": "打包票一定会发生的事。但如果在未来五年内，"
+    },
+    {
+      "end_ms": 5526880,
+      "source_event_index": 1155,
+      "start_ms": 5523840,
+      "text": "没有出现任何可直接归功于AI数学进步的、具有经济价值的实际改进，"
+    },
+    {
+      "end_ms": 5535040,
+      "source_event_index": 1156,
+      "start_ms": 5527840,
+      "text": "那我会觉得既有点失望，又有点意外。"
+    },
+    {
+      "end_ms": 5538720,
+      "source_event_index": 1157,
+      "start_ms": 5535040,
+      "text": "如果AI只是攻克了一堆埃尔德什问题，却"
+    },
+    {
+      "end_ms": 5544560,
+      "source_event_index": 1158,
+      "start_ms": 5538720,
+      "text": "没有碰任何真正直接触及物理世界的数学，那确实会让人挺失望的。"
+    },
+    {
+      "end_ms": 5548480,
+      "source_event_index": 1159,
+      "start_ms": 5545280,
+      "text": "呼应你之前说过的，数学史在很大程度上就是不断堆叠起"
+    },
+    {
+      "end_ms": 5554000,
+      "source_event_index": 1160,
+      "start_ms": 5548480,
+      "text": "一座座概念与联系的宝库。有时候这些宝库之间会彼此打通，"
+    },
+    {
+      "end_ms": 5558080,
+      "source_event_index": 1161,
+      "start_ms": 5554000,
+      "text": "或者你在意想不到的地方发现了它的应用。退一步讲，"
+    },
+    {
+      "end_ms": 5563600,
+      "source_event_index": 1162,
+      "start_ms": 5558080,
+      "text": "至少你先攒下了这座庞大的宝库。等到奇点时代社会整体进步"
+    },
+    {
+      "end_ms": 5567920,
+      "source_event_index": 1163,
+      "start_ms": 5563600,
+      "text": "真正到来、当我们进入奇点的工业爆发阶段时，"
+    },
+    {
+      "end_ms": 5573600,
+      "source_event_index": 1164,
+      "start_ms": 5567920,
+      "text": "你就手握了所有这些现成的思想，有望在世界的其他角落派上用场。"
+    },
+    {
+      "end_ms": 5577600,
+      "source_event_index": 1165,
+      "start_ms": 5573600,
+      "text": "正如我所说，眼下正在发生的事情有趣之处在于，它迫使"
+    },
+    {
+      "end_ms": 5582400,
+      "source_event_index": 1166,
+      "start_ms": 5577600,
+      "text": "人们退后一步去问：“数学究竟是什么？”也许其中一个略显尴尬的结论会"
+    },
+    {
+      "end_ms": 5589040,
+      "source_event_index": 1167,
+      "start_ms": 5582400,
+      "text": "暴露出它其实已经变得毫无用处了。数学界如今提出的问题已经与"
+    },
+    {
+      "end_ms": 5592720,
+      "source_event_index": 1168,
+      "start_ms": 5589040,
+      "text": "现实物理应用脱节得如此之深，以至于这成了数学家们"
+    },
+    {
+      "end_ms": 5597040,
+      "source_event_index": 1169,
+      "start_ms": 5592720,
+      "text": "不得不正视的现实。所有人都会转头问道：“等一下，"
+    },
+    {
+      "end_ms": 5600880,
+      "source_event_index": 1170,
+      "start_ms": 5597040,
+      "text": "你们不是一直说……既然数学那边已经有了10倍的突破，"
+    },
+    {
+      "end_ms": 5603960,
+      "source_event_index": 1171,
+      "start_ms": 5600880,
+      "text": "怎么我们这边一点动静都没看到？”然后数学家们只能尴尬地叹气。"
+    },
+    {
+      "end_ms": 5608000,
+      "source_event_index": 1172,
+      "start_ms": 5603960,
+      "text": "每次我们写经费申请书时都说：“相信我们，椭圆曲线的研究进展"
+    },
+    {
+      "end_ms": 5612640,
+      "source_event_index": 1173,
+      "start_ms": 5608000,
+      "text": "对密码学大有帮助。”结果这下彻底照出了真相——也许它压根就没帮上忙。"
+    },
+    {
+      "end_ms": 5616960,
+      "source_event_index": 1174,
+      "start_ms": 5612640,
+      "text": "所以这也是其中一种可能性。Grant，今天聊得太开心了。"
+    },
+    {
+      "end_ms": 5618880,
+      "source_event_index": 1175,
+      "start_ms": 5616960,
+      "text": "非常感谢你来做客。当然，这是我的荣幸。"
+    }
+  ],
+  "source_language": "en",
+  "source_payload_sha256": "afe5361c7c88b3b66fcbb9c13c9ac1dfe202b12bf61f532e81934f77770b188c",
+  "source_transcript_sha256": "c03bb5e7c58bf362e0c1ae7ea696811f2c60ec7fb9ef1720a10d1779bab09354",
+  "status": "machine"
+}

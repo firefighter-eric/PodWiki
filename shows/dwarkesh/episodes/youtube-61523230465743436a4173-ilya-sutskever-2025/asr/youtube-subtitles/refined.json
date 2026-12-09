@@ -5432,12 +5432,19 @@
     "raw_sha256": "d952b81ec7bbfc4f5671f8fa8a527a81755d50cff70a5f72853328e2fac42794"
   },
   "translation": {
+    "engine": "antigravity-subagent",
     "event_count": 903,
+    "generated_at": "2026-12-07T12:14:26Z",
     "language": "zh-CN",
-    "payload_sha256": "fe68ae63d5d26c56faf7b2ea390ec786726fcd90894b35a2b2830a256bfaf11e",
+    "model": "gemini-4-neon-medium",
+    "model_revision": null,
+    "model_version_visibility": "not-exposed",
+    "payload_path": "shows/dwarkesh/episodes/youtube-61523230465743436a4173-ilya-sutskever-2025/translation.zh-CN.json",
+    "payload_sha256": "abedd28cd3c8d4a96be67420fe8bc8b592ae7fea97915a4dbf38ca987ed93fbb",
     "rendered_path": "shows/dwarkesh/episodes/youtube-61523230465743436a4173-ilya-sutskever-2025/transcript.zh-CN.md",
-    "rendered_sha256": "92d8380ac7499de274f1136ca47d4fe16f7cf55ff523e304fb70b4c658f8e4ff",
-    "source_track": "zh-Hans-en",
-    "track_type": "youtube-auto-translate"
+    "rendered_sha256": "e88d777c12c5150d3d8230e36c497a53f428e675e1afdeb41896182e042d8a11",
+    "source_payload_sha256": "f53c8c4827bbb6e9d69e46caf89c8fa7c62966affeb431c90669c3db0deb5b00",
+    "source_transcript_sha256": "dfdad2adcb94aecad3ecd9bf4c5d67093832fb61b28382f57b99f94bb970c19c",
+    "track_type": "subagent-machine-translation"
   }
 }

@@ -12512,20 +12512,36 @@
     "raw_sha256": "bf9dccd9cef218427f7900d622f8954840614a8bdc59ce5300bf10989440f8f2"
   },
   "translation": {
-    "engine": "google-translate-web",
+    "engine": "antigravity-subagent",
     "event_count": 2083,
-    "generated_at": "2026-09-25T17:16:10.225823Z",
+    "generated_at": "2026-12-07T05:16:50Z",
     "language": "zh-CN",
-    "model": "Advanced (Gemini)",
+    "model": "gemini-4-neon-medium",
     "model_revision": null,
     "model_version_visibility": "not-exposed",
     "payload_path": "shows/dwarkesh/episodes/youtube-5041496856664762524541-ada-palmer-innovation/translation.zh-CN.json",
-    "payload_sha256": "ab8c755fd77309ad5bcc772bf7e33185a38b7b1a477f22eb7de719869504d38c",
-    "provider_url": "https://translate.google.com/",
+    "payload_sha256": "2b54abb30f912943a57884077c960e9cdec02cd8b82ad2de834bc8ac43de2567",
     "rendered_path": "shows/dwarkesh/episodes/youtube-5041496856664762524541-ada-palmer-innovation/transcript.zh-CN.md",
-    "rendered_sha256": "bb45e09c5ce5e3ec804f23ea8880f864b0cbfecfba37ca6c8ab17c7042442782",
+    "rendered_sha256": "2758b8cb8b9df377dbb1305bedc18ee8bc5ca96b3562aca6e2bb1ec07488052b",
+    "revisions": [
+      {
+        "engine": "codex-subagent",
+        "generated_at": "2026-12-07T18:45:59Z",
+        "model": "gpt-6-luna",
+        "model_revision": null,
+        "model_version_visibility": "not-exposed",
+        "source_event_indices": [
+          251,
+          252,
+          385,
+          386,
+          697,
+          698
+        ]
+      }
+    ],
     "source_payload_sha256": "59be34e0cd2772160c939205ee8d2b897fb91da148f2f9b557dc12e0a3d5d591",
     "source_transcript_sha256": "1362040e1ce260467d7d4ae6bff1c374b07a5978ae655c6c3057bb2c04df12fd",
-    "track_type": "web-machine-translation"
+    "track_type": "subagent-machine-translation"
   }
 }

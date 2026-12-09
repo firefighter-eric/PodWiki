@@ -4106,12 +4106,32 @@
     "raw_sha256": "9062a2e59bbd9e5521214274d034a3337dd43253d50ea5fc062db5c2c40f97e2"
   },
   "translation": {
+    "engine": "antigravity-subagent",
     "event_count": 682,
+    "generated_at": "2026-12-07T12:09:13Z",
     "language": "zh-CN",
-    "payload_sha256": "e58eb435c53ba6bada30f28c78a1500b1b495c01811b63119fb8de434cb0585a",
+    "model": "gemini-4-neon-medium",
+    "model_revision": null,
+    "model_version_visibility": "not-exposed",
+    "payload_path": "shows/dwarkesh/episodes/youtube-62633675465639434a4767-mark-zuckerberg-2024/translation.zh-CN.json",
+    "payload_sha256": "c70ea5dd636607fc2c93221a1198503b877f22849723d539614163992774c638",
     "rendered_path": "shows/dwarkesh/episodes/youtube-62633675465639434a4767-mark-zuckerberg-2024/transcript.zh-CN.md",
-    "rendered_sha256": "50efa0fd03bff542c5d3bf2fb4b04691fa0613ad022ec13a1cf6f76b563c7bb6",
-    "source_track": "zh-Hans-en",
-    "track_type": "youtube-auto-translate"
+    "rendered_sha256": "f5f6c46a9ff1b2e8731b4e568384a15255f32e37f75947dbf9f8e94e9b489296",
+    "revisions": [
+      {
+        "engine": "codex-subagent",
+        "generated_at": "2026-12-07T18:43:48Z",
+        "model": "gpt-6-luna",
+        "model_revision": null,
+        "model_version_visibility": "not-exposed",
+        "source_event_indices": [
+          223,
+          224
+        ]
+      }
+    ],
+    "source_payload_sha256": "3368221adc39cd19d547890f51283f6a0a28e263296845233c87421a2d40fef6",
+    "source_transcript_sha256": "c7472dabaf5a49e3bfe5319b1e035d27d389dfa3a75dcdf4c72142508aee67a7",
+    "track_type": "subagent-machine-translation"
   }
 }
