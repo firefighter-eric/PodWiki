@@ -50,6 +50,7 @@ last_verified_at: 2026-08-25
 
 | 标题 | 播客名称 | 日期 | 总结链接 | 逐字稿链接 |
 | --- | --- | --- | --- | --- |
+| [李浩源：存储，周期，硅谷，伯克利，GPU，Agent，机器人，云计算，大数据，开源，A16Z](https://www.bilibili.com/video/BV1Pokhz9E6y/) | 月球大叔的硅谷播客 | 2026-12-05 | [总结](./episodes/bili-bv1pokhz9e6y-li-haoyuan/summary.zh-CN.md) | [逐字稿](./episodes/bili-bv1pokhz9e6y-li-haoyuan/transcript.zh-CN.md) |
 | [刘君：家庭托举，不内耗，硅谷，美国名校，AI教育，公校私校，升学规划，家长焦虑，爱孩子](https://www.bilibili.com/video/BV11isE6oEaT/) | 月球大叔的硅谷播客 | 2026-11-15 | [总结](./episodes/bili-bv11ise6oeat-liu-jun/summary.zh-CN.md) | [逐字稿](./episodes/bili-bv11ise6oeat-liu-jun/transcript.zh-CN.md) |
 | [陈春宇：清华，辍学，睡地板，精英的傲慢，硅谷，创业，情商，聊天软件，全球翻译，生物，爱自己](https://www.bilibili.com/video/BV18Zn96REXW/) | 月球大叔的硅谷播客 | 2026-10-26 | [总结](./episodes/bili-bv18zn96rexw-chen-chunyu/summary.zh-CN.md) | [逐字稿](./episodes/bili-bv18zn96rexw-chen-chunyu/transcript.zh-CN.md) |
 | [陈然：全职奶爸，清华，CMU，AI斩杀线，0人公司，百亿token，财务规划，职业选择，创业收购，主体性，硅谷](https://www.bilibili.com/video/BV1MWHD6LEE5/) | 月球大叔的硅谷播客 | 2026-10-08 | [总结](./episodes/bili-bv1mwhd6lee5-chen-ran/summary.zh-CN.md) | [逐字稿](./episodes/bili-bv1mwhd6lee5-chen-ran/transcript.zh-CN.md) |
