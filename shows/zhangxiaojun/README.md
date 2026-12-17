@@ -72,6 +72,9 @@ last_verified_at: 2026-11-09
 
 | 标题 | 播客名称 | 日期 | 总结链接 | 逐字稿链接 |
 | --- | --- | --- | --- | --- |
+| [齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络](https://www.xiaoyuzhoufm.com/episode/6b1ac8891cf81347ed8c0e05) | 张小珺商业访谈录 | 2026-12-11 | [总结](./episodes/160-qi-junyuan/summary.zh-CN.md) | [逐字稿](./episodes/160-qi-junyuan/transcript.zh-CN.md) |
+| [对数学家邓煜的3小时访谈：你会是最后的“纯人类”菲尔兹奖得主吗？我想恐怕是的](https://www.xiaoyuzhoufm.com/episode/6b0b07524f8498e1dc57b4d1) | 张小珺商业访谈录 | 2026-11-30 | [总结](./episodes/159-deng-yu/summary.zh-CN.md) | [逐字稿](./episodes/159-deng-yu/transcript.zh-CN.md) |
+| [【2026年复盘】和沈驿康聊，黄仁勋、xAI内幕、RSI、持续学习、去中心化、预训练白盒、硅谷创业地图](https://www.xiaoyuzhoufm.com/episode/6b05746801b0ab432eddab62) | 张小珺商业访谈录 | 2026-11-25 | [总结](./episodes/158-shen-yikang/summary.zh-CN.md) | [逐字稿](./episodes/158-shen-yikang/transcript.zh-CN.md) |
 | [复盘Personal Agent集体诞生背后：和蔡伟聊AI产品史、需求真伪、入口与未来想象](https://www.bilibili.com/video/BV1LjsC6mEyq/) | 张小珺商业访谈录 | 2026-11-18 | [总结](./episodes/157-cai-wei/summary.zh-CN.md) | [逐字稿](./episodes/157-cai-wei/transcript.zh-CN.md) |
 | [《侠》｜对影之刃零制作人梁其伟6小时访谈](https://www.bilibili.com/video/BV1PNWD6LE5p/) | 张小珺商业访谈录 | 2026-11-13 | [总结](./episodes/156-liang-qiwei/summary.zh-CN.md) | [逐字稿](./episodes/156-liang-qiwei/transcript.zh-CN.md) |
 | [和科沃斯钱程聊，父与子、企二代接班的样本与肌理、机器人、我内心的追寻](https://www.bilibili.com/video/BV1NtJB6TEkE/) | 张小珺商业访谈录 | 2026-10-21 | [总结](./episodes/155-qian-cheng/summary.zh-CN.md) | [逐字稿](./episodes/155-qian-cheng/transcript.zh-CN.md) |
