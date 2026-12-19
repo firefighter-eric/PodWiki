@@ -128,3 +128,5 @@ Vitalik 在 2013 至 2015 年间接触到 Eliezer Yudkowsky 的 LessWrong 博客
     - `[01:31:31]`–`[01:31:44]` Vitalik 提及 Anthropic 今年初发布的某模型，逐字稿作 `Methos`（待回听确认具体模型名），总结中暂写“强势新模型”。
     - `[00:18:36]`、`[01:45:28]` 提及 9 月从 Anthropic 辞职的研究员（逐字稿作 `Jacob Coxon`）及独立研究者（逐字稿作 `Kevin Bus`），待回听与外部核实拼写。
     - `[00:00:32]`–`[00:01:40]` Anthropic 招股书具体页数、词频统计（248 次 / 36 次）及投票权/信托条款，以及 `[00:38:27]` 累计拨款超 70 亿美元等数字，需结合公开一手文件交叉核查。
+    - `[00:24:06]` 逐字稿将 *Abundance* 作者提及为 `Aldous Huxley`（实际作者为 Ezra Klein 与 Derek Thompson），待回听确认系口误或识别误识。
+    - `[01:32:57]` `中强人`、`[01:33:58]` 转述 DeepSeek 相关文章的 `希特勒的那个级别` 表述，以及系统性高频误识（如 `EA`→`AI`、`癌症`→`AI中`、`Trump`→`全部的`、`DOGE`→`都是`、`a16z`→`ACCZ`、`Beff Jezos`→`BFJ`、`Slate Star Codex`→`Astral Codex`），均需人工回听确认。
