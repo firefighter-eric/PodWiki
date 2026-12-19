@@ -83,7 +83,7 @@ SSI 的选择由此变得可理解：不急于做产品和收入，把团队与�
 
 ## 编辑记录（不对读者展示）
 
-- 中英轨 903 个事件严格对齐；中文为 YouTube 自动翻译。
+- 中英轨 903 个事件严格对齐；中文为 `antigravity-subagent`（`gemini-4-neon-medium`）机器译稿，生成时间 `2026-12-07T12:14:26Z`。
 - 总结覆盖十个官方章节，赞助口播未作为内容依据。
 - 需要后续校对 value function、generalization、continual learning、self-play 等术语。
 - 人工回听和术语核验完成前保持 `draft`。
