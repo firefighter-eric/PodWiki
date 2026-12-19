@@ -90,7 +90,7 @@
 - [00:23:52] 1983 年采访 Geoffrey Hinton 与其转向末日论
 - [00:29:12] 恐惧如何反推加速与对齐研究的局限
 - [00:32:28] 长期失控风险与短期社会冲击的叠加
-- [00:35:51] 为什么高智能系统会在市场需求下趋向求权
+- [00:35:59] 为什么高智能系统会在市场需求下趋向求权
 - [00:43:56] 伪装对齐与对齐研究的现实边界
 - [00:45:01] 演化视角看神经网络训练与全球社会组织
 - [00:48:28] 西方启蒙、佛教正念与克服自以为是偏见
@@ -105,6 +105,6 @@
 ## 编辑记录（不对读者展示）
 
 - 本总结基于 `transcript.zh-CN.md`（selected 正式机器逐字稿，`mlx-community/Qwen3-ASR-1.7B-8bit` + `Qwen3-ForcedAligner-0.6B-8bit`，SHA-256 `78bf5c05b8a0d1e8a9233a65ac1601bc8b1a29ce64eda3550c6fede9dbb02ebd`）撰写，保持 `draft` 状态，未经人工回听或审核。
-- 逐字稿中存在少量 ASR 专名误差与混写，总结已按发布者标题与常识核正，待人工回听确认：片头“Robert Red”实为 Robert Wright、“《飞灵》”应为《非零》（*Nonzero*）、“对其alignment”为“对齐 alignment”、“Jeffrey Hinton”为 Geoffrey Hinton，主持人名字在片头/片尾分别识别为“译文”“易文”（总结中未写死具体字形）。
+- 逐字稿中存在少量 ASR 专名误差与混写，总结已按发布者标题与常识核正，待人工回听确认：片头“Robert Red”实为 Robert Wright、“《飞灵》”应为《非零》（*Nonzero*）、“对其alignment”为“对齐 alignment”、“Jeffrey Hinton”为 Geoffrey Hinton，主持人名字在片头/片尾分别识别为“译文”“易文”（总结中未写死具体字形）。其余待核听细节：`[00:35:16]` “pulled around”（疑为 fooled around）、`[00:39:54]` “reason one of that is…”语序粘连、`[00:47:15]` “selected process”（疑为 selective process）、`[00:55:48]` 多余“我”字。
 - 逐字稿未带说话人标签，且第 220 行（`[00:23:52]`）与第 325 行（`[00:39:54]`）存在较长未切分段落，其中包含多轮问答与关键回忆（如 1983 年采访 Geoffrey Hinton、智能体集群案例）；引用时间码已严格对齐到逐字稿实际行首时间戳。
 - 待人工核查的高影响外部事实：Anthropic 招股书近百页风险条款细节、所谓 Hugging Face 事件与 OpenAI breakout 智能体越界案例的具体出处、Dario Amodei 的 pacing letter 与 *Machines of Loving Grace* 原文表述、OpenAI/Anthropic 通过 API 拦截网络攻击的具体公开报告，以及《造神之后》中文版出版信息。
