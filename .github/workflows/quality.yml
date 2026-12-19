@@ -65,7 +65,7 @@ jobs:
                 DEPS_PLATFORM=true
                 WEB=true
                 ;;
-              scripts/transcribe_qwen3_asr_cuda.py|tests/test_qwen3_asr_transformers_adapter.py)
+              scripts/transcribe_qwen3_asr_cuda.py|scripts/qwen3_asr_transformers_adapter.py|tests/test_qwen3_asr_transformers_adapter.py)
                 PYTHON=true
                 DEPS_PLATFORM=true
                 ;;
