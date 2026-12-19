@@ -4,6 +4,7 @@ on:
   pull_request:
   push:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -13,14 +14,93 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  changes:
+    name: Detect changed areas
+    runs-on: ubuntu-24.04
+    outputs:
+      python: ${{ steps.filter.outputs.python }}
+      deps_platform: ${{ steps.filter.outputs.deps_platform }}
+      web: ${{ steps.filter.outputs.web }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Classify changed files
+        id: filter
+        shell: bash
+        run: |
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            echo "python=true" >> "$GITHUB_OUTPUT"
+            echo "deps_platform=true" >> "$GITHUB_OUTPUT"
+            echo "web=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          if [[ "${{ github.event_name }}" == "pull_request" ]]; then
+            BASE="${{ github.event.pull_request.base.sha }}"
+            HEAD="${{ github.sha }}"
+            FILES="$(git diff --name-only "${BASE}...${HEAD}")"
+          else
+            if git rev-parse "${{ github.sha }}^" >/dev/null 2>&1; then
+              FILES="$(git diff --name-only "${{ github.sha }}^" "${{ github.sha }}")"
+            else
+              echo "python=true" >> "$GITHUB_OUTPUT"
+              echo "deps_platform=true" >> "$GITHUB_OUTPUT"
+              echo "web=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+
+          PYTHON=false
+          DEPS_PLATFORM=false
+          WEB=false
+
+          while IFS= read -r file; do
+            [[ -z "$file" ]] && continue
+            case "$file" in
+              pyproject.toml|uv.lock|.github/workflows/quality.yml)
+                PYTHON=true
+                DEPS_PLATFORM=true
+                WEB=true
+                ;;
+              scripts/transcribe_qwen3_asr_cuda.py|tests/test_qwen3_asr_transformers_adapter.py)
+                PYTHON=true
+                DEPS_PLATFORM=true
+                ;;
+              scripts/*|tests/*|.agents/*)
+                PYTHON=true
+                ;;
+              apps/web/*)
+                WEB=true
+                ;;
+            esac
+          done <<< "$FILES"
+
+          echo "python=${PYTHON}" >> "$GITHUB_OUTPUT"
+          echo "deps_platform=${DEPS_PLATFORM}" >> "$GITHUB_OUTPUT"
+          echo "web=${WEB}" >> "$GITHUB_OUTPUT"
+          echo "Changed flags: python=${PYTHON}, deps_platform=${DEPS_PLATFORM}, web=${WEB}"
+
   python-content:
     name: Python, supply chain, and content
+    needs: changes
     runs-on: ubuntu-24.04
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
+
+      - name: Check whitespace
+        shell: bash
+        run: |
+          if [[ "${{ github.event_name }}" == "pull_request" ]]; then
+            git diff --check "${{ github.event.pull_request.base.sha }}...${{ github.sha }}"
+          elif [[ "${{ github.event_name }}" == "push" ]]; then
+            git diff-tree --check --no-commit-id --root -r "${{ github.sha }}"
+          fi
 
       - name: Set up pinned uv
         uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
@@ -32,15 +112,23 @@ jobs:
         run: uv python install 3.12
 
       - name: Check lock freshness
+        if: needs.changes.outputs.python == 'true'
         run: uv lock --check
 
-      - name: Install locked development and media dependencies
-        run: uv sync --locked --group dev --extra media
+      - name: Install locked development dependencies
+        run: |
+          if [[ "${{ needs.changes.outputs.python }}" == "true" ]]; then
+            uv sync --locked --group dev --extra media
+          else
+            uv sync --locked --group dev
+          fi
 
       - name: Smoke-test installed media dependency
+        if: needs.changes.outputs.python == 'true'
         run: uv run --no-sync python -c "import yt_dlp"
 
       - name: Lint Python
+        if: needs.changes.outputs.python == 'true'
         run: >-
           uv run --no-sync ruff check
           scripts
@@ -48,12 +136,14 @@ jobs:
           .agents/skills/podwiki-scan-episodes/scripts
 
       - name: Type-check runtime scripts
+        if: needs.changes.outputs.python == 'true'
         run: >-
           uv run --no-sync mypy
           scripts
           .agents/skills/podwiki-scan-episodes/scripts
 
       - name: Compile Python sources
+        if: needs.changes.outputs.python == 'true'
         run: >-
           uv run --no-sync python -m compileall -q
           scripts
@@ -61,6 +151,7 @@ jobs:
           .agents/skills/podwiki-scan-episodes/scripts
 
       - name: Run Python tests
+        if: needs.changes.outputs.python == 'true'
         run: uv run --no-sync python -m unittest discover -s tests -v
 
       - name: Validate content contracts
@@ -70,12 +161,15 @@ jobs:
         run: uv run --no-sync python scripts/audit_correction_migration.py
 
       - name: Audit installed Python dependencies
+        if: needs.changes.outputs.python == 'true'
         run: >-
           uv run --no-sync pip-audit --local --strict
           --progress-spinner off
 
   apple-silicon-lock:
     name: Apple Silicon MLX install and imports
+    needs: changes
+    if: needs.changes.outputs.deps_platform == 'true'
     runs-on: macos-15
     steps:
       - name: Check out repository
@@ -109,6 +203,8 @@ jobs:
 
   windows-cuda-install:
     name: Windows x64 CUDA install and imports
+    needs: changes
+    if: needs.changes.outputs.deps_platform == 'true'
     runs-on: windows-2025
     steps:
       - name: Check out repository
@@ -155,6 +251,8 @@ jobs:
 
   web:
     name: Web
+    needs: changes
+    if: needs.changes.outputs.web == 'true'
     runs-on: ubuntu-24.04
     steps:
       - name: Check out repository
