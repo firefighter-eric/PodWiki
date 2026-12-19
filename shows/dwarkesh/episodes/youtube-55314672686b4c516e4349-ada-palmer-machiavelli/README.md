@@ -107,7 +107,7 @@ last_verified_at: '2026-09-23'
 
 # Machiavelli is the most misunderstood thinker of all time – Ada Palmer
 
-> 英文正式稿来自已授权访问的完整发布者字幕，状态为 `machine`；总结依据该完整英文稿，状态为 `draft`。逐段中文译稿由 Google Translate Advanced（Gemini）生成并经机器术语修正，状态为 `machine`，待人工审核。服务未公开不可变模型版本，来源与生成时间保存在[翻译载荷](./translation.zh-CN.json)。
+> 英文正式稿来自已授权访问的完整发布者字幕，状态为 `machine`；总结依据该完整英文稿，状态为 `draft`。逐段中文译稿由 `antigravity-subagent`（`gemini-4-neon-medium`）生成，状态为 `machine`，待人工审核。服务未公开不可变模型版本，来源与生成时间保存在[翻译载荷](./translation.zh-CN.json)。
 
 ## 单集信息
 
