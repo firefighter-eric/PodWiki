@@ -63,7 +63,7 @@
 
 ### 6. 虚荣可以启动学习，但不能替代真正完成的行动
 
-- **节目判断**：如果一个人为了发布动态而读完艰深作品，罗永浩认为结果仍有价值；小奇也承认，想展示读书笔记曾迫使自己记忆和整理。[02:07:01] [02:11:16] [02:12:48]
+- **节目判断**：如果一个人为了发布动态而读完艰深作品，罗永浩认为结果仍有价值；史里芬对晦涩哲学书持保留态度，但认为非哲学著作读读无妨；小奇也承认，想展示读书笔记曾迫使自己记忆和整理。[02:07:01] [02:09:54] [02:11:16] [02:12:48]
 - **依据与案例**：讨论把“为了显得有文化”拆成多个层次：真的读完并形成理解、只读转述却暗示自己读过原作，以及单纯陈列书名，三者不能用同一评价覆盖。[02:04:30] [02:14:17]
 - **边界**：动机不必纯洁，并不意味着结果自动良好。理解是否准确、知识如何使用、展示是否误导，仍需单独判断。[02:14:44] [02:17:03]
 - **原文定位**：[02:07:01]
@@ -111,14 +111,14 @@
 
 ## 主题导航
 
-- [00:00:00] 冷开场：精英、平民和知识分子如何“装”
+- [00:00:00] 冷开场：本期金句预告
 - [00:03:38] 正式提出本期主题
 - [00:05:00] 从哥伦比亚教育经历谈起
 - [00:07:57] 美国教育路径里的细密排序
 - [00:09:39] 排斥感是否也来自不安全感
 - [00:12:37] 自嘲是不是更隐蔽的展示
 - [00:16:48] 职校生活中的内部等级
-- [00:18:22] 摩托车、鞋服和流行文化符号
+- [00:18:22] 中专圈子黑幕：从鬼火改装到流行文化符号
 - [00:22:09] 进入城市后与旧友失去共同语言
 - [00:24:24] 同一观点为何要换成“大词”
 - [00:27:07] 平民亚文化对精英符号的模仿
@@ -191,7 +191,7 @@
 ## 编辑记录（不对读者展示）
 
 - 工作流状态：`transcript: machine`；`summary: draft`；未标记 `reviewed`。`source_transcript` 绑定根目录 `transcript.zh-CN.md`，`selection_status: selected`。
-- 产物链：raw SHA-256 `6af7a888295eafdabeb720739bf18d229dfc659ba596c2fd327cd8abc9c514b3`；aligned `30a388877e19d4527f7a2cfc4af9f6f97f72163030e3418297be9e81292c80c7`；refined `f74f618a8201a8148fd4ed5be5cdd9ca07642d2e2d0e268d7091fc3e88704af3`；rendered/root transcript `dff39a91933ab2ece0e450f457de63f755e2cc18ffaa78f0a3973edded239534`。根稿与运行稿逐字节一致。
+- 产物链：raw SHA-256 `6af7a888295eafdabeb720739bf18d229dfc659ba596c2fd327cd8abc9c514b3`；aligned `d7a3e70fe446e3e2695e404edb6590443e5b8a1376f6b1386754f17e530cc2f4`；refined `7a7a770c0541e1a7e5a8e847e45b72b08d4658a1ea3ebdc4dd0f377d7000d83f`；rendered/root transcript `dff39a91933ab2ece0e450f457de63f755e2cc18ffaa78f0a3973edded239534`。根稿与运行稿逐字节一致。
 - Adaptive lineage：schema v2；46 个 planned chunks、46 个 final leaves、0 split；独立 MLX 解码得到 176,055,296 samples @ 16 kHz；PCM-s16 LE commitment `df8ea70b4a498cb85019a48f99688ee5c31a7ca58d356872652920033fb5e9e0`。47 条 initial boundaries 逐项匹配，逐块与全局 coverage、ownership、秒数换算均一致；gap/overlap 均为 0。因无 split，不存在 low-energy cut、discarded parent 或拆分树残项。
 - Token 账目：有效预算 188,416；accepted/attempt prompt 143,879，generation 41,396；46 次调用等于 46 个最终叶，无 discarded parent；剩余有效预算 147,020。最大叶为 id 5、1,014 generation tokens，所有叶均低于 4,096。
 - 模型载荷：ASR commit `a8379a2e2f9e313c9292cdf1af4055ab56d50d55`，aligner commit `0e1a68e91d815300c7c9754b2a7639378b23db15`；requested、resolved 与 download metadata commit 各自一致，两组本地 pinned payload 合计 22/22 文件哈希匹配。
