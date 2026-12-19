@@ -88,6 +88,12 @@ git status --short
 
 同时确认根 README 与对应节目 README 的索引已同步，媒体仍被忽略，预期的 ASR 与 Markdown 产物可被 Git 跟踪。
 
+## PR 与 Vercel 发布规则
+
+- **普通 PR / 合并 `main` 不自动触发 Vercel 构建**：`apps/web/vercel.json` 已设置 `git.deploymentEnabled: false`，且 Vercel 项目已关闭 Preview 自动部署；`main` 分支也不再将 `Vercel` 作为必需检查项。如果用户只要求提交或合并 PR，只需提交代码、通过精简后的 GitHub 检查并合并即可，**不要**主动触发 Vercel 部署。
+- **仅在用户明确说“发布”时发布 Vercel**：当用户明确要求“发布”时，再由 agent 将目标提交合并进 `main` 并主动触发 PodWiki 正式环境（`podwiki.vercel.app`）部署，完成线上核验后再执行下方部署清理规则。
+- **精简后的 CI 门禁**：`.github/workflows/quality.yml` 按变更路径执行——`Python, supply chain, and content` 每次运行（纯内容/文档 PR 仅跑空白检查、`validate.py` 与 `audit_correction_migration.py`），涉及 `scripts/`/`tests/` 时运行完整 Python 校验与测试，涉及 `apps/web/` 时运行 `Web`，涉及 `pyproject.toml`/`uv.lock`/CUDA ASR 时运行平台安装检查。
+
 ## Vercel 发布后的部署清理
 
 - 每次获授权发布 PodWiki 时，发布收尾必须包含旧部署清理；仅作用于 PodWiki，其他项目不在此规则范围内。
