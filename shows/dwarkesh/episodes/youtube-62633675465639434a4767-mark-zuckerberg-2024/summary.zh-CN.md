@@ -81,7 +81,7 @@ Llama 3 的产品目标不是只做聊天模型。Meta 增加代码训练，认�
 
 ## 编辑记录（不对读者展示）
 
-- 中英轨 682 个事件严格对齐；中文为 YouTube 自动翻译。
+- 中英轨 682 个事件严格对齐；中文译稿由 `antigravity-subagent`（`gemini-4-neon-medium`）生成，第 223–224 段由 `codex-subagent`（`gpt-6-luna`）修订。
 - 总结覆盖八个官方章节。
 - 需后续核对 Llama 型号、成本、能源规模、自研芯片和开放许可。
 - 人工回听前保持 `draft`。
