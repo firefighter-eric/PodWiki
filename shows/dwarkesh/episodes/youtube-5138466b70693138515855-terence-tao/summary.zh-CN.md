@@ -1,6 +1,6 @@
 # Terence Tao – How the world’s top mathematician uses AI
 
-> 状态：`draft`。依据所选发布者英文字幕完整逐字稿整理，时间码来自英文稿；中文逐段译稿为平台机器翻译，尚未完成人工审核。
+> 状态：`draft`。依据所选发布者英文字幕完整逐字稿整理，时间码来自英文稿；中文逐段译稿由 `antigravity-subagent`（`gemini-4-neon-medium`）生成并包含 `codex-subagent`（`gpt-6-luna`）的 2 段修订，状态为 `machine`。
 
 ## 一句话总结
 
