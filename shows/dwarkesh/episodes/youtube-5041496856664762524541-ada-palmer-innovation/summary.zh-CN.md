@@ -1,6 +1,6 @@
 # Why Leonardo was a saboteur, Gutenberg went broke, and Florence was weird – Ada Palmer
 
-> 状态：`draft`。依据本期完整发布者英文字幕整理，时间码对应英文原稿；中文逐段译稿来自 Google Translate Advanced，并经过机器术语修正，尚待人工核对。
+> 状态：`draft`。依据本期完整发布者英文字幕整理，时间码对应英文原稿；中文逐段译稿由 `antigravity-subagent`（`gemini-4-neon-medium`）生成并包含 `codex-subagent`（`gpt-6-luna`）的 6 段修订，状态为 `machine`。
 
 ## 一句话总结
 
