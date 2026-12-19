@@ -107,7 +107,7 @@ last_verified_at: '2026-09-23'
 
 # Dylan Patel – Two labs will soon control most of the world's workforce
 
-> 已从授权登录态的平台字幕生成完整逐字稿，状态为 `machine`。中文总结基于所选完整英语稿；逐段中文译稿来自平台机器翻译。
+> 已从授权登录态的平台字幕生成完整逐字稿，状态为 `machine`。中文总结基于所选完整英语稿；逐段中文译稿由 `antigravity-subagent`（`gemini-4-neon-medium`）生成并包含 `codex-subagent`（`gpt-6-luna`）的 5 段修订，状态为 `machine`，详见[翻译载荷](./translation.zh-CN.json)。
 
 ## 单集信息
 
