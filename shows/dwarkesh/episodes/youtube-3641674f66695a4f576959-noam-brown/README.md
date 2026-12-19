@@ -75,7 +75,7 @@ transcript:
       status: machine
       generated_at: '2026-12-07T18:45:59Z'
       source_sha256: e62c1deb7e92e122dc393583afa0bf05f19e2557ebcd2043f9aab65db347669d
-      sha256: 4b37998f21d7b1ff87c6201176f2041301647a5365b51931c1e8447e68f3bf72
+      sha256: f5eb07f6dea3d56cf89e050099481dd87ae368622ab4a2228544d8540c4e3c3e
       engine: antigravity-subagent
       model: gemini-4-neon-medium
 asr_artifacts:
@@ -107,7 +107,7 @@ last_verified_at: '2026-09-26'
 
 # OpenAI researcher on agent swarms & recursive self-improvement
 
-> 英文正式稿来自已授权访问的完整发布者字幕，状态为 `machine`；总结依据该完整英文稿，状态为 `draft`。逐段中文译稿由 Google Translate Advanced（Gemini）生成并经机器术语修正，状态为 `machine`，待人工审核。服务未公开不可变模型版本，来源与生成时间保存在[翻译载荷](./translation.zh-CN.json)。
+> 英文正式稿来自已授权访问的完整发布者字幕，状态为 `machine`；总结依据该完整英文稿，状态为 `draft`。逐段中文译稿由 `antigravity-subagent`（`gemini-4-neon-medium`）生成并包含 `codex-subagent`（`gpt-6-luna`）的 8 段修订，状态为 `machine`，待人工审核。来源、修订与生成时间保存在[翻译载荷](./translation.zh-CN.json)。
 
 ## 单集信息
 
