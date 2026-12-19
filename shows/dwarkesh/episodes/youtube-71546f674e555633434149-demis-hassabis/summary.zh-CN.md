@@ -82,7 +82,7 @@ AlphaZero 提供一种补全路线。LLM 先给出对世界和语言的强先验
 
 ## 编辑记录（不对读者展示）
 
-- 中英轨 640 个事件严格对齐；中文为 YouTube 自动翻译。
+- 中英轨 640 个事件严格对齐；中文译稿由 `antigravity-subagent`（`gemini-4-neon-medium`）生成，含 `codex-subagent`（`gpt-6-luna`）44 段修订（`status: machine`）。
 - 总结覆盖九个官方章节。
 - 需后续校对 AlphaZero、GraphCast、责任扩展和权重安全术语。
 - 人工回听前保持 `draft`。

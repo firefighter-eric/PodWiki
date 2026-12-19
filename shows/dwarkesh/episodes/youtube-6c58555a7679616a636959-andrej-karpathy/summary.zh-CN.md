@@ -82,7 +82,7 @@ Karpathy 的“代理十年”不是说当前模型无用，而是强调产品�
 
 ## 编辑记录（不对读者展示）
 
-- 中英轨 1806 个事件严格对齐；中文为 YouTube 自动翻译。
+- 中英轨 1806 个事件严格对齐；当前中文译稿由 `antigravity-subagent`（`gemini-4-neon-medium`）基于完整发布者英文字幕逐段生成（`machine`）。
 - 总结覆盖九个官方章节，未把赞助口播纳入观点。
 - 需后续校对 cognitive core、RL、GDP 和自动驾驶术语及实例。
 - 人工回听前保持 `draft`。
