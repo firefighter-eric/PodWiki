@@ -11,7 +11,7 @@
 - 它先给出一套非研究岗位也可复用的读论文方法：追溯历史背景、作者关系与范式变化，再借助翻译、问答和可视化工具降低语言与数学门槛。[00:09:14] [00:10:20]
 - 它不把 Transformer 或 GPT 当成孤立奇迹，而是从 GPU 可编程、AlexNet、序列建模、残差网络一路讲到强化学习、MoE、CoT、LoRA、ReAct 与通用计算方法。[00:19:30] [01:43:05]
 - Infra、数据、语言模型和多模态被放进同一张时间线：ZeRO、Scaling Law、LAION-5B、GPT/BERT、Diffusion、ViT 与 CLIP 之间的依赖关系因此更容易看清。[01:52:58] [03:08:02]
-- 最后的讨论把技术史落到产品判断和个人成长：理解模型为什么会、为什么不会，可以帮助团队决定何时工程补偿、何时等待底层能力演进，以及怎样成为对端到端结果负责的 builder。[04:03:23] [04:14:21]
+- 最后的讨论把技术史落到产品判断和个人成长：理解模型为什么会、为什么不会，可以帮助团队决定何时工程补偿、何时等待底层能力演进，以及怎样成为对端到端结果负责的 builder。[04:06:42] [04:14:21]
 
 ## 核心观点
 
@@ -33,7 +33,7 @@
 
 ### 2. 深度学习的突破来自模型、数据与计算共同扩展，也取决于架构能否适配硬件
 
-- **嘉宾主张**：从 Brook/CUDA 到 AlexNet，再到 Transformer，关键不只是提出更好的数学结构，还在于把 GPU 变成可编程计算平台，让模型能够并行计算并继续扩展。AlexNet 同时扩展数据、计算与模型，Transformer 则因注意力可并行而“抽中硬件彩票”。[00:20:45] [00:31:33] [01:07:39]
+- **嘉宾主张**：从 Brook/CUDA 到 AlexNet，再到 Transformer，关键不只是提出更好的数学结构，还在于把 GPU 变成可编程计算平台，让模型能够并行计算并继续扩展。AlexNet 同时扩展数据、计算与模型，Transformer 则因注意力可并行而“抽中硬件彩票”。[00:20:45] [00:31:33] [01:07:33]
 - **依据与经历**：节目先讲 GPU 与高级编程抽象，再解释 AlexNet 如何借 ImageNet、GPU 与更大卷积网络打破手工特征范式；随后从 seq2seq、Attention、ResNet 进入 Transformer，强调序列任意位置可直接建模和并行计算的结合。[00:23:39] [00:32:06] [00:57:28]
 - **边界**：硬件适配不等于架构必然长期占优。节目最后也提出，新计算范式若成熟，仍可能催生新的模型结构；截至录制时，Transformer 只是最主导、生态最完整的结构。[03:56:41] [03:57:18]
 - **原文定位**：[00:25:17] [00:34:40] [01:08:20]
@@ -68,7 +68,7 @@
 
 ## 5 分钟读完
 
-谢青池的起点是产品问题：产品是在给定技术边界里求最优解，边界变化会重写答案。为掌握更长期的知识，他花一年多阅读两百多篇论文，先补数学，用 AI 处理翻译和解释，再以课程、书籍与视频建立路书。真正让材料连成体系的，是追问每项工作当时遇到什么问题、作者为什么选择那个解法，以及它推动了怎样的范式变化。[00:02:06] [00:08:13]
+谢青池的起点是产品问题：产品是在给定技术边界里求最优解，边界变化会重写答案。为掌握更长期的知识，他利用过去两年（主持人口径为一年多）的业余时间阅读两百多篇论文，先补数学，用 AI 处理翻译和解释，再以课程、书籍与视频建立路书。真正让材料连成体系的，是追问每项工作当时遇到什么问题、作者为什么选择那个解法，以及它推动了怎样的范式变化。[00:02:06] [00:08:13]
 
 第一条主线是模型范式。GPU 从图形硬件变成通用并行计算平台，使 AlexNet 能同时扩展数据、算力和模型；seq2seq 与 Attention 解决序列建模瓶颈，ResNet 让更深网络可训练，Transformer 又把强建模能力与 GPU 并行结合起来。此后 AlphaGo Zero、MoE、CoT、LoRA 与 ReAct 分别开拓强化学习、稀疏激活、后训练、低成本微调和 Agent 交互，但节目用《The Bitter Lesson》提醒：短期有效的手工设计，长期可能被更通用、可随计算扩展的搜索和学习超越。[00:31:33] [01:50:14]
 
@@ -102,7 +102,7 @@
 
 ## 编辑记录（不对读者展示）
 
-- 已从首行到末行完整阅读当前 selected 机器逐字稿；总结来源 SHA-256 为 `4e29ad575c514848b33dc463975903bedeaeb9938d597ba3bfab64e39d7d731a`，所有时间码均来自该稿的精确时间戳集合。
+- 已从首行到末行完整阅读当前 selected 机器逐字稿；总结来源 SHA-256 为 `e65d562940e133cb564c986a0e6e856eff8024f010a0f447f5dc1ec1637da6e7`，所有时间码均来自该稿的精确时间戳集合。
 - 尚未进行音频核听、说话人识别或外部事实核查；总结保持 `draft`，逐字稿保持 `machine`。
 - 人工校对需优先核对：张小珺、谢青池、Ian Buck、Geoffrey Hinton、Ilya Sutskever、Oriol Vinyals、Quoc Le、Jeff Dean、Kaiming He、Richard Sutton、Jason Wei、Shunyu Yao、Ian Goodfellow、Andrej Karpathy、Karén Simonyan、Jascha Sohl-Dickstein、Jonathan Ho 等人名，以及 Brook、CUDA、AlexNet、seq2seq、Bahdanau Attention、ResNet、Transformer、AlphaGo Zero、MoE、CoT、LoRA、ReAct、The Bitter Lesson、ZeRO、Scaling Laws、Chinchilla、LAION-5B、RefinedWeb、MegaScale、Word2Vec、GNMT、GPT、BERT、InstructGPT、Tulu 3、GAN、Diffusion、DDPM、ViT、CLIP、Latent Diffusion、Stable Diffusion、DiT 等专名。机器稿中存在“SNet”“Second to Second”“B Lesson”“Line 五 B”“Common Core”“Max Scale”“Water Vag”“秃鹿山”等明显或疑似近音误识别。
 - 数字与高影响事实需回听并查原始材料：阅读论文数量、论文与产品年份、ImageNet 图像/类别规模、模型参数与层数、正确率提升、引用量、训练卡数与集群利用率、token/数据规模、训练时长与故障频率、延迟和调用成本、公司融资/收购与人员职务、产品和模型能力、团队人数及未来性能预测。
