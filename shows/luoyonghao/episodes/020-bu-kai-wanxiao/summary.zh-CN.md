@@ -35,7 +35,7 @@
 ### 2. 热爱是行动起点，不是才能证明；尝试的价值之一是尽早得到真实反馈
 
 - **参与者主张**：罗永浩把音乐称为自己最大的单一遗憾，却也逐项说明唱、弹、写词和作曲为何没有走通；谈电影时，他引用“把创作冲动误解为创作才能”来解释自己在导演进修后放弃这条职业路径。[00:26:32] [00:27:10] [00:28:12] [01:54:42]
-- **依据与经历**：他练过吉他大横按、尝试文学与舞蹈，也在电影学院与更年轻同学合作；实际声音反馈、手上训练和同学用简陋器材拍出的作品，让抽象愿望变成了可比较的能力信息。[00:27:43] [00:29:10] [01:55:14] [01:55:44]
+- **依据与经历**：他练过吉他大横按、写过散文小说，也在电影学院与更年轻同学合作；实际声音反馈、手上训练和同学用简陋器材拍出的作品，让抽象愿望变成了可比较的能力信息（霹雳舞他自认拿过奖、并非能力受阻，只是当时没有视频博主生态）。[00:27:43] [00:29:10] [00:29:52] [01:55:14] [01:55:44]
 - **边界**：节目中的基因检测结果、音感比例和耳膜风险是个人转述，没有报告或医学资料支持；对“天才”的判断也来自同学之间的主观比较。止损适合罗永浩当时的目标，不代表所有进展缓慢的人都应放弃。[00:31:46] [00:32:31] [00:33:11]
 - **原文定位**：[00:26:32] [00:27:10] [00:28:12] [01:54:42] [01:55:14] [01:56:21]
 
@@ -116,6 +116,7 @@
 - [01:54:42] 罗永浩的导演进修与放弃电影职业
 - [01:57:54] 以真实创业经历为素材的电影设想
 - [02:04:33] 科技公司、退休与未来脱口秀计划
+- [02:08:04] 罗永浩与宋方金聊改名、笔名“宋唐”与旧作歌词
 - [02:15:30] 创业者多次尝试与成功叙事
 - [02:17:24] “折腾”“奋斗”与有目标行动
 - [02:18:51] 自我实现如何跨越具体职业
@@ -135,8 +136,8 @@
 ## 编辑记录（不对读者展示）
 
 - 完整逐行阅读：已从首行读到末行；文件共 2,072 个物理行，其中 1 行标题、1 行空行、2,070 条带时间戳正文。首个正文时间码为 `[00:00:09]`，最后一个正文时间码为 `[02:23:43]`。
-- selected 根稿：`shows/luoyonghao/episodes/020-bu-kai-wanxiao/transcript.zh-CN.md`；SHA-256 `b68cc9c10796c203f2bffb1ed4f1e62ada4f240f09a2bbce3643081a18ed8a74`，与 run Markdown 字节完全一致。
-- Qwen v2 lineage：raw `0acf06dba6c44cba0083e39bbd67e36a0cec5f2fb217b6ebc595b3c13665931b` → aligned `5a5c0edbce31d7b0960d6a730cad74bf14ab7d5588eeb3e3068ebc45e1b96f6a` → refined `fd8dccaaf6d848db4e3e8029abc1f42ee324e0aee01702c4aae26b75f6eab9ac` → run transcript `b68cc9c10796c203f2bffb1ed4f1e62ada4f240f09a2bbce3643081a18ed8a74`。
+- selected 根稿：`shows/luoyonghao/episodes/020-bu-kai-wanxiao/transcript.zh-CN.md`；SHA-256 `83624df4029115153fda535e3d2c739db8fe59e844cf67ee8f0c25c7db8e1a99`，与 run Markdown 字节完全一致。
+- Qwen v2 lineage：raw `0acf06dba6c44cba0083e39bbd67e36a0cec5f2fb217b6ebc595b3c13665931b` → aligned `4ab3bba33fccd895283292ddee44c4c5ad4b87aeccf9247730d6c254365fc1bd` → refined `a549507e69b12c076b4d3874623874640e4cb177d080277445df0fc054aa` → run transcript `83624df4029115153fda535e3d2c739db8fe59e844cf67ee8f0c25c7db8e1a99`。
 - 音频身份：129,842,876 字节，8,636,650 ms，SHA-256 `4baaaaa3c9d17425c3350d01a2f381dc3650fe97764055feec6e63278e1dcb70`；ffprobe 为 AAC、48 kHz、双声道。raw 解码身份为 138,186,411 samples / 16 kHz，对应 8,636.6506875 秒。
 - adaptive v2 commitment：`token_budget_scope=adaptive-bisect-per-leaf-v2`，36 个 initial chunks 经 9 次 split 形成 45 个 final leaves；`adaptive_max_depth=4`、最小叶片 320,000 samples（20 秒）。本地按 `mlx-audio 0.4.7` 的 ffmpeg 16 kHz mono PCM-s16 路径重算 138,186,411 个 samples，commitment 为 `0703ab336cceacc3b72c95e16a64c563908e04e9589e82a7326f66ce9d178d8a`，与 raw 精确一致。
 - 完整 split 重放：以 commitment 对应 PCM 调用确定性低能量切分函数，9 个 `split_sample` 与 `cut_energy_sum_squares` 全部精确复现。initial chunk 12 的路径为 root → L → LL → LLL；`12:LLL [46,338,730, 47,061,400)` 在 depth 3 切于 46,658,730，产生 `LLLL` 320,000 samples / 20 秒与 `LLLR` 402,670 samples / 25.166875 秒。initial chunk 19 同样达到 depth 4；chunk 21 仅在 root 切一次。所有最终路径深度不超过 4。
