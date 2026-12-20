@@ -1,6 +1,6 @@
 # 从 DeepSeek LLM 到 R1：九篇论文里的降本、推理与“勇敢者的游戏”
 
-> 状态：`draft`。本总结基于当前选中的完整 Qwen3-ASR 机器逐字稿，时间戳来自该稿；尚未完成音频核听、专名校对或外部事实核查。
+> 状态：`draft`。本总结基于当前选中的完整 Qwen3-ASR 自动转写稿，时间戳来自该稿；尚未完成音频核听、专名校对或外部事实核查。
 
 ## 一句话总结
 
@@ -101,7 +101,7 @@ V2 把这条路线推到完整大模型，并引入 MLA。普通 attention 为�
 - [00:39:08] C-Eval、刷榜与评测诚实性
 - [00:45:51] DeepSeekMoE 与稀疏模型
 - [00:55:13] 更多 routed experts 和 shared experts
-- [01:03:38] 激活参数与计算成本对照
+- [01:02:55] 激活参数与计算成本对照
 - [01:06:50] DeepSeek-V2 与 MLA
 - [01:12:35] KV cache、MHA/GQA/MQA
 - [01:19:27] Low-rank latent 如何压缩缓存
@@ -111,7 +111,7 @@ V2 把这条路线推到完整大模型，并引入 MLA。普通 attention 为�
 - [01:53:18] FP8 训练及稳定性取舍
 - [02:05:03] 转入 Coder 与推理模型
 - [02:12:34] Coder-V2 与 learned reward model
-- [02:16:49] Math Shepherd 的过程监督
+- [02:16:18] Math Shepherd 的过程监督
 - [02:24:49] DeepSeek Math 与数学基座
 - [02:27:16] GRPO 如何拿掉 value model
 - [02:32:59] Online、offline 与 rejection fine-tuning
@@ -135,10 +135,10 @@ V2 把这条路线推到完整大模型，并引入 MLA。普通 attention 为�
 
 ## 编辑记录（不对读者展示）
 
-- 已从首行到末行完整阅读当前 selected 机器逐字稿；总结来源 SHA-256 为 `010010f58bc29e2c52d28e43c20136b3821cd80b0d3abb057caa6288f9e99ded`，所有时间码均取自该稿的精确时间戳集合。
+- 已从首行到末行完整阅读当前 selected 机器逐字稿；总结来源 SHA-256 为 `90eb308f1fa4bf4edf387a6595d98e85f00f97b247fd579e1db0db32d1f006e9`，所有时间码均取自该稿的精确时间戳集合。
 - 尚未进行音频核听、说话人识别或外部事实核查；总结保持 `draft`，逐字稿保持 `machine`。
 - 必须优先核听开头预告与 `00:01:15` 正式开场的拼接、投屏讲解中的英文术语和数字、问答时的说话人切换、超长句边界，以及末句停在 `03:20:38`、距离音频端点约 14.8 秒的收尾留白。
-- 人名和机构需人工校对：张小珺（机器稿作“张小俊/张小军”）、何俊贤、潘家怡（机器稿作“潘佳怡”）、梁文锋、DeepSeek、幻方量化、香港科技大学、加州大学伯克利分校、OpenAI、Meta、Google DeepMind、Mistral AI、Moonshot AI/Kimi、Skywork/昆仑万维，以及节目提到的其他论文作者和团队。
+- 人名和机构需人工校对：张小珺（机器稿开头已按修订规则校正，片尾第 1242 行仍作“张小军”）、何俊贤、潘家怡（机器稿作“潘佳怡”）、梁文锋、DeepSeek、幻方量化、香港科技大学、加州大学伯克利分校、OpenAI、Meta、Google DeepMind、Mistral AI、Moonshot AI/Kimi、Skywork/昆仑万维，以及节目提到的其他论文作者和团队。
 - 论文、模型和技术专名需核对：DeepSeek LLM、DeepSeekMoE、DeepSeek-V2/V3、DeepSeek-Coder/Coder-V2、Math Shepherd、DeepSeekMath、DeepSeek-Prover/Prover-V1.5、DeepSeek-R1/R1-Zero、Llama 2/3、Mistral/Mixtral、Kimi K1.5、OpenAI o1、Chinchilla scaling law、MoE、shared/routed expert、MLA、MHA/GQA/MQA、KV cache、RoPE、MTP、FP8、PPO/GRPO/DPO、PRM/ORM、RFT、pass@k、AIME、GSM8K、MCTS/RMaxTS、Lean、C-Eval、PRM800K；机器稿中的“二万/二湾”“MLE/MIE”“G R P U”“DPU”“请亲纳/齐齐纳/斯克尼诺”“Ling”等均须听音定名。
 - 数字需回听并查原始论文：7B/67B/145B/236B/671B 等总参数，2.8B/21B 等激活参数，shared/routed expert 数量，2T/8.1T/14.8T 等训练 token，SFT 数量、2048 张 H800、2.788M GPU-hour、约 557 万美元、KV cache 降幅、5.76 倍吞吐、40% computation、C-Eval 47 到 71、PRM800K、团队试验两三个月，以及所有 benchmark 分数和对照对象。
 - 高影响事实需继续保持为嘉宾陈述或论文口径：DeepSeek 是否首创 MLA/GRPO 或最早大规模使用 FP8/MTP，是否没有刷榜，V2 API 是否盈利并引发价格战，V3 相对 Llama 的成本与能力，R1 与 o1 是否采用相同路线，社交媒体上的所谓确认，模型是否真正自我反思，公开算力是否代表全部资源，以及团队文化、商业化和 AGI 动机。
