@@ -96,6 +96,7 @@
 - [00:50:00] 民间飞行器、制造基础与年轻人的实践能力
 - [00:57:37] 双雪涛为何持续书写痴迷一件事的普通人
 - [00:59:59] 蒋奇明从家庭反对到选择表演
+- [01:09:35] 《漫长的季节》手语学习、手语方言与“往眼里扔沙子”传闻辟谣
 - [01:16:20] 舞台生计、早期生活与演员的可控成本
 - [01:25:38] 主动选择舞台，以及表演能力的长期习得
 - [01:35:02] 舞台与电影为什么是两套不同的表演逻辑
@@ -106,6 +107,7 @@
 - [02:05:01] 《平原上的摩西》与双雪涛的成名经验
 - [02:10:21] 出版风险、即时刺激与新人作品如何找到读者
 - [02:15:26] 成名后的创作选择：为什么仍要试错
+- [02:17:11] 成名后“越来越帅”的外形讨论，以及黑帮片类型消失的遗憾
 - [02:22:06] 小说影视化的两种合作方式与媒介重建
 - [02:26:45] 两位嘉宾接下来的小说、剧本和舞台计划
 - [02:30:47] 为什么推荐在电影院看《飞行家》
@@ -123,7 +125,7 @@
 
 - 完整逐行阅读：已从首行读到末行；文件共 1,723 个物理行，其中 1 行标题、1 行空行、1,721 条带时间戳正文。首个正文时间码为 `[00:00:07]`，最后一个正文时间码为 `[02:35:14]`。
 - selected 根稿：`shows/luoyonghao/episodes/018-jiang-qiming-shuang-xuetao/transcript.zh-CN.md`；SHA-256 `a65e93d0ef9d44e7e94a86a1b0686c55271ec0533c1346e1d45e78ff4a5d0ed4`，与 run Markdown 字节完全一致。
-- Qwen v2 lineage：raw `edf1e2dfa7b800d3b3868657a6d6e27989e5195e28fe80de8b366caee664683a` → aligned `21bf1528204f667d13162dc2f269e97eaf2c65887d805c3b20e791563f3fa8de` → refined `f1221fcbee1978a38ec3a391400aea824f3a71b74467a8d553438a4be0aed079` → run transcript `a65e93d0ef9d44e7e94a86a1b0686c55271ec0533c1346e1d45e78ff4a5d0ed4`。
+- Qwen v2 lineage：raw `edf1e2dfa7b800d3b3868657a6d6e27989e5195e28fe80de8b366caee664683a` → aligned `.gz` `99a2d04d9c45a0109b523e990e247716579d3bd2a3bb4508b34910bdbb5b82fa`（解压后 `21bf1528204f667d13162dc2f269e97eaf2c65887d805c3b20e791563f3fa8de`） → refined `9d0fc4ebb6f57004b5cc8cc8b52504380f19e0a1513c13822f238af14a469494` → run transcript `a65e93d0ef9d44e7e94a86a1b0686c55271ec0533c1346e1d45e78ff4a5d0ed4`。
 - 音频身份：142,568,048 字节，9,330,880 ms，SHA-256 `e2e4b5958d270da520d9ef425eb46b613f6e3c05c96c01105c13525393d9ed81`；ffprobe 为 AAC、48 kHz、双声道。raw 解码身份为 149,294,080 samples / 16 kHz，与 9,330.880 秒一致。
 - 覆盖与预算：raw 共 39 段，ID 0–38 连续，`0.000 → 9330.880` 秒；逐边界最大绝对偏差与累计正缺口均约 1 ms，累计重叠为 0，满足 1 ms 单边界与 2 ms 累计门禁。`planned_chunk_count=39`；`4096 × 39 = 159744` 为有效总预算，`generation_tokens=35027`，未耗尽且余量 124,717。
 - 模型身份：`mlx-community/Qwen3-ASR-1.7B-8bit@a8379a2e2f9e313c9292cdf1af4055ab56d50d55`；aligner 为 `mlx-community/Qwen3-ForcedAligner-0.6B-8bit@0e1a68e91d815300c7c9754b2a7639378b23db15`。两套本地 pinned payload 各 11 个关键文件已逐个重算 SHA-256，均与 raw/aligned/refined 记录相符。
