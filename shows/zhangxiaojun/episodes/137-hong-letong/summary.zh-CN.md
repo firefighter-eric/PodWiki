@@ -138,7 +138,7 @@ Axiom 的技术图景并不是“训练一个会做数学的聊天模型”。�
 
 ## 编辑记录（不对读者展示）
 
-- 已从首行到末行完整阅读当前 selected 机器逐字稿；总结来源 SHA-256 为 `e2004fdfeb87330af3d69e296aff07fcab3a7655e9fbda68951462106d635393`，所有时间码均取自该稿的精确时间戳集合。
+- 已从首行到末行完整阅读当前 selected 机器逐字稿；总结来源 SHA-256 为 `95daea3cdd291d0a25930b48d1b4f5036015424c305b0f2acfd1bb0852755329`，所有时间码均取自该稿的精确时间戳集合。
 - 尚未进行音频核听、说话人识别或外部事实核查；总结保持 `draft`，逐字稿保持 `machine`。
 - 必须优先核听开场姓名与公司介绍、长段中英混说和说话人切换，以及最后一句停在 `04:22:57`、距离音频端点约 13.5 秒的收尾；确认空白是否为正常片尾，并检查长段对齐边界。
 - 人名与机构名需人工校对：张小珺、洪乐潼（机器稿多写作“洪乐彤”）、Shubh/Shubho、Ken Ono（机器稿出现 Cano、Kan、Can 等）、Kenny Lau、Kevin Buzzard、Evan Chen、François Charton、Guillaume Lample、Christian Szegedy、Demis Hassabis、Richard Sutton、David Silver、Howard Morgan、Jim Simons，以及节目中其他数学家、研究者、投资人和团队成员。
