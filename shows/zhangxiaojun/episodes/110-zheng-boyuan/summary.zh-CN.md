@@ -26,7 +26,7 @@
 ### 1. Agent 的核心不是“会聊天”，而是能在环境中形成闭环
 
 - **嘉宾主张**：Language Model 通常完成一次输入到输出；Language Agent 则从环境取得 observation，结合任务与历史生成 action，执行后再读取新的反馈。不同 Agent 类型的根本差别，可以从 observation space 和 action space 来看。[00:07:35] [00:08:15] [00:14:11]
-- **依据与经历**：嘉宾以订机票、代码调试和网页操作为例，说明 Coding Agent 读取代码库并修改代码，Search Agent围绕文本检索，Computer-use Agent 则理解 GUI 或 HTML 并执行点击、输入等操作。[00:09:15] [00:10:33] [00:12:59]
+- **依据与经历**：嘉宾以订机票、代码调试和网页操作为例，说明 Coding Agent 读取代码库并修改代码，Search Agent 围绕文本检索，Computer-use Agent 则理解 GUI 或 HTML 并执行点击、输入等操作。[00:09:15] [00:10:33] [00:12:59]
 - **边界**：Coding、Search、Tool-use、Computer-use 的划分是本期为了讲解所采用的应用分类；产品能力与市场成熟度属于嘉宾在录制时点的观察。
 - **原文定位**：[00:06:46] [00:10:04] [00:12:33]
 
