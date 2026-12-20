@@ -1,6 +1,6 @@
 # 明超平：AI 原生产品不是替模型雕花，而是让模型进步持续放大用户价值
 
-> 状态：`draft`。本总结依据完整 Qwen3-ASR 机器逐字稿整理；时间码来自当前 `selected` 版本，尚未完成人工核听、事实核查与措辞复核。
+> 状态：`draft`。本总结依据完整自动转写稿整理；时间码来自当前 `selected` 版本，尚未完成人工核听、事实核查与措辞复核。
 
 ## 一句话总结
 
@@ -189,7 +189,7 @@ YouWare 押注的是自然语言编程从专业技能变成大众创作。明超
 
 - 工作流状态：`transcript: machine`；`summary: draft`；未标记 `reviewed`。`source_transcript` 绑定根目录 `transcript.zh-CN.md`，`selection_status: selected`。
 - 来源与期号：发布者 RSS 标题明确为 `101. 对YouWare创始人明超平3小时访谈：今天Agent像大猩猩刚拿起一根烧火棍`；GUID/eid `68372c9631215eb5063bcdb1`，pid `626b46ea9cbbf0451cf5a962`。Bilibili 身份为 BVID `BV1PDKozTEZJ`、aid `114749060679808`、cid `30707484997`、page 1。fullness 声学证据仅支持“完整官方视频版”，不作为跨平台逐句或内容差异结论。
-- 产物链：raw SHA-256 `f7aefd9c9cf19ef85f8b8b01e4bc9a47f640d2a037fc2a2f6b136fc79657b428`；aligned `5f9b9bd8aaa30a9ec8aa58f590918cdeebb75578312c9e3cd0be4cbbfaeabda7`；refined `747d5356ecb75d29e1d140a48b70118d8102f8022bdfd0e083a5f1956cec9f06`；rendered/root transcript `5ba157435cdd8671ea19cff60a8b768f54877e27efe41214a78286d499b4af94`。根稿与运行稿逐字节一致。
+- 产物链：raw SHA-256 `f7aefd9c9cf19ef85f8b8b01e4bc9a47f640d2a037fc2a2f6b136fc79657b428`；aligned `9e826cbf026943b2e5ba1a1b5303960218fdfb9d507694b2b1f6aab92de117b9`；refined `4c634d5a0f5338cd3e846e21808457ded56fa1059e29f86a5ba428401217b20e`；rendered/root transcript `bba151528384d1cd670ea08bb7d2fa22accf236c6c4add6b4f78fa8758995d7d`。根稿与运行稿逐字节一致。
 - Adaptive lineage：schema v2；独立 Metal/MLX 解码得到 151,950,640 samples @ 16 kHz，PCM-s16 LE commitment `1ec720ef4e96f637682b13c3b6120f424327dc041bb2539f4836bd773ae19134`；40 个 planned chunks、40 个 final leaves、0 split。41 条 initial boundaries 逐项一致，逐 initial 与全局 coverage、ownership、秒数换算均匹配，gap/overlap 为 0；所有 leaf id 与 initial id 为 0..39、`split_path` 为空。无 low-energy cut、discarded parent 或拆分树残项。
 - Token 账目：有效预算 163,840；accepted/attempt prompt 124,182，generation 33,008；40 次调用等于 40 个最终叶，无 discarded parent；剩余有效生成预算 130,832。最大叶为 id 29、965 generation tokens，所有叶均低于 4,096。
 - 模型载荷：ASR commit `a8379a2e2f9e313c9292cdf1af4055ab56d50d55`，aligner commit `0e1a68e91d815300c7c9754b2a7639378b23db15`；两组 requested、resolved 与 download metadata commit 各自一致，本地 pinned payload 合计 22/22 文件哈希匹配。
