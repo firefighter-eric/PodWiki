@@ -4326,7 +4326,7 @@ class ResumableWorkerTests(unittest.TestCase):
             self.assertEqual(raw["engine"], "qwen-asr-transformers")
             self.assertEqual(raw["model"], cuda_worker.DEFAULT_MODEL)
             self.assertEqual(raw["options"]["backend"], "transformers-native")
-            self.assertEqual(raw["options"]["transformers_version"], "5.14.1")
+            self.assertEqual(raw["options"]["transformers_version"], "5.25.0")
             self.assertNotIn("qwen_asr_version", raw["options"])
             self.assertEqual(raw["options"]["torch_version"], "2.13.0")
             self.assertEqual(aligned["options"]["torch_version"], "2.13.0")

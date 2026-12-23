@@ -48,7 +48,7 @@ CUDA_QWEN_ALIGNER_REVISION = "c07281df297b9905d24a508279258cccf987a064"
 def cuda_native_options() -> dict[str, str]:
     return {
         "backend": "transformers-native",
-        "transformers_version": "5.14.1",
+        "transformers_version": "5.25.0",
         "torch_version": "2.13.0",
     }
 
@@ -1668,7 +1668,11 @@ class QwenArtifactChainTests(unittest.TestCase):
 
                     _, errors = fixture.validate()
 
-                    expected = f"Qwen CUDA v2 {stage}.options.{key} must equal"
+                    expected = (
+                        f"Qwen CUDA v2 {stage}.options.{key} must be one of"
+                        if key == "transformers_version"
+                        else f"Qwen CUDA v2 {stage}.options.{key} must equal"
+                    )
                     self.assertTrue(any(expected in error for error in errors), errors)
 
     def test_rejects_missing_unknown_and_string_identity_schema_versions(self) -> None:
