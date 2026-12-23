@@ -340,9 +340,14 @@ class NativeAdapterTests(unittest.TestCase):
 
     def test_versions_and_native_pins_fail_closed(self) -> None:
         adapter.validate_runtime_versions(
-            transformers_version="5.14.1",
+            transformers_version="5.25.0",
             torch_version="2.13.0+cu126",
         )
+        with self.assertRaisesRegex(SystemExit, "unsupported Transformers"):
+            adapter.validate_runtime_versions(
+                transformers_version="5.14.1",
+                torch_version="2.13.0",
+            )
         with self.assertRaisesRegex(SystemExit, "unsupported Transformers"):
             adapter.validate_runtime_versions(
                 transformers_version="5.13.0",

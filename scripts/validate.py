@@ -43,8 +43,8 @@ from qwen3_asr_transformers_adapter import (
     DEFAULT_ALIGNER_REVISION as CUDA_QWEN_ALIGNER_REVISION,
     DEFAULT_MODEL as CUDA_QWEN_MODEL,
     DEFAULT_MODEL_REVISION as CUDA_QWEN_MODEL_REVISION,
+    HISTORICAL_TRANSFORMERS_PACKAGE_VERSIONS as ACCEPTED_CUDA_TRANSFORMERS_VERSIONS,
     TORCH_PUBLIC_VERSION as CUDA_TORCH_VERSION,
-    TRANSFORMERS_PACKAGE_VERSION as CUDA_TRANSFORMERS_VERSION,
 )
 
 
@@ -1834,12 +1834,20 @@ def validate_qwen_v2_backend_contract(
             continue
         required_options = {
             "backend": CUDA_QWEN_BACKEND,
-            "transformers_version": CUDA_TRANSFORMERS_VERSION,
             "torch_version": CUDA_TORCH_VERSION,
         }
         for key, expected in required_options.items():
             if options.get(key) != expected:
                 errors.append(f"Qwen CUDA v2 {stage}.options.{key} must equal {expected!r}")
+        transformers_version = options.get("transformers_version")
+        if (
+            not isinstance(transformers_version, str)
+            or transformers_version not in ACCEPTED_CUDA_TRANSFORMERS_VERSIONS
+        ):
+            allowed = ", ".join(repr(v) for v in sorted(ACCEPTED_CUDA_TRANSFORMERS_VERSIONS))
+            errors.append(
+                f"Qwen CUDA v2 {stage}.options.transformers_version must be one of {allowed}"
+            )
         if "qwen_asr_version" in options:
             errors.append(f"Qwen CUDA v2 {stage}.options must not record qwen_asr_version")
     if isinstance(raw_options, dict) and isinstance(aligned_options, dict):
