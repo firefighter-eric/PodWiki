@@ -7,8 +7,8 @@
 - Engine: mlx-audio.
 - Models: mlx-community/Qwen3-ASR-1.7B-8bit and
   mlx-community/Qwen3-ForcedAligner-0.6B-8bit.
-- Stable ignored model paths are .cache/models/qwen3-asr-1.7b-8bit-pinned-v2 and
-  .cache/models/qwen3-forced-aligner-0.6b-8bit-pinned-v2.
+- Stable ignored model paths are .cache/models/mlx-community/Qwen3-ASR-1.7B-8bit/a8379a2e2f9e313c9292cdf1af4055ab56d50d55 and
+  .cache/models/mlx-community/Qwen3-ForcedAligner-0.6B-8bit/0e1a68e91d815300c7c9754b2a7639378b23db15.
 - The WhynotTV #4 validation established project feasibility; see docs/asr-benchmark.md.
 
 ## Qwen3-ASR on Windows / NVIDIA CUDA
