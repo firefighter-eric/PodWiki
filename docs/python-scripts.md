@@ -72,7 +72,7 @@ uv sync --active --locked --extra media --extra asr-cuda
 uv run --no-sync python scripts/setup_shared_models.py
 ```
 
-默认将 `.cache/models` 链接到当前用户的 `~/Models/PodWiki`；Windows 无符号链接权限时
+默认将 `.cache/models` 链接到当前用户的 `~/Models`；Windows 无符号链接权限时
 使用目录 junction。可通过 `--shared-root <绝对路径>` 指定共享目录。新 checkout 也必须
 执行这一步，不能假定 Git 忽略的链接已存在。
 
