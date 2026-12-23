@@ -1643,6 +1643,7 @@ class QwenArtifactChainTests(unittest.TestCase):
         cases = (
             ("backend", "qwen-asr"),
             ("transformers_version", "5.13.0"),
+            ("transformers_version", []),
             ("torch_version", "2.12.0"),
         )
         for stage in ("raw", "aligned"):

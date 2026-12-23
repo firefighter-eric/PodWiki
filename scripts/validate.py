@@ -1839,7 +1839,11 @@ def validate_qwen_v2_backend_contract(
         for key, expected in required_options.items():
             if options.get(key) != expected:
                 errors.append(f"Qwen CUDA v2 {stage}.options.{key} must equal {expected!r}")
-        if options.get("transformers_version") not in ACCEPTED_CUDA_TRANSFORMERS_VERSIONS:
+        transformers_version = options.get("transformers_version")
+        if (
+            not isinstance(transformers_version, str)
+            or transformers_version not in ACCEPTED_CUDA_TRANSFORMERS_VERSIONS
+        ):
             allowed = ", ".join(repr(v) for v in sorted(ACCEPTED_CUDA_TRANSFORMERS_VERSIONS))
             errors.append(
                 f"Qwen CUDA v2 {stage}.options.transformers_version must be one of {allowed}"
