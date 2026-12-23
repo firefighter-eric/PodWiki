@@ -71,7 +71,7 @@ def setup_shared_models(local: Path, shared: Path) -> Path:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--shared-root", type=Path, default=Path.home() / "Models" / "PodWiki")
+    parser.add_argument("--shared-root", type=Path, default=Path.home() / "Models")
     args = parser.parse_args()
     shared = setup_shared_models(ROOT / ".cache" / "models", args.shared_root)
     print(f"Shared model directory: {shared}")

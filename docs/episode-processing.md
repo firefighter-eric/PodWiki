@@ -116,7 +116,7 @@ npm --prefix apps/web exec -- playwright install --with-deps chromium
 uv run --no-sync python scripts/setup_shared_models.py
 ```
 
-默认将 `.cache/models` 链接到当前用户的 `~/Models/PodWiki`；Windows 无符号链接权限时
+默认将 `.cache/models` 链接到当前用户的 `~/Models`；Windows 无符号链接权限时
 使用目录 junction。可通过 `--shared-root <绝对路径>` 指定共享目录。新 checkout 也必须
 执行这一步，不能假定 Git 忽略的链接已存在。
 
@@ -131,11 +131,11 @@ uv run --no-sync python scripts/setup_shared_models.py
 uv run --no-sync hf download \
   mlx-community/Qwen3-ASR-1.7B-8bit \
   --revision a8379a2e2f9e313c9292cdf1af4055ab56d50d55 \
-  --local-dir .cache/models/qwen3-asr-1.7b-8bit-pinned-v2
+  --local-dir .cache/models/mlx-community/Qwen3-ASR-1.7B-8bit/a8379a2e2f9e313c9292cdf1af4055ab56d50d55
 uv run --no-sync hf download \
   mlx-community/Qwen3-ForcedAligner-0.6B-8bit \
   --revision 0e1a68e91d815300c7c9754b2a7639378b23db15 \
-  --local-dir .cache/models/qwen3-forced-aligner-0.6b-8bit-pinned-v2
+  --local-dir .cache/models/mlx-community/Qwen3-ForcedAligner-0.6B-8bit/0e1a68e91d815300c7c9754b2a7639378b23db15
 ```
 
 Windows/CUDA 使用官方非量化模型，并继续只写入 `.cache/models/`：
@@ -154,7 +154,7 @@ Windows/CUDA 使用官方非量化模型，并继续只写入 `.cache/models/`�
 与重新计算的 SHA-256 用于锁定和复现已取得的本地 snapshot，来源信任仍以官方 Hub
 为准。CUDA native 的 `*-pinned-v3` 使用新目录，避免把旧的 qwen-asr snapshot 或
 symlink cache 误当作 native v2 identity；不得复用或覆盖没有逐文件 download
-metadata 的旧模型目录。MLX 继续使用其独立的 `*-pinned-v2` 目录。
+metadata 的旧模型目录。MLX 使用 `mlx-community/<模型名>/<完整提交哈希>` 目录。
 
 模型、媒体、sidecar、日志和翻译检查点全部放在 `.cache/`，不得提交 Git。用户明确
 授权登录态下载时，优先直接使用现有浏览器会话；确需导出 cookie、token 或浏览器
@@ -413,8 +413,8 @@ env HF_HUB_OFFLINE=1 \
   uv run --no-sync python scripts/process_qwen3_asr_batch.py \
   --backend mlx \
   --episode shows/<show-id>/episodes/<episode-folder> \
-  --model-path .cache/models/qwen3-asr-1.7b-8bit-pinned-v2 \
-  --aligner-path .cache/models/qwen3-forced-aligner-0.6b-8bit-pinned-v2
+  --model-path .cache/models/mlx-community/Qwen3-ASR-1.7B-8bit/a8379a2e2f9e313c9292cdf1af4055ab56d50d55 \
+  --aligner-path .cache/models/mlx-community/Qwen3-ForcedAligner-0.6B-8bit/0e1a68e91d815300c7c9754b2a7639378b23db15
 ```
 
 Apple Silicon/MLX 英文组：
@@ -426,8 +426,8 @@ env HF_HUB_OFFLINE=1 \
   --episode shows/<show-id>/episodes/<episode-folder> \
   --language English \
   --transcript-language en \
-  --model-path .cache/models/qwen3-asr-1.7b-8bit-pinned-v2 \
-  --aligner-path .cache/models/qwen3-forced-aligner-0.6b-8bit-pinned-v2
+  --model-path .cache/models/mlx-community/Qwen3-ASR-1.7B-8bit/a8379a2e2f9e313c9292cdf1af4055ab56d50d55 \
+  --aligner-path .cache/models/mlx-community/Qwen3-ForcedAligner-0.6B-8bit/0e1a68e91d815300c7c9754b2a7639378b23db15
 ```
 
 Windows/CUDA 中文组使用官方模型和独立解释器：

@@ -63,7 +63,7 @@ uv sync --active --locked --extra media --extra asr-cuda
 当前网络不可达时，才临时设置 `HF_ENDPOINT` 镜像。镜像只是传输入口，不是上游真实性
 证明；完整 commit pin、每个下载 payload 的 metadata/ETag 与重新计算的 SHA-256
 只负责锁定和复现取得的本地 snapshot，来源信任仍以官方 Hub 为准。MLX 的
-`*-pinned-v2` 与 CUDA native 的 `*-pinned-v3` 目录都不得与缺少逐文件 metadata
+`mlx-community/<模型名>/<完整提交哈希>` 与 CUDA native 的 `*-pinned-v3` 目录都不得与缺少逐文件 metadata
 的旧 snapshot/symlink cache 混用。
 
 下载任何模型前，先初始化共享目录引用（macOS/Linux 和 PowerShell 均使用同一命令）：
@@ -72,7 +72,7 @@ uv sync --active --locked --extra media --extra asr-cuda
 uv run --no-sync python scripts/setup_shared_models.py
 ```
 
-默认将 `.cache/models` 链接到当前用户的 `~/Models/PodWiki`；Windows 无符号链接权限时
+默认将 `.cache/models` 链接到当前用户的 `~/Models`；Windows 无符号链接权限时
 使用目录 junction。可通过 `--shared-root <绝对路径>` 指定共享目录。新 checkout 也必须
 执行这一步，不能假定 Git 忽略的链接已存在。
 
@@ -87,12 +87,12 @@ uv run --no-sync python scripts/setup_shared_models.py
 uv run --no-sync hf download \
   mlx-community/Qwen3-ASR-1.7B-8bit \
   --revision a8379a2e2f9e313c9292cdf1af4055ab56d50d55 \
-  --local-dir .cache/models/qwen3-asr-1.7b-8bit-pinned-v2
+  --local-dir .cache/models/mlx-community/Qwen3-ASR-1.7B-8bit/a8379a2e2f9e313c9292cdf1af4055ab56d50d55
 
 uv run --no-sync hf download \
   mlx-community/Qwen3-ForcedAligner-0.6B-8bit \
   --revision 0e1a68e91d815300c7c9754b2a7639378b23db15 \
-  --local-dir .cache/models/qwen3-forced-aligner-0.6b-8bit-pinned-v2
+  --local-dir .cache/models/mlx-community/Qwen3-ForcedAligner-0.6B-8bit/0e1a68e91d815300c7c9754b2a7639378b23db15
 ```
 
 Windows/CUDA 使用官方模型：
@@ -334,9 +334,9 @@ env HF_HUB_OFFLINE=1 \
   --output shows/<show-id>/episodes/<episode-folder>/asr/qwen3-asr/raw.json \
   --aligned-output shows/<show-id>/episodes/<episode-folder>/asr/qwen3-asr/aligned.json \
   --model mlx-community/Qwen3-ASR-1.7B-8bit \
-  --model-path .cache/models/qwen3-asr-1.7b-8bit-pinned-v2 \
+  --model-path .cache/models/mlx-community/Qwen3-ASR-1.7B-8bit/a8379a2e2f9e313c9292cdf1af4055ab56d50d55 \
   --aligner mlx-community/Qwen3-ForcedAligner-0.6B-8bit \
-  --aligner-path .cache/models/qwen3-forced-aligner-0.6b-8bit-pinned-v2 \
+  --aligner-path .cache/models/mlx-community/Qwen3-ForcedAligner-0.6B-8bit/0e1a68e91d815300c7c9754b2a7639378b23db15 \
   --language Chinese --no-verbose
 ```
 
@@ -469,8 +469,8 @@ env HF_HUB_OFFLINE=1 \
   uv run --no-sync python scripts/process_qwen3_asr_batch.py \
   --backend mlx \
   --episode shows/<show-id>/episodes/<episode-folder> \
-  --model-path .cache/models/qwen3-asr-1.7b-8bit-pinned-v2 \
-  --aligner-path .cache/models/qwen3-forced-aligner-0.6b-8bit-pinned-v2
+  --model-path .cache/models/mlx-community/Qwen3-ASR-1.7B-8bit/a8379a2e2f9e313c9292cdf1af4055ab56d50d55 \
+  --aligner-path .cache/models/mlx-community/Qwen3-ForcedAligner-0.6B-8bit/0e1a68e91d815300c7c9754b2a7639378b23db15
 ```
 
 Windows/CUDA 示例：
@@ -533,8 +533,8 @@ env HF_HUB_OFFLINE=1 \
   --backend mlx \
   --episode shows/<show-id>/episodes/<episode-folder> \
   --language English --transcript-language en \
-  --model-path .cache/models/qwen3-asr-1.7b-8bit-pinned-v2 \
-  --aligner-path .cache/models/qwen3-forced-aligner-0.6b-8bit-pinned-v2
+  --model-path .cache/models/mlx-community/Qwen3-ASR-1.7B-8bit/a8379a2e2f9e313c9292cdf1af4055ab56d50d55 \
+  --aligner-path .cache/models/mlx-community/Qwen3-ForcedAligner-0.6B-8bit/0e1a68e91d815300c7c9754b2a7639378b23db15
 ```
 
 ## MLX Whisper 基线
