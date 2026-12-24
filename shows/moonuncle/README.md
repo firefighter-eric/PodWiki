@@ -50,6 +50,7 @@ last_verified_at: 2026-08-25
 
 | 标题 | 播客名称 | 日期 | 总结链接 | 逐字稿链接 |
 | --- | --- | --- | --- | --- |
+| [泽泽：斯坦福，生物，Claude，机器人，癌症疫苗，打印器官，虚拟细胞，脑机接口，抗衰老，太空实验](https://www.bilibili.com/video/BV1rmm9zdEF3/) | 月球大叔的硅谷播客 | 2026-12-17 | [总结](./episodes/bili-bv1rmm9zdef3-zeze/summary.zh-CN.md) | [逐字稿](./episodes/bili-bv1rmm9zdef3-zeze/transcript.zh-CN.md) |
 | [李浩源：存储，周期，硅谷，伯克利，GPU，Agent，机器人，云计算，大数据，开源，A16Z](https://www.bilibili.com/video/BV1Pokhz9E6y/) | 月球大叔的硅谷播客 | 2026-12-05 | [总结](./episodes/bili-bv1pokhz9e6y-li-haoyuan/summary.zh-CN.md) | [逐字稿](./episodes/bili-bv1pokhz9e6y-li-haoyuan/transcript.zh-CN.md) |
 | [刘君：家庭托举，不内耗，硅谷，美国名校，AI教育，公校私校，升学规划，家长焦虑，爱孩子](https://www.bilibili.com/video/BV11isE6oEaT/) | 月球大叔的硅谷播客 | 2026-11-15 | [总结](./episodes/bili-bv11ise6oeat-liu-jun/summary.zh-CN.md) | [逐字稿](./episodes/bili-bv11ise6oeat-liu-jun/transcript.zh-CN.md) |
 | [陈春宇：清华，辍学，睡地板，精英的傲慢，硅谷，创业，情商，聊天软件，全球翻译，生物，爱自己](https://www.bilibili.com/video/BV18Zn96REXW/) | 月球大叔的硅谷播客 | 2026-10-26 | [总结](./episodes/bili-bv18zn96rexw-chen-chunyu/summary.zh-CN.md) | [逐字稿](./episodes/bili-bv18zn96rexw-chen-chunyu/transcript.zh-CN.md) |
