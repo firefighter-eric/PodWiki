@@ -64,6 +64,7 @@ npm run check
 
 | 标题 | 访谈人物 | 播客名称 | 日期 | 总结 | 逐字稿 |
 | --- | --- | --- | --- | --- | --- |
+| [AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型【硅谷101播客】](https://www.bilibili.com/video/BV1jTUdzdE18/) | 黄东旭、Henry Yin | [硅谷101](./shows/sv101/) | 2026-12-21 | [总结](./shows/sv101/episodes/265-skydive-astra/summary.zh-CN.md) | [逐字稿](./shows/sv101/episodes/265-skydive-astra/transcript.zh-CN.md) |
 | [泽泽：斯坦福，生物，Claude，机器人，癌症疫苗，打印器官，虚拟细胞，脑机接口，抗衰老，太空实验](https://www.bilibili.com/video/BV1rmm9zdEF3/) | 泽泽 | [月球大叔的硅谷播客](./shows/moonuncle/) | 2026-12-17 | [总结](./shows/moonuncle/episodes/bili-bv1rmm9zdef3-zeze/summary.zh-CN.md) | [逐字稿](./shows/moonuncle/episodes/bili-bv1rmm9zdef3-zeze/transcript.zh-CN.md) |
 | [齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络](https://www.xiaoyuzhoufm.com/episode/6b1ac8891cf81347ed8c0e05) | 齐俊元 | [张小珺商业访谈录](./shows/zhangxiaojun/) | 2026-12-11 | [总结](./shows/zhangxiaojun/episodes/160-qi-junyuan/summary.zh-CN.md) | [逐字稿](./shows/zhangxiaojun/episodes/160-qi-junyuan/transcript.zh-CN.md) |
 | [密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来【硅谷101播客】](https://www.bilibili.com/video/BV1Q4kRzhEcy/) | 李筱健、张璐 | [硅谷101](./shows/sv101/) | 2026-12-08 | [总结](./shows/sv101/episodes/264-ai-safety-cryptography/summary.zh-CN.md) | [逐字稿](./shows/sv101/episodes/264-ai-safety-cryptography/transcript.zh-CN.md) |
