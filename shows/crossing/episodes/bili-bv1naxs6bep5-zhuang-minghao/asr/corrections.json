@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "episode_id": "crossing:bili-bv1naxs6bep5",
+  "version": 1,
+  "input_asr_sha256": "9bfefa0488b31f25e5db7a8779bc2088cef03230bc0ab00692a6d1d0a51c0b3c",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "感谢Q姐邀请",
+      "replacement": "感谢 Koji 邀请",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-002",
+      "match": "open cloud",
+      "replacement": "OpenClaw",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 5,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-003",
+      "match": "cloud code",
+      "replacement": "Claude Code",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 2,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-004",
+      "match": "巨生模型",
+      "replacement": "具身模型",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-005",
+      "match": "我是科技",
+      "replacement": "我是 Koji",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    }
+  ]
+}
