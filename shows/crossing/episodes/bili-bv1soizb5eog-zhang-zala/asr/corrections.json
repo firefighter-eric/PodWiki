@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "episode_id": "crossing:bili-bv1soizb5eog",
+  "version": 1,
+  "input_asr_sha256": "642439e90a233ea5eee25813a5bbd40d87df4a35e2807323ce47dc4f9c35d386",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "我是柯基",
+      "replacement": "我是 Koji",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-002",
+      "match": "张扎拉",
+      "replacement": "张咋啦",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-003",
+      "match": "ZARA",
+      "replacement": "Zara",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 14,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-004",
+      "match": "cloud code",
+      "replacement": "Claude Code",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 2,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-005",
+      "match": "cloud",
+      "replacement": "Claude",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 9,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-006",
+      "match": "CHEDP语音",
+      "replacement": "ChatGPT语音",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-007",
+      "match": "VIP coding",
+      "replacement": "Vibe Coding",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 2,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-008",
+      "match": "产品叫long cut",
+      "replacement": "产品叫LongCut",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-009",
+      "match": "就是long cut点AI",
+      "replacement": "就是LongCut点AI",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-010",
+      "match": "一些京剧",
+      "replacement": "一些金句",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-011",
+      "match": "google a s studio",
+      "replacement": "Google AI Studio",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-012",
+      "match": "deep research或者minus",
+      "replacement": "Deep Research或者Manus",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-013",
+      "match": "GEMINI",
+      "replacement": "Gemini",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 7,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-014",
+      "match": "拆GBT",
+      "replacement": "ChatGPT",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 3,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-015",
+      "match": "拆GP和google",
+      "replacement": "ChatGPT和Google",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-016",
+      "match": "CHEGBT",
+      "replacement": "ChatGPT",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    }
+  ]
+}
