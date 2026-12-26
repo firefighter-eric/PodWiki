@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "episode_id": "crossing:bili-bv1q9ccztexv",
+  "version": 1,
+  "input_asr_sha256": "4bc8bdd7b0d43bec776364e9a1fba614dff579e38261e76676c98100cba173a8",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "戴佳润",
+      "replacement": "戴嘉润",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-002",
+      "match": "佳润",
+      "replacement": "嘉润",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 2,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-003",
+      "match": "白泽玉智",
+      "replacement": "白泽驭智",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-004",
+      "match": "你好家人",
+      "replacement": "你好嘉润",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-005",
+      "match": "CEEO",
+      "replacement": "CEO",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-006",
+      "match": "嗨我是科技",
+      "replacement": "嗨我是 Koji",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    }
+  ]
+}
