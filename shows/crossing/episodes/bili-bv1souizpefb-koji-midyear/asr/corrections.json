@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "episode_id": "crossing:bili-bv1souizpefb",
+  "version": 1,
+  "input_asr_sha256": "a85afff5c17df8ecac42a46e8fcc65a66abd8a7cfd148b0724f335fea04d470d",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "我个人在年终的一期分享",
+      "replacement": "我个人在年中的一期分享",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-002",
+      "match": "hard moment",
+      "replacement": "Aha Moment",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-003",
+      "match": "第九个哈moment",
+      "replacement": "第九个 Aha Moment",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-004",
+      "match": "第八个啊哈moment",
+      "replacement": "第八个 Aha Moment",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-005",
+      "match": "九个号moment",
+      "replacement": "九个 Aha Moment",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-006",
+      "match": "第二个啊哈moment",
+      "replacement": "第二个 Aha Moment",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-007",
+      "match": "aha moment",
+      "replacement": "Aha Moment",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 8,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-008",
+      "match": "deep sick",
+      "replacement": "DeepSeek",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 11,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-009",
+      "match": "deep sc",
+      "replacement": "DeepSeek",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-010",
+      "match": "deep sk",
+      "replacement": "DeepSeek",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-011",
+      "match": "r one",
+      "replacement": "R1",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-012",
+      "match": "妙丫",
+      "replacement": "妙鸭",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-013",
+      "match": "切问三",
+      "replacement": "千问三",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-014",
+      "match": "MANUS斯",
+      "replacement": "Manus",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 3,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-015",
+      "match": "MANUS",
+      "replacement": "Manus",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 4,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-016",
+      "match": "玛纳斯",
+      "replacement": "Manus",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-017",
+      "match": "MONICA",
+      "replacement": "Monica",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 3,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-018",
+      "match": "perplexity",
+      "replacement": "Perplexity",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 3,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-019",
+      "match": "DAVID",
+      "replacement": "Devin",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 4,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-020",
+      "match": "DAVIN",
+      "replacement": "Devin",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 3,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-021",
+      "match": "DAVI",
+      "replacement": "Devin",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 2,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-022",
+      "match": "LARVART",
+      "replacement": "Lovart",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-023",
+      "match": "LAVART",
+      "replacement": "Lovart",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 4,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-024",
+      "match": "love art",
+      "replacement": "Lovart",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-025",
+      "match": "Mid journey",
+      "replacement": "Midjourney",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-026",
+      "match": "纹身图",
+      "replacement": "文生图",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-027",
+      "match": "文森图",
+      "replacement": "文生图",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-028",
+      "match": "triple",
+      "replacement": "Tripo",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-029",
+      "match": "CHECKBOT",
+      "replacement": "Chatbot",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-030",
+      "match": "A键的",
+      "replacement": "Agent的",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-031",
+      "match": "A真的",
+      "replacement": "Agent的",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-032",
+      "match": "mini max",
+      "replacement": "MiniMax",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-033",
+      "match": "morphine",
+      "replacement": "Moflin",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 3,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-034",
+      "match": "muffling",
+      "replacement": "Moflin",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-035",
+      "match": "MORFLY",
+      "replacement": "Moflin",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-036",
+      "match": "独享",
+      "replacement": "独响",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 4,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-037",
+      "match": "CESES",
+      "replacement": "CES",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-038",
+      "match": "world pet ropet",
+      "replacement": "Ropet，Ropet",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-039",
+      "match": "focus flight",
+      "replacement": "Focus Flight",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 2,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-040",
+      "match": "lip lip",
+      "replacement": "Liblib",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-041",
+      "match": "why amanator",
+      "replacement": "Y Combinator",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    }
+  ]
+}
