@@ -1,0 +1,5921 @@
+{
+  "schema_version": 1,
+  "kind": "refined-asr",
+  "episode_id": "svvector:bili-bv1dwsxz6esx",
+  "language": "en",
+  "source": {
+    "input_asr_path": "shows/svvector/episodes/bili-bv1dwsxz6esx-chenxi-wang/asr/qwen3-asr/aligned.json.gz",
+    "input_asr_sha256": "513ae4796dfe90bc07a251f93b05d3ff16b2deb8f4fabb64a08ffd263c010664",
+    "engine": "mlx-audio",
+    "model": "mlx-community/Qwen3-ASR-1.7B-8bit",
+    "aligner": "mlx-community/Qwen3-ForcedAligner-0.6B-8bit",
+    "model_identity": {
+      "schema_version": 1,
+      "repository": "mlx-community/Qwen3-ASR-1.7B-8bit",
+      "requested_revision": "a8379a2e2f9e313c9292cdf1af4055ab56d50d55",
+      "resolved_commit": "a8379a2e2f9e313c9292cdf1af4055ab56d50d55",
+      "files_sha256": {
+        ".gitattributes": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+        "README.md": "b356d4bdfbe7287b06b9b5ad084d9557a24ca98ca277a839beb2e682037b08f6",
+        "chat_template.json": "75a8cfca24f00de72d796fbfed6858fc9614ef3dabd8696684cc3bc03a9c58ff",
+        "config.json": "1b76b3b6c655fc54595da025f7a96474ad9fa86363303fbdd61a7d8483ccfaf7",
+        "generation_config.json": "1da527824d81e07118facff437e03f2e24a23311e3bdeb2368973fe77e5f275c",
+        "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "model.safetensors": "bf304b009cc7eca79283056f787b44c952d24ac22cec787b39732bba3c23c13c",
+        "model.safetensors.index.json": "0a5d0ec11188602242ff81a9969883d0fdeb98cd5d85cd1413089d897c201af5",
+        "preprocessor_config.json": "45e120a4eda2c20c5d7f2ea9354e63536bf35e27aa573fb7cdf78017b378770d",
+        "tokenizer_config.json": "4942d005604266809309cabc9f4e9cb89ce855d59b14681fdc0e1cc62ea26c4c",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    },
+    "aligner_identity": {
+      "schema_version": 1,
+      "repository": "mlx-community/Qwen3-ForcedAligner-0.6B-8bit",
+      "requested_revision": "0e1a68e91d815300c7c9754b2a7639378b23db15",
+      "resolved_commit": "0e1a68e91d815300c7c9754b2a7639378b23db15",
+      "files_sha256": {
+        ".gitattributes": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+        "README.md": "28c8a32f6bb223a4082f6bc38062890abbc1c702b13957388e52465dfdc06a56",
+        "chat_template.json": "75a8cfca24f00de72d796fbfed6858fc9614ef3dabd8696684cc3bc03a9c58ff",
+        "config.json": "8dc126e1a4ac001acb02f3a9ca6277c8a20a25485fde293bc99eeab3aedc604d",
+        "generation_config.json": "948d089b23bca1d214e768d59c4438365665f52ec6d33678f4062206b3fbbb8c",
+        "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "model.safetensors": "be19ef8ac4326d032e7673342930b14c2df30bd68c1632493b0f563e30829f91",
+        "model.safetensors.index.json": "766eb50873855eeb4d95ab92def358cfd173bfc8c7aabd8635ababa1edf6db79",
+        "preprocessor_config.json": "45e120a4eda2c20c5d7f2ea9354e63536bf35e27aa573fb7cdf78017b378770d",
+        "tokenizer_config.json": "3ab80063f8511deb9566e6ad438d17b7a6277fcffd52d92854112f19d36bd81c",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    }
+  },
+  "rendered_transcript": {
+    "path": "shows/svvector/episodes/bili-bv1dwsxz6esx-chenxi-wang/asr/qwen3-asr/transcript.en.md",
+    "sha256": "c0c82900a76d60b0c90985b10d0e2ecd98aaa273ed9ef6c27b1bff59ba1bae18"
+  },
+  "generated_at": "2026-12-26T16:43:12.276115Z",
+  "corrections": {
+    "status": "applied",
+    "map_path": "shows/svvector/episodes/bili-bv1dwsxz6esx-chenxi-wang/asr/corrections.json",
+    "map_sha256": "72ea62ab1d19026bab322e1d9007d3cc1e8564c0a30dec67ba2b25be0f27d620",
+    "schema_version": 1,
+    "version": 1,
+    "input_asr_sha256": "513ae4796dfe90bc07a251f93b05d3ff16b2deb8f4fabb64a08ffd263c010664",
+    "rules": [
+      {
+        "id": "term-001",
+        "match": "他曾任教于卡内基梅隆大学",
+        "replacement": "她曾任教于卡内基梅隆大学",
+        "reason": "依据本期发布者简介及主持开场，核对王晨曦的介绍、名字与专有名词。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-002",
+        "match": "Greg Bolkman",
+        "replacement": "Greg Brockman",
+        "reason": "依据本期发布者简介及主持开场，核对王晨曦的介绍、名字与专有名词。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-003",
+        "match": "Anthropic Cloud Methos",
+        "replacement": "Anthropic Claude Mythos",
+        "reason": "依据本期发布者简介及主持开场，核对王晨曦的介绍、名字与专有名词。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-004",
+        "match": "like Methos",
+        "replacement": "like Mythos",
+        "reason": "依据本期发布者简介及主持开场，核对王晨曦的介绍、名字与专有名词。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-005",
+        "match": "Palo Alto Network among",
+        "replacement": "Palo Alto Networks among",
+        "reason": "依据本期发布者简介及主持开场，核对王晨曦的介绍、名字与专有名词。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-006",
+        "match": "acquired by Palo Alto Network.",
+        "replacement": "acquired by Palo Alto Networks.",
+        "reason": "依据本期发布者简介及主持开场，核对王晨曦的介绍、名字与专有名词。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-007",
+        "match": "post train their models",
+        "replacement": "post-train their models",
+        "reason": "依据本期发布者简介及主持开场，核对王晨曦的介绍、名字与专有名词。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-008",
+        "match": "fifteen twenty dollars",
+        "replacement": "fifteen, twenty dollars",
+        "reason": "对照前后两次相同表述和原声核实预算分配区间、追问和片头剪辑。",
+        "case_sensitive": true,
+        "expected_hits": 2,
+        "hits": 2
+      },
+      {
+        "id": "term-009",
+        "match": "six nine months",
+        "replacement": "six, nine months",
+        "reason": "对照前后两次相同表述和原声核实预算分配区间、追问和片头剪辑。",
+        "case_sensitive": true,
+        "expected_hits": 2,
+        "hits": 2
+      },
+      {
+        "id": "term-010",
+        "match": "it could be split.欢迎",
+        "replacement": "it could be flipped. 欢迎",
+        "reason": "对照前后两次相同表述和原声核实预算分配区间、追问和片头剪辑。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-011",
+        "match": "don't know.随着",
+        "replacement": "don't know. 随着",
+        "reason": "对照前后两次相同表述和原声核实预算分配区间、追问和片头剪辑。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-012",
+        "match": "two years.而未来",
+        "replacement": "two years. 而未来",
+        "reason": "对照前后两次相同表述和原声核实预算分配区间、追问和片头剪辑。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-013",
+        "match": "Like U.S.",
+        "replacement": "Like, you estimate",
+        "reason": "对照前后两次相同表述和原声核实预算分配区间、追问和片头剪辑。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-014",
+        "match": "may probably half and half.",
+        "replacement": "probably half and half?",
+        "reason": "对照前后两次相同表述和原声核实预算分配区间、追问和片头剪辑。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-015",
+        "match": "If you give an estimate of the their budgets, oh, budget, yeah, years.",
+        "replacement": "If you give an estimate of their budgets increase in the next few years? Oh, budget, yeah.",
+        "reason": "对照前后两次相同表述和原声核实预算分配区间、追问和片头剪辑。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-016",
+        "match": "Cisco, Checkpoint, Zscaler",
+        "replacement": "Cisco, Check Point, Zscaler",
+        "reason": "结合访谈原声与对应行业语境，校正安全厂商、身份产品名称和发布者术语表中的缩写。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-017",
+        "match": "like Semantic, McAfee",
+        "replacement": "like Symantec, McAfee",
+        "reason": "结合访谈原声与对应行业语境，校正安全厂商、身份产品名称和发布者术语表中的缩写。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-018",
+        "match": "Cyra",
+        "replacement": "Cyera",
+        "reason": "结合访谈原声与对应行业语境，校正安全厂商、身份产品名称和发布者术语表中的缩写。",
+        "case_sensitive": true,
+        "expected_hits": 4,
+        "hits": 4
+      },
+      {
+        "id": "term-019",
+        "match": "Elite City",
+        "replacement": "Elisity",
+        "reason": "结合访谈原声与对应行业语境，校正安全厂商、身份产品名称和发布者术语表中的缩写。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-020",
+        "match": "DARPA's AICC Global Challenge",
+        "replacement": "DARPA's AIxCC Global Challenge",
+        "reason": "结合访谈原声与对应行业语境，校正安全厂商、身份产品名称和发布者术语表中的缩写。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-021",
+        "match": "company called Striker",
+        "replacement": "company called Straiker",
+        "reason": "结合访谈原声与对应行业语境，校正安全厂商、身份产品名称和发布者术语表中的缩写。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-022",
+        "match": "Octa",
+        "replacement": "Okta",
+        "reason": "结合访谈原声与对应行业语境，校正安全厂商、身份产品名称和发布者术语表中的缩写。",
+        "case_sensitive": true,
+        "expected_hits": 2,
+        "hits": 2
+      },
+      {
+        "id": "term-023",
+        "match": "Sailpoint, Savvy",
+        "replacement": "SailPoint, Saviynt",
+        "reason": "结合访谈原声与对应行业语境，校正安全厂商、身份产品名称和发布者术语表中的缩写。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-024",
+        "match": "advice to Cisco's security leaders",
+        "replacement": "advice to CISOs, security leaders",
+        "reason": "结合访谈原声与对应行业语境，校正安全厂商、身份产品名称和发布者术语表中的缩写。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-025",
+        "match": "operations or to agentic operations",
+        "replacement": "operations all to agentic operations",
+        "reason": "结合访谈原声与对应行业语境，校正安全厂商、身份产品名称和发布者术语表中的缩写。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-026",
+        "match": "t here is",
+        "replacement": "there is",
+        "reason": "按原声停顿和语句上下文修复断词及引号，保留剪辑处未说完的提问。",
+        "case_sensitive": true,
+        "expected_hits": 4,
+        "hits": 4
+      },
+      {
+        "id": "term-027",
+        "match": "AI can replace the?",
+        "replacement": "AI can replace the…",
+        "reason": "按原声停顿和语句上下文修复断词及引号，保留剪辑处未说完的提问。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-028",
+        "match": "replace the current Labs today?",
+        "replacement": "replace the current… Labs today,",
+        "reason": "按原声停顿和语句上下文修复断词及引号，保留剪辑处未说完的提问。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-029",
+        "match": "only say, \"Have you done X?",
+        "replacement": "only say, \"Have you done X?\"",
+        "reason": "按原声停顿和语句上下文修复断词及引号，保留剪辑处未说完的提问。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      },
+      {
+        "id": "term-030",
+        "match": "\" Yes, I've done X, but it doesn't tell you, \"Oh, I've done X and Y, \" right?",
+        "replacement": "\"Yes, I've done X,\" but it doesn't tell you, \"Oh, I've done X and Y,\" right?",
+        "reason": "按原声停顿和语句上下文修复断词及引号，保留剪辑处未说完的提问。",
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1
+      }
+    ],
+    "total_hits": 39
+  },
+  "statistics": {
+    "source_segments": 381,
+    "refined_segments": 381,
+    "rendered_blocks": 143,
+    "rendered_lines": 381
+  },
+  "segments": [
+    {
+      "start": 1.76,
+      "end": 8.08,
+      "text": "今年以来，美股软件板块整体下跌百分之一，但是安全板块却逆势上涨近百分之六十三。",
+      "source_segment_indexes": [
+        0
+      ],
+      "source_segment_ids": [
+        0
+      ]
+    },
+    {
+      "start": 9.44,
+      "end": 15.92,
+      "text": "AI让网络攻击更快、更多、更难防，安全在企业预算里的优先级正在快速上升。",
+      "source_segment_indexes": [
+        1
+      ],
+      "source_segment_ids": [
+        1
+      ]
+    },
+    {
+      "start": 16.96,
+      "end": 23.76,
+      "text": "In the near term, AI capabilities will strengthen the positions of the security incumbents.",
+      "source_segment_indexes": [
+        2
+      ],
+      "source_segment_ids": [
+        2
+      ]
+    },
+    {
+      "start": 24.08,
+      "end": 29.36,
+      "text": "You already see this in Palo Alto Networks, in CrowdStrike's stock price.",
+      "source_segment_indexes": [
+        3
+      ],
+      "source_segment_ids": [
+        3
+      ]
+    },
+    {
+      "start": 29.84,
+      "end": 40.0,
+      "text": "I think everybody has their budget increase for next year because they just you can't survive right without being able to invest more in security capabilities.",
+      "source_segment_indexes": [
+        4
+      ],
+      "source_segment_ids": [
+        4
+      ]
+    },
+    {
+      "start": 40.64,
+      "end": 43.2,
+      "text": "Agent时代，网络安全最大的挑战是什么？",
+      "source_segment_indexes": [
+        5
+      ],
+      "source_segment_ids": [
+        5
+      ]
+    },
+    {
+      "start": 43.92,
+      "end": 48.24,
+      "text": "If you have a long-running task across a swarm of agents, right?",
+      "source_segment_indexes": [
+        6
+      ],
+      "source_segment_ids": [
+        6
+      ]
+    },
+    {
+      "start": 48.56,
+      "end": 52.96,
+      "text": "Today, it's very difficult to know if there's something goes wrong, where it went wrong.",
+      "source_segment_indexes": [
+        7
+      ],
+      "source_segment_ids": [
+        7
+      ]
+    },
+    {
+      "start": 53.68,
+      "end": 55.04,
+      "text": "Is it because the first agent?",
+      "source_segment_indexes": [
+        8
+      ],
+      "source_segment_ids": [
+        8
+      ]
+    },
+    {
+      "start": 55.44,
+      "end": 56.96,
+      "text": "Is it because the fifth agent?",
+      "source_segment_indexes": [
+        9
+      ],
+      "source_segment_ids": [
+        9
+      ]
+    },
+    {
+      "start": 56.96,
+      "end": 58.72,
+      "text": "Is it because the tenth agent?",
+      "source_segment_indexes": [
+        10
+      ],
+      "source_segment_ids": [
+        10
+      ]
+    },
+    {
+      "start": 58.72,
+      "end": 65.44,
+      "text": "We don't know. 随着大模型公司加速入场，谁将赢下AI时代的网络安全市场？",
+      "source_segment_indexes": [
+        11
+      ],
+      "source_segment_ids": [
+        11
+      ]
+    },
+    {
+      "start": 66.72,
+      "end": 71.84,
+      "text": "I actually think the Frontier Labs not going to become the the largest security provider.",
+      "source_segment_indexes": [
+        12
+      ],
+      "source_segment_ids": [
+        12
+      ]
+    },
+    {
+      "start": 72.0,
+      "end": 78.24,
+      "text": "I think they have bigger fish to fry, and all the the existing models, business models being disrupted.",
+      "source_segment_indexes": [
+        13
+      ],
+      "source_segment_ids": [
+        13
+      ]
+    },
+    {
+      "start": 78.96,
+      "end": 89.28,
+      "text": "So I imagine generational companies will be created in the next 18 months to two years. 而未来企业安全的蛋糕会怎么分配？",
+      "source_segment_indexes": [
+        14
+      ],
+      "source_segment_ids": [
+        14
+      ]
+    },
+    {
+      "start": 90.96,
+      "end": 94.8,
+      "text": "Today, fifteen, twenty dollars probably go to the Frontier Labs for tokens.",
+      "source_segment_indexes": [
+        15
+      ],
+      "source_segment_ids": [
+        15
+      ]
+    },
+    {
+      "start": 94.8,
+      "end": 97.6,
+      "text": "The rest go to incumbent security vendors.",
+      "source_segment_indexes": [
+        16
+      ],
+      "source_segment_ids": [
+        16
+      ]
+    },
+    {
+      "start": 98.32,
+      "end": 109.68,
+      "text": "In six, nine months, maybe forty dollars go to Frontier Labs, and in a year, it could be flipped. 欢迎收看《硅谷坐标》网络安全解读系列第二期。",
+      "source_segment_indexes": [
+        17
+      ],
+      "source_segment_ids": [
+        17
+      ]
+    },
+    {
+      "start": 110.16,
+      "end": 116.08,
+      "text": "今天我们对话的嘉宾是Rain Capital创始人、硅谷资深网络安全投资人王晨曦博士。",
+      "source_segment_indexes": [
+        18
+      ],
+      "source_segment_ids": [
+        18
+      ]
+    },
+    {
+      "start": 116.72,
+      "end": 123.44,
+      "text": "她曾任教于卡内基梅隆大学，担任英特尔安全业务战略副总裁，在网络安全领域深耕二十多年。",
+      "source_segment_indexes": [
+        19
+      ],
+      "source_segment_ids": [
+        19
+      ]
+    },
+    {
+      "start": 124.32,
+      "end": 128.32,
+      "text": "我们和晨曦一起聊聊这场正在发生的网络安全产业变革。",
+      "source_segment_indexes": [
+        20
+      ],
+      "source_segment_ids": [
+        20
+      ]
+    },
+    {
+      "start": 134.48,
+      "end": 136.48,
+      "text": "晨曦，Welcome to Silicon Valley Vector.",
+      "source_segment_indexes": [
+        21
+      ],
+      "source_segment_ids": [
+        21
+      ]
+    },
+    {
+      "start": 136.64,
+      "end": 138.0,
+      "text": "It's great to have you on the show.",
+      "source_segment_indexes": [
+        22
+      ],
+      "source_segment_ids": [
+        22
+      ]
+    },
+    {
+      "start": 138.56,
+      "end": 139.44,
+      "text": "Thank you for having me.",
+      "source_segment_indexes": [
+        23
+      ],
+      "source_segment_ids": [
+        23
+      ]
+    },
+    {
+      "start": 139.44,
+      "end": 140.4,
+      "text": "I'm excited.",
+      "source_segment_indexes": [
+        24
+      ],
+      "source_segment_ids": [
+        24
+      ]
+    },
+    {
+      "start": 140.72,
+      "end": 152.08,
+      "text": "More has happened in the past year in the cybersecurity industry than the previous years combined, and in just eight months, all three Frontier Labs have released a model built for cyber.",
+      "source_segment_indexes": [
+        25
+      ],
+      "source_segment_ids": [
+        25
+      ]
+    },
+    {
+      "start": 152.4,
+      "end": 160.56,
+      "text": "Anthropic Claude Mythos in April, OpenAI's GPT-6 Cyber in November, and Google's Gemini Titanium two days ago.",
+      "source_segment_indexes": [
+        26
+      ],
+      "source_segment_ids": [
+        26
+      ]
+    },
+    {
+      "start": 160.88,
+      "end": 168.8,
+      "text": "All three are open only to vetted partners, and both Anthropic and Google named CrowdStrike and Palo Alto Networks among their first customers.",
+      "source_segment_indexes": [
+        27
+      ],
+      "source_segment_ids": [
+        27
+      ]
+    },
+    {
+      "start": 169.04,
+      "end": 171.44,
+      "text": "So how do you compare their capabilities?",
+      "source_segment_indexes": [
+        28
+      ],
+      "source_segment_ids": [
+        28
+      ]
+    },
+    {
+      "start": 171.52,
+      "end": 174.0,
+      "text": "How different is each lab working with their partners?",
+      "source_segment_indexes": [
+        29
+      ],
+      "source_segment_ids": [
+        29
+      ]
+    },
+    {
+      "start": 174.48,
+      "end": 174.8,
+      "text": "Right.",
+      "source_segment_indexes": [
+        30
+      ],
+      "source_segment_ids": [
+        30
+      ]
+    },
+    {
+      "start": 175.44,
+      "end": 178.32,
+      "text": "So this is a very exciting time to be in cyber, right?",
+      "source_segment_indexes": [
+        31
+      ],
+      "source_segment_ids": [
+        31
+      ]
+    },
+    {
+      "start": 178.32,
+      "end": 187.12,
+      "text": "So all three Frontier Labs want a seat at the table in the cybersecurity industry, and that's very exciting for us who are in the industry.",
+      "source_segment_indexes": [
+        32
+      ],
+      "source_segment_ids": [
+        32
+      ]
+    },
+    {
+      "start": 187.12,
+      "end": 195.84,
+      "text": "If you want to compare the models, I think obviously Anthropic's model was released first, and they also most advanced.",
+      "source_segment_indexes": [
+        33
+      ],
+      "source_segment_ids": [
+        33
+      ]
+    },
+    {
+      "start": 196.8,
+      "end": 198.64,
+      "text": "OpenAI's model is very good.",
+      "source_segment_indexes": [
+        34
+      ],
+      "source_segment_ids": [
+        34
+      ]
+    },
+    {
+      "start": 198.72,
+      "end": 211.28,
+      "text": "I've had folks that evaluating both models and say they have great capabilities, and some of them are potentially a little bit better in finding code vulnerabilities like Mythos,",
+      "source_segment_indexes": [
+        35
+      ],
+      "source_segment_ids": [
+        35
+      ]
+    },
+    {
+      "start": 211.28,
+      "end": 216.64,
+      "text": "but OpenAI's model is really good for both detection and defense.",
+      "source_segment_indexes": [
+        36
+      ],
+      "source_segment_ids": [
+        36
+      ]
+    },
+    {
+      "start": 217.04,
+      "end": 218.48,
+      "text": "Google's model is very new.",
+      "source_segment_indexes": [
+        37
+      ],
+      "source_segment_ids": [
+        37
+      ]
+    },
+    {
+      "start": 218.56,
+      "end": 229.76,
+      "text": "I actually haven't spoken to anyone who has evaluated Google's model, but some of the chatters I heard is a it's also a very sophisticated model.",
+      "source_segment_indexes": [
+        38
+      ],
+      "source_segment_ids": [
+        38
+      ]
+    },
+    {
+      "start": 229.76,
+      "end": 234.72,
+      "text": "So you can probably expect all these models to be in an arms race.",
+      "source_segment_indexes": [
+        39
+      ],
+      "source_segment_ids": [
+        39
+      ]
+    },
+    {
+      "start": 234.88,
+      "end": 239.28,
+      "text": "So one of them will be better this month, the other one will be better next month.",
+      "source_segment_indexes": [
+        40
+      ],
+      "source_segment_ids": [
+        40
+      ]
+    },
+    {
+      "start": 239.28,
+      "end": 243.6,
+      "text": "Every few months, you're going to see new releases of new capabilities.",
+      "source_segment_indexes": [
+        41
+      ],
+      "source_segment_ids": [
+        41
+      ]
+    },
+    {
+      "start": 243.917,
+      "end": 251.117,
+      "text": "Do specialized AI models for specific cybersecurity domains need to be trained on real-world customer environment and data?",
+      "source_segment_indexes": [
+        42
+      ],
+      "source_segment_ids": [
+        42
+      ]
+    },
+    {
+      "start": 251.677,
+      "end": 254.717,
+      "text": "How can these models differentiate among their capabilities?",
+      "source_segment_indexes": [
+        43
+      ],
+      "source_segment_ids": [
+        43
+      ]
+    },
+    {
+      "start": 255.037,
+      "end": 257.357,
+      "text": "Is there a data flywheel effect?",
+      "source_segment_indexes": [
+        44
+      ],
+      "source_segment_ids": [
+        44
+      ]
+    },
+    {
+      "start": 257.597,
+      "end": 258.477,
+      "text": "Great question.",
+      "source_segment_indexes": [
+        45
+      ],
+      "source_segment_ids": [
+        45
+      ]
+    },
+    {
+      "start": 258.557,
+      "end": 268.797,
+      "text": "Absolutely, they need to take customers' specific environment into consideration, but it doesn't necessarily have to be reflected in the model weights.",
+      "source_segment_indexes": [
+        46
+      ],
+      "source_segment_ids": [
+        46
+      ]
+    },
+    {
+      "start": 269.037,
+      "end": 272.157,
+      "text": "It could be integration in the harness level.",
+      "source_segment_indexes": [
+        47
+      ],
+      "source_segment_ids": [
+        47
+      ]
+    },
+    {
+      "start": 272.397,
+      "end": 276.957,
+      "text": "It could be a context graph that sits outside the model.",
+      "source_segment_indexes": [
+        48
+      ],
+      "source_segment_ids": [
+        48
+      ]
+    },
+    {
+      "start": 277.357,
+      "end": 289.357,
+      "text": "However, we have seen large enterprises wanting to train their own cyber-specific model, and the reason is it's a little cheaper and the number of parameters will be less,",
+      "source_segment_indexes": [
+        49
+      ],
+      "source_segment_ids": [
+        49
+      ]
+    },
+    {
+      "start": 289.597,
+      "end": 292.397,
+      "text": "so it's easier to run and cheaper to run.",
+      "source_segment_indexes": [
+        50
+      ],
+      "source_segment_ids": [
+        50
+      ]
+    },
+    {
+      "start": 292.557,
+      "end": 295.197,
+      "text": "So that's also a very interesting trend.",
+      "source_segment_indexes": [
+        51
+      ],
+      "source_segment_ids": [
+        51
+      ]
+    },
+    {
+      "start": 295.757,
+      "end": 303.437,
+      "text": "So in the past year, we have seen an unprecedented amount of security incidents happening around the world because of AI.",
+      "source_segment_indexes": [
+        52
+      ],
+      "source_segment_ids": [
+        52
+      ]
+    },
+    {
+      "start": 303.597,
+      "end": 309.997,
+      "text": "Intuitively, we think you can use AI to automate those attacks, and you can also use them to patch the loopholes.",
+      "source_segment_indexes": [
+        53
+      ],
+      "source_segment_ids": [
+        53
+      ]
+    },
+    {
+      "start": 310.237,
+      "end": 316.797,
+      "text": "But we haven't seen an increase in the ARR related to cybersecurity in frontier models in frontier labs.",
+      "source_segment_indexes": [
+        54
+      ],
+      "source_segment_ids": [
+        54
+      ]
+    },
+    {
+      "start": 316.957,
+      "end": 318.077,
+      "text": "Why is that the case?",
+      "source_segment_indexes": [
+        55
+      ],
+      "source_segment_ids": [
+        55
+      ]
+    },
+    {
+      "start": 318.237,
+      "end": 322.797,
+      "text": "Can we expect a sharp increase in their ARR in the next few months?",
+      "source_segment_indexes": [
+        56
+      ],
+      "source_segment_ids": [
+        56
+      ]
+    },
+    {
+      "start": 323.597,
+      "end": 326.317,
+      "text": "I think it's a number of different factors.",
+      "source_segment_indexes": [
+        57
+      ],
+      "source_segment_ids": [
+        57
+      ]
+    },
+    {
+      "start": 326.637,
+      "end": 333.117,
+      "text": "One is the cybersecurity models today are not yet for mass market consumption, right?",
+      "source_segment_indexes": [
+        58
+      ],
+      "source_segment_ids": [
+        58
+      ]
+    },
+    {
+      "start": 333.517,
+      "end": 340.157,
+      "text": "They're only for a few contracted customers like CrowdStrike and Palo Alto.",
+      "source_segment_indexes": [
+        59
+      ],
+      "source_segment_ids": [
+        59
+      ]
+    },
+    {
+      "start": 340.477,
+      "end": 345.357,
+      "text": "They have not yet gone to everybody, so the the number of customers small.",
+      "source_segment_indexes": [
+        60
+      ],
+      "source_segment_ids": [
+        60
+      ]
+    },
+    {
+      "start": 345.677,
+      "end": 357.997,
+      "text": "Another thing is the models because they're doing very sensitive work, so there's a ton of guardrails put around the model, a lot of restrictions on how you can use the model.",
+      "source_segment_indexes": [
+        61
+      ],
+      "source_segment_ids": [
+        61
+      ]
+    },
+    {
+      "start": 358.077,
+      "end": 363.757,
+      "text": "Hence, they haven't reached full potential in terms of being in the enterprise environment.",
+      "source_segment_indexes": [
+        62
+      ],
+      "source_segment_ids": [
+        62
+      ]
+    },
+    {
+      "start": 363.997,
+      "end": 367.837,
+      "text": "So those two things combined, I think it's still too early.",
+      "source_segment_indexes": [
+        63
+      ],
+      "source_segment_ids": [
+        63
+      ]
+    },
+    {
+      "start": 368.237,
+      "end": 379.517,
+      "text": "We need to figure out how to constrain those models, how to protect them while they're in operation, and how to really provide the safety around those models.",
+      "source_segment_indexes": [
+        64
+      ],
+      "source_segment_ids": [
+        64
+      ]
+    },
+    {
+      "start": 379.917,
+      "end": 390.397,
+      "text": "And once that happens, and once we're comfortable about having them, looking at our environment, we anticipate the frontier models will have higher ARR.",
+      "source_segment_indexes": [
+        65
+      ],
+      "source_segment_ids": [
+        65
+      ]
+    },
+    {
+      "start": 390.877,
+      "end": 394.477,
+      "text": "But another question you mentioned, which is patch, right?",
+      "source_segment_indexes": [
+        66
+      ],
+      "source_segment_ids": [
+        66
+      ]
+    },
+    {
+      "start": 394.957,
+      "end": 407.917,
+      "text": "So attacking is easier because you just have to find holes, but patching is difficult because you can install a patch, but you don't know what the downstream impact is,",
+      "source_segment_indexes": [
+        67
+      ],
+      "source_segment_ids": [
+        67
+      ]
+    },
+    {
+      "start": 408.317,
+      "end": 408.477,
+      "text": "right?",
+      "source_segment_indexes": [
+        68
+      ],
+      "source_segment_ids": [
+        68
+      ]
+    },
+    {
+      "start": 408.797,
+      "end": 416.237,
+      "text": "You patch one vulnerability, but that patch itself can break functionality, can also produce new vulnerabilities.",
+      "source_segment_indexes": [
+        69
+      ],
+      "source_segment_ids": [
+        69
+      ]
+    },
+    {
+      "start": 416.237,
+      "end": 421.757,
+      "text": "So those things all have to be rigorously tested, and the testing is what takes time.",
+      "source_segment_indexes": [
+        70
+      ],
+      "source_segment_ids": [
+        70
+      ]
+    },
+    {
+      "start": 423.117,
+      "end": 430.477,
+      "text": "So like you expect down the road, probably in the next year, then we can see an increase in ARR related to cybersecurity.",
+      "source_segment_indexes": [
+        71
+      ],
+      "source_segment_ids": [
+        71
+      ]
+    },
+    {
+      "start": 430.797,
+      "end": 433.757,
+      "text": "Is it like a sharp increase or like gradual increase, probably?",
+      "source_segment_indexes": [
+        72
+      ],
+      "source_segment_ids": [
+        72
+      ]
+    },
+    {
+      "start": 434.317,
+      "end": 435.677,
+      "text": "Oh, those are hard questions.",
+      "source_segment_indexes": [
+        73
+      ],
+      "source_segment_ids": [
+        73
+      ]
+    },
+    {
+      "start": 436.797,
+      "end": 439.837,
+      "text": "I I anticipate a pretty fast rise.",
+      "source_segment_indexes": [
+        74
+      ],
+      "source_segment_ids": [
+        74
+      ]
+    },
+    {
+      "start": 440.717,
+      "end": 445.517,
+      "text": "How do you see the relationship between the frontier models and also the cybersecurity incumbents?",
+      "source_segment_indexes": [
+        75
+      ],
+      "source_segment_ids": [
+        75
+      ]
+    },
+    {
+      "start": 445.997,
+      "end": 451.117,
+      "text": "Do you think AI will strengthen or weaken their current position in the next few years?",
+      "source_segment_indexes": [
+        76
+      ],
+      "source_segment_ids": [
+        76
+      ]
+    },
+    {
+      "start": 451.117,
+      "end": 454.237,
+      "text": "What will be the real moat for the cybersecurity incumbents?",
+      "source_segment_indexes": [
+        77
+      ],
+      "source_segment_ids": [
+        77
+      ]
+    },
+    {
+      "start": 454.637,
+      "end": 463.197,
+      "text": "I think in the short term, in the near term, AI capabilities will strengthen the positions of the security incumbents.",
+      "source_segment_indexes": [
+        78
+      ],
+      "source_segment_ids": [
+        78
+      ]
+    },
+    {
+      "start": 463.437,
+      "end": 469.117,
+      "text": "You already see this in Palo Alto Networks, in CrowdStrike stock price, right?",
+      "source_segment_indexes": [
+        79
+      ],
+      "source_segment_ids": [
+        79
+      ]
+    },
+    {
+      "start": 469.117,
+      "end": 475.917,
+      "text": "So cyber becoming more in demand, everybody is more aware of cyber, hence it pushes up the demand.",
+      "source_segment_indexes": [
+        80
+      ],
+      "source_segment_ids": [
+        80
+      ]
+    },
+    {
+      "start": 475.997,
+      "end": 486.157,
+      "text": "In the future, though, in in the longer term, I think the frontier labs and the incumbent security vendors will be more in a competition.",
+      "source_segment_indexes": [
+        81
+      ],
+      "source_segment_ids": [
+        81
+      ]
+    },
+    {
+      "start": 486.647,
+      "end": 492.807,
+      "text": "When that happens, it's harder to tell whether the incumbents will continue to rise.",
+      "source_segment_indexes": [
+        82
+      ],
+      "source_segment_ids": [
+        82
+      ]
+    },
+    {
+      "start": 493.047,
+      "end": 504.407,
+      "text": "They'll probably be put in a position that they will have to compete and push out better AI capabilities, and that will be in a competitive position.",
+      "source_segment_indexes": [
+        83
+      ],
+      "source_segment_ids": [
+        83
+      ]
+    },
+    {
+      "start": 504.407,
+      "end": 511.847,
+      "text": "So, when that happens, I think it will be harder for them to gain this type of growth.",
+      "source_segment_indexes": [
+        84
+      ],
+      "source_segment_ids": [
+        84
+      ]
+    },
+    {
+      "start": 512.167,
+      "end": 522.807,
+      "text": "So, the cybersecurity companies today, when they are in customers' environment, they have customers' data, and some of those data the Frontier Labs do not have,",
+      "source_segment_indexes": [
+        85
+      ],
+      "source_segment_ids": [
+        85
+      ]
+    },
+    {
+      "start": 522.807,
+      "end": 522.807,
+      "text": "right?",
+      "source_segment_indexes": [
+        86
+      ],
+      "source_segment_ids": [
+        86
+      ]
+    },
+    {
+      "start": 523.047,
+      "end": 538.087,
+      "text": "So, there's certainly a lot of public security data, like vulnerability information, CVEs, all those are public, but the incident information, the particular configuration information of a company is not public.",
+      "source_segment_indexes": [
+        87
+      ],
+      "source_segment_ids": [
+        87
+      ]
+    },
+    {
+      "start": 538.567,
+      "end": 545.367,
+      "text": "So, those informations needed to produce better results, more accurate defense.",
+      "source_segment_indexes": [
+        88
+      ],
+      "source_segment_ids": [
+        88
+      ]
+    },
+    {
+      "start": 545.607,
+      "end": 548.247,
+      "text": "So, the Frontier Labs at a disadvantage today.",
+      "source_segment_indexes": [
+        89
+      ],
+      "source_segment_ids": [
+        89
+      ]
+    },
+    {
+      "start": 548.487,
+      "end": 558.647,
+      "text": "We're also seeing a trend that cybersecurity incumbents they are also trying to post-train their models on top of the open source models.",
+      "source_segment_indexes": [
+        90
+      ],
+      "source_segment_ids": [
+        90
+      ]
+    },
+    {
+      "start": 558.647,
+      "end": 570.567,
+      "text": "Do you think these kind of models will take up a large share of their workflow, or like how much of the workflow will go to their own models, and how much of them will go to probably the Frontier model?",
+      "source_segment_indexes": [
+        91
+      ],
+      "source_segment_ids": [
+        91
+      ]
+    },
+    {
+      "start": 570.647,
+      "end": 573.287,
+      "text": "Yeah, that's again a really great question.",
+      "source_segment_indexes": [
+        92
+      ],
+      "source_segment_ids": [
+        92
+      ]
+    },
+    {
+      "start": 573.607,
+      "end": 578.647,
+      "text": "The Frontier models obviously want to have more of the security pie, right?",
+      "source_segment_indexes": [
+        93
+      ],
+      "source_segment_ids": [
+        93
+      ]
+    },
+    {
+      "start": 578.647,
+      "end": 587.447,
+      "text": "More shares of the security market, and the incumbent, the security vendors also want to get into more the AI and security space.",
+      "source_segment_indexes": [
+        94
+      ],
+      "source_segment_ids": [
+        94
+      ]
+    },
+    {
+      "start": 587.767,
+      "end": 596.007,
+      "text": "So today, the relationships between the cybersecurity companies like CrowdStrike and Palo Alto and the Frontier Labs are very interesting.",
+      "source_segment_indexes": [
+        95
+      ],
+      "source_segment_ids": [
+        95
+      ]
+    },
+    {
+      "start": 596.327,
+      "end": 601.767,
+      "text": "They are kind of not quite symbiotic, but they are frenemies, if you will.",
+      "source_segment_indexes": [
+        96
+      ],
+      "source_segment_ids": [
+        96
+      ]
+    },
+    {
+      "start": 601.847,
+      "end": 609.127,
+      "text": "These large security companies need Frontier Labs model today to be able to deliver their capabilities.",
+      "source_segment_indexes": [
+        97
+      ],
+      "source_segment_ids": [
+        97
+      ]
+    },
+    {
+      "start": 609.447,
+      "end": 616.487,
+      "text": "But tomorrow, I'm pretty sure they will be training their own models and deliver based on their own models.",
+      "source_segment_indexes": [
+        98
+      ],
+      "source_segment_ids": [
+        98
+      ]
+    },
+    {
+      "start": 616.567,
+      "end": 621.687,
+      "text": "And you know, as I said, some of the companies will even train their own cybersecurity models.",
+      "source_segment_indexes": [
+        99
+      ],
+      "source_segment_ids": [
+        99
+      ]
+    },
+    {
+      "start": 621.687,
+      "end": 631.927,
+      "text": "So, everybody is circling around the cyber, the core cybersecurity market, and it remains to be seen who will be the big winners.",
+      "source_segment_indexes": [
+        100
+      ],
+      "source_segment_ids": [
+        100
+      ]
+    },
+    {
+      "start": 632.727,
+      "end": 636.327,
+      "text": "What do you think could be the potential AI can replace the…",
+      "source_segment_indexes": [
+        101
+      ],
+      "source_segment_ids": [
+        101
+      ]
+    },
+    {
+      "start": 636.647,
+      "end": 651.047,
+      "text": "The reason you see CrowdStrike acquired Zscaler, which are two fairly large vendors, they combine together is because you need large platforms to really stand up against Frontier Labs,",
+      "source_segment_indexes": [
+        102
+      ],
+      "source_segment_ids": [
+        102
+      ]
+    },
+    {
+      "start": 651.367,
+      "end": 654.087,
+      "text": "where they are so powerful in AI models.",
+      "source_segment_indexes": [
+        103
+      ],
+      "source_segment_ids": [
+        103
+      ]
+    },
+    {
+      "start": 654.487,
+      "end": 662.967,
+      "text": "What the Frontier Labs lacking is the ability to work with customers' data, the integrations which the security vendors already have.",
+      "source_segment_indexes": [
+        104
+      ],
+      "source_segment_ids": [
+        104
+      ]
+    },
+    {
+      "start": 663.207,
+      "end": 677.367,
+      "text": "In due time, when the Frontier Labs figured out or they, you know, had enough go to market team to enable them to very seamlessly come into the customers' environment and get access to the customers' data,",
+      "source_segment_indexes": [
+        105
+      ],
+      "source_segment_ids": [
+        105
+      ]
+    },
+    {
+      "start": 677.367,
+      "end": 682.167,
+      "text": "then they'll become a lot more easier to consume and to install.",
+      "source_segment_indexes": [
+        106
+      ],
+      "source_segment_ids": [
+        106
+      ]
+    },
+    {
+      "start": 682.327,
+      "end": 688.007,
+      "text": "And at that point, they'll become a much more powerful of a competitor to the security vendors.",
+      "source_segment_indexes": [
+        107
+      ],
+      "source_segment_ids": [
+        107
+      ]
+    },
+    {
+      "start": 688.167,
+      "end": 692.967,
+      "text": "What kind of workflow do you estimate Frontier models will replace the current… Labs today,",
+      "source_segment_indexes": [
+        108
+      ],
+      "source_segment_ids": [
+        108
+      ]
+    },
+    {
+      "start": 692.967,
+      "end": 704.727,
+      "text": "What they're best at is if you have code, right, applications, they can connect to your GitHub repo and they scan your code very fast, very easily, and they tell you what's wrong.",
+      "source_segment_indexes": [
+        109
+      ],
+      "source_segment_ids": [
+        109
+      ]
+    },
+    {
+      "start": 705.047,
+      "end": 706.727,
+      "text": "That part is easy for them to do.",
+      "source_segment_indexes": [
+        110
+      ],
+      "source_segment_ids": [
+        110
+      ]
+    },
+    {
+      "start": 707.207,
+      "end": 717.367,
+      "text": "But come in to understand how you configure your firewalls, how you configure your web application firewalls, how you configure your desktop detection tools.",
+      "source_segment_indexes": [
+        111
+      ],
+      "source_segment_ids": [
+        111
+      ]
+    },
+    {
+      "start": 717.607,
+      "end": 721.767,
+      "text": "Those things take a long time to understand, and they don't have that data.",
+      "source_segment_indexes": [
+        112
+      ],
+      "source_segment_ids": [
+        112
+      ]
+    },
+    {
+      "start": 722.087,
+      "end": 727.527,
+      "text": "And also, there's a lot of enterprise systems that are not even API enabled.",
+      "source_segment_indexes": [
+        113
+      ],
+      "source_segment_ids": [
+        113
+      ]
+    },
+    {
+      "start": 728.234,
+      "end": 733.274,
+      "text": "Right, they can't even come in and attach to those systems and understand.",
+      "source_segment_indexes": [
+        114
+      ],
+      "source_segment_ids": [
+        114
+      ]
+    },
+    {
+      "start": 733.594,
+      "end": 741.434,
+      "text": "So those all take time to engineer, to deliver, and that's the part that's difficult to do.",
+      "source_segment_indexes": [
+        115
+      ],
+      "source_segment_ids": [
+        115
+      ]
+    },
+    {
+      "start": 741.754,
+      "end": 744.714,
+      "text": "So you think they will use the frontier labs models?",
+      "source_segment_indexes": [
+        116
+      ],
+      "source_segment_ids": [
+        116
+      ]
+    },
+    {
+      "start": 744.714,
+      "end": 747.674,
+      "text": "Will they use more like incumbents in-house models?",
+      "source_segment_indexes": [
+        117
+      ],
+      "source_segment_ids": [
+        117
+      ]
+    },
+    {
+      "start": 747.754,
+      "end": 748.954,
+      "text": "So I can tell you today.",
+      "source_segment_indexes": [
+        118
+      ],
+      "source_segment_ids": [
+        118
+      ]
+    },
+    {
+      "start": 748.954,
+      "end": 751.034,
+      "text": "Let's say I'm J P Morgan, right?",
+      "source_segment_indexes": [
+        119
+      ],
+      "source_segment_ids": [
+        119
+      ]
+    },
+    {
+      "start": 751.514,
+      "end": 764.634,
+      "text": "If CrowdStrike has a good AI model that I can use, I would definitely use their model versus OpenAI or Anthropic's because I already have a relationship with CrowdStrike.",
+      "source_segment_indexes": [
+        120
+      ],
+      "source_segment_ids": [
+        120
+      ]
+    },
+    {
+      "start": 764.714,
+      "end": 765.994,
+      "text": "I understand them.",
+      "source_segment_indexes": [
+        121
+      ],
+      "source_segment_ids": [
+        121
+      ]
+    },
+    {
+      "start": 766.234,
+      "end": 768.634,
+      "text": "I understand their capability in cyber.",
+      "source_segment_indexes": [
+        122
+      ],
+      "source_segment_ids": [
+        122
+      ]
+    },
+    {
+      "start": 769.114,
+      "end": 774.554,
+      "text": "Now, whether I would build my own model, possibly, because I want to be able to have options.",
+      "source_segment_indexes": [
+        123
+      ],
+      "source_segment_ids": [
+        123
+      ]
+    },
+    {
+      "start": 774.714,
+      "end": 787.114,
+      "text": "I guess the summary is the security incumbents have a window of time to beef up on their AI capabilities, and if they do that, then the frontier labs are out of a job.",
+      "source_segment_indexes": [
+        124
+      ],
+      "source_segment_ids": [
+        124
+      ]
+    },
+    {
+      "start": 787.514,
+      "end": 790.074,
+      "text": "Let's go to the market sizing questions.",
+      "source_segment_indexes": [
+        125
+      ],
+      "source_segment_ids": [
+        125
+      ]
+    },
+    {
+      "start": 790.154,
+      "end": 798.474,
+      "text": "OpenAI's president Greg Brockman said cybersecurity spending may probably outstrip vastly current software spending.",
+      "source_segment_indexes": [
+        126
+      ],
+      "source_segment_ids": [
+        126
+      ]
+    },
+    {
+      "start": 798.554,
+      "end": 808.314,
+      "text": "If we put that into perspective, so the software spend is about like one and a half trillion dollars, and the current cybersecurity spending is only like 250 billion dollars.",
+      "source_segment_indexes": [
+        127
+      ],
+      "source_segment_ids": [
+        127
+      ]
+    },
+    {
+      "start": 809.034,
+      "end": 812.234,
+      "text": "This is almost a six time growth.",
+      "source_segment_indexes": [
+        128
+      ],
+      "source_segment_ids": [
+        128
+      ]
+    },
+    {
+      "start": 812.234,
+      "end": 813.834,
+      "text": "Would you agree with that?",
+      "source_segment_indexes": [
+        129
+      ],
+      "source_segment_ids": [
+        129
+      ]
+    },
+    {
+      "start": 813.914,
+      "end": 815.674,
+      "text": "How did he reach that number?",
+      "source_segment_indexes": [
+        130
+      ],
+      "source_segment_ids": [
+        130
+      ]
+    },
+    {
+      "start": 815.994,
+      "end": 817.594,
+      "text": "Yeah, I'm not sure I agree.",
+      "source_segment_indexes": [
+        131
+      ],
+      "source_segment_ids": [
+        131
+      ]
+    },
+    {
+      "start": 817.754,
+      "end": 821.674,
+      "text": "Historically speaking, it has not been the case, right?",
+      "source_segment_indexes": [
+        132
+      ],
+      "source_segment_ids": [
+        132
+      ]
+    },
+    {
+      "start": 821.674,
+      "end": 828.234,
+      "text": "So we have PC, then we have PC endpoint security, we have cloud, we have cloud security.",
+      "source_segment_indexes": [
+        133
+      ],
+      "source_segment_ids": [
+        133
+      ]
+    },
+    {
+      "start": 828.474,
+      "end": 830.474,
+      "text": "Now we have AI, we have AI security.",
+      "source_segment_indexes": [
+        134
+      ],
+      "source_segment_ids": [
+        134
+      ]
+    },
+    {
+      "start": 830.714,
+      "end": 836.794,
+      "text": "Security tends to be the smaller part of spending for the entire market, right?",
+      "source_segment_indexes": [
+        135
+      ],
+      "source_segment_ids": [
+        135
+      ]
+    },
+    {
+      "start": 837.194,
+      "end": 841.514,
+      "text": "Software security is about 10 to 20 percent, maybe, for the software market.",
+      "source_segment_indexes": [
+        136
+      ],
+      "source_segment_ids": [
+        136
+      ]
+    },
+    {
+      "start": 841.514,
+      "end": 848.634,
+      "text": "Historically speaking, the problem with AI today is AI is really disrupting the software market.",
+      "source_segment_indexes": [
+        137
+      ],
+      "source_segment_ids": [
+        137
+      ]
+    },
+    {
+      "start": 848.874,
+      "end": 863.594,
+      "text": "So AI is constricting the size of the software market because we need less people to write software, we need less tools to to test, less things to do on this CI/CD pipeline.",
+      "source_segment_indexes": [
+        138
+      ],
+      "source_segment_ids": [
+        138
+      ]
+    },
+    {
+      "start": 863.594,
+      "end": 872.794,
+      "text": "So I think the entire software market will constrain to be less, and hence, and and at the same time, the cyber market will come up.",
+      "source_segment_indexes": [
+        139
+      ],
+      "source_segment_ids": [
+        139
+      ]
+    },
+    {
+      "start": 873.354,
+      "end": 879.834,
+      "text": "So that's why it's not going to continue to be a six x difference, maybe three x, but still three x.",
+      "source_segment_indexes": [
+        140
+      ],
+      "source_segment_ids": [
+        140
+      ]
+    },
+    {
+      "start": 879.834,
+      "end": 885.754,
+      "text": "I still don't think cyber will be anywhere near the size of the software market in a year.",
+      "source_segment_indexes": [
+        141
+      ],
+      "source_segment_ids": [
+        141
+      ]
+    },
+    {
+      "start": 885.754,
+      "end": 888.874,
+      "text": "That's that's way too optimistic in my view.",
+      "source_segment_indexes": [
+        142
+      ],
+      "source_segment_ids": [
+        142
+      ]
+    },
+    {
+      "start": 889.114,
+      "end": 892.874,
+      "text": "So what are you hearing from CISOs about next year's budgets?",
+      "source_segment_indexes": [
+        143
+      ],
+      "source_segment_ids": [
+        143
+      ]
+    },
+    {
+      "start": 893.674,
+      "end": 896.714,
+      "text": "Today's everybody's under attack, right?",
+      "source_segment_indexes": [
+        144
+      ],
+      "source_segment_ids": [
+        144
+      ]
+    },
+    {
+      "start": 896.794,
+      "end": 904.634,
+      "text": "So what's keeping them up at night is being able to respond to the incessant waves of attacks.",
+      "source_segment_indexes": [
+        145
+      ],
+      "source_segment_ids": [
+        145
+      ]
+    },
+    {
+      "start": 904.634,
+      "end": 908.634,
+      "text": "So they need to understand all their assets.",
+      "source_segment_indexes": [
+        146
+      ],
+      "source_segment_ids": [
+        146
+      ]
+    },
+    {
+      "start": 908.874,
+      "end": 916.874,
+      "text": "They need to understand all their attack surface, and being able to say, okay, we're going to put no defense dollars here.",
+      "source_segment_indexes": [
+        147
+      ],
+      "source_segment_ids": [
+        147
+      ]
+    },
+    {
+      "start": 916.954,
+      "end": 919.034,
+      "text": "We're going to put defense dollars there.",
+      "source_segment_indexes": [
+        148
+      ],
+      "source_segment_ids": [
+        148
+      ]
+    },
+    {
+      "start": 919.194,
+      "end": 924.474,
+      "text": "It's a very fast moving market, and that's where they're spending money on.",
+      "source_segment_indexes": [
+        149
+      ],
+      "source_segment_ids": [
+        149
+      ]
+    },
+    {
+      "start": 924.794,
+      "end": 930.954,
+      "text": "They don't even have time to think strategically today because they're moving to put out fires.",
+      "source_segment_indexes": [
+        150
+      ],
+      "source_segment_ids": [
+        150
+      ]
+    },
+    {
+      "start": 931.194,
+      "end": 933.034,
+      "text": "You know, hopefully things will get better.",
+      "source_segment_indexes": [
+        151
+      ],
+      "source_segment_ids": [
+        151
+      ]
+    },
+    {
+      "start": 933.514,
+      "end": 937.914,
+      "text": "If you give an estimate of their budgets increase in the next few years? Oh, budget, yeah.",
+      "source_segment_indexes": [
+        152
+      ],
+      "source_segment_ids": [
+        152
+      ]
+    },
+    {
+      "start": 938.394,
+      "end": 949.674,
+      "text": "So I think everybody has their budget increase for next year because they just you can't survive right without being able to invest more in security capabilities,",
+      "source_segment_indexes": [
+        153
+      ],
+      "source_segment_ids": [
+        153
+      ]
+    },
+    {
+      "start": 949.674,
+      "end": 953.034,
+      "text": "and some of that budget increase will go to token spend.",
+      "source_segment_indexes": [
+        154
+      ],
+      "source_segment_ids": [
+        154
+      ]
+    },
+    {
+      "start": 953.434,
+      "end": 956.074,
+      "text": "Whether that will continue the year after, we don't know.",
+      "source_segment_indexes": [
+        155
+      ],
+      "source_segment_ids": [
+        155
+      ]
+    },
+    {
+      "start": 956.234,
+      "end": 965.754,
+      "text": "The current consensus in the cybersecurity market is that this mess we're in, which every day there's attacks, every day there are breaches.",
+      "source_segment_indexes": [
+        156
+      ],
+      "source_segment_ids": [
+        156
+      ]
+    },
+    {
+      "start": 965.992,
+      "end": 977.512,
+      "text": "This mess will in will last eighteen to twenty four months, and then after that, potentially the defense side capability will come up to equal the attack volume.",
+      "source_segment_indexes": [
+        157
+      ],
+      "source_segment_ids": [
+        157
+      ]
+    },
+    {
+      "start": 977.512,
+      "end": 979.832,
+      "text": "So we see a equilibrium, right?",
+      "source_segment_indexes": [
+        158
+      ],
+      "source_segment_ids": [
+        158
+      ]
+    },
+    {
+      "start": 980.232,
+      "end": 982.312,
+      "text": "But that's going to be in eighteen to twenty four months.",
+      "source_segment_indexes": [
+        159
+      ],
+      "source_segment_ids": [
+        159
+      ]
+    },
+    {
+      "start": 982.712,
+      "end": 986.472,
+      "text": "So the budget will continue to rise until then, I think.",
+      "source_segment_indexes": [
+        160
+      ],
+      "source_segment_ids": [
+        160
+      ]
+    },
+    {
+      "start": 986.792,
+      "end": 994.552,
+      "text": "In your opinion, what kind of enterprises will be the most aggressive in increasing their budgets, and what kind of companies will probably lag behind?",
+      "source_segment_indexes": [
+        161
+      ],
+      "source_segment_ids": [
+        161
+      ]
+    },
+    {
+      "start": 995.192,
+      "end": 1006.472,
+      "text": "Those that have a lot of data that is at risk, a lot of customer data, a lot of sensitive data that is at risk will be first to increase their budget in cyber,",
+      "source_segment_indexes": [
+        162
+      ],
+      "source_segment_ids": [
+        162
+      ]
+    },
+    {
+      "start": 1006.552,
+      "end": 1011.992,
+      "text": "and will be making significant new investments in improving their cybersecurity.",
+      "source_segment_indexes": [
+        163
+      ],
+      "source_segment_ids": [
+        163
+      ]
+    },
+    {
+      "start": 1012.552,
+      "end": 1018.072,
+      "text": "And that will be followed by potentially regulated industry companies.",
+      "source_segment_indexes": [
+        164
+      ],
+      "source_segment_ids": [
+        164
+      ]
+    },
+    {
+      "start": 1018.472,
+      "end": 1025.032,
+      "text": "That regulations will come to force them to invest more in cybersecurity capabilities.",
+      "source_segment_indexes": [
+        165
+      ],
+      "source_segment_ids": [
+        165
+      ]
+    },
+    {
+      "start": 1025.352,
+      "end": 1027.672,
+      "text": "Like for instance, recently the U.S.",
+      "source_segment_indexes": [
+        166
+      ],
+      "source_segment_ids": [
+        166
+      ]
+    },
+    {
+      "start": 1027.672,
+      "end": 1030.712,
+      "text": "government demanded all the U.S.",
+      "source_segment_indexes": [
+        167
+      ],
+      "source_segment_ids": [
+        167
+      ]
+    },
+    {
+      "start": 1030.792,
+      "end": 1037.912,
+      "text": "government agencies and government offices scan and report on their external attack surface.",
+      "source_segment_indexes": [
+        168
+      ],
+      "source_segment_ids": [
+        168
+      ]
+    },
+    {
+      "start": 1037.992,
+      "end": 1041.672,
+      "text": "Just have thirty days to understand all their attack surface.",
+      "source_segment_indexes": [
+        169
+      ],
+      "source_segment_ids": [
+        169
+      ]
+    },
+    {
+      "start": 1041.672,
+      "end": 1049.192,
+      "text": "So I think regulations will come, and all those government executive orders and things that like that will come.",
+      "source_segment_indexes": [
+        170
+      ],
+      "source_segment_ids": [
+        170
+      ]
+    },
+    {
+      "start": 1049.352,
+      "end": 1053.512,
+      "text": "Enterprises with data first, regulated industry second, then everybody else.",
+      "source_segment_indexes": [
+        171
+      ],
+      "source_segment_ids": [
+        171
+      ]
+    },
+    {
+      "start": 1053.832,
+      "end": 1063.032,
+      "text": "If the enterprise will spend one hundred dollars today on the defense, how much of it goes to the incumbents, and how much of it goes to frontier models?",
+      "source_segment_indexes": [
+        172
+      ],
+      "source_segment_ids": [
+        172
+      ]
+    },
+    {
+      "start": 1063.272,
+      "end": 1070.552,
+      "text": "Today, I would say today fifteen, twenty dollars probably go to the frontier labs for tokens.",
+      "source_segment_indexes": [
+        173
+      ],
+      "source_segment_ids": [
+        173
+      ]
+    },
+    {
+      "start": 1070.872,
+      "end": 1073.352,
+      "text": "The rest go to incumbent security vendors.",
+      "source_segment_indexes": [
+        174
+      ],
+      "source_segment_ids": [
+        174
+      ]
+    },
+    {
+      "start": 1074.392,
+      "end": 1077.512,
+      "text": "And in six months, that number can be very different.",
+      "source_segment_indexes": [
+        175
+      ],
+      "source_segment_ids": [
+        175
+      ]
+    },
+    {
+      "start": 1078.472,
+      "end": 1079.912,
+      "text": "In a year, it can be very different.",
+      "source_segment_indexes": [
+        176
+      ],
+      "source_segment_ids": [
+        176
+      ]
+    },
+    {
+      "start": 1080.712,
+      "end": 1081.272,
+      "text": "Like, you estimate",
+      "source_segment_indexes": [
+        177
+      ],
+      "source_segment_ids": [
+        177
+      ]
+    },
+    {
+      "start": 1081.272,
+      "end": 1082.472,
+      "text": "probably half and half?",
+      "source_segment_indexes": [
+        178
+      ],
+      "source_segment_ids": [
+        178
+      ]
+    },
+    {
+      "start": 1083.032,
+      "end": 1088.872,
+      "text": "I would say in six, nine months, I would say maybe forty, forty.",
+      "source_segment_indexes": [
+        179
+      ],
+      "source_segment_ids": [
+        179
+      ]
+    },
+    {
+      "start": 1089.432,
+      "end": 1095.832,
+      "text": "I don't know about fifty fifty, but you know forty some dollars go to frontier labs, and the rest go to incumbent.",
+      "source_segment_indexes": [
+        180
+      ],
+      "source_segment_ids": [
+        180
+      ]
+    },
+    {
+      "start": 1095.832,
+      "end": 1098.392,
+      "text": "And in a year, it could be flipped.",
+      "source_segment_indexes": [
+        181
+      ],
+      "source_segment_ids": [
+        181
+      ]
+    },
+    {
+      "start": 1098.632,
+      "end": 1104.872,
+      "text": "Cybersecurity market is a very specialized, fragmented, and has a lot of subsegment.",
+      "source_segment_indexes": [
+        182
+      ],
+      "source_segment_ids": [
+        182
+      ]
+    },
+    {
+      "start": 1105.352,
+      "end": 1110.952,
+      "text": "For someone who does not know the space, would you walk us through the different segment of the industry?",
+      "source_segment_indexes": [
+        183
+      ],
+      "source_segment_ids": [
+        183
+      ]
+    },
+    {
+      "start": 1110.952,
+      "end": 1112.312,
+      "text": "Who are the major players?",
+      "source_segment_indexes": [
+        184
+      ],
+      "source_segment_ids": [
+        184
+      ]
+    },
+    {
+      "start": 1112.632,
+      "end": 1113.512,
+      "text": "Cybersecurity.",
+      "source_segment_indexes": [
+        185
+      ],
+      "source_segment_ids": [
+        185
+      ]
+    },
+    {
+      "start": 1113.512,
+      "end": 1119.432,
+      "text": "If you think about it, we have endpoints like everybody's laptops or desktops.",
+      "source_segment_indexes": [
+        186
+      ],
+      "source_segment_ids": [
+        186
+      ]
+    },
+    {
+      "start": 1119.512,
+      "end": 1120.472,
+      "text": "Then we have network.",
+      "source_segment_indexes": [
+        187
+      ],
+      "source_segment_ids": [
+        187
+      ]
+    },
+    {
+      "start": 1120.792,
+      "end": 1126.712,
+      "text": "Like I send you a message, we my application talks to your application.",
+      "source_segment_indexes": [
+        188
+      ],
+      "source_segment_ids": [
+        188
+      ]
+    },
+    {
+      "start": 1126.952,
+      "end": 1130.232,
+      "text": "It's all going through the internet or Ethernet, right?",
+      "source_segment_indexes": [
+        189
+      ],
+      "source_segment_ids": [
+        189
+      ]
+    },
+    {
+      "start": 1130.472,
+      "end": 1133.192,
+      "text": "So there's the network part.",
+      "source_segment_indexes": [
+        190
+      ],
+      "source_segment_ids": [
+        190
+      ]
+    },
+    {
+      "start": 1133.832,
+      "end": 1139.272,
+      "text": "Then on top of that, there's the application, which are the software applications, typically, right?",
+      "source_segment_indexes": [
+        191
+      ],
+      "source_segment_ids": [
+        191
+      ]
+    },
+    {
+      "start": 1139.272,
+      "end": 1147.032,
+      "text": "So they do things like I don't know, take data, analyze data, they they put up websites and all that stuff.",
+      "source_segment_indexes": [
+        192
+      ],
+      "source_segment_ids": [
+        192
+      ]
+    },
+    {
+      "start": 1147.352,
+      "end": 1149.672,
+      "text": "And then there's the identity piece.",
+      "source_segment_indexes": [
+        193
+      ],
+      "source_segment_ids": [
+        193
+      ]
+    },
+    {
+      "start": 1150.152,
+      "end": 1154.152,
+      "text": "Right, the identity piece is foundational to everything.",
+      "source_segment_indexes": [
+        194
+      ],
+      "source_segment_ids": [
+        194
+      ]
+    },
+    {
+      "start": 1154.392,
+      "end": 1161.512,
+      "text": "Prior to any action being taken, you have to say, is this acting on behalf the right user?",
+      "source_segment_indexes": [
+        195
+      ],
+      "source_segment_ids": [
+        195
+      ]
+    },
+    {
+      "start": 1161.512,
+      "end": 1165.672,
+      "text": "Are you are you pulling data from the right resources?",
+      "source_segment_indexes": [
+        196
+      ],
+      "source_segment_ids": [
+        196
+      ]
+    },
+    {
+      "start": 1165.672,
+      "end": 1168.952,
+      "text": "All these are identity based decisions.",
+      "source_segment_indexes": [
+        197
+      ],
+      "source_segment_ids": [
+        197
+      ]
+    },
+    {
+      "start": 1168.952,
+      "end": 1173.912,
+      "text": "So the simple view, you have endpoint security as a market.",
+      "source_segment_indexes": [
+        198
+      ],
+      "source_segment_ids": [
+        198
+      ]
+    },
+    {
+      "start": 1174.04,
+      "end": 1175.992,
+      "text": "You have network security as a market.",
+      "source_segment_indexes": [
+        199
+      ],
+      "source_segment_ids": [
+        199
+      ]
+    },
+    {
+      "start": 1177.032,
+      "end": 1181.352,
+      "text": "Then you have identity management as a market.",
+      "source_segment_indexes": [
+        200
+      ],
+      "source_segment_ids": [
+        200
+      ]
+    },
+    {
+      "start": 1182.152,
+      "end": 1184.632,
+      "text": "Then you have application security as a market.",
+      "source_segment_indexes": [
+        201
+      ],
+      "source_segment_ids": [
+        201
+      ]
+    },
+    {
+      "start": 1184.632,
+      "end": 1186.472,
+      "text": "Cloud security is another market.",
+      "source_segment_indexes": [
+        202
+      ],
+      "source_segment_ids": [
+        202
+      ]
+    },
+    {
+      "start": 1186.646,
+      "end": 1191.432,
+      "text": "Network security is actually is somewhat of a a stagnant market.",
+      "source_segment_indexes": [
+        203
+      ],
+      "source_segment_ids": [
+        203
+      ]
+    },
+    {
+      "start": 1191.992,
+      "end": 1198.392,
+      "text": "Cloud security is a growing market, and identity management remains a large market.",
+      "source_segment_indexes": [
+        204
+      ],
+      "source_segment_ids": [
+        204
+      ]
+    },
+    {
+      "start": 1198.712,
+      "end": 1206.072,
+      "text": "It hasn't changed a lot in terms of size, but I think AI is coming in to kind of disrupt.",
+      "source_segment_indexes": [
+        205
+      ],
+      "source_segment_ids": [
+        205
+      ]
+    },
+    {
+      "start": 1206.42,
+      "end": 1214.581,
+      "text": "These markets, in the sense that it's actually creating a source for these markets to be integrated together.",
+      "source_segment_indexes": [
+        206
+      ],
+      "source_segment_ids": [
+        206
+      ]
+    },
+    {
+      "start": 1215.54,
+      "end": 1224.821,
+      "text": "So, in the future, we may not need an identity security product, a network security product, or an endpoint security product.",
+      "source_segment_indexes": [
+        207
+      ],
+      "source_segment_ids": [
+        207
+      ]
+    },
+    {
+      "start": 1225.22,
+      "end": 1231.38,
+      "text": "Maybe there's one layer of security platform, and agents on top are doing different things.",
+      "source_segment_indexes": [
+        208
+      ],
+      "source_segment_ids": [
+        208
+      ]
+    },
+    {
+      "start": 1232.101,
+      "end": 1234.26,
+      "text": "Why is the market so fragmented?",
+      "source_segment_indexes": [
+        209
+      ],
+      "source_segment_ids": [
+        209
+      ]
+    },
+    {
+      "start": 1234.9,
+      "end": 1236.42,
+      "text": "Like, so you have like different.",
+      "source_segment_indexes": [
+        210
+      ],
+      "source_segment_ids": [
+        210
+      ]
+    },
+    {
+      "start": 1236.821,
+      "end": 1244.341,
+      "text": "It's like you have someone cleaning your house, and one specific person doing only the windows, and one specific person doing only the.",
+      "source_segment_indexes": [
+        211
+      ],
+      "source_segment_ids": [
+        211
+      ]
+    },
+    {
+      "start": 1244.341,
+      "end": 1245.94,
+      "text": "That's a great analogy.",
+      "source_segment_indexes": [
+        212
+      ],
+      "source_segment_ids": [
+        212
+      ]
+    },
+    {
+      "start": 1246.02,
+      "end": 1249.46,
+      "text": "Yeah, so like CrowdStrike is on the endpoint.",
+      "source_segment_indexes": [
+        213
+      ],
+      "source_segment_ids": [
+        213
+      ]
+    },
+    {
+      "start": 1249.7,
+      "end": 1254.66,
+      "text": "We have Cisco, Check Point, Zscaler on the network.",
+      "source_segment_indexes": [
+        214
+      ],
+      "source_segment_ids": [
+        214
+      ]
+    },
+    {
+      "start": 1254.9,
+      "end": 1256.821,
+      "text": "We have Wiz in the cloud.",
+      "source_segment_indexes": [
+        215
+      ],
+      "source_segment_ids": [
+        215
+      ]
+    },
+    {
+      "start": 1257.14,
+      "end": 1262.581,
+      "text": "Different vendors for different things because the infrastructure is different, the budgets different.",
+      "source_segment_indexes": [
+        216
+      ],
+      "source_segment_ids": [
+        216
+      ]
+    },
+    {
+      "start": 1262.9,
+      "end": 1266.18,
+      "text": "But going forward, that may no longer be the case.",
+      "source_segment_indexes": [
+        217
+      ],
+      "source_segment_ids": [
+        217
+      ]
+    },
+    {
+      "start": 1266.581,
+      "end": 1270.18,
+      "text": "So, who do you think will be the winner of this platform?",
+      "source_segment_indexes": [
+        218
+      ],
+      "source_segment_ids": [
+        218
+      ]
+    },
+    {
+      "start": 1272.101,
+      "end": 1274.18,
+      "text": "See, that's a harder question.",
+      "source_segment_indexes": [
+        219
+      ],
+      "source_segment_ids": [
+        219
+      ]
+    },
+    {
+      "start": 1274.26,
+      "end": 1288.98,
+      "text": "I think my bet is on some of the newer companies that's coming up that has a AI-native infrastructure, has a lot of data, and and knows how to work in the enterprise market.",
+      "source_segment_indexes": [
+        220
+      ],
+      "source_segment_ids": [
+        220
+      ]
+    },
+    {
+      "start": 1289.3,
+      "end": 1300.341,
+      "text": "In my view, it's harder for some incumbents to become that eventual AI security product because they are so entrenched in their own way of doing business.",
+      "source_segment_indexes": [
+        221
+      ],
+      "source_segment_ids": [
+        221
+      ]
+    },
+    {
+      "start": 1300.74,
+      "end": 1302.581,
+      "text": "Right, not to say it's not possible.",
+      "source_segment_indexes": [
+        222
+      ],
+      "source_segment_ids": [
+        222
+      ]
+    },
+    {
+      "start": 1303.22,
+      "end": 1310.18,
+      "text": "And there's also the possibility for the Frontier Labs to come in to take significant market share.",
+      "source_segment_indexes": [
+        223
+      ],
+      "source_segment_ids": [
+        223
+      ]
+    },
+    {
+      "start": 1310.581,
+      "end": 1315.78,
+      "text": "I actually think the Frontier Labs not going to become the the largest security provider.",
+      "source_segment_indexes": [
+        224
+      ],
+      "source_segment_ids": [
+        224
+      ]
+    },
+    {
+      "start": 1315.861,
+      "end": 1317.14,
+      "text": "Is there any particular reason?",
+      "source_segment_indexes": [
+        225
+      ],
+      "source_segment_ids": [
+        225
+      ]
+    },
+    {
+      "start": 1317.22,
+      "end": 1319.3,
+      "text": "I think they have bigger fish to fry.",
+      "source_segment_indexes": [
+        226
+      ],
+      "source_segment_ids": [
+        226
+      ]
+    },
+    {
+      "start": 1319.46,
+      "end": 1320.18,
+      "text": "That's my view.",
+      "source_segment_indexes": [
+        227
+      ],
+      "source_segment_ids": [
+        227
+      ]
+    },
+    {
+      "start": 1320.341,
+      "end": 1324.341,
+      "text": "Yeah, I think I heard the same reasoning when it comes to the legal space.",
+      "source_segment_indexes": [
+        228
+      ],
+      "source_segment_ids": [
+        228
+      ]
+    },
+    {
+      "start": 1324.5,
+      "end": 1326.26,
+      "text": "Yeah, yeah.",
+      "source_segment_indexes": [
+        229
+      ],
+      "source_segment_ids": [
+        229
+      ]
+    },
+    {
+      "start": 1326.26,
+      "end": 1327.541,
+      "text": "So you know, we'll see.",
+      "source_segment_indexes": [
+        230
+      ],
+      "source_segment_ids": [
+        230
+      ]
+    },
+    {
+      "start": 1327.7,
+      "end": 1332.581,
+      "text": "I think there'll be a significant player, but not the leading player.",
+      "source_segment_indexes": [
+        231
+      ],
+      "source_segment_ids": [
+        231
+      ]
+    },
+    {
+      "start": 1332.9,
+      "end": 1345.22,
+      "text": "Just as the cloud computing era gave rise to companies like Wiz and Datadog, could the shift in IT architecture in the AI era create entirely new cyber security and IT infrastructure management needs,",
+      "source_segment_indexes": [
+        232
+      ],
+      "source_segment_ids": [
+        232
+      ]
+    },
+    {
+      "start": 1345.62,
+      "end": 1349.3,
+      "text": "leading to the emergence of a new generation of major software companies?",
+      "source_segment_indexes": [
+        233
+      ],
+      "source_segment_ids": [
+        233
+      ]
+    },
+    {
+      "start": 1349.62,
+      "end": 1351.7,
+      "text": "Major cyber companies, yes.",
+      "source_segment_indexes": [
+        234
+      ],
+      "source_segment_ids": [
+        234
+      ]
+    },
+    {
+      "start": 1352.101,
+      "end": 1355.62,
+      "text": "Potentially, there will be a new wave of cyber companies coming up.",
+      "source_segment_indexes": [
+        235
+      ],
+      "source_segment_ids": [
+        235
+      ]
+    },
+    {
+      "start": 1355.78,
+      "end": 1356.02,
+      "text": "Right.",
+      "source_segment_indexes": [
+        236
+      ],
+      "source_segment_ids": [
+        236
+      ]
+    },
+    {
+      "start": 1356.02,
+      "end": 1364.66,
+      "text": "So, since I entered the industry, initially we had companies like Symantec, McAfee, which are endpoint security companies.",
+      "source_segment_indexes": [
+        237
+      ],
+      "source_segment_ids": [
+        237
+      ]
+    },
+    {
+      "start": 1364.66,
+      "end": 1374.18,
+      "text": "Then we see CrowdStrike, Palo Alto Networks, and Zscaler rose to take markets away from those traditional companies.",
+      "source_segment_indexes": [
+        238
+      ],
+      "source_segment_ids": [
+        238
+      ]
+    },
+    {
+      "start": 1374.18,
+      "end": 1383.22,
+      "text": "And CrowdStrike's on endpoint, Zscaler's on network, Palo Alto Networks is kind of both network and endpoint.",
+      "source_segment_indexes": [
+        239
+      ],
+      "source_segment_ids": [
+        239
+      ]
+    },
+    {
+      "start": 1383.94,
+      "end": 1388.9,
+      "text": "The next generation of companies will be AI-native cyber companies.",
+      "source_segment_indexes": [
+        240
+      ],
+      "source_segment_ids": [
+        240
+      ]
+    },
+    {
+      "start": 1389.38,
+      "end": 1394.581,
+      "text": "Those companies are able to move freely between endpoints and network.",
+      "source_segment_indexes": [
+        241
+      ],
+      "source_segment_ids": [
+        241
+      ]
+    },
+    {
+      "start": 1394.9,
+      "end": 1403.061,
+      "text": "Will be able to have a ton of data to do real-time analysis of attacks and orchestrate real-time defense.",
+      "source_segment_indexes": [
+        242
+      ],
+      "source_segment_ids": [
+        242
+      ]
+    },
+    {
+      "start": 1403.061,
+      "end": 1407.861,
+      "text": "So it's going to be a different generation of cybersecurity company.",
+      "source_segment_indexes": [
+        243
+      ],
+      "source_segment_ids": [
+        243
+      ]
+    },
+    {
+      "start": 1408.18,
+      "end": 1410.581,
+      "text": "Let's now follow the money into the private market.",
+      "source_segment_indexes": [
+        244
+      ],
+      "source_segment_ids": [
+        244
+      ]
+    },
+    {
+      "start": 1410.66,
+      "end": 1415.861,
+      "text": "So venture money into security is back near record levels, and a big share is going to AI security.",
+      "source_segment_indexes": [
+        245
+      ],
+      "source_segment_ids": [
+        245
+      ]
+    },
+    {
+      "start": 1416.26,
+      "end": 1420.26,
+      "text": "From where you sit, which problems are investors paying up for now?",
+      "source_segment_indexes": [
+        246
+      ],
+      "source_segment_ids": [
+        246
+      ]
+    },
+    {
+      "start": 1420.42,
+      "end": 1423.061,
+      "text": "What are the business and technical challenges they're facing?",
+      "source_segment_indexes": [
+        247
+      ],
+      "source_segment_ids": [
+        247
+      ]
+    },
+    {
+      "start": 1423.541,
+      "end": 1428.26,
+      "text": "Yeah, so right now the most interesting part is AI-enabled defense.",
+      "source_segment_indexes": [
+        248
+      ],
+      "source_segment_ids": [
+        248
+      ]
+    },
+    {
+      "start": 1428.561,
+      "end": 1428.861,
+      "text": "Right.",
+      "source_segment_indexes": [
+        249
+      ],
+      "source_segment_ids": [
+        249
+      ]
+    },
+    {
+      "start": 1429.16,
+      "end": 1432.18,
+      "text": "So the AI-enabled attacks is already happening.",
+      "source_segment_indexes": [
+        250
+      ],
+      "source_segment_ids": [
+        250
+      ]
+    },
+    {
+      "start": 1432.18,
+      "end": 1432.42,
+      "text": "Right.",
+      "source_segment_indexes": [
+        251
+      ],
+      "source_segment_ids": [
+        251
+      ]
+    },
+    {
+      "start": 1432.42,
+      "end": 1439.7,
+      "text": "You see, Mythos and others and companies they desperately need AI-native defense.",
+      "source_segment_indexes": [
+        252
+      ],
+      "source_segment_ids": [
+        252
+      ]
+    },
+    {
+      "start": 1439.7,
+      "end": 1444.18,
+      "text": "So things like being able to take signals from the network and",
+      "source_segment_indexes": [
+        253
+      ],
+      "source_segment_ids": [
+        253
+      ]
+    },
+    {
+      "start": 1444.462,
+      "end": 1460.142,
+      "text": "Decide immediately what to do, how to orchestrate the change of policies, change of traffic filtering rules, change of how you detect things, change of how you sort of remediate,",
+      "source_segment_indexes": [
+        254
+      ],
+      "source_segment_ids": [
+        254
+      ]
+    },
+    {
+      "start": 1460.142,
+      "end": 1461.422,
+      "text": "mitigate things.",
+      "source_segment_indexes": [
+        255
+      ],
+      "source_segment_ids": [
+        255
+      ]
+    },
+    {
+      "start": 1461.742,
+      "end": 1464.622,
+      "text": "Those are much more in demand today.",
+      "source_segment_indexes": [
+        256
+      ],
+      "source_segment_ids": [
+        256
+      ]
+    },
+    {
+      "start": 1464.942,
+      "end": 1471.022,
+      "text": "So we're looking at autonomous defense as one area that's very interesting.",
+      "source_segment_indexes": [
+        257
+      ],
+      "source_segment_ids": [
+        257
+      ]
+    },
+    {
+      "start": 1471.342,
+      "end": 1475.662,
+      "text": "We're also looking at a brand new infrastructure for AI agents.",
+      "source_segment_indexes": [
+        258
+      ],
+      "source_segment_ids": [
+        258
+      ]
+    },
+    {
+      "start": 1475.822,
+      "end": 1483.342,
+      "text": "Agents are going to be the major workforce of the future, and not only for enterprise but also for cyber workforce.",
+      "source_segment_indexes": [
+        259
+      ],
+      "source_segment_ids": [
+        259
+      ]
+    },
+    {
+      "start": 1483.822,
+      "end": 1488.862,
+      "text": "So we will need new identity layer for for agents.",
+      "source_segment_indexes": [
+        260
+      ],
+      "source_segment_ids": [
+        260
+      ]
+    },
+    {
+      "start": 1489.182,
+      "end": 1491.902,
+      "text": "We will need new attestation.",
+      "source_segment_indexes": [
+        261
+      ],
+      "source_segment_ids": [
+        261
+      ]
+    },
+    {
+      "start": 1492.142,
+      "end": 1497.342,
+      "text": "We will need new visibility, observability layer for identities.",
+      "source_segment_indexes": [
+        262
+      ],
+      "source_segment_ids": [
+        262
+      ]
+    },
+    {
+      "start": 1497.342,
+      "end": 1502.062,
+      "text": "We will need new infrastructure such as sandboxing and routing.",
+      "source_segment_indexes": [
+        263
+      ],
+      "source_segment_ids": [
+        263
+      ]
+    },
+    {
+      "start": 1502.302,
+      "end": 1504.862,
+      "text": "So all these are new things that we're looking at.",
+      "source_segment_indexes": [
+        264
+      ],
+      "source_segment_ids": [
+        264
+      ]
+    },
+    {
+      "start": 1505.262,
+      "end": 1506.542,
+      "text": "Can you give us some examples?",
+      "source_segment_indexes": [
+        265
+      ],
+      "source_segment_ids": [
+        265
+      ]
+    },
+    {
+      "start": 1506.702,
+      "end": 1509.982,
+      "text": "Some of startup names receive most of the funding recently.",
+      "source_segment_indexes": [
+        266
+      ],
+      "source_segment_ids": [
+        266
+      ]
+    },
+    {
+      "start": 1510.062,
+      "end": 1519.662,
+      "text": "Cyera has closed a twenty billion dollar valuation round, which is fantastic for a private cybersecurity company.",
+      "source_segment_indexes": [
+        267
+      ],
+      "source_segment_ids": [
+        267
+      ]
+    },
+    {
+      "start": 1519.662,
+      "end": 1519.902,
+      "text": "Right.",
+      "source_segment_indexes": [
+        268
+      ],
+      "source_segment_ids": [
+        268
+      ]
+    },
+    {
+      "start": 1519.902,
+      "end": 1529.822,
+      "text": "So this company has done a great job innovating in data security, focusing really extensively how to protect enterprise data.",
+      "source_segment_indexes": [
+        269
+      ],
+      "source_segment_ids": [
+        269
+      ]
+    },
+    {
+      "start": 1530.382,
+      "end": 1550.302,
+      "text": "We have a company in our portfolio called Elisity, which is in microsegmentation, and this company saw its demand rose like this right after Mythos, because microsegmentation is a tool for companies to automatically orchestrate defense,",
+      "source_segment_indexes": [
+        270
+      ],
+      "source_segment_ids": [
+        270
+      ]
+    },
+    {
+      "start": 1550.382,
+      "end": 1555.582,
+      "text": "basically segment off your networks so that the attack doesn't go everywhere.",
+      "source_segment_indexes": [
+        271
+      ],
+      "source_segment_ids": [
+        271
+      ]
+    },
+    {
+      "start": 1555.822,
+      "end": 1563.662,
+      "text": "That company recently was acquired by a public security company for one point three billion dollars.",
+      "source_segment_indexes": [
+        272
+      ],
+      "source_segment_ids": [
+        272
+      ]
+    },
+    {
+      "start": 1563.982,
+      "end": 1575.262,
+      "text": "So those are the companies that enable new automatic defense or looking at security data in a brand new way.",
+      "source_segment_indexes": [
+        273
+      ],
+      "source_segment_ids": [
+        273
+      ]
+    },
+    {
+      "start": 1575.502,
+      "end": 1578.622,
+      "text": "Those are the company that receiving a lot of investment today.",
+      "source_segment_indexes": [
+        274
+      ],
+      "source_segment_ids": [
+        274
+      ]
+    },
+    {
+      "start": 1579.022,
+      "end": 1583.982,
+      "text": "Cyera seems to be the startup that raised the most money from the private market this year.",
+      "source_segment_indexes": [
+        275
+      ],
+      "source_segment_ids": [
+        275
+      ]
+    },
+    {
+      "start": 1583.982,
+      "end": 1586.382,
+      "text": "Can you tell us what is unique about this company?",
+      "source_segment_indexes": [
+        276
+      ],
+      "source_segment_ids": [
+        276
+      ]
+    },
+    {
+      "start": 1587.022,
+      "end": 1590.142,
+      "text": "So I think Cyera has hit the timing right.",
+      "source_segment_indexes": [
+        277
+      ],
+      "source_segment_ids": [
+        277
+      ]
+    },
+    {
+      "start": 1590.222,
+      "end": 1590.542,
+      "text": "Right.",
+      "source_segment_indexes": [
+        278
+      ],
+      "source_segment_ids": [
+        278
+      ]
+    },
+    {
+      "start": 1590.782,
+      "end": 1605.342,
+      "text": "So they came to the market when DLP was very much in demand, and then they they executed really well, and now they're coming back out raising rounds when AI enabled attacks are everywhere.",
+      "source_segment_indexes": [
+        279
+      ],
+      "source_segment_ids": [
+        279
+      ]
+    },
+    {
+      "start": 1605.662,
+      "end": 1609.502,
+      "text": "So everybody wants to protect their data in the face of these attacks.",
+      "source_segment_indexes": [
+        280
+      ],
+      "source_segment_ids": [
+        280
+      ]
+    },
+    {
+      "start": 1609.502,
+      "end": 1611.742,
+      "text": "So I think Cyera had great timing.",
+      "source_segment_indexes": [
+        281
+      ],
+      "source_segment_ids": [
+        281
+      ]
+    },
+    {
+      "start": 1612.302,
+      "end": 1614.542,
+      "text": "And what kind of companies are we currently looking for?",
+      "source_segment_indexes": [
+        282
+      ],
+      "source_segment_ids": [
+        282
+      ]
+    },
+    {
+      "start": 1615.022,
+      "end": 1617.582,
+      "text": "And any interesting deals that you have been looking at?",
+      "source_segment_indexes": [
+        283
+      ],
+      "source_segment_ids": [
+        283
+      ]
+    },
+    {
+      "start": 1618.062,
+      "end": 1618.302,
+      "text": "Yes.",
+      "source_segment_indexes": [
+        284
+      ],
+      "source_segment_ids": [
+        284
+      ]
+    },
+    {
+      "start": 1618.302,
+      "end": 1629.022,
+      "text": "So we just invested in a company that is building sovereign AI stacks for sovereign cyber stacks for for enterprise.",
+      "source_segment_indexes": [
+        285
+      ],
+      "source_segment_ids": [
+        285
+      ]
+    },
+    {
+      "start": 1629.262,
+      "end": 1640.222,
+      "text": "So they can come in, they can build your own model, they build your customized harness, and they can build the agents on top to execute security tasks.",
+      "source_segment_indexes": [
+        286
+      ],
+      "source_segment_ids": [
+        286
+      ]
+    },
+    {
+      "start": 1640.622,
+      "end": 1649.742,
+      "text": "And this is a company called QED, founders of which are the winners of DARPA's AIxCC Global Challenge, very talented team.",
+      "source_segment_indexes": [
+        287
+      ],
+      "source_segment_ids": [
+        287
+      ]
+    },
+    {
+      "start": 1649.982,
+      "end": 1664.622,
+      "text": "So we're looking at folks that can come in to help enterprise to really do this autonomous detection defense tasks, and they could be leveraging Frontier Lab models or could be building their own models.",
+      "source_segment_indexes": [
+        288
+      ],
+      "source_segment_ids": [
+        288
+      ]
+    },
+    {
+      "start": 1665.022,
+      "end": 1671.262,
+      "text": "So you mentioned like AI security, agent security is one of the most challenging part right now.",
+      "source_segment_indexes": [
+        289
+      ],
+      "source_segment_ids": [
+        289
+      ]
+    },
+    {
+      "start": 1671.262,
+      "end": 1679.022,
+      "text": "Is probably also one of the the areas that incumbents and also startups are trying to figure out how to tackle the problem.",
+      "source_segment_indexes": [
+        290
+      ],
+      "source_segment_ids": [
+        290
+      ]
+    },
+    {
+      "start": 1679.342,
+      "end": 1683.102,
+      "text": "And what is the hardest, the business and technical questions here?",
+      "source_segment_indexes": [
+        291
+      ],
+      "source_segment_ids": [
+        291
+      ]
+    },
+    {
+      "start": 1683.582,
+      "end": 1687.022,
+      "text": "Yes, they are actually real hard technical questions to answer.",
+      "source_segment_indexes": [
+        292
+      ],
+      "source_segment_ids": [
+        292
+      ]
+    },
+    {
+      "start": 1687.459,
+      "end": 1695.459,
+      "text": "In the agent computing era, so for instance, if you have a long running tasks across a swarm of agents, right?",
+      "source_segment_indexes": [
+        293
+      ],
+      "source_segment_ids": [
+        293
+      ]
+    },
+    {
+      "start": 1695.699,
+      "end": 1700.179,
+      "text": "Today, it's very difficult to know if there's something goes wrong, where it went wrong.",
+      "source_segment_indexes": [
+        294
+      ],
+      "source_segment_ids": [
+        294
+      ]
+    },
+    {
+      "start": 1700.819,
+      "end": 1702.259,
+      "text": "Is it because the first agent?",
+      "source_segment_indexes": [
+        295
+      ],
+      "source_segment_ids": [
+        295
+      ]
+    },
+    {
+      "start": 1702.579,
+      "end": 1704.099,
+      "text": "Is it because the fifth agent?",
+      "source_segment_indexes": [
+        296
+      ],
+      "source_segment_ids": [
+        296
+      ]
+    },
+    {
+      "start": 1704.099,
+      "end": 1705.939,
+      "text": "Is it because the tenth agent?",
+      "source_segment_indexes": [
+        297
+      ],
+      "source_segment_ids": [
+        297
+      ]
+    },
+    {
+      "start": 1705.939,
+      "end": 1706.419,
+      "text": "You don't know.",
+      "source_segment_indexes": [
+        298
+      ],
+      "source_segment_ids": [
+        298
+      ]
+    },
+    {
+      "start": 1706.819,
+      "end": 1722.339,
+      "text": "You have to go into the traces of the different agents and then put them in in a time sequence and understand causality and in order to understand where the errors or the mistakes happen.",
+      "source_segment_indexes": [
+        299
+      ],
+      "source_segment_ids": [
+        299
+      ]
+    },
+    {
+      "start": 1722.339,
+      "end": 1725.059,
+      "text": "And this is not an easy technical question to answer.",
+      "source_segment_indexes": [
+        300
+      ],
+      "source_segment_ids": [
+        300
+      ]
+    },
+    {
+      "start": 1725.779,
+      "end": 1733.459,
+      "text": "Another thing is agents run on sort of a they have a continuous improvement loop, right?",
+      "source_segment_indexes": [
+        301
+      ],
+      "source_segment_ids": [
+        301
+      ]
+    },
+    {
+      "start": 1734.019,
+      "end": 1738.099,
+      "text": "But you don't know how to verify their work today yet.",
+      "source_segment_indexes": [
+        302
+      ],
+      "source_segment_ids": [
+        302
+      ]
+    },
+    {
+      "start": 1738.499,
+      "end": 1745.459,
+      "text": "So you have to give specific metrics so that the agents can measure their work against that metrics.",
+      "source_segment_indexes": [
+        303
+      ],
+      "source_segment_ids": [
+        303
+      ]
+    },
+    {
+      "start": 1745.779,
+      "end": 1749.859,
+      "text": "And to develop that metrics itself is a hard task today.",
+      "source_segment_indexes": [
+        304
+      ],
+      "source_segment_ids": [
+        304
+      ]
+    },
+    {
+      "start": 1750.179,
+      "end": 1760.579,
+      "text": "So we are still in the very early stage of agent computing, and a lot of the necessary pieces are still being engineered, being developed.",
+      "source_segment_indexes": [
+        305
+      ],
+      "source_segment_ids": [
+        305
+      ]
+    },
+    {
+      "start": 1760.899,
+      "end": 1762.179,
+      "text": "That's why it's difficult.",
+      "source_segment_indexes": [
+        306
+      ],
+      "source_segment_ids": [
+        306
+      ]
+    },
+    {
+      "start": 1762.659,
+      "end": 1767.379,
+      "text": "And also, in order to perform one task, it may have a hundred steps.",
+      "source_segment_indexes": [
+        307
+      ],
+      "source_segment_ids": [
+        307
+      ]
+    },
+    {
+      "start": 1767.619,
+      "end": 1767.779,
+      "text": "Right.",
+      "source_segment_indexes": [
+        308
+      ],
+      "source_segment_ids": [
+        308
+      ]
+    },
+    {
+      "start": 1768.179,
+      "end": 1776.099,
+      "text": "If there is a one or two steps, or the first and probably the fifteenth steps have something, is it easy to detect their intention?",
+      "source_segment_indexes": [
+        309
+      ],
+      "source_segment_ids": [
+        309
+      ]
+    },
+    {
+      "start": 1776.179,
+      "end": 1776.979,
+      "text": "So it's not.",
+      "source_segment_indexes": [
+        310
+      ],
+      "source_segment_ids": [
+        310
+      ]
+    },
+    {
+      "start": 1777.459,
+      "end": 1778.659,
+      "text": "That's why it's difficult.",
+      "source_segment_indexes": [
+        311
+      ],
+      "source_segment_ids": [
+        311
+      ]
+    },
+    {
+      "start": 1778.739,
+      "end": 1788.499,
+      "text": "For instance, if I delegate a task to one agent, and that agent may further delegate to others, I don't know which agents this agent will delegates tasks to, right?",
+      "source_segment_indexes": [
+        312
+      ],
+      "source_segment_ids": [
+        312
+      ]
+    },
+    {
+      "start": 1788.659,
+      "end": 1798.819,
+      "text": "When it goes to second level, third level, my identity or the my initial goal might have been lost already by time it hits that agent, right?",
+      "source_segment_indexes": [
+        313
+      ],
+      "source_segment_ids": [
+        313
+      ]
+    },
+    {
+      "start": 1799.059,
+      "end": 1800.179,
+      "text": "How do we trace it back?",
+      "source_segment_indexes": [
+        314
+      ],
+      "source_segment_ids": [
+        314
+      ]
+    },
+    {
+      "start": 1800.419,
+      "end": 1802.579,
+      "text": "It's not an easy question to do technically.",
+      "source_segment_indexes": [
+        315
+      ],
+      "source_segment_ids": [
+        315
+      ]
+    },
+    {
+      "start": 1802.979,
+      "end": 1805.459,
+      "text": "So people are working on that.",
+      "source_segment_indexes": [
+        316
+      ],
+      "source_segment_ids": [
+        316
+      ]
+    },
+    {
+      "start": 1805.459,
+      "end": 1808.339,
+      "text": "So how do we break down the AI like agent security?",
+      "source_segment_indexes": [
+        317
+      ],
+      "source_segment_ids": [
+        317
+      ]
+    },
+    {
+      "start": 1808.339,
+      "end": 1812.579,
+      "text": "So we know like we have identity problems and what others like runtime.",
+      "source_segment_indexes": [
+        318
+      ],
+      "source_segment_ids": [
+        318
+      ]
+    },
+    {
+      "start": 1813.219,
+      "end": 1816.019,
+      "text": "Yeah, there's a lot of runtime security capabilities.",
+      "source_segment_indexes": [
+        319
+      ],
+      "source_segment_ids": [
+        319
+      ]
+    },
+    {
+      "start": 1816.019,
+      "end": 1821.939,
+      "text": "So I have a company called Straiker, which is doing a lot of work with the Frontier Labs.",
+      "source_segment_indexes": [
+        320
+      ],
+      "source_segment_ids": [
+        320
+      ]
+    },
+    {
+      "start": 1822.179,
+      "end": 1830.419,
+      "text": "So they have recently put out a benchmark that evaluates how how well the agent follows instructions.",
+      "source_segment_indexes": [
+        321
+      ],
+      "source_segment_ids": [
+        321
+      ]
+    },
+    {
+      "start": 1830.499,
+      "end": 1836.739,
+      "text": "When you tell the agent do X, the agent has to do X, not X plus Y, right?",
+      "source_segment_indexes": [
+        322
+      ],
+      "source_segment_ids": [
+        322
+      ]
+    },
+    {
+      "start": 1836.979,
+      "end": 1839.779,
+      "text": "So because if you only say, \"Have you done X?\"",
+      "source_segment_indexes": [
+        323
+      ],
+      "source_segment_ids": [
+        323
+      ]
+    },
+    {
+      "start": 1839.779,
+      "end": 1843.779,
+      "text": "\"Yes, I've done X,\" but it doesn't tell you, \"Oh, I've done X and Y,\" right?",
+      "source_segment_indexes": [
+        324
+      ],
+      "source_segment_ids": [
+        324
+      ]
+    },
+    {
+      "start": 1844.339,
+      "end": 1848.019,
+      "text": "You have to tell it exactly, \"Do X, but not Y, \" right?",
+      "source_segment_indexes": [
+        325
+      ],
+      "source_segment_ids": [
+        325
+      ]
+    },
+    {
+      "start": 1848.259,
+      "end": 1852.419,
+      "text": "But you can't always say not Y, not Z, not everything, right?",
+      "source_segment_indexes": [
+        326
+      ],
+      "source_segment_ids": [
+        326
+      ]
+    },
+    {
+      "start": 1852.419,
+      "end": 1862.579,
+      "text": "So you so you have to in runtime to observe what the agent is doing in order to understand at every given moment it is doing the right thing.",
+      "source_segment_indexes": [
+        327
+      ],
+      "source_segment_ids": [
+        327
+      ]
+    },
+    {
+      "start": 1862.899,
+      "end": 1865.459,
+      "text": "Talking about identity, what is the challenge here?",
+      "source_segment_indexes": [
+        328
+      ],
+      "source_segment_ids": [
+        328
+      ]
+    },
+    {
+      "start": 1865.779,
+      "end": 1869.779,
+      "text": "Agents can be fluid, can be ephemeral.",
+      "source_segment_indexes": [
+        329
+      ],
+      "source_segment_ids": [
+        329
+      ]
+    },
+    {
+      "start": 1870.099,
+      "end": 1874.419,
+      "text": "That means an agent can come, execute a task, can go away.",
+      "source_segment_indexes": [
+        330
+      ],
+      "source_segment_ids": [
+        330
+      ]
+    },
+    {
+      "start": 1874.739,
+      "end": 1883.219,
+      "text": "In the traditional identity world, we have long running identity, like users not going to be here today and go tomorrow.",
+      "source_segment_indexes": [
+        331
+      ],
+      "source_segment_ids": [
+        331
+      ]
+    },
+    {
+      "start": 1883.299,
+      "end": 1887.779,
+      "text": "Even some of the services we have have long running identities.",
+      "source_segment_indexes": [
+        332
+      ],
+      "source_segment_ids": [
+        332
+      ]
+    },
+    {
+      "start": 1888.179,
+      "end": 1901.619,
+      "text": "So all the infrastructure we've developed for issuing identity, verifying identity, or take away identities, all assuming we have long running identities.",
+      "source_segment_indexes": [
+        333
+      ],
+      "source_segment_ids": [
+        333
+      ]
+    },
+    {
+      "start": 1902.099,
+      "end": 1912.419,
+      "text": "Now agents are not like that, so we have to redo the infrastructure in order to then accommodate this agent computing.",
+      "source_segment_indexes": [
+        334
+      ],
+      "source_segment_ids": [
+        334
+      ]
+    },
+    {
+      "start": 1912.579,
+      "end": 1915.139,
+      "text": "For identity, we have Okta.",
+      "source_segment_indexes": [
+        335
+      ],
+      "source_segment_ids": [
+        335
+      ]
+    },
+    {
+      "start": 1915.299,
+      "end": 1918.979,
+      "text": "Do you think the incumbents will be the winner for this category?",
+      "source_segment_indexes": [
+        336
+      ],
+      "source_segment_ids": [
+        336
+      ]
+    },
+    {
+      "start": 1919.459,
+      "end": 1920.419,
+      "text": "It's hard to say.",
+      "source_segment_indexes": [
+        337
+      ],
+      "source_segment_ids": [
+        337
+      ]
+    },
+    {
+      "start": 1920.419,
+      "end": 1926.099,
+      "text": "I mean, Okta is not a entire identity lifecycle either.",
+      "source_segment_indexes": [
+        338
+      ],
+      "source_segment_ids": [
+        338
+      ]
+    },
+    {
+      "start": 1926.784,
+      "end": 1931.744,
+      "text": "Okta does part of important tasks for the entire life cycle.",
+      "source_segment_indexes": [
+        339
+      ],
+      "source_segment_ids": [
+        339
+      ]
+    },
+    {
+      "start": 1932.144,
+      "end": 1946.544,
+      "text": "We have others like, you know, SailPoint, Saviynt, and they are a little bit more on the authorization side than Okta is really more on the authentication side and SaaS identity side.",
+      "source_segment_indexes": [
+        340
+      ],
+      "source_segment_ids": [
+        340
+      ]
+    },
+    {
+      "start": 1947.024,
+      "end": 1953.904,
+      "text": "So there are a number of large identity providers in the in the market today.",
+      "source_segment_indexes": [
+        341
+      ],
+      "source_segment_ids": [
+        341
+      ]
+    },
+    {
+      "start": 1954.224,
+      "end": 1958.944,
+      "text": "How well are they going to transition into the agent computing market?",
+      "source_segment_indexes": [
+        342
+      ],
+      "source_segment_ids": [
+        342
+      ]
+    },
+    {
+      "start": 1959.264,
+      "end": 1960.544,
+      "text": "That's difficult to say.",
+      "source_segment_indexes": [
+        343
+      ],
+      "source_segment_ids": [
+        343
+      ]
+    },
+    {
+      "start": 1960.624,
+      "end": 1968.864,
+      "text": "I would say there is opportunity for newcomers to take that market, take significant market shares.",
+      "source_segment_indexes": [
+        344
+      ],
+      "source_segment_ids": [
+        344
+      ]
+    },
+    {
+      "start": 1969.024,
+      "end": 1977.584,
+      "text": "If someone is going to do the agent security layer, do you think they will be a standalone layer or any incumbent?",
+      "source_segment_indexes": [
+        345
+      ],
+      "source_segment_ids": [
+        345
+      ]
+    },
+    {
+      "start": 1977.904,
+      "end": 1994.704,
+      "text": "Today, there is an opportunity for a standalone layer to take significant market leadership position because the incumbents are not doing great in securing agents in providing security infrastructure for agents.",
+      "source_segment_indexes": [
+        346
+      ],
+      "source_segment_ids": [
+        346
+      ]
+    },
+    {
+      "start": 1995.104,
+      "end": 2001.904,
+      "text": "They're not yet moving fast enough, so I think there is room for one or two companies to come and become that leader.",
+      "source_segment_indexes": [
+        347
+      ],
+      "source_segment_ids": [
+        347
+      ]
+    },
+    {
+      "start": 2002.944,
+      "end": 2021.264,
+      "text": "Once they become the leader, and once more and more enterprise compute computing move to agent computing, then there is an opportunity for these these new companies to actually take the security market leadership if they execute well.",
+      "source_segment_indexes": [
+        348
+      ],
+      "source_segment_ids": [
+        348
+      ]
+    },
+    {
+      "start": 2021.904,
+      "end": 2024.464,
+      "text": "Now, of course, that is that remains to be seen.",
+      "source_segment_indexes": [
+        349
+      ],
+      "source_segment_ids": [
+        349
+      ]
+    },
+    {
+      "start": 2024.704,
+      "end": 2033.664,
+      "text": "We know, like in the past month, the NSA has ordered everyone to speed up that migration to post quantum cryptography.",
+      "source_segment_indexes": [
+        350
+      ],
+      "source_segment_ids": [
+        350
+      ]
+    },
+    {
+      "start": 2033.744,
+      "end": 2035.584,
+      "text": "What is the implication of that?",
+      "source_segment_indexes": [
+        351
+      ],
+      "source_segment_ids": [
+        351
+      ]
+    },
+    {
+      "start": 2035.584,
+      "end": 2041.904,
+      "text": "Especially, it has like a very wide effect on cryptocurrency and also like other industries.",
+      "source_segment_indexes": [
+        352
+      ],
+      "source_segment_ids": [
+        352
+      ]
+    },
+    {
+      "start": 2041.984,
+      "end": 2051.424,
+      "text": "NIST, which is National Institute of Standards and Technology in the U.S., has been telling people to move to PQC for years.",
+      "source_segment_indexes": [
+        353
+      ],
+      "source_segment_ids": [
+        353
+      ]
+    },
+    {
+      "start": 2051.504,
+      "end": 2059.504,
+      "text": "Right, so twenty thirty was the deadline, and now I think it's been moved even earlier because the AI capabilities.",
+      "source_segment_indexes": [
+        354
+      ],
+      "source_segment_ids": [
+        354
+      ]
+    },
+    {
+      "start": 2059.584,
+      "end": 2065.664,
+      "text": "The rumor is that they've broken elliptic curve P two fifty six.",
+      "source_segment_indexes": [
+        355
+      ],
+      "source_segment_ids": [
+        355
+      ]
+    },
+    {
+      "start": 2065.664,
+      "end": 2074.784,
+      "text": "They haven't really come out to confirm it, but that's a very popular algorithm that's used in key exchange, in digital signatures.",
+      "source_segment_indexes": [
+        356
+      ],
+      "source_segment_ids": [
+        356
+      ]
+    },
+    {
+      "start": 2074.784,
+      "end": 2076.224,
+      "text": "It's everywhere, right?",
+      "source_segment_indexes": [
+        357
+      ],
+      "source_segment_ids": [
+        357
+      ]
+    },
+    {
+      "start": 2076.544,
+      "end": 2089.344,
+      "text": "So that's why you know NSA took this unusual step to come out and say everybody move now, because if you don't move, then these digital signatures can be faked in the future.",
+      "source_segment_indexes": [
+        358
+      ],
+      "source_segment_ids": [
+        358
+      ]
+    },
+    {
+      "start": 2089.344,
+      "end": 2098.624,
+      "text": "These key exchanges can be reputed in the future, so there will be a lot of problems that we'll be facing.",
+      "source_segment_indexes": [
+        359
+      ],
+      "source_segment_ids": [
+        359
+      ]
+    },
+    {
+      "start": 2099.104,
+      "end": 2105.184,
+      "text": "And because the popularity of these algorithms, almost everyone has them in their environment.",
+      "source_segment_indexes": [
+        360
+      ],
+      "source_segment_ids": [
+        360
+      ]
+    },
+    {
+      "start": 2105.824,
+      "end": 2107.504,
+      "text": "That's why it's a huge thing to do.",
+      "source_segment_indexes": [
+        361
+      ],
+      "source_segment_ids": [
+        361
+      ]
+    },
+    {
+      "start": 2107.824,
+      "end": 2110.064,
+      "text": "You have extensive experiences.",
+      "source_segment_indexes": [
+        362
+      ],
+      "source_segment_ids": [
+        362
+      ]
+    },
+    {
+      "start": 2110.064,
+      "end": 2115.184,
+      "text": "You taught in Carnegie Mellon, and you were in the research role at Forrester.",
+      "source_segment_indexes": [
+        363
+      ],
+      "source_segment_ids": [
+        363
+      ]
+    },
+    {
+      "start": 2115.184,
+      "end": 2119.904,
+      "text": "You were leading Intel Security and also Twistlock, which was acquired by Palo Alto Networks.",
+      "source_segment_indexes": [
+        364
+      ],
+      "source_segment_ids": [
+        364
+      ]
+    },
+    {
+      "start": 2120.384,
+      "end": 2122.304,
+      "text": "So you've lived through like different eras.",
+      "source_segment_indexes": [
+        365
+      ],
+      "source_segment_ids": [
+        365
+      ]
+    },
+    {
+      "start": 2122.384,
+      "end": 2127.744,
+      "text": "How do describe the characteristic of the security industry in the AI era compared to the previous ones?",
+      "source_segment_indexes": [
+        366
+      ],
+      "source_segment_ids": [
+        366
+      ]
+    },
+    {
+      "start": 2127.904,
+      "end": 2131.744,
+      "text": "Yeah, I think we're in severe disruption mode right now.",
+      "source_segment_indexes": [
+        367
+      ],
+      "source_segment_ids": [
+        367
+      ]
+    },
+    {
+      "start": 2131.824,
+      "end": 2140.144,
+      "text": "When I first started in security industry, you know, we have network security, endpoint security, identity, and application security, and that's it like nothing else.",
+      "source_segment_indexes": [
+        368
+      ],
+      "source_segment_ids": [
+        368
+      ]
+    },
+    {
+      "start": 2140.544,
+      "end": 2144.064,
+      "text": "Today, all these things are becoming fluid, right?",
+      "source_segment_indexes": [
+        369
+      ],
+      "source_segment_ids": [
+        369
+      ]
+    },
+    {
+      "start": 2144.464,
+      "end": 2148.624,
+      "text": "And all the the existing models, business models, being disrupted.",
+      "source_segment_indexes": [
+        370
+      ],
+      "source_segment_ids": [
+        370
+      ]
+    },
+    {
+      "start": 2149.184,
+      "end": 2152.864,
+      "text": "So today, I think it's a period of unrest.",
+      "source_segment_indexes": [
+        371
+      ],
+      "source_segment_ids": [
+        371
+      ]
+    },
+    {
+      "start": 2153.184,
+      "end": 2161.984,
+      "text": "It's also a period of of significant innovation that is needed for the cybersecurity market.",
+      "source_segment_indexes": [
+        372
+      ],
+      "source_segment_ids": [
+        372
+      ]
+    },
+    {
+      "start": 2162.304,
+      "end": 2167.744,
+      "text": "So I imagine generational companies will be created in the next eighteen months.",
+      "source_segment_indexes": [
+        373
+      ],
+      "source_segment_ids": [
+        373
+      ]
+    },
+    {
+      "start": 2168.371,
+      "end": 2179.571,
+      "text": "If you were to give advice to CISOs, security leaders, what they should be doing for the next year or for the next few years, what would you give them?",
+      "source_segment_indexes": [
+        374
+      ],
+      "source_segment_ids": [
+        374
+      ]
+    },
+    {
+      "start": 2179.891,
+      "end": 2186.531,
+      "text": "I would say they need to have their eyes set on agent computing.",
+      "source_segment_indexes": [
+        375
+      ],
+      "source_segment_ids": [
+        375
+      ]
+    },
+    {
+      "start": 2186.851,
+      "end": 2193.971,
+      "text": "Ideally, less than a year, moving their security operations all to agentic operations.",
+      "source_segment_indexes": [
+        376
+      ],
+      "source_segment_ids": [
+        376
+      ]
+    },
+    {
+      "start": 2194.451,
+      "end": 2215.571,
+      "text": "So they need to work with a provider that has significant agent computing capabilities, so they can come in and build this agent infrastructure and then build the specific operations workflow as agents on top to provide that autonomous security operations capability.",
+      "source_segment_indexes": [
+        377
+      ],
+      "source_segment_ids": [
+        377
+      ]
+    },
+    {
+      "start": 2215.891,
+      "end": 2221.331,
+      "text": "Thanks very much for sharing your insights into the cybersecurity, and we really appreciate.",
+      "source_segment_indexes": [
+        378
+      ],
+      "source_segment_ids": [
+        378
+      ]
+    },
+    {
+      "start": 2221.491,
+      "end": 2222.291,
+      "text": "Thank you for having me.",
+      "source_segment_indexes": [
+        379
+      ],
+      "source_segment_ids": [
+        379
+      ]
+    },
+    {
+      "start": 2222.451,
+      "end": 2223.171,
+      "text": "I had a great time.",
+      "source_segment_indexes": [
+        380
+      ],
+      "source_segment_ids": [
+        380
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "start": 1.76,
+      "end": 29.36,
+      "text": "今年以来，美股软件板块整体下跌百分之一，但是安全板块却逆势上涨近百分之六十三。AI让网络攻击更快、更多、更难防，安全在企业预算里的优先级正在快速上升。In the near term, AI capabilities will strengthen the positions of the security incumbents.You already see this in Palo Alto Networks, in CrowdStrike's stock price.",
+      "refined_segment_indexes": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "start": 29.84,
+      "end": 48.24,
+      "text": "I think everybody has their budget increase for next year because they just you can't survive right without being able to invest more in security capabilities.Agent时代，网络安全最大的挑战是什么？If you have a long-running task across a swarm of agents, right?",
+      "refined_segment_indexes": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "start": 48.56,
+      "end": 65.44,
+      "text": "Today, it's very difficult to know if there's something goes wrong, where it went wrong.Is it because the first agent?Is it because the fifth agent?Is it because the tenth agent?We don't know. 随着大模型公司加速入场，谁将赢下AI时代的网络安全市场？",
+      "refined_segment_indexes": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "start": 66.72,
+      "end": 78.24,
+      "text": "I actually think the Frontier Labs not going to become the the largest security provider.I think they have bigger fish to fry, and all the the existing models, business models being disrupted.",
+      "refined_segment_indexes": [
+        12,
+        13
+      ]
+    },
+    {
+      "start": 78.96,
+      "end": 97.6,
+      "text": "So I imagine generational companies will be created in the next 18 months to two years. 而未来企业安全的蛋糕会怎么分配？Today, fifteen, twenty dollars probably go to the Frontier Labs for tokens.The rest go to incumbent security vendors.",
+      "refined_segment_indexes": [
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "start": 98.32,
+      "end": 128.32,
+      "text": "In six, nine months, maybe forty dollars go to Frontier Labs, and in a year, it could be flipped. 欢迎收看《硅谷坐标》网络安全解读系列第二期。今天我们对话的嘉宾是Rain Capital创始人、硅谷资深网络安全投资人王晨曦博士。她曾任教于卡内基梅隆大学，担任英特尔安全业务战略副总裁，在网络安全领域深耕二十多年。我们和晨曦一起聊聊这场正在发生的网络安全产业变革。",
+      "refined_segment_indexes": [
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "start": 134.48,
+      "end": 140.4,
+      "text": "晨曦，Welcome to Silicon Valley Vector.It's great to have you on the show.Thank you for having me.I'm excited.",
+      "refined_segment_indexes": [
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "start": 140.72,
+      "end": 152.08,
+      "text": "More has happened in the past year in the cybersecurity industry than the previous years combined, and in just eight months, all three Frontier Labs have released a model built for cyber.",
+      "refined_segment_indexes": [
+        25
+      ]
+    },
+    {
+      "start": 152.4,
+      "end": 168.8,
+      "text": "Anthropic Claude Mythos in April, OpenAI's GPT-6 Cyber in November, and Google's Gemini Titanium two days ago.All three are open only to vetted partners, and both Anthropic and Google named CrowdStrike and Palo Alto Networks among their first customers.",
+      "refined_segment_indexes": [
+        26,
+        27
+      ]
+    },
+    {
+      "start": 169.04,
+      "end": 178.32,
+      "text": "So how do you compare their capabilities?How different is each lab working with their partners?Right.So this is a very exciting time to be in cyber, right?",
+      "refined_segment_indexes": [
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "start": 178.32,
+      "end": 195.84,
+      "text": "So all three Frontier Labs want a seat at the table in the cybersecurity industry, and that's very exciting for us who are in the industry.If you want to compare the models, I think obviously Anthropic's model was released first, and they also most advanced.",
+      "refined_segment_indexes": [
+        32,
+        33
+      ]
+    },
+    {
+      "start": 196.8,
+      "end": 211.28,
+      "text": "OpenAI's model is very good.I've had folks that evaluating both models and say they have great capabilities, and some of them are potentially a little bit better in finding code vulnerabilities like Mythos,",
+      "refined_segment_indexes": [
+        34,
+        35
+      ]
+    },
+    {
+      "start": 211.28,
+      "end": 229.76,
+      "text": "but OpenAI's model is really good for both detection and defense.Google's model is very new.I actually haven't spoken to anyone who has evaluated Google's model, but some of the chatters I heard is a it's also a very sophisticated model.",
+      "refined_segment_indexes": [
+        36,
+        37,
+        38
+      ]
+    },
+    {
+      "start": 229.76,
+      "end": 243.6,
+      "text": "So you can probably expect all these models to be in an arms race.So one of them will be better this month, the other one will be better next month.Every few months, you're going to see new releases of new capabilities.",
+      "refined_segment_indexes": [
+        39,
+        40,
+        41
+      ]
+    },
+    {
+      "start": 243.917,
+      "end": 258.477,
+      "text": "Do specialized AI models for specific cybersecurity domains need to be trained on real-world customer environment and data?How can these models differentiate among their capabilities?Is there a data flywheel effect?Great question.",
+      "refined_segment_indexes": [
+        42,
+        43,
+        44,
+        45
+      ]
+    },
+    {
+      "start": 258.557,
+      "end": 276.957,
+      "text": "Absolutely, they need to take customers' specific environment into consideration, but it doesn't necessarily have to be reflected in the model weights.It could be integration in the harness level.It could be a context graph that sits outside the model.",
+      "refined_segment_indexes": [
+        46,
+        47,
+        48
+      ]
+    },
+    {
+      "start": 277.357,
+      "end": 295.197,
+      "text": "However, we have seen large enterprises wanting to train their own cyber-specific model, and the reason is it's a little cheaper and the number of parameters will be less,so it's easier to run and cheaper to run.So that's also a very interesting trend.",
+      "refined_segment_indexes": [
+        49,
+        50,
+        51
+      ]
+    },
+    {
+      "start": 295.757,
+      "end": 309.997,
+      "text": "So in the past year, we have seen an unprecedented amount of security incidents happening around the world because of AI.Intuitively, we think you can use AI to automate those attacks, and you can also use them to patch the loopholes.",
+      "refined_segment_indexes": [
+        52,
+        53
+      ]
+    },
+    {
+      "start": 310.237,
+      "end": 326.317,
+      "text": "But we haven't seen an increase in the ARR related to cybersecurity in frontier models in frontier labs.Why is that the case?Can we expect a sharp increase in their ARR in the next few months?I think it's a number of different factors.",
+      "refined_segment_indexes": [
+        54,
+        55,
+        56,
+        57
+      ]
+    },
+    {
+      "start": 326.637,
+      "end": 345.357,
+      "text": "One is the cybersecurity models today are not yet for mass market consumption, right?They're only for a few contracted customers like CrowdStrike and Palo Alto.They have not yet gone to everybody, so the the number of customers small.",
+      "refined_segment_indexes": [
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "start": 345.677,
+      "end": 357.997,
+      "text": "Another thing is the models because they're doing very sensitive work, so there's a ton of guardrails put around the model, a lot of restrictions on how you can use the model.",
+      "refined_segment_indexes": [
+        61
+      ]
+    },
+    {
+      "start": 358.077,
+      "end": 367.837,
+      "text": "Hence, they haven't reached full potential in terms of being in the enterprise environment.So those two things combined, I think it's still too early.",
+      "refined_segment_indexes": [
+        62,
+        63
+      ]
+    },
+    {
+      "start": 368.237,
+      "end": 379.517,
+      "text": "We need to figure out how to constrain those models, how to protect them while they're in operation, and how to really provide the safety around those models.",
+      "refined_segment_indexes": [
+        64
+      ]
+    },
+    {
+      "start": 379.917,
+      "end": 394.477,
+      "text": "And once that happens, and once we're comfortable about having them, looking at our environment, we anticipate the frontier models will have higher ARR.But another question you mentioned, which is patch, right?",
+      "refined_segment_indexes": [
+        65,
+        66
+      ]
+    },
+    {
+      "start": 394.957,
+      "end": 408.477,
+      "text": "So attacking is easier because you just have to find holes, but patching is difficult because you can install a patch, but you don't know what the downstream impact is,right?",
+      "refined_segment_indexes": [
+        67,
+        68
+      ]
+    },
+    {
+      "start": 408.797,
+      "end": 421.757,
+      "text": "You patch one vulnerability, but that patch itself can break functionality, can also produce new vulnerabilities.So those things all have to be rigorously tested, and the testing is what takes time.",
+      "refined_segment_indexes": [
+        69,
+        70
+      ]
+    },
+    {
+      "start": 423.117,
+      "end": 439.837,
+      "text": "So like you expect down the road, probably in the next year, then we can see an increase in ARR related to cybersecurity.Is it like a sharp increase or like gradual increase, probably?Oh, those are hard questions.I I anticipate a pretty fast rise.",
+      "refined_segment_indexes": [
+        71,
+        72,
+        73,
+        74
+      ]
+    },
+    {
+      "start": 440.717,
+      "end": 454.237,
+      "text": "How do you see the relationship between the frontier models and also the cybersecurity incumbents?Do you think AI will strengthen or weaken their current position in the next few years?What will be the real moat for the cybersecurity incumbents?",
+      "refined_segment_indexes": [
+        75,
+        76,
+        77
+      ]
+    },
+    {
+      "start": 454.637,
+      "end": 469.117,
+      "text": "I think in the short term, in the near term, AI capabilities will strengthen the positions of the security incumbents.You already see this in Palo Alto Networks, in CrowdStrike stock price, right?",
+      "refined_segment_indexes": [
+        78,
+        79
+      ]
+    },
+    {
+      "start": 469.117,
+      "end": 486.157,
+      "text": "So cyber becoming more in demand, everybody is more aware of cyber, hence it pushes up the demand.In the future, though, in in the longer term, I think the frontier labs and the incumbent security vendors will be more in a competition.",
+      "refined_segment_indexes": [
+        80,
+        81
+      ]
+    },
+    {
+      "start": 486.647,
+      "end": 504.407,
+      "text": "When that happens, it's harder to tell whether the incumbents will continue to rise.They'll probably be put in a position that they will have to compete and push out better AI capabilities, and that will be in a competitive position.",
+      "refined_segment_indexes": [
+        82,
+        83
+      ]
+    },
+    {
+      "start": 504.407,
+      "end": 522.807,
+      "text": "So, when that happens, I think it will be harder for them to gain this type of growth.So, the cybersecurity companies today, when they are in customers' environment, they have customers' data, and some of those data the Frontier Labs do not have,right?",
+      "refined_segment_indexes": [
+        84,
+        85,
+        86
+      ]
+    },
+    {
+      "start": 523.047,
+      "end": 538.087,
+      "text": "So, there's certainly a lot of public security data, like vulnerability information, CVEs, all those are public, but the incident information, the particular configuration information of a company is not public.",
+      "refined_segment_indexes": [
+        87
+      ]
+    },
+    {
+      "start": 538.567,
+      "end": 548.247,
+      "text": "So, those informations needed to produce better results, more accurate defense.So, the Frontier Labs at a disadvantage today.",
+      "refined_segment_indexes": [
+        88,
+        89
+      ]
+    },
+    {
+      "start": 548.487,
+      "end": 558.647,
+      "text": "We're also seeing a trend that cybersecurity incumbents they are also trying to post-train their models on top of the open source models.",
+      "refined_segment_indexes": [
+        90
+      ]
+    },
+    {
+      "start": 558.647,
+      "end": 573.287,
+      "text": "Do you think these kind of models will take up a large share of their workflow, or like how much of the workflow will go to their own models, and how much of them will go to probably the Frontier model?Yeah, that's again a really great question.",
+      "refined_segment_indexes": [
+        91,
+        92
+      ]
+    },
+    {
+      "start": 573.607,
+      "end": 587.447,
+      "text": "The Frontier models obviously want to have more of the security pie, right?More shares of the security market, and the incumbent, the security vendors also want to get into more the AI and security space.",
+      "refined_segment_indexes": [
+        93,
+        94
+      ]
+    },
+    {
+      "start": 587.767,
+      "end": 601.767,
+      "text": "So today, the relationships between the cybersecurity companies like CrowdStrike and Palo Alto and the Frontier Labs are very interesting.They are kind of not quite symbiotic, but they are frenemies, if you will.",
+      "refined_segment_indexes": [
+        95,
+        96
+      ]
+    },
+    {
+      "start": 601.847,
+      "end": 616.487,
+      "text": "These large security companies need Frontier Labs model today to be able to deliver their capabilities.But tomorrow, I'm pretty sure they will be training their own models and deliver based on their own models.",
+      "refined_segment_indexes": [
+        97,
+        98
+      ]
+    },
+    {
+      "start": 616.567,
+      "end": 631.927,
+      "text": "And you know, as I said, some of the companies will even train their own cybersecurity models.So, everybody is circling around the cyber, the core cybersecurity market, and it remains to be seen who will be the big winners.",
+      "refined_segment_indexes": [
+        99,
+        100
+      ]
+    },
+    {
+      "start": 632.727,
+      "end": 651.047,
+      "text": "What do you think could be the potential AI can replace the…The reason you see CrowdStrike acquired Zscaler, which are two fairly large vendors, they combine together is because you need large platforms to really stand up against Frontier Labs,",
+      "refined_segment_indexes": [
+        101,
+        102
+      ]
+    },
+    {
+      "start": 651.367,
+      "end": 662.967,
+      "text": "where they are so powerful in AI models.What the Frontier Labs lacking is the ability to work with customers' data, the integrations which the security vendors already have.",
+      "refined_segment_indexes": [
+        103,
+        104
+      ]
+    },
+    {
+      "start": 663.207,
+      "end": 677.367,
+      "text": "In due time, when the Frontier Labs figured out or they, you know, had enough go to market team to enable them to very seamlessly come into the customers' environment and get access to the customers' data,",
+      "refined_segment_indexes": [
+        105
+      ]
+    },
+    {
+      "start": 677.367,
+      "end": 692.967,
+      "text": "then they'll become a lot more easier to consume and to install.And at that point, they'll become a much more powerful of a competitor to the security vendors.What kind of workflow do you estimate Frontier models will replace the current… Labs today,",
+      "refined_segment_indexes": [
+        106,
+        107,
+        108
+      ]
+    },
+    {
+      "start": 692.967,
+      "end": 706.727,
+      "text": "What they're best at is if you have code, right, applications, they can connect to your GitHub repo and they scan your code very fast, very easily, and they tell you what's wrong.That part is easy for them to do.",
+      "refined_segment_indexes": [
+        109,
+        110
+      ]
+    },
+    {
+      "start": 707.207,
+      "end": 721.767,
+      "text": "But come in to understand how you configure your firewalls, how you configure your web application firewalls, how you configure your desktop detection tools.Those things take a long time to understand, and they don't have that data.",
+      "refined_segment_indexes": [
+        111,
+        112
+      ]
+    },
+    {
+      "start": 722.087,
+      "end": 741.434,
+      "text": "And also, there's a lot of enterprise systems that are not even API enabled.Right, they can't even come in and attach to those systems and understand.So those all take time to engineer, to deliver, and that's the part that's difficult to do.",
+      "refined_segment_indexes": [
+        113,
+        114,
+        115
+      ]
+    },
+    {
+      "start": 741.754,
+      "end": 751.034,
+      "text": "So you think they will use the frontier labs models?Will they use more like incumbents in-house models?So I can tell you today.Let's say I'm J P Morgan, right?",
+      "refined_segment_indexes": [
+        116,
+        117,
+        118,
+        119
+      ]
+    },
+    {
+      "start": 751.514,
+      "end": 768.634,
+      "text": "If CrowdStrike has a good AI model that I can use, I would definitely use their model versus OpenAI or Anthropic's because I already have a relationship with CrowdStrike.I understand them.I understand their capability in cyber.",
+      "refined_segment_indexes": [
+        120,
+        121,
+        122
+      ]
+    },
+    {
+      "start": 769.114,
+      "end": 787.114,
+      "text": "Now, whether I would build my own model, possibly, because I want to be able to have options.I guess the summary is the security incumbents have a window of time to beef up on their AI capabilities, and if they do that, then the frontier labs are out of a job.",
+      "refined_segment_indexes": [
+        123,
+        124
+      ]
+    },
+    {
+      "start": 787.514,
+      "end": 798.474,
+      "text": "Let's go to the market sizing questions.OpenAI's president Greg Brockman said cybersecurity spending may probably outstrip vastly current software spending.",
+      "refined_segment_indexes": [
+        125,
+        126
+      ]
+    },
+    {
+      "start": 798.554,
+      "end": 813.834,
+      "text": "If we put that into perspective, so the software spend is about like one and a half trillion dollars, and the current cybersecurity spending is only like 250 billion dollars.This is almost a six time growth.Would you agree with that?",
+      "refined_segment_indexes": [
+        127,
+        128,
+        129
+      ]
+    },
+    {
+      "start": 813.914,
+      "end": 830.474,
+      "text": "How did he reach that number?Yeah, I'm not sure I agree.Historically speaking, it has not been the case, right?So we have PC, then we have PC endpoint security, we have cloud, we have cloud security.Now we have AI, we have AI security.",
+      "refined_segment_indexes": [
+        130,
+        131,
+        132,
+        133,
+        134
+      ]
+    },
+    {
+      "start": 830.714,
+      "end": 848.634,
+      "text": "Security tends to be the smaller part of spending for the entire market, right?Software security is about 10 to 20 percent, maybe, for the software market.Historically speaking, the problem with AI today is AI is really disrupting the software market.",
+      "refined_segment_indexes": [
+        135,
+        136,
+        137
+      ]
+    },
+    {
+      "start": 848.874,
+      "end": 863.594,
+      "text": "So AI is constricting the size of the software market because we need less people to write software, we need less tools to to test, less things to do on this CI/CD pipeline.",
+      "refined_segment_indexes": [
+        138
+      ]
+    },
+    {
+      "start": 863.594,
+      "end": 879.834,
+      "text": "So I think the entire software market will constrain to be less, and hence, and and at the same time, the cyber market will come up.So that's why it's not going to continue to be a six x difference, maybe three x, but still three x.",
+      "refined_segment_indexes": [
+        139,
+        140
+      ]
+    },
+    {
+      "start": 879.834,
+      "end": 896.714,
+      "text": "I still don't think cyber will be anywhere near the size of the software market in a year.That's that's way too optimistic in my view.So what are you hearing from CISOs about next year's budgets?Today's everybody's under attack, right?",
+      "refined_segment_indexes": [
+        141,
+        142,
+        143,
+        144
+      ]
+    },
+    {
+      "start": 896.794,
+      "end": 916.874,
+      "text": "So what's keeping them up at night is being able to respond to the incessant waves of attacks.So they need to understand all their assets.They need to understand all their attack surface, and being able to say, okay, we're going to put no defense dollars here.",
+      "refined_segment_indexes": [
+        145,
+        146,
+        147
+      ]
+    },
+    {
+      "start": 916.954,
+      "end": 933.034,
+      "text": "We're going to put defense dollars there.It's a very fast moving market, and that's where they're spending money on.They don't even have time to think strategically today because they're moving to put out fires.You know, hopefully things will get better.",
+      "refined_segment_indexes": [
+        148,
+        149,
+        150,
+        151
+      ]
+    },
+    {
+      "start": 933.514,
+      "end": 949.674,
+      "text": "If you give an estimate of their budgets increase in the next few years? Oh, budget, yeah.So I think everybody has their budget increase for next year because they just you can't survive right without being able to invest more in security capabilities,",
+      "refined_segment_indexes": [
+        152,
+        153
+      ]
+    },
+    {
+      "start": 949.674,
+      "end": 965.754,
+      "text": "and some of that budget increase will go to token spend.Whether that will continue the year after, we don't know.The current consensus in the cybersecurity market is that this mess we're in, which every day there's attacks, every day there are breaches.",
+      "refined_segment_indexes": [
+        154,
+        155,
+        156
+      ]
+    },
+    {
+      "start": 965.992,
+      "end": 982.312,
+      "text": "This mess will in will last eighteen to twenty four months, and then after that, potentially the defense side capability will come up to equal the attack volume.So we see a equilibrium, right?But that's going to be in eighteen to twenty four months.",
+      "refined_segment_indexes": [
+        157,
+        158,
+        159
+      ]
+    },
+    {
+      "start": 982.712,
+      "end": 994.552,
+      "text": "So the budget will continue to rise until then, I think.In your opinion, what kind of enterprises will be the most aggressive in increasing their budgets, and what kind of companies will probably lag behind?",
+      "refined_segment_indexes": [
+        160,
+        161
+      ]
+    },
+    {
+      "start": 995.192,
+      "end": 1011.992,
+      "text": "Those that have a lot of data that is at risk, a lot of customer data, a lot of sensitive data that is at risk will be first to increase their budget in cyber,and will be making significant new investments in improving their cybersecurity.",
+      "refined_segment_indexes": [
+        162,
+        163
+      ]
+    },
+    {
+      "start": 1012.552,
+      "end": 1030.712,
+      "text": "And that will be followed by potentially regulated industry companies.That regulations will come to force them to invest more in cybersecurity capabilities.Like for instance, recently the U.S.government demanded all the U.S.",
+      "refined_segment_indexes": [
+        164,
+        165,
+        166,
+        167
+      ]
+    },
+    {
+      "start": 1030.792,
+      "end": 1041.672,
+      "text": "government agencies and government offices scan and report on their external attack surface.Just have thirty days to understand all their attack surface.",
+      "refined_segment_indexes": [
+        168,
+        169
+      ]
+    },
+    {
+      "start": 1041.672,
+      "end": 1053.512,
+      "text": "So I think regulations will come, and all those government executive orders and things that like that will come.Enterprises with data first, regulated industry second, then everybody else.",
+      "refined_segment_indexes": [
+        170,
+        171
+      ]
+    },
+    {
+      "start": 1053.832,
+      "end": 1070.552,
+      "text": "If the enterprise will spend one hundred dollars today on the defense, how much of it goes to the incumbents, and how much of it goes to frontier models?Today, I would say today fifteen, twenty dollars probably go to the frontier labs for tokens.",
+      "refined_segment_indexes": [
+        172,
+        173
+      ]
+    },
+    {
+      "start": 1070.872,
+      "end": 1088.872,
+      "text": "The rest go to incumbent security vendors.And in six months, that number can be very different.In a year, it can be very different.Like, you estimate probably half and half?I would say in six, nine months, I would say maybe forty, forty.",
+      "refined_segment_indexes": [
+        174,
+        175,
+        176,
+        177,
+        178,
+        179
+      ]
+    },
+    {
+      "start": 1089.432,
+      "end": 1104.872,
+      "text": "I don't know about fifty fifty, but you know forty some dollars go to frontier labs, and the rest go to incumbent.And in a year, it could be flipped.Cybersecurity market is a very specialized, fragmented, and has a lot of subsegment.",
+      "refined_segment_indexes": [
+        180,
+        181,
+        182
+      ]
+    },
+    {
+      "start": 1105.352,
+      "end": 1120.472,
+      "text": "For someone who does not know the space, would you walk us through the different segment of the industry?Who are the major players?Cybersecurity.If you think about it, we have endpoints like everybody's laptops or desktops.Then we have network.",
+      "refined_segment_indexes": [
+        183,
+        184,
+        185,
+        186,
+        187
+      ]
+    },
+    {
+      "start": 1120.792,
+      "end": 1139.272,
+      "text": "Like I send you a message, we my application talks to your application.It's all going through the internet or Ethernet, right?So there's the network part.Then on top of that, there's the application, which are the software applications, typically, right?",
+      "refined_segment_indexes": [
+        188,
+        189,
+        190,
+        191
+      ]
+    },
+    {
+      "start": 1139.272,
+      "end": 1154.152,
+      "text": "So they do things like I don't know, take data, analyze data, they they put up websites and all that stuff.And then there's the identity piece.Right, the identity piece is foundational to everything.",
+      "refined_segment_indexes": [
+        192,
+        193,
+        194
+      ]
+    },
+    {
+      "start": 1154.392,
+      "end": 1173.912,
+      "text": "Prior to any action being taken, you have to say, is this acting on behalf the right user?Are you are you pulling data from the right resources?All these are identity based decisions.So the simple view, you have endpoint security as a market.",
+      "refined_segment_indexes": [
+        195,
+        196,
+        197,
+        198
+      ]
+    },
+    {
+      "start": 1174.04,
+      "end": 1191.432,
+      "text": "You have network security as a market.Then you have identity management as a market.Then you have application security as a market.Cloud security is another market.Network security is actually is somewhat of a a stagnant market.",
+      "refined_segment_indexes": [
+        199,
+        200,
+        201,
+        202,
+        203
+      ]
+    },
+    {
+      "start": 1191.992,
+      "end": 1206.072,
+      "text": "Cloud security is a growing market, and identity management remains a large market.It hasn't changed a lot in terms of size, but I think AI is coming in to kind of disrupt.",
+      "refined_segment_indexes": [
+        204,
+        205
+      ]
+    },
+    {
+      "start": 1206.42,
+      "end": 1224.821,
+      "text": "These markets, in the sense that it's actually creating a source for these markets to be integrated together.So, in the future, we may not need an identity security product, a network security product, or an endpoint security product.",
+      "refined_segment_indexes": [
+        206,
+        207
+      ]
+    },
+    {
+      "start": 1225.22,
+      "end": 1236.42,
+      "text": "Maybe there's one layer of security platform, and agents on top are doing different things.Why is the market so fragmented?Like, so you have like different.",
+      "refined_segment_indexes": [
+        208,
+        209,
+        210
+      ]
+    },
+    {
+      "start": 1236.821,
+      "end": 1254.66,
+      "text": "It's like you have someone cleaning your house, and one specific person doing only the windows, and one specific person doing only the.That's a great analogy.Yeah, so like CrowdStrike is on the endpoint.We have Cisco, Check Point, Zscaler on the network.",
+      "refined_segment_indexes": [
+        211,
+        212,
+        213,
+        214
+      ]
+    },
+    {
+      "start": 1254.9,
+      "end": 1270.18,
+      "text": "We have Wiz in the cloud.Different vendors for different things because the infrastructure is different, the budgets different.But going forward, that may no longer be the case.So, who do you think will be the winner of this platform?",
+      "refined_segment_indexes": [
+        215,
+        216,
+        217,
+        218
+      ]
+    },
+    {
+      "start": 1272.101,
+      "end": 1288.98,
+      "text": "See, that's a harder question.I think my bet is on some of the newer companies that's coming up that has a AI-native infrastructure, has a lot of data, and and knows how to work in the enterprise market.",
+      "refined_segment_indexes": [
+        219,
+        220
+      ]
+    },
+    {
+      "start": 1289.3,
+      "end": 1302.581,
+      "text": "In my view, it's harder for some incumbents to become that eventual AI security product because they are so entrenched in their own way of doing business.Right, not to say it's not possible.",
+      "refined_segment_indexes": [
+        221,
+        222
+      ]
+    },
+    {
+      "start": 1303.22,
+      "end": 1319.3,
+      "text": "And there's also the possibility for the Frontier Labs to come in to take significant market share.I actually think the Frontier Labs not going to become the the largest security provider.Is there any particular reason?I think they have bigger fish to fry.",
+      "refined_segment_indexes": [
+        223,
+        224,
+        225,
+        226
+      ]
+    },
+    {
+      "start": 1319.46,
+      "end": 1332.581,
+      "text": "That's my view.Yeah, I think I heard the same reasoning when it comes to the legal space.Yeah, yeah.So you know, we'll see.I think there'll be a significant player, but not the leading player.",
+      "refined_segment_indexes": [
+        227,
+        228,
+        229,
+        230,
+        231
+      ]
+    },
+    {
+      "start": 1332.9,
+      "end": 1345.22,
+      "text": "Just as the cloud computing era gave rise to companies like Wiz and Datadog, could the shift in IT architecture in the AI era create entirely new cyber security and IT infrastructure management needs,",
+      "refined_segment_indexes": [
+        232
+      ]
+    },
+    {
+      "start": 1345.62,
+      "end": 1356.02,
+      "text": "leading to the emergence of a new generation of major software companies?Major cyber companies, yes.Potentially, there will be a new wave of cyber companies coming up.Right.",
+      "refined_segment_indexes": [
+        233,
+        234,
+        235,
+        236
+      ]
+    },
+    {
+      "start": 1356.02,
+      "end": 1374.18,
+      "text": "So, since I entered the industry, initially we had companies like Symantec, McAfee, which are endpoint security companies.Then we see CrowdStrike, Palo Alto Networks, and Zscaler rose to take markets away from those traditional companies.",
+      "refined_segment_indexes": [
+        237,
+        238
+      ]
+    },
+    {
+      "start": 1374.18,
+      "end": 1394.581,
+      "text": "And CrowdStrike's on endpoint, Zscaler's on network, Palo Alto Networks is kind of both network and endpoint.The next generation of companies will be AI-native cyber companies.Those companies are able to move freely between endpoints and network.",
+      "refined_segment_indexes": [
+        239,
+        240,
+        241
+      ]
+    },
+    {
+      "start": 1394.9,
+      "end": 1410.581,
+      "text": "Will be able to have a ton of data to do real-time analysis of attacks and orchestrate real-time defense.So it's going to be a different generation of cybersecurity company.Let's now follow the money into the private market.",
+      "refined_segment_indexes": [
+        242,
+        243,
+        244
+      ]
+    },
+    {
+      "start": 1410.66,
+      "end": 1423.061,
+      "text": "So venture money into security is back near record levels, and a big share is going to AI security.From where you sit, which problems are investors paying up for now?What are the business and technical challenges they're facing?",
+      "refined_segment_indexes": [
+        245,
+        246,
+        247
+      ]
+    },
+    {
+      "start": 1423.541,
+      "end": 1439.7,
+      "text": "Yeah, so right now the most interesting part is AI-enabled defense.Right.So the AI-enabled attacks is already happening.Right.You see, Mythos and others and companies they desperately need AI-native defense.",
+      "refined_segment_indexes": [
+        248,
+        249,
+        250,
+        251,
+        252
+      ]
+    },
+    {
+      "start": 1439.7,
+      "end": 1461.422,
+      "text": "So things like being able to take signals from the network and Decide immediately what to do, how to orchestrate the change of policies, change of traffic filtering rules, change of how you detect things, change of how you sort of remediate,mitigate things.",
+      "refined_segment_indexes": [
+        253,
+        254,
+        255
+      ]
+    },
+    {
+      "start": 1461.742,
+      "end": 1475.662,
+      "text": "Those are much more in demand today.So we're looking at autonomous defense as one area that's very interesting.We're also looking at a brand new infrastructure for AI agents.",
+      "refined_segment_indexes": [
+        256,
+        257,
+        258
+      ]
+    },
+    {
+      "start": 1475.822,
+      "end": 1497.342,
+      "text": "Agents are going to be the major workforce of the future, and not only for enterprise but also for cyber workforce.So we will need new identity layer for for agents.We will need new attestation.We will need new visibility, observability layer for identities.",
+      "refined_segment_indexes": [
+        259,
+        260,
+        261,
+        262
+      ]
+    },
+    {
+      "start": 1497.342,
+      "end": 1509.982,
+      "text": "We will need new infrastructure such as sandboxing and routing.So all these are new things that we're looking at.Can you give us some examples?Some of startup names receive most of the funding recently.",
+      "refined_segment_indexes": [
+        263,
+        264,
+        265,
+        266
+      ]
+    },
+    {
+      "start": 1510.062,
+      "end": 1529.822,
+      "text": "Cyera has closed a twenty billion dollar valuation round, which is fantastic for a private cybersecurity company.Right.So this company has done a great job innovating in data security, focusing really extensively how to protect enterprise data.",
+      "refined_segment_indexes": [
+        267,
+        268,
+        269
+      ]
+    },
+    {
+      "start": 1530.382,
+      "end": 1550.302,
+      "text": "We have a company in our portfolio called Elisity, which is in microsegmentation, and this company saw its demand rose like this right after Mythos, because microsegmentation is a tool for companies to automatically orchestrate defense,",
+      "refined_segment_indexes": [
+        270
+      ]
+    },
+    {
+      "start": 1550.382,
+      "end": 1563.662,
+      "text": "basically segment off your networks so that the attack doesn't go everywhere.That company recently was acquired by a public security company for one point three billion dollars.",
+      "refined_segment_indexes": [
+        271,
+        272
+      ]
+    },
+    {
+      "start": 1563.982,
+      "end": 1578.622,
+      "text": "So those are the companies that enable new automatic defense or looking at security data in a brand new way.Those are the company that receiving a lot of investment today.",
+      "refined_segment_indexes": [
+        273,
+        274
+      ]
+    },
+    {
+      "start": 1579.022,
+      "end": 1590.542,
+      "text": "Cyera seems to be the startup that raised the most money from the private market this year.Can you tell us what is unique about this company?So I think Cyera has hit the timing right.Right.",
+      "refined_segment_indexes": [
+        275,
+        276,
+        277,
+        278
+      ]
+    },
+    {
+      "start": 1590.782,
+      "end": 1609.502,
+      "text": "So they came to the market when DLP was very much in demand, and then they they executed really well, and now they're coming back out raising rounds when AI enabled attacks are everywhere.So everybody wants to protect their data in the face of these attacks.",
+      "refined_segment_indexes": [
+        279,
+        280
+      ]
+    },
+    {
+      "start": 1609.502,
+      "end": 1618.302,
+      "text": "So I think Cyera had great timing.And what kind of companies are we currently looking for?And any interesting deals that you have been looking at?Yes.",
+      "refined_segment_indexes": [
+        281,
+        282,
+        283,
+        284
+      ]
+    },
+    {
+      "start": 1618.302,
+      "end": 1629.022,
+      "text": "So we just invested in a company that is building sovereign AI stacks for sovereign cyber stacks for for enterprise.",
+      "refined_segment_indexes": [
+        285
+      ]
+    },
+    {
+      "start": 1629.262,
+      "end": 1640.222,
+      "text": "So they can come in, they can build your own model, they build your customized harness, and they can build the agents on top to execute security tasks.",
+      "refined_segment_indexes": [
+        286
+      ]
+    },
+    {
+      "start": 1640.622,
+      "end": 1649.742,
+      "text": "And this is a company called QED, founders of which are the winners of DARPA's AIxCC Global Challenge, very talented team.",
+      "refined_segment_indexes": [
+        287
+      ]
+    },
+    {
+      "start": 1649.982,
+      "end": 1664.622,
+      "text": "So we're looking at folks that can come in to help enterprise to really do this autonomous detection defense tasks, and they could be leveraging Frontier Lab models or could be building their own models.",
+      "refined_segment_indexes": [
+        288
+      ]
+    },
+    {
+      "start": 1665.022,
+      "end": 1679.022,
+      "text": "So you mentioned like AI security, agent security is one of the most challenging part right now.Is probably also one of the the areas that incumbents and also startups are trying to figure out how to tackle the problem.",
+      "refined_segment_indexes": [
+        289,
+        290
+      ]
+    },
+    {
+      "start": 1679.342,
+      "end": 1695.459,
+      "text": "And what is the hardest, the business and technical questions here?Yes, they are actually real hard technical questions to answer.In the agent computing era, so for instance, if you have a long running tasks across a swarm of agents, right?",
+      "refined_segment_indexes": [
+        291,
+        292,
+        293
+      ]
+    },
+    {
+      "start": 1695.699,
+      "end": 1706.419,
+      "text": "Today, it's very difficult to know if there's something goes wrong, where it went wrong.Is it because the first agent?Is it because the fifth agent?Is it because the tenth agent?You don't know.",
+      "refined_segment_indexes": [
+        294,
+        295,
+        296,
+        297,
+        298
+      ]
+    },
+    {
+      "start": 1706.819,
+      "end": 1725.059,
+      "text": "You have to go into the traces of the different agents and then put them in in a time sequence and understand causality and in order to understand where the errors or the mistakes happen.And this is not an easy technical question to answer.",
+      "refined_segment_indexes": [
+        299,
+        300
+      ]
+    },
+    {
+      "start": 1725.779,
+      "end": 1745.459,
+      "text": "Another thing is agents run on sort of a they have a continuous improvement loop, right?But you don't know how to verify their work today yet.So you have to give specific metrics so that the agents can measure their work against that metrics.",
+      "refined_segment_indexes": [
+        301,
+        302,
+        303
+      ]
+    },
+    {
+      "start": 1745.779,
+      "end": 1762.179,
+      "text": "And to develop that metrics itself is a hard task today.So we are still in the very early stage of agent computing, and a lot of the necessary pieces are still being engineered, being developed.That's why it's difficult.",
+      "refined_segment_indexes": [
+        304,
+        305,
+        306
+      ]
+    },
+    {
+      "start": 1762.659,
+      "end": 1778.659,
+      "text": "And also, in order to perform one task, it may have a hundred steps.Right.If there is a one or two steps, or the first and probably the fifteenth steps have something, is it easy to detect their intention?So it's not.That's why it's difficult.",
+      "refined_segment_indexes": [
+        307,
+        308,
+        309,
+        310,
+        311
+      ]
+    },
+    {
+      "start": 1778.739,
+      "end": 1788.499,
+      "text": "For instance, if I delegate a task to one agent, and that agent may further delegate to others, I don't know which agents this agent will delegates tasks to, right?",
+      "refined_segment_indexes": [
+        312
+      ]
+    },
+    {
+      "start": 1788.659,
+      "end": 1805.459,
+      "text": "When it goes to second level, third level, my identity or the my initial goal might have been lost already by time it hits that agent, right?How do we trace it back?It's not an easy question to do technically.So people are working on that.",
+      "refined_segment_indexes": [
+        313,
+        314,
+        315,
+        316
+      ]
+    },
+    {
+      "start": 1805.459,
+      "end": 1816.019,
+      "text": "So how do we break down the AI like agent security?So we know like we have identity problems and what others like runtime.Yeah, there's a lot of runtime security capabilities.",
+      "refined_segment_indexes": [
+        317,
+        318,
+        319
+      ]
+    },
+    {
+      "start": 1816.019,
+      "end": 1830.419,
+      "text": "So I have a company called Straiker, which is doing a lot of work with the Frontier Labs.So they have recently put out a benchmark that evaluates how how well the agent follows instructions.",
+      "refined_segment_indexes": [
+        320,
+        321
+      ]
+    },
+    {
+      "start": 1830.499,
+      "end": 1848.019,
+      "text": "When you tell the agent do X, the agent has to do X, not X plus Y, right?So because if you only say, \"Have you done X?\"\"Yes, I've done X,\" but it doesn't tell you, \"Oh, I've done X and Y,\" right?You have to tell it exactly, \"Do X, but not Y, \" right?",
+      "refined_segment_indexes": [
+        322,
+        323,
+        324,
+        325
+      ]
+    },
+    {
+      "start": 1848.259,
+      "end": 1865.459,
+      "text": "But you can't always say not Y, not Z, not everything, right?So you so you have to in runtime to observe what the agent is doing in order to understand at every given moment it is doing the right thing.Talking about identity, what is the challenge here?",
+      "refined_segment_indexes": [
+        326,
+        327,
+        328
+      ]
+    },
+    {
+      "start": 1865.779,
+      "end": 1883.219,
+      "text": "Agents can be fluid, can be ephemeral.That means an agent can come, execute a task, can go away.In the traditional identity world, we have long running identity, like users not going to be here today and go tomorrow.",
+      "refined_segment_indexes": [
+        329,
+        330,
+        331
+      ]
+    },
+    {
+      "start": 1883.299,
+      "end": 1901.619,
+      "text": "Even some of the services we have have long running identities.So all the infrastructure we've developed for issuing identity, verifying identity, or take away identities, all assuming we have long running identities.",
+      "refined_segment_indexes": [
+        332,
+        333
+      ]
+    },
+    {
+      "start": 1902.099,
+      "end": 1920.419,
+      "text": "Now agents are not like that, so we have to redo the infrastructure in order to then accommodate this agent computing.For identity, we have Okta.Do you think the incumbents will be the winner for this category?It's hard to say.",
+      "refined_segment_indexes": [
+        334,
+        335,
+        336,
+        337
+      ]
+    },
+    {
+      "start": 1920.419,
+      "end": 1931.744,
+      "text": "I mean, Okta is not a entire identity lifecycle either.Okta does part of important tasks for the entire life cycle.",
+      "refined_segment_indexes": [
+        338,
+        339
+      ]
+    },
+    {
+      "start": 1932.144,
+      "end": 1953.904,
+      "text": "We have others like, you know, SailPoint, Saviynt, and they are a little bit more on the authorization side than Okta is really more on the authentication side and SaaS identity side.So there are a number of large identity providers in the in the market today.",
+      "refined_segment_indexes": [
+        340,
+        341
+      ]
+    },
+    {
+      "start": 1954.224,
+      "end": 1968.864,
+      "text": "How well are they going to transition into the agent computing market?That's difficult to say.I would say there is opportunity for newcomers to take that market, take significant market shares.",
+      "refined_segment_indexes": [
+        342,
+        343,
+        344
+      ]
+    },
+    {
+      "start": 1969.024,
+      "end": 1977.584,
+      "text": "If someone is going to do the agent security layer, do you think they will be a standalone layer or any incumbent?",
+      "refined_segment_indexes": [
+        345
+      ]
+    },
+    {
+      "start": 1977.904,
+      "end": 1994.704,
+      "text": "Today, there is an opportunity for a standalone layer to take significant market leadership position because the incumbents are not doing great in securing agents in providing security infrastructure for agents.",
+      "refined_segment_indexes": [
+        346
+      ]
+    },
+    {
+      "start": 1995.104,
+      "end": 2001.904,
+      "text": "They're not yet moving fast enough, so I think there is room for one or two companies to come and become that leader.",
+      "refined_segment_indexes": [
+        347
+      ]
+    },
+    {
+      "start": 2002.944,
+      "end": 2021.264,
+      "text": "Once they become the leader, and once more and more enterprise compute computing move to agent computing, then there is an opportunity for these these new companies to actually take the security market leadership if they execute well.",
+      "refined_segment_indexes": [
+        348
+      ]
+    },
+    {
+      "start": 2021.904,
+      "end": 2035.584,
+      "text": "Now, of course, that is that remains to be seen.We know, like in the past month, the NSA has ordered everyone to speed up that migration to post quantum cryptography.What is the implication of that?",
+      "refined_segment_indexes": [
+        349,
+        350,
+        351
+      ]
+    },
+    {
+      "start": 2035.584,
+      "end": 2051.424,
+      "text": "Especially, it has like a very wide effect on cryptocurrency and also like other industries.NIST, which is National Institute of Standards and Technology in the U.S., has been telling people to move to PQC for years.",
+      "refined_segment_indexes": [
+        352,
+        353
+      ]
+    },
+    {
+      "start": 2051.504,
+      "end": 2065.664,
+      "text": "Right, so twenty thirty was the deadline, and now I think it's been moved even earlier because the AI capabilities.The rumor is that they've broken elliptic curve P two fifty six.",
+      "refined_segment_indexes": [
+        354,
+        355
+      ]
+    },
+    {
+      "start": 2065.664,
+      "end": 2076.224,
+      "text": "They haven't really come out to confirm it, but that's a very popular algorithm that's used in key exchange, in digital signatures.It's everywhere, right?",
+      "refined_segment_indexes": [
+        356,
+        357
+      ]
+    },
+    {
+      "start": 2076.544,
+      "end": 2089.344,
+      "text": "So that's why you know NSA took this unusual step to come out and say everybody move now, because if you don't move, then these digital signatures can be faked in the future.",
+      "refined_segment_indexes": [
+        358
+      ]
+    },
+    {
+      "start": 2089.344,
+      "end": 2107.504,
+      "text": "These key exchanges can be reputed in the future, so there will be a lot of problems that we'll be facing.And because the popularity of these algorithms, almost everyone has them in their environment.That's why it's a huge thing to do.",
+      "refined_segment_indexes": [
+        359,
+        360,
+        361
+      ]
+    },
+    {
+      "start": 2107.824,
+      "end": 2122.304,
+      "text": "You have extensive experiences.You taught in Carnegie Mellon, and you were in the research role at Forrester.You were leading Intel Security and also Twistlock, which was acquired by Palo Alto Networks.So you've lived through like different eras.",
+      "refined_segment_indexes": [
+        362,
+        363,
+        364,
+        365
+      ]
+    },
+    {
+      "start": 2122.384,
+      "end": 2131.744,
+      "text": "How do describe the characteristic of the security industry in the AI era compared to the previous ones?Yeah, I think we're in severe disruption mode right now.",
+      "refined_segment_indexes": [
+        366,
+        367
+      ]
+    },
+    {
+      "start": 2131.824,
+      "end": 2144.064,
+      "text": "When I first started in security industry, you know, we have network security, endpoint security, identity, and application security, and that's it like nothing else.Today, all these things are becoming fluid, right?",
+      "refined_segment_indexes": [
+        368,
+        369
+      ]
+    },
+    {
+      "start": 2144.464,
+      "end": 2161.984,
+      "text": "And all the the existing models, business models, being disrupted.So today, I think it's a period of unrest.It's also a period of of significant innovation that is needed for the cybersecurity market.",
+      "refined_segment_indexes": [
+        370,
+        371,
+        372
+      ]
+    },
+    {
+      "start": 2162.304,
+      "end": 2179.571,
+      "text": "So I imagine generational companies will be created in the next eighteen months.If you were to give advice to CISOs, security leaders, what they should be doing for the next year or for the next few years, what would you give them?",
+      "refined_segment_indexes": [
+        373,
+        374
+      ]
+    },
+    {
+      "start": 2179.891,
+      "end": 2193.971,
+      "text": "I would say they need to have their eyes set on agent computing.Ideally, less than a year, moving their security operations all to agentic operations.",
+      "refined_segment_indexes": [
+        375,
+        376
+      ]
+    },
+    {
+      "start": 2194.451,
+      "end": 2215.571,
+      "text": "So they need to work with a provider that has significant agent computing capabilities, so they can come in and build this agent infrastructure and then build the specific operations workflow as agents on top to provide that autonomous security operations capability.",
+      "refined_segment_indexes": [
+        377
+      ]
+    },
+    {
+      "start": 2215.891,
+      "end": 2223.171,
+      "text": "Thanks very much for sharing your insights into the cybersecurity, and we really appreciate.Thank you for having me.I had a great time.",
+      "refined_segment_indexes": [
+        378,
+        379,
+        380
+      ]
+    }
+  ],
+  "lineage_schema_version": 2
+}
