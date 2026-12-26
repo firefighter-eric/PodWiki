@@ -1,0 +1,8759 @@
+{
+  "corrections": {
+    "input_asr_sha256": "fe11c8712fa2cedd847eca93bc6e826d05134efa273640d94b892313b2dc0add",
+    "map_path": "shows/crossing/episodes/bili-bv1bf3k6jexi-wu-kai/asr/corrections.json",
+    "map_sha256": "b79646efeb9adbd0ebeda72023afb2c639bed69ae2a16829a355f7ef9573b63b",
+    "rules": [
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "term-001",
+        "match": "我是co基",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "我是 Koji"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 6,
+        "hits": 6,
+        "id": "term-002",
+        "match": "吴凯",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "吴恺"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "term-003",
+        "match": "air walex",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "Airwallex"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 10,
+        "hits": 10,
+        "id": "term-004",
+        "match": "air wallex",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "Airwallex"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "term-005",
+        "match": "fireworks刚完成了",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "Airwallex 刚完成了"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "term-006",
+        "match": "air warex",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "Airwallex"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 2,
+        "hits": 2,
+        "id": "term-007",
+        "match": "谢谢口姐",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "谢谢 Koji"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "term-008",
+        "match": "mini max质谱",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "MiniMax、智谱"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 4,
+        "hits": 4,
+        "id": "term-009",
+        "match": "air works",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "Airwallex"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "term-010",
+        "match": "air worlex",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "Airwallex"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 2,
+        "hits": 2,
+        "id": "term-011",
+        "match": "deep sick",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "DeepSeek"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 7,
+        "hits": 7,
+        "id": "term-012",
+        "match": "SARS",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "SaaS"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "term-013",
+        "match": "strap想要收购",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "Stripe 想要收购"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "term-014",
+        "match": "弊端的流量",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "B 端的流量"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "term-015",
+        "match": "收复两端",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "收付两端"
+      }
+    ],
+    "schema_version": 1,
+    "status": "applied",
+    "total_hits": 40,
+    "version": 1
+  },
+  "generated_at": "2026-12-26T07:02:00.810162Z",
+  "kind": "podwiki-bilibili-subtitle-refined",
+  "quality": {
+    "first_start_ms": 80,
+    "last_end_ms": 2973620,
+    "max_edge_gap_seconds": 30,
+    "rendered_lines": 1227,
+    "source_duration_ms": 2974000,
+    "source_segments": 1227
+  },
+  "rendered_transcript": {
+    "path": "shows/crossing/episodes/bili-bv1bf3k6jexi-wu-kai/asr/bilibili-subtitles/transcript.zh-CN.md",
+    "sha256": "24995a37523055a6bf6a6c17e16c7cb605706a1c31e23e1e890dfdedada407b3"
+  },
+  "schema_version": 1,
+  "segments": [
+    {
+      "end_ms": 400,
+      "sid": 1,
+      "source_segment_index": 0,
+      "start_ms": 80,
+      "text": "Hi"
+    },
+    {
+      "end_ms": 1160,
+      "sid": 2,
+      "source_segment_index": 1,
+      "start_ms": 400,
+      "text": "我是 Koji"
+    },
+    {
+      "end_ms": 2520,
+      "sid": 3,
+      "source_segment_index": 2,
+      "start_ms": 1160,
+      "text": "本周十字路口的嘉宾呢"
+    },
+    {
+      "end_ms": 5760,
+      "sid": 4,
+      "source_segment_index": 3,
+      "start_ms": 2520,
+      "text": "是Airwallex的首席营收官吴恺"
+    },
+    {
+      "end_ms": 6120,
+      "sid": 5,
+      "source_segment_index": 4,
+      "start_ms": 5760,
+      "text": "你好"
+    },
+    {
+      "end_ms": 6360,
+      "sid": 6,
+      "source_segment_index": 5,
+      "start_ms": 6120,
+      "text": "吴恺"
+    },
+    {
+      "end_ms": 7680,
+      "sid": 7,
+      "source_segment_index": 6,
+      "start_ms": 6360,
+      "text": "欢迎来到十字路口诶"
+    },
+    {
+      "end_ms": 8100,
+      "sid": 8,
+      "source_segment_index": 7,
+      "start_ms": 7680,
+      "text": "Hello"
+    },
+    {
+      "end_ms": 10660,
+      "sid": 9,
+      "source_segment_index": 8,
+      "start_ms": 8100,
+      "text": "Airwallex 刚完成了新一轮的融资"
+    },
+    {
+      "end_ms": 13850,
+      "sid": 10,
+      "source_segment_index": 9,
+      "start_ms": 10660,
+      "text": "估值已经到了110亿美金啊"
+    },
+    {
+      "end_ms": 14890,
+      "sid": 11,
+      "source_segment_index": 10,
+      "start_ms": 13850,
+      "text": "我们今天请到吴恺"
+    },
+    {
+      "end_ms": 15090,
+      "sid": 12,
+      "source_segment_index": 11,
+      "start_ms": 14890,
+      "text": "一"
+    },
+    {
+      "end_ms": 18210,
+      "sid": 13,
+      "source_segment_index": 12,
+      "start_ms": 15090,
+      "text": "是请他来和我们分享Airwallex的创业故事啊"
+    },
+    {
+      "end_ms": 19050,
+      "sid": 14,
+      "source_segment_index": 13,
+      "start_ms": 18210,
+      "text": "包括我们也知道"
+    },
+    {
+      "end_ms": 21959,
+      "sid": 15,
+      "source_segment_index": 14,
+      "start_ms": 19050,
+      "text": "Airwallex现在在服务非常多的AI公司"
+    },
+    {
+      "end_ms": 26040,
+      "sid": 16,
+      "source_segment_index": 15,
+      "start_ms": 21959,
+      "text": "包括kimi MiniMax、智谱也请他分享一下"
+    },
+    {
+      "end_ms": 29800,
+      "sid": 17,
+      "source_segment_index": 16,
+      "start_ms": 26040,
+      "text": "就是在今天这些呃全球化的AI公司的需求"
+    },
+    {
+      "end_ms": 31280,
+      "sid": 18,
+      "source_segment_index": 17,
+      "start_ms": 29800,
+      "text": "咱们是怎么满足的"
+    },
+    {
+      "end_ms": 32580,
+      "sid": 19,
+      "source_segment_index": 18,
+      "start_ms": 31280,
+      "text": "然后除此之外呢"
+    },
+    {
+      "end_ms": 35200,
+      "sid": 20,
+      "source_segment_index": 19,
+      "start_ms": 32580,
+      "text": "这个Airwallex在AI加金融这个方向"
+    },
+    {
+      "end_ms": 37400,
+      "sid": 21,
+      "source_segment_index": 20,
+      "start_ms": 35200,
+      "text": "我看到也做了很多有意思的探索"
+    },
+    {
+      "end_ms": 39640,
+      "sid": 22,
+      "source_segment_index": 21,
+      "start_ms": 37400,
+      "text": "所以今天也会展开分享一下"
+    },
+    {
+      "end_ms": 42880,
+      "sid": 23,
+      "source_segment_index": 22,
+      "start_ms": 39640,
+      "text": "在这个方面的一些这个观察和思考"
+    },
+    {
+      "end_ms": 44920,
+      "sid": 24,
+      "source_segment_index": 23,
+      "start_ms": 42880,
+      "text": "先从十字路口的一个传统啊"
+    },
+    {
+      "end_ms": 45840,
+      "sid": 25,
+      "source_segment_index": 24,
+      "start_ms": 44920,
+      "text": "快问快答开始"
+    },
+    {
+      "end_ms": 48110,
+      "sid": 26,
+      "source_segment_index": 25,
+      "start_ms": 45840,
+      "text": "帮助大家尽快的了解你啊"
+    },
+    {
+      "end_ms": 51490,
+      "sid": 27,
+      "source_segment_index": 26,
+      "start_ms": 48110,
+      "text": "所以请问我凯你的年龄37岁嗯"
+    },
+    {
+      "end_ms": 53250,
+      "sid": 28,
+      "source_segment_index": 27,
+      "start_ms": 51490,
+      "text": "然后你的毕业院校呃"
+    },
+    {
+      "end_ms": 59820,
+      "sid": 29,
+      "source_segment_index": 28,
+      "start_ms": 53250,
+      "text": "复旦大学嗯的NBTI和星座INTJ双鱼座"
+    },
+    {
+      "end_ms": 61760,
+      "sid": 30,
+      "source_segment_index": 29,
+      "start_ms": 59820,
+      "text": "一句话介绍一下Airwallex"
+    },
+    {
+      "end_ms": 66020,
+      "sid": 31,
+      "source_segment_index": 30,
+      "start_ms": 61760,
+      "text": "我们是一个服务全球企业的金融和支付平台"
+    },
+    {
+      "end_ms": 68680,
+      "sid": 32,
+      "source_segment_index": 31,
+      "start_ms": 66020,
+      "text": "然后因为您的title是CRO"
+    },
+    {
+      "end_ms": 69460,
+      "sid": 33,
+      "source_segment_index": 32,
+      "start_ms": 68680,
+      "text": "然后我也看到"
+    },
+    {
+      "end_ms": 72470,
+      "sid": 34,
+      "source_segment_index": 33,
+      "start_ms": 69460,
+      "text": "最近好像越来越多硅谷的公司出现这个title"
+    },
+    {
+      "end_ms": 74670,
+      "sid": 35,
+      "source_segment_index": 34,
+      "start_ms": 72470,
+      "text": "所以可以介绍一下CRO这个title"
+    },
+    {
+      "end_ms": 76970,
+      "sid": 36,
+      "source_segment_index": 35,
+      "start_ms": 74670,
+      "text": "它对应着什么样的职责吗"
+    },
+    {
+      "end_ms": 81180,
+      "sid": 37,
+      "source_segment_index": 36,
+      "start_ms": 76970,
+      "text": "你可以认为我最主要的任务是提高公司的营收"
+    },
+    {
+      "end_ms": 83480,
+      "sid": 38,
+      "source_segment_index": 37,
+      "start_ms": 81180,
+      "text": "那么提高公司的营收额"
+    },
+    {
+      "end_ms": 84980,
+      "sid": 39,
+      "source_segment_index": 38,
+      "start_ms": 83480,
+      "text": "在我这个部分的话"
+    },
+    {
+      "end_ms": 87830,
+      "sid": 40,
+      "source_segment_index": 39,
+      "start_ms": 84980,
+      "text": "主要是通过呃营销来实现"
+    },
+    {
+      "end_ms": 93050,
+      "sid": 41,
+      "source_segment_index": 40,
+      "start_ms": 87830,
+      "text": "所以呃所有的这个啊全球的marketing的团队啊"
+    },
+    {
+      "end_ms": 94640,
+      "sid": 42,
+      "source_segment_index": 41,
+      "start_ms": 93050,
+      "text": "销售的团队呃"
+    },
+    {
+      "end_ms": 98860,
+      "sid": 43,
+      "source_segment_index": 42,
+      "start_ms": 94640,
+      "text": "以及说区域的这个总经理都是呃向我汇报"
+    },
+    {
+      "end_ms": 101820,
+      "sid": 44,
+      "source_segment_index": 43,
+      "start_ms": 98860,
+      "text": "然后我知道Airwallex现在的客户里面"
+    },
+    {
+      "end_ms": 104570,
+      "sid": 45,
+      "source_segment_index": 44,
+      "start_ms": 101820,
+      "text": "这个有呃非常多的AI公司"
+    },
+    {
+      "end_ms": 107510,
+      "sid": 46,
+      "source_segment_index": 45,
+      "start_ms": 104570,
+      "text": "也包括我们今天很多出海的大模型公司"
+    },
+    {
+      "end_ms": 110720,
+      "sid": 47,
+      "source_segment_index": 46,
+      "start_ms": 107510,
+      "text": "对呃可以讲一讲在服务他们的过程中"
+    },
+    {
+      "end_ms": 113400,
+      "sid": 48,
+      "source_segment_index": 47,
+      "start_ms": 110720,
+      "text": "他们有哪些比较特别的地方吗"
+    },
+    {
+      "end_ms": 114600,
+      "sid": 49,
+      "source_segment_index": 48,
+      "start_ms": 113400,
+      "text": "大模型整个兴起"
+    },
+    {
+      "end_ms": 117540,
+      "sid": 50,
+      "source_segment_index": 49,
+      "start_ms": 114600,
+      "text": "可能也就是过去18~24个月的事情"
+    },
+    {
+      "end_ms": 120400,
+      "sid": 51,
+      "source_segment_index": 50,
+      "start_ms": 117540,
+      "text": "所以对我们来说也是一个新鲜学习"
+    },
+    {
+      "end_ms": 121400,
+      "sid": 52,
+      "source_segment_index": 51,
+      "start_ms": 120400,
+      "text": "然后做新产品"
+    },
+    {
+      "end_ms": 123980,
+      "sid": 53,
+      "source_segment_index": 52,
+      "start_ms": 121400,
+      "text": "然后让我们正好有了一个后发优势嗯"
+    },
+    {
+      "end_ms": 127730,
+      "sid": 54,
+      "source_segment_index": 53,
+      "start_ms": 123980,
+      "text": "那原来的就是对于这些呃"
+    },
+    {
+      "end_ms": 130980,
+      "sid": 55,
+      "source_segment_index": 54,
+      "start_ms": 127730,
+      "text": "传统的软件公司的计费和支付呢"
+    },
+    {
+      "end_ms": 133940,
+      "sid": 56,
+      "source_segment_index": 55,
+      "start_ms": 130980,
+      "text": "呃相对来说已经有一个很成熟的产品了"
+    },
+    {
+      "end_ms": 138230,
+      "sid": 57,
+      "source_segment_index": 56,
+      "start_ms": 133940,
+      "text": "因为他们的模式就是说呃你每个月订一个套餐"
+    },
+    {
+      "end_ms": 140190,
+      "sid": 58,
+      "source_segment_index": 57,
+      "start_ms": 138230,
+      "text": "然后每个月给你啊账单"
+    },
+    {
+      "end_ms": 142190,
+      "sid": 59,
+      "source_segment_index": 58,
+      "start_ms": 140190,
+      "text": "然后收你的呃收费啊"
+    },
+    {
+      "end_ms": 144180,
+      "sid": 60,
+      "source_segment_index": 59,
+      "start_ms": 142190,
+      "text": "就这么一个模式很简单啊"
+    },
+    {
+      "end_ms": 145620,
+      "sid": 61,
+      "source_segment_index": 60,
+      "start_ms": 144180,
+      "text": "但是到了大模型呢"
+    },
+    {
+      "end_ms": 147800,
+      "sid": 62,
+      "source_segment_index": 61,
+      "start_ms": 145620,
+      "text": "你可以认为它是非常实时动态的"
+    },
+    {
+      "end_ms": 151080,
+      "sid": 63,
+      "source_segment_index": 62,
+      "start_ms": 147800,
+      "text": "首先呢往往所有的呃大模型公司"
+    },
+    {
+      "end_ms": 152420,
+      "sid": 64,
+      "source_segment_index": 63,
+      "start_ms": 151080,
+      "text": "它都有多种模型"
+    },
+    {
+      "end_ms": 154440,
+      "sid": 65,
+      "source_segment_index": 64,
+      "start_ms": 152420,
+      "text": "那每种模型有不同的性能"
+    },
+    {
+      "end_ms": 155780,
+      "sid": 66,
+      "source_segment_index": 65,
+      "start_ms": 154440,
+      "text": "然后对应不同的性能呢"
+    },
+    {
+      "end_ms": 156800,
+      "sid": 67,
+      "source_segment_index": 66,
+      "start_ms": 155780,
+      "text": "它有不同的收费"
+    },
+    {
+      "end_ms": 160420,
+      "sid": 68,
+      "source_segment_index": 67,
+      "start_ms": 156800,
+      "text": "所以对于我们这样的做机费和支付的来说"
+    },
+    {
+      "end_ms": 164899,
+      "sid": 69,
+      "source_segment_index": 68,
+      "start_ms": 160420,
+      "text": "我们就需要呃根据大模型公司给我们的这个呃"
+    },
+    {
+      "end_ms": 166299,
+      "sid": 70,
+      "source_segment_index": 69,
+      "start_ms": 164899,
+      "text": "客户的用量的数据"
+    },
+    {
+      "end_ms": 168020,
+      "sid": 71,
+      "source_segment_index": 70,
+      "start_ms": 166299,
+      "text": "我去做实时的计费"
+    },
+    {
+      "end_ms": 170140,
+      "sid": 72,
+      "source_segment_index": 71,
+      "start_ms": 168020,
+      "text": "再叠加另外哪一层呢"
+    },
+    {
+      "end_ms": 172580,
+      "sid": 73,
+      "source_segment_index": 72,
+      "start_ms": 170140,
+      "text": "是说对于所有的大模型来说"
+    },
+    {
+      "end_ms": 174680,
+      "sid": 74,
+      "source_segment_index": 73,
+      "start_ms": 172580,
+      "text": "它们的用量又都是按阶梯的"
+    },
+    {
+      "end_ms": 176560,
+      "sid": 75,
+      "source_segment_index": 74,
+      "start_ms": 174680,
+      "text": "所以你可以认为它是一个呃"
+    },
+    {
+      "end_ms": 179730,
+      "sid": 76,
+      "source_segment_index": 75,
+      "start_ms": 176560,
+      "text": "相对比较复杂的实时计费"
+    },
+    {
+      "end_ms": 181710,
+      "sid": 77,
+      "source_segment_index": 76,
+      "start_ms": 179730,
+      "text": "同时费率又在不断变化的"
+    },
+    {
+      "end_ms": 184380,
+      "sid": 78,
+      "source_segment_index": 77,
+      "start_ms": 181710,
+      "text": "这么一个新的一个计费模式嗯"
+    },
+    {
+      "end_ms": 185380,
+      "sid": 79,
+      "source_segment_index": 78,
+      "start_ms": 184380,
+      "text": "包括DeepSeek"
+    },
+    {
+      "end_ms": 187740,
+      "sid": 80,
+      "source_segment_index": 79,
+      "start_ms": 185380,
+      "text": "还有高峰和低谷的不同计价支付"
+    },
+    {
+      "end_ms": 188300,
+      "sid": 81,
+      "source_segment_index": 80,
+      "start_ms": 187740,
+      "text": "没错没错"
+    },
+    {
+      "end_ms": 190220,
+      "sid": 82,
+      "source_segment_index": 81,
+      "start_ms": 188300,
+      "text": "DeepSeek他们最近刚发布嘛"
+    },
+    {
+      "end_ms": 193190,
+      "sid": 83,
+      "source_segment_index": 82,
+      "start_ms": 190220,
+      "text": "他们就是高峰的时候的额费率"
+    },
+    {
+      "end_ms": 194990,
+      "sid": 84,
+      "source_segment_index": 83,
+      "start_ms": 193190,
+      "text": "是低谷时候的两倍对吧"
+    },
+    {
+      "end_ms": 196650,
+      "sid": 85,
+      "source_segment_index": 84,
+      "start_ms": 194990,
+      "text": "那这些东西都需要啊"
+    },
+    {
+      "end_ms": 200370,
+      "sid": 86,
+      "source_segment_index": 85,
+      "start_ms": 196650,
+      "text": "在我们啊这样的一个计费和支付平台里面"
+    },
+    {
+      "end_ms": 202650,
+      "sid": 87,
+      "source_segment_index": 86,
+      "start_ms": 200370,
+      "text": "去把这些逻辑给放进去"
+    },
+    {
+      "end_ms": 204570,
+      "sid": 88,
+      "source_segment_index": 87,
+      "start_ms": 202650,
+      "text": "那么这样在计费的时候才能比较准确"
+    },
+    {
+      "end_ms": 206290,
+      "sid": 89,
+      "source_segment_index": 88,
+      "start_ms": 204570,
+      "text": "诶这个为什么要靠你们来算呢"
+    },
+    {
+      "end_ms": 209850,
+      "sid": 90,
+      "source_segment_index": 89,
+      "start_ms": 206290,
+      "text": "而不是靠这个比如说模型公司自己算好问题"
+    },
+    {
+      "end_ms": 212470,
+      "sid": 91,
+      "source_segment_index": 90,
+      "start_ms": 209850,
+      "text": "其实呃跟我们来算的话是最直接的"
+    },
+    {
+      "end_ms": 214810,
+      "sid": 92,
+      "source_segment_index": 91,
+      "start_ms": 212470,
+      "text": "因为我们最后是账单模型公司"
+    },
+    {
+      "end_ms": 216170,
+      "sid": 93,
+      "source_segment_index": 92,
+      "start_ms": 214810,
+      "text": "首先这不是它的核心能力"
+    },
+    {
+      "end_ms": 217810,
+      "sid": 94,
+      "source_segment_index": 93,
+      "start_ms": 216170,
+      "text": "其次呢就是他算了以后呢"
+    },
+    {
+      "end_ms": 218900,
+      "sid": 95,
+      "source_segment_index": 94,
+      "start_ms": 217810,
+      "text": "他还是要发给我"
+    },
+    {
+      "end_ms": 221780,
+      "sid": 96,
+      "source_segment_index": 95,
+      "start_ms": 218900,
+      "text": "因为是最后我去问客户去计费收费吗"
+    },
+    {
+      "end_ms": 223880,
+      "sid": 97,
+      "source_segment_index": 96,
+      "start_ms": 221780,
+      "text": "那还不如就说我算完啊"
+    },
+    {
+      "end_ms": 225900,
+      "sid": 98,
+      "source_segment_index": 97,
+      "start_ms": 223880,
+      "text": "然后直接去收费是最好的"
+    },
+    {
+      "end_ms": 227220,
+      "sid": 99,
+      "source_segment_index": 98,
+      "start_ms": 225900,
+      "text": "如果是他去算"
+    },
+    {
+      "end_ms": 228380,
+      "sid": 100,
+      "source_segment_index": 99,
+      "start_ms": 227220,
+      "text": "算了以后再发给我"
+    },
+    {
+      "end_ms": 230500,
+      "sid": 101,
+      "source_segment_index": 100,
+      "start_ms": 228380,
+      "text": "然后中间还有一个对账的问题"
+    },
+    {
+      "end_ms": 232920,
+      "sid": 102,
+      "source_segment_index": 101,
+      "start_ms": 230500,
+      "text": "他其实多出来一个不必要的步骤哦"
+    },
+    {
+      "end_ms": 234640,
+      "sid": 103,
+      "source_segment_index": 102,
+      "start_ms": 232920,
+      "text": "那我理解这个压力蛮大的"
+    },
+    {
+      "end_ms": 236500,
+      "sid": 104,
+      "source_segment_index": 103,
+      "start_ms": 234640,
+      "text": "因为如果你们算少了"
+    },
+    {
+      "end_ms": 238960,
+      "sid": 105,
+      "source_segment_index": 104,
+      "start_ms": 236500,
+      "text": "模型公司说你要给我补贴哇"
+    },
+    {
+      "end_ms": 239400,
+      "sid": 106,
+      "source_segment_index": 105,
+      "start_ms": 238960,
+      "text": "算多了"
+    },
+    {
+      "end_ms": 240640,
+      "sid": 107,
+      "source_segment_index": 106,
+      "start_ms": 239400,
+      "text": "用户会非常生气"
+    },
+    {
+      "end_ms": 241980,
+      "sid": 108,
+      "source_segment_index": 107,
+      "start_ms": 240640,
+      "text": "而且可能会骂模型公司"
+    },
+    {
+      "end_ms": 243860,
+      "sid": 109,
+      "source_segment_index": 108,
+      "start_ms": 241980,
+      "text": "那客户就会很生气"
+    },
+    {
+      "end_ms": 245060,
+      "sid": 110,
+      "source_segment_index": 109,
+      "start_ms": 243860,
+      "text": "又又反过来找你们"
+    },
+    {
+      "end_ms": 245780,
+      "sid": 111,
+      "source_segment_index": 110,
+      "start_ms": 245060,
+      "text": "是的是的是的"
+    },
+    {
+      "end_ms": 248500,
+      "sid": 112,
+      "source_segment_index": 111,
+      "start_ms": 245780,
+      "text": "因为我们是这个负责给客户发账单嘛"
+    },
+    {
+      "end_ms": 250060,
+      "sid": 113,
+      "source_segment_index": 112,
+      "start_ms": 248500,
+      "text": "然后对就像你说的"
+    },
+    {
+      "end_ms": 251380,
+      "sid": 114,
+      "source_segment_index": 113,
+      "start_ms": 250060,
+      "text": "就是责任还是挺重的"
+    },
+    {
+      "end_ms": 254510,
+      "sid": 115,
+      "source_segment_index": 114,
+      "start_ms": 251380,
+      "text": "嗯我们知道Airwallex是非常厉害的公司啊"
+    },
+    {
+      "end_ms": 257550,
+      "sid": 116,
+      "source_segment_index": 115,
+      "start_ms": 254510,
+      "text": "然后很短的时间就做到110亿美金的估值"
+    },
+    {
+      "end_ms": 259780,
+      "sid": 117,
+      "source_segment_index": 116,
+      "start_ms": 257550,
+      "text": "但是其实对很多人来说"
+    },
+    {
+      "end_ms": 261540,
+      "sid": 118,
+      "source_segment_index": 117,
+      "start_ms": 259780,
+      "text": "还是会觉得你们挺神秘的"
+    },
+    {
+      "end_ms": 263960,
+      "sid": 119,
+      "source_segment_index": 118,
+      "start_ms": 261540,
+      "text": "所以今天这个也想请吴恺介绍一下"
+    },
+    {
+      "end_ms": 265820,
+      "sid": 120,
+      "source_segment_index": 119,
+      "start_ms": 263960,
+      "text": "Airwallex的创业的故事"
+    },
+    {
+      "end_ms": 269700,
+      "sid": 121,
+      "source_segment_index": 120,
+      "start_ms": 265820,
+      "text": "比如说从零到今天可能大概经过了哪几个阶段"
+    },
+    {
+      "end_ms": 271080,
+      "sid": 122,
+      "source_segment_index": 121,
+      "start_ms": 269700,
+      "text": "创业的起点是什么"
+    },
+    {
+      "end_ms": 274560,
+      "sid": 123,
+      "source_segment_index": 122,
+      "start_ms": 271080,
+      "text": "其实我们是2015年在澳洲墨尔本"
+    },
+    {
+      "end_ms": 276300,
+      "sid": 124,
+      "source_segment_index": 123,
+      "start_ms": 274560,
+      "text": "然后成立的呃"
+    },
+    {
+      "end_ms": 278560,
+      "sid": 125,
+      "source_segment_index": 124,
+      "start_ms": 276300,
+      "text": "当时是jack和他的嗯"
+    },
+    {
+      "end_ms": 279620,
+      "sid": 126,
+      "source_segment_index": 125,
+      "start_ms": 278560,
+      "text": "创业伙伴"
+    },
+    {
+      "end_ms": 282660,
+      "sid": 127,
+      "source_segment_index": 126,
+      "start_ms": 279620,
+      "text": "我们最开始想解决的问题其实比较简单的"
+    },
+    {
+      "end_ms": 285820,
+      "sid": 128,
+      "source_segment_index": 127,
+      "start_ms": 282660,
+      "text": "就是一个呃全球资金移动的这么一个问题"
+    },
+    {
+      "end_ms": 288510,
+      "sid": 129,
+      "source_segment_index": 128,
+      "start_ms": 285820,
+      "text": "因为当时他们在墨尔本有一个咖啡馆"
+    },
+    {
+      "end_ms": 291590,
+      "sid": 130,
+      "source_segment_index": 129,
+      "start_ms": 288510,
+      "text": "然后呃其实墨尔本的咖啡是挺厉害的"
+    },
+    {
+      "end_ms": 292890,
+      "sid": 131,
+      "source_segment_index": 130,
+      "start_ms": 291590,
+      "text": "但是他们不怎么种豆子"
+    },
+    {
+      "end_ms": 296030,
+      "sid": 132,
+      "source_segment_index": 131,
+      "start_ms": 292890,
+      "text": "所以豆子呢还是说从世界各地来的啊"
+    },
+    {
+      "end_ms": 298080,
+      "sid": 133,
+      "source_segment_index": 132,
+      "start_ms": 296030,
+      "text": "那包含这个南美啊"
+    },
+    {
+      "end_ms": 298840,
+      "sid": 134,
+      "source_segment_index": 133,
+      "start_ms": 298080,
+      "text": "非洲啊"
+    },
+    {
+      "end_ms": 299680,
+      "sid": 135,
+      "source_segment_index": 134,
+      "start_ms": 298840,
+      "text": "那这些地方呢"
+    },
+    {
+      "end_ms": 303820,
+      "sid": 136,
+      "source_segment_index": 135,
+      "start_ms": 299680,
+      "text": "其实整个当地的资金的收付网络都不太成熟的"
+    },
+    {
+      "end_ms": 306900,
+      "sid": 137,
+      "source_segment_index": 136,
+      "start_ms": 303820,
+      "text": "那么这样的话他们在进口这个咖啡豆的时候"
+    },
+    {
+      "end_ms": 310600,
+      "sid": 138,
+      "source_segment_index": 137,
+      "start_ms": 306900,
+      "text": "就碰到了很多呃这个难题"
+    },
+    {
+      "end_ms": 313700,
+      "sid": 139,
+      "source_segment_index": 138,
+      "start_ms": 310600,
+      "text": "第一呢是说资金到账特别的慢"
+    },
+    {
+      "end_ms": 317600,
+      "sid": 140,
+      "source_segment_index": 139,
+      "start_ms": 313700,
+      "text": "因为我们的其中一个呃创始人呢叫里程"
+    },
+    {
+      "end_ms": 319040,
+      "sid": 141,
+      "source_segment_index": 140,
+      "start_ms": 317600,
+      "text": "他那个名字的拼音呢"
+    },
+    {
+      "end_ms": 322140,
+      "sid": 142,
+      "source_segment_index": 141,
+      "start_ms": 319040,
+      "text": "可能跟呃某一个制裁的名字是一样的"
+    },
+    {
+      "end_ms": 325020,
+      "sid": 143,
+      "source_segment_index": 142,
+      "start_ms": 322140,
+      "text": "那导致如果你通过swift网络去做的话"
+    },
+    {
+      "end_ms": 327520,
+      "sid": 144,
+      "source_segment_index": 143,
+      "start_ms": 325020,
+      "text": "呃就是呃经常会被卡"
+    },
+    {
+      "end_ms": 329260,
+      "sid": 145,
+      "source_segment_index": 144,
+      "start_ms": 327520,
+      "text": "第二呢就是很贵啊"
+    },
+    {
+      "end_ms": 330800,
+      "sid": 146,
+      "source_segment_index": 145,
+      "start_ms": 329260,
+      "text": "本来的豆子是没多少钱"
+    },
+    {
+      "end_ms": 333040,
+      "sid": 147,
+      "source_segment_index": 146,
+      "start_ms": 330800,
+      "text": "但是swift呢一笔可能就是收你"
+    },
+    {
+      "end_ms": 337100,
+      "sid": 148,
+      "source_segment_index": 147,
+      "start_ms": 333040,
+      "text": "大概呃20~50美金不等啊"
+    },
+    {
+      "end_ms": 339120,
+      "sid": 149,
+      "source_segment_index": 148,
+      "start_ms": 337100,
+      "text": "不管你这个支付的金额大和小"
+    },
+    {
+      "end_ms": 342080,
+      "sid": 150,
+      "source_segment_index": 149,
+      "start_ms": 339120,
+      "text": "他们有时候会想采一些采样的豆子来试试看"
+    },
+    {
+      "end_ms": 342600,
+      "sid": 151,
+      "source_segment_index": 150,
+      "start_ms": 342080,
+      "text": "啊对吧"
+    },
+    {
+      "end_ms": 345300,
+      "sid": 152,
+      "source_segment_index": 151,
+      "start_ms": 342600,
+      "text": "那这个支付当中就碰到很多实际的难题"
+    },
+    {
+      "end_ms": 347500,
+      "sid": 153,
+      "source_segment_index": 152,
+      "start_ms": 345300,
+      "text": "所以最开始是这么一个呃初衷"
+    },
+    {
+      "end_ms": 348700,
+      "sid": 154,
+      "source_segment_index": 153,
+      "start_ms": 347500,
+      "text": "但他们的背景是什么"
+    },
+    {
+      "end_ms": 351690,
+      "sid": 155,
+      "source_segment_index": 154,
+      "start_ms": 348700,
+      "text": "他们听起来如果是开咖啡馆或做咖啡生意"
+    },
+    {
+      "end_ms": 354050,
+      "sid": 156,
+      "source_segment_index": 155,
+      "start_ms": 351690,
+      "text": "就怎么能够做这个支付网络"
+    },
+    {
+      "end_ms": 356410,
+      "sid": 157,
+      "source_segment_index": 156,
+      "start_ms": 354050,
+      "text": "这么对技术要求实时性要求蛮高的"
+    },
+    {
+      "end_ms": 357150,
+      "sid": 158,
+      "source_segment_index": 157,
+      "start_ms": 356410,
+      "text": "工作的对"
+    },
+    {
+      "end_ms": 360400,
+      "sid": 159,
+      "source_segment_index": 158,
+      "start_ms": 357150,
+      "text": "这这就要说到呃这个我们的CEO啊"
+    },
+    {
+      "end_ms": 360800,
+      "sid": 160,
+      "source_segment_index": 159,
+      "start_ms": 360400,
+      "text": "Jack"
+    },
+    {
+      "end_ms": 363860,
+      "sid": 161,
+      "source_segment_index": 160,
+      "start_ms": 360800,
+      "text": "然后他们其实都是呃墨尔本大学的同学"
+    },
+    {
+      "end_ms": 366320,
+      "sid": 162,
+      "source_segment_index": 161,
+      "start_ms": 363860,
+      "text": "然后然后在念书的时候就一块认识了"
+    },
+    {
+      "end_ms": 368620,
+      "sid": 163,
+      "source_segment_index": 162,
+      "start_ms": 366320,
+      "text": "然后咖啡馆呢是他们的一个副业啊"
+    },
+    {
+      "end_ms": 370880,
+      "sid": 164,
+      "source_segment_index": 163,
+      "start_ms": 368620,
+      "text": "就是说这个也也都比较喜欢嘛"
+    },
+    {
+      "end_ms": 371920,
+      "sid": 165,
+      "source_segment_index": 164,
+      "start_ms": 370880,
+      "text": "就在那运营"
+    },
+    {
+      "end_ms": 373930,
+      "sid": 166,
+      "source_segment_index": 165,
+      "start_ms": 371920,
+      "text": "然后呃jack呢"
+    },
+    {
+      "end_ms": 378150,
+      "sid": 167,
+      "source_segment_index": 166,
+      "start_ms": 373930,
+      "text": "原来是在很多投行里面去做工程师啊"
+    },
+    {
+      "end_ms": 382150,
+      "sid": 168,
+      "source_segment_index": 167,
+      "start_ms": 378150,
+      "text": "包含这个额外汇的算法等等等等啊"
+    },
+    {
+      "end_ms": 383890,
+      "sid": 169,
+      "source_segment_index": 168,
+      "start_ms": 382150,
+      "text": "这个呃交易"
+    },
+    {
+      "end_ms": 386830,
+      "sid": 170,
+      "source_segment_index": 169,
+      "start_ms": 383890,
+      "text": "然后我们另外一个创始人呃希金呢"
+    },
+    {
+      "end_ms": 389370,
+      "sid": 171,
+      "source_segment_index": 170,
+      "start_ms": 386830,
+      "text": "他其实呃之前一直是在连续创业"
+    },
+    {
+      "end_ms": 391759,
+      "sid": 172,
+      "source_segment_index": 171,
+      "start_ms": 389370,
+      "text": "然后呃做技术方面的东西"
+    },
+    {
+      "end_ms": 394700,
+      "sid": 173,
+      "source_segment_index": 172,
+      "start_ms": 391759,
+      "text": "然后之前也在这个google ax然后去做"
+    },
+    {
+      "end_ms": 398160,
+      "sid": 174,
+      "source_segment_index": 173,
+      "start_ms": 394700,
+      "text": "所以呃这些有技术背景的人碰在一起呢"
+    },
+    {
+      "end_ms": 402020,
+      "sid": 175,
+      "source_segment_index": 174,
+      "start_ms": 398160,
+      "text": "他们就会想说能不能用技术来去解决这个问题"
+    },
+    {
+      "end_ms": 404790,
+      "sid": 176,
+      "source_segment_index": 175,
+      "start_ms": 402020,
+      "text": "因为云计算在那时候啊越来越成熟"
+    },
+    {
+      "end_ms": 406330,
+      "sid": 177,
+      "source_segment_index": 176,
+      "start_ms": 404790,
+      "text": "那么他们就在想说"
+    },
+    {
+      "end_ms": 409030,
+      "sid": 178,
+      "source_segment_index": 177,
+      "start_ms": 406330,
+      "text": "当时候的这个支付的网络"
+    },
+    {
+      "end_ms": 411530,
+      "sid": 179,
+      "source_segment_index": 178,
+      "start_ms": 409030,
+      "text": "是基于可能70年代啊"
+    },
+    {
+      "end_ms": 413250,
+      "sid": 180,
+      "source_segment_index": 179,
+      "start_ms": 411530,
+      "text": "那种本地机的方式去做的"
+    },
+    {
+      "end_ms": 415500,
+      "sid": 181,
+      "source_segment_index": 180,
+      "start_ms": 413250,
+      "text": "你想就是一个呃swift网友"
+    },
+    {
+      "end_ms": 417380,
+      "sid": 182,
+      "source_segment_index": 181,
+      "start_ms": 415500,
+      "text": "因为swift它最大的问题是说"
+    },
+    {
+      "end_ms": 420700,
+      "sid": 183,
+      "source_segment_index": 182,
+      "start_ms": 417380,
+      "text": "他的资金和信息的传输是分开的"
+    },
+    {
+      "end_ms": 422180,
+      "sid": 184,
+      "source_segment_index": 183,
+      "start_ms": 420700,
+      "text": "swift本质上是个报文系统"
+    },
+    {
+      "end_ms": 423760,
+      "sid": 185,
+      "source_segment_index": 184,
+      "start_ms": 422180,
+      "text": "就是它只传信息"
+    },
+    {
+      "end_ms": 425200,
+      "sid": 186,
+      "source_segment_index": 185,
+      "start_ms": 423760,
+      "text": "然后传了信息以后"
+    },
+    {
+      "end_ms": 428180,
+      "sid": 187,
+      "source_segment_index": 186,
+      "start_ms": 425200,
+      "text": "银行根据这个信息再去调他的资金"
+    },
+    {
+      "end_ms": 430080,
+      "sid": 188,
+      "source_segment_index": 187,
+      "start_ms": 428180,
+      "text": "所以他是非常不高效的"
+    },
+    {
+      "end_ms": 432960,
+      "sid": 189,
+      "source_segment_index": 188,
+      "start_ms": 430080,
+      "text": "那在一个云计算的时代的话"
+    },
+    {
+      "end_ms": 436340,
+      "sid": 190,
+      "source_segment_index": 189,
+      "start_ms": 432960,
+      "text": "我怎么样能够通过基于云的这么一个支付网络"
+    },
+    {
+      "end_ms": 439240,
+      "sid": 191,
+      "source_segment_index": 190,
+      "start_ms": 436340,
+      "text": "去重构我们整个资金移动的逻辑"
+    },
+    {
+      "end_ms": 441180,
+      "sid": 192,
+      "source_segment_index": 191,
+      "start_ms": 439240,
+      "text": "其实在技术上是完全可以实现的"
+    },
+    {
+      "end_ms": 445400,
+      "sid": 193,
+      "source_segment_index": 192,
+      "start_ms": 441180,
+      "text": "同时呢在资金上面又呃当时结合很多呃"
+    },
+    {
+      "end_ms": 448260,
+      "sid": 194,
+      "source_segment_index": 193,
+      "start_ms": 445400,
+      "text": "全球的实时的清算网络其实已经出现了"
+    },
+    {
+      "end_ms": 450160,
+      "sid": 195,
+      "source_segment_index": 194,
+      "start_ms": 448260,
+      "text": "你需要的无非是说呃"
+    },
+    {
+      "end_ms": 452960,
+      "sid": 196,
+      "source_segment_index": 195,
+      "start_ms": 450160,
+      "text": "怎么去把这些网络连接起来啊"
+    },
+    {
+      "end_ms": 456340,
+      "sid": 197,
+      "source_segment_index": 196,
+      "start_ms": 452960,
+      "text": "同时呢又能够跟你的这个数据相匹配"
+    },
+    {
+      "end_ms": 458909,
+      "sid": 198,
+      "source_segment_index": 197,
+      "start_ms": 456340,
+      "text": "从而得到资金流和信息流的同步"
+    },
+    {
+      "end_ms": 461489,
+      "sid": 199,
+      "source_segment_index": 198,
+      "start_ms": 458909,
+      "text": "那么呃这是一个呃"
+    },
+    {
+      "end_ms": 464149,
+      "sid": 200,
+      "source_segment_index": 199,
+      "start_ms": 461489,
+      "text": "当时他们觉得这个事情可以做的"
+    },
+    {
+      "end_ms": 465649,
+      "sid": 201,
+      "source_segment_index": 200,
+      "start_ms": 464149,
+      "text": "这么一个啊初衷"
+    },
+    {
+      "end_ms": 468920,
+      "sid": 202,
+      "source_segment_index": 201,
+      "start_ms": 465649,
+      "text": "所以在2015年的时候"
+    },
+    {
+      "end_ms": 472660,
+      "sid": 203,
+      "source_segment_index": 202,
+      "start_ms": 468920,
+      "text": "我们当时已经看到说呃有几家公司在做"
+    },
+    {
+      "end_ms": 475000,
+      "sid": 204,
+      "source_segment_index": 203,
+      "start_ms": 472660,
+      "text": "包括现在的wise啊"
+    },
+    {
+      "end_ms": 475820,
+      "sid": 205,
+      "source_segment_index": 204,
+      "start_ms": 475000,
+      "text": "Revolute"
+    },
+    {
+      "end_ms": 477660,
+      "sid": 206,
+      "source_segment_index": 205,
+      "start_ms": 475820,
+      "text": "其实差不多都是那个时候开始"
+    },
+    {
+      "end_ms": 479180,
+      "sid": 207,
+      "source_segment_index": 206,
+      "start_ms": 477660,
+      "text": "逐渐逐渐做起来的"
+    },
+    {
+      "end_ms": 482970,
+      "sid": 208,
+      "source_segment_index": 207,
+      "start_ms": 479180,
+      "text": "所以你知道说呃这么一套这个资金转移资金"
+    },
+    {
+      "end_ms": 485480,
+      "sid": 209,
+      "source_segment_index": 208,
+      "start_ms": 482970,
+      "text": "移动的网络的逻辑是通的嗯"
+    },
+    {
+      "end_ms": 487200,
+      "sid": 210,
+      "source_segment_index": 209,
+      "start_ms": 485480,
+      "text": "所以还是看到了需求"
+    },
+    {
+      "end_ms": 490640,
+      "sid": 211,
+      "source_segment_index": 210,
+      "start_ms": 487200,
+      "text": "然后同时也发现了这个有各种基建的出现"
+    },
+    {
+      "end_ms": 491800,
+      "sid": 212,
+      "source_segment_index": 211,
+      "start_ms": 490640,
+      "text": "当地的清算网络"
+    },
+    {
+      "end_ms": 495080,
+      "sid": 213,
+      "source_segment_index": 212,
+      "start_ms": 491800,
+      "text": "因为呃当时那个小额支付的兴起嘛"
+    },
+    {
+      "end_ms": 499740,
+      "sid": 214,
+      "source_segment_index": 213,
+      "start_ms": 495080,
+      "text": "也是呃借力于很多这个啊中国的支付工具啊"
+    },
+    {
+      "end_ms": 502480,
+      "sid": 215,
+      "source_segment_index": 214,
+      "start_ms": 499740,
+      "text": "像支付宝啊这些东西它发展的很快"
+    },
+    {
+      "end_ms": 505120,
+      "sid": 216,
+      "source_segment_index": 215,
+      "start_ms": 502480,
+      "text": "所以呃促使很多国家"
+    },
+    {
+      "end_ms": 507580,
+      "sid": 217,
+      "source_segment_index": 216,
+      "start_ms": 505120,
+      "text": "他们其实在发展这个当地的这个"
+    },
+    {
+      "end_ms": 509299,
+      "sid": 218,
+      "source_segment_index": 217,
+      "start_ms": 507580,
+      "text": "实时的小额的支付系统"
+    },
+    {
+      "end_ms": 512019,
+      "sid": 219,
+      "source_segment_index": 218,
+      "start_ms": 509299,
+      "text": "所以你这个钱一旦到了本地以后"
+    },
+    {
+      "end_ms": 513680,
+      "sid": 220,
+      "source_segment_index": 219,
+      "start_ms": 512019,
+      "text": "本地的支付其实很快的"
+    },
+    {
+      "end_ms": 517589,
+      "sid": 221,
+      "source_segment_index": 220,
+      "start_ms": 513680,
+      "text": "你只要解决这个全球移动的那一段就可以了"
+    },
+    {
+      "end_ms": 520929,
+      "sid": 222,
+      "source_segment_index": 221,
+      "start_ms": 517589,
+      "text": "你就可以实现这个端到端或者门到门的"
+    },
+    {
+      "end_ms": 523309,
+      "sid": 223,
+      "source_segment_index": 222,
+      "start_ms": 520929,
+      "text": "这么一个啊非常高效的"
+    },
+    {
+      "end_ms": 525540,
+      "sid": 224,
+      "source_segment_index": 223,
+      "start_ms": 523309,
+      "text": "这个实时的这么一个资金的移动"
+    },
+    {
+      "end_ms": 527020,
+      "sid": 225,
+      "source_segment_index": 224,
+      "start_ms": 525540,
+      "text": "所以其实像刚才讲到"
+    },
+    {
+      "end_ms": 529620,
+      "sid": 226,
+      "source_segment_index": 225,
+      "start_ms": 527020,
+      "text": "咱们在那个阶段看到的这个机会"
+    },
+    {
+      "end_ms": 530860,
+      "sid": 227,
+      "source_segment_index": 226,
+      "start_ms": 529620,
+      "text": "不止咱们自己看到了"
+    },
+    {
+      "end_ms": 532609,
+      "sid": 228,
+      "source_segment_index": 227,
+      "start_ms": 530860,
+      "text": "也有很多别人一起在做"
+    },
+    {
+      "end_ms": 533609,
+      "sid": 229,
+      "source_segment_index": 228,
+      "start_ms": 532609,
+      "text": "那再往后呢"
+    },
+    {
+      "end_ms": 536950,
+      "sid": 230,
+      "source_segment_index": 229,
+      "start_ms": 533609,
+      "text": "就我们是怎么比如说这个不但抓到这个机会"
+    },
+    {
+      "end_ms": 538350,
+      "sid": 231,
+      "source_segment_index": 230,
+      "start_ms": 536950,
+      "text": "然后慢慢做大做强的"
+    },
+    {
+      "end_ms": 540290,
+      "sid": 232,
+      "source_segment_index": 231,
+      "start_ms": 538350,
+      "text": "这中间又有哪些竞争的故事"
+    },
+    {
+      "end_ms": 542900,
+      "sid": 233,
+      "source_segment_index": 232,
+      "start_ms": 540290,
+      "text": "我觉得那个是在一个嗯"
+    },
+    {
+      "end_ms": 545660,
+      "sid": 234,
+      "source_segment_index": 233,
+      "start_ms": 542900,
+      "text": "就是愿景上的一个区别嗯"
+    },
+    {
+      "end_ms": 547540,
+      "sid": 235,
+      "source_segment_index": 234,
+      "start_ms": 545660,
+      "text": "嗯做资金转移的公司"
+    },
+    {
+      "end_ms": 549400,
+      "sid": 236,
+      "source_segment_index": 235,
+      "start_ms": 547540,
+      "text": "很多家其实都做起来了"
+    },
+    {
+      "end_ms": 551200,
+      "sid": 237,
+      "source_segment_index": 236,
+      "start_ms": 549400,
+      "text": "嗯但是呢我们回头去看的话"
+    },
+    {
+      "end_ms": 553040,
+      "sid": 238,
+      "source_segment_index": 237,
+      "start_ms": 551200,
+      "text": "我们很受益于我们的愿景"
+    },
+    {
+      "end_ms": 555840,
+      "sid": 239,
+      "source_segment_index": 238,
+      "start_ms": 553040,
+      "text": "我们愿景里面有两个点特别重要"
+    },
+    {
+      "end_ms": 558569,
+      "sid": 240,
+      "source_segment_index": 239,
+      "start_ms": 555840,
+      "text": "第一个呢就是我们想做一个全球的网络"
+    },
+    {
+      "end_ms": 560089,
+      "sid": 241,
+      "source_segment_index": 240,
+      "start_ms": 558569,
+      "text": "不是做一个区域的网络"
+    },
+    {
+      "end_ms": 562129,
+      "sid": 242,
+      "source_segment_index": 241,
+      "start_ms": 560089,
+      "text": "嗯你如果做一个东南亚的支付"
+    },
+    {
+      "end_ms": 563329,
+      "sid": 243,
+      "source_segment_index": 242,
+      "start_ms": 562129,
+      "text": "你可能早就盈利了"
+    },
+    {
+      "end_ms": 565440,
+      "sid": 244,
+      "source_segment_index": 243,
+      "start_ms": 563329,
+      "text": "但我们想做一个全球的网络"
+    },
+    {
+      "end_ms": 566800,
+      "sid": 245,
+      "source_segment_index": 244,
+      "start_ms": 565440,
+      "text": "所以这个愿景的话"
+    },
+    {
+      "end_ms": 569240,
+      "sid": 246,
+      "source_segment_index": 245,
+      "start_ms": 566800,
+      "text": "使得说当我们这个网络做起来以后"
+    },
+    {
+      "end_ms": 571460,
+      "sid": 247,
+      "source_segment_index": 246,
+      "start_ms": 569240,
+      "text": "我们的客户的受众是很广的"
+    },
+    {
+      "end_ms": 573820,
+      "sid": 248,
+      "source_segment_index": 247,
+      "start_ms": 571460,
+      "text": "那我们现在的这个支付网络的话"
+    },
+    {
+      "end_ms": 576220,
+      "sid": 249,
+      "source_segment_index": 248,
+      "start_ms": 573820,
+      "text": "其实已经支持说90多个国家的"
+    },
+    {
+      "end_ms": 578340,
+      "sid": 250,
+      "source_segment_index": 249,
+      "start_ms": 576220,
+      "text": "这个资金的实时的到账"
+    },
+    {
+      "end_ms": 580580,
+      "sid": 251,
+      "source_segment_index": 250,
+      "start_ms": 578340,
+      "text": "所以在那个时候咱们是亏损了很长一段时间"
+    },
+    {
+      "end_ms": 582500,
+      "sid": 252,
+      "source_segment_index": 251,
+      "start_ms": 580580,
+      "text": "对我们亏损相当长时间嘛"
+    },
+    {
+      "end_ms": 585220,
+      "sid": 253,
+      "source_segment_index": 252,
+      "start_ms": 582500,
+      "text": "就是说嗯你像我们搭这个网络"
+    },
+    {
+      "end_ms": 589780,
+      "sid": 254,
+      "source_segment_index": 253,
+      "start_ms": 585220,
+      "text": "可能到18年开始才刚开始有一点点收入呃"
+    },
+    {
+      "end_ms": 593870,
+      "sid": 255,
+      "source_segment_index": 254,
+      "start_ms": 589780,
+      "text": "然后到19年吧啊才算是相对来说比较完善"
+    },
+    {
+      "end_ms": 596290,
+      "sid": 256,
+      "source_segment_index": 255,
+      "start_ms": 593870,
+      "text": "所以前34年就是都在做产品"
+    },
+    {
+      "end_ms": 597970,
+      "sid": 257,
+      "source_segment_index": 256,
+      "start_ms": 596290,
+      "text": "因为我觉得对于创业公司来说"
+    },
+    {
+      "end_ms": 599030,
+      "sid": 258,
+      "source_segment_index": 257,
+      "start_ms": 597970,
+      "text": "专注是很重要"
+    },
+    {
+      "end_ms": 600240,
+      "sid": 259,
+      "source_segment_index": 258,
+      "start_ms": 599030,
+      "text": "因为你资源有限"
+    },
+    {
+      "end_ms": 603440,
+      "sid": 260,
+      "source_segment_index": 259,
+      "start_ms": 600240,
+      "text": "没有去花特别多的精力去做很上层的"
+    },
+    {
+      "end_ms": 604640,
+      "sid": 261,
+      "source_segment_index": 260,
+      "start_ms": 603440,
+      "text": "应用层的东西"
+    },
+    {
+      "end_ms": 606300,
+      "sid": 262,
+      "source_segment_index": 261,
+      "start_ms": 604640,
+      "text": "而都是在去做呃"
+    },
+    {
+      "end_ms": 608590,
+      "sid": 263,
+      "source_segment_index": 262,
+      "start_ms": 606300,
+      "text": "呃银行合作伙伴的对接啊"
+    },
+    {
+      "end_ms": 610710,
+      "sid": 264,
+      "source_segment_index": 263,
+      "start_ms": 608590,
+      "text": "当地牌照的获取啊"
+    },
+    {
+      "end_ms": 612530,
+      "sid": 265,
+      "source_segment_index": 264,
+      "start_ms": 610710,
+      "text": "当地清算网络的接入啊"
+    },
+    {
+      "end_ms": 613690,
+      "sid": 266,
+      "source_segment_index": 265,
+      "start_ms": 612530,
+      "text": "都在做这些事情"
+    },
+    {
+      "end_ms": 615690,
+      "sid": 267,
+      "source_segment_index": 266,
+      "start_ms": 613690,
+      "text": "所以第一个愿景就说呃"
+    },
+    {
+      "end_ms": 618390,
+      "sid": 268,
+      "source_segment_index": 267,
+      "start_ms": 615690,
+      "text": "我们是希望覆盖全球的国家"
+    },
+    {
+      "end_ms": 622880,
+      "sid": 269,
+      "source_segment_index": 268,
+      "start_ms": 618390,
+      "text": "当时怎么能够抵抗住那种盈利的诱惑呀"
+    },
+    {
+      "end_ms": 624440,
+      "sid": 270,
+      "source_segment_index": 269,
+      "start_ms": 622880,
+      "text": "比如说时间倒回到那个时候"
+    },
+    {
+      "end_ms": 626350,
+      "sid": 271,
+      "source_segment_index": 270,
+      "start_ms": 624440,
+      "text": "可能也有另外一个竞争对手说"
+    },
+    {
+      "end_ms": 629410,
+      "sid": 272,
+      "source_segment_index": 271,
+      "start_ms": 626350,
+      "text": "我先在东南亚做好做深做盈利"
+    },
+    {
+      "end_ms": 631230,
+      "sid": 273,
+      "source_segment_index": 272,
+      "start_ms": 629410,
+      "text": "然后我有了自己的基础"
+    },
+    {
+      "end_ms": 632350,
+      "sid": 274,
+      "source_segment_index": 273,
+      "start_ms": 631230,
+      "text": "我再往外扩张"
+    },
+    {
+      "end_ms": 635870,
+      "sid": 275,
+      "source_segment_index": 274,
+      "start_ms": 632350,
+      "text": "把这可能也是另外一条非常自然的竞争的路径"
+    },
+    {
+      "end_ms": 638110,
+      "sid": 276,
+      "source_segment_index": 275,
+      "start_ms": 635870,
+      "text": "但你们在选的就是我们先不着急盈利"
+    },
+    {
+      "end_ms": 640990,
+      "sid": 277,
+      "source_segment_index": 276,
+      "start_ms": 638110,
+      "text": "我们就先亏损着这个从0~1"
+    },
+    {
+      "end_ms": 642270,
+      "sid": 278,
+      "source_segment_index": 277,
+      "start_ms": 640990,
+      "text": "先把全球建起来"
+    },
+    {
+      "end_ms": 646410,
+      "sid": 279,
+      "source_segment_index": 278,
+      "start_ms": 642270,
+      "text": "他其实是呃在战略上做这个选择是很容易的"
+    },
+    {
+      "end_ms": 647930,
+      "sid": 280,
+      "source_segment_index": 279,
+      "start_ms": 646410,
+      "text": "因为只需要算就可以了"
+    },
+    {
+      "end_ms": 652659,
+      "sid": 281,
+      "source_segment_index": 280,
+      "start_ms": 647930,
+      "text": "嗯因为呃你这些数据都是广泛存在的"
+    },
+    {
+      "end_ms": 656580,
+      "sid": 282,
+      "source_segment_index": 281,
+      "start_ms": 652659,
+      "text": "就是嗯最大的这个支付的通道"
+    },
+    {
+      "end_ms": 658320,
+      "sid": 283,
+      "source_segment_index": 282,
+      "start_ms": 656580,
+      "text": "其实都是跨洲际的"
+    },
+    {
+      "end_ms": 659720,
+      "sid": 284,
+      "source_segment_index": 283,
+      "start_ms": 658320,
+      "text": "不是一个区域的"
+    },
+    {
+      "end_ms": 662580,
+      "sid": 285,
+      "source_segment_index": 284,
+      "start_ms": 659720,
+      "text": "所以你非常容易能算出来说呃"
+    },
+    {
+      "end_ms": 665280,
+      "sid": 286,
+      "source_segment_index": 285,
+      "start_ms": 662580,
+      "text": "如果你要得到一个比较大的市场规模"
+    },
+    {
+      "end_ms": 667240,
+      "sid": 287,
+      "source_segment_index": 286,
+      "start_ms": 665280,
+      "text": "你得做全球的覆盖"
+    },
+    {
+      "end_ms": 669690,
+      "sid": 288,
+      "source_segment_index": 287,
+      "start_ms": 667240,
+      "text": "如果你是一个外人旁观者"
+    },
+    {
+      "end_ms": 671070,
+      "sid": 289,
+      "source_segment_index": 288,
+      "start_ms": 669690,
+      "text": "然后你又有数据"
+    },
+    {
+      "end_ms": 672770,
+      "sid": 290,
+      "source_segment_index": 289,
+      "start_ms": 671070,
+      "text": "你很容易得到的一个结论"
+    },
+    {
+      "end_ms": 674010,
+      "sid": 291,
+      "source_segment_index": 290,
+      "start_ms": 672770,
+      "text": "但是在执行的时候"
+    },
+    {
+      "end_ms": 674870,
+      "sid": 292,
+      "source_segment_index": 291,
+      "start_ms": 674010,
+      "text": "就像你说的"
+    },
+    {
+      "end_ms": 677430,
+      "sid": 293,
+      "source_segment_index": 292,
+      "start_ms": 674870,
+      "text": "它是有很多不确定因素的"
+    },
+    {
+      "end_ms": 679110,
+      "sid": 294,
+      "source_segment_index": 293,
+      "start_ms": 677430,
+      "text": "呃你盈利的滞后"
+    },
+    {
+      "end_ms": 682310,
+      "sid": 295,
+      "source_segment_index": 294,
+      "start_ms": 679110,
+      "text": "意味着你要有很强的这个投资者关系"
+    },
+    {
+      "end_ms": 683360,
+      "sid": 296,
+      "source_segment_index": 295,
+      "start_ms": 682310,
+      "text": "融资能力"
+    },
+    {
+      "end_ms": 685360,
+      "sid": 297,
+      "source_segment_index": 296,
+      "start_ms": 683360,
+      "text": "然后你盈利了之后"
+    },
+    {
+      "end_ms": 686620,
+      "sid": 298,
+      "source_segment_index": 297,
+      "start_ms": 685360,
+      "text": "意味着说呃"
+    },
+    {
+      "end_ms": 690640,
+      "sid": 299,
+      "source_segment_index": 298,
+      "start_ms": 686620,
+      "text": "你需要能有足够的这个呃团队能够跟着你"
+    },
+    {
+      "end_ms": 694050,
+      "sid": 300,
+      "source_segment_index": 299,
+      "start_ms": 690640,
+      "text": "一直在这个呃过程当中再去坚持"
+    },
+    {
+      "end_ms": 697490,
+      "sid": 301,
+      "source_segment_index": 300,
+      "start_ms": 694050,
+      "text": "我觉得当时同时代的公司他们看不到的一个点"
+    },
+    {
+      "end_ms": 701080,
+      "sid": 302,
+      "source_segment_index": 301,
+      "start_ms": 697490,
+      "text": "但是我觉得在战略上不是不是说非常复杂的"
+    },
+    {
+      "end_ms": 702360,
+      "sid": 303,
+      "source_segment_index": 302,
+      "start_ms": 701080,
+      "text": "你也很容易能想象说"
+    },
+    {
+      "end_ms": 705060,
+      "sid": 304,
+      "source_segment_index": 303,
+      "start_ms": 702360,
+      "text": "我如果就做一个东南亚或者中东的"
+    },
+    {
+      "end_ms": 707520,
+      "sid": 305,
+      "source_segment_index": 304,
+      "start_ms": 705060,
+      "text": "或者南美的局部的支付网络"
+    },
+    {
+      "end_ms": 709480,
+      "sid": 306,
+      "source_segment_index": 305,
+      "start_ms": 707520,
+      "text": "那肯定没有你做全球的"
+    },
+    {
+      "end_ms": 712840,
+      "sid": 307,
+      "source_segment_index": 306,
+      "start_ms": 709480,
+      "text": "能够有的这个可触达的市场规模大对吧"
+    },
+    {
+      "end_ms": 714440,
+      "sid": 308,
+      "source_segment_index": 307,
+      "start_ms": 712840,
+      "text": "然后你看到其实也有不少"
+    },
+    {
+      "end_ms": 718920,
+      "sid": 309,
+      "source_segment_index": 308,
+      "start_ms": 714440,
+      "text": "都还是相对于算是这个呃还可以的吧"
+    },
+    {
+      "end_ms": 721600,
+      "sid": 310,
+      "source_segment_index": 309,
+      "start_ms": 718920,
+      "text": "但是他们最后的结局都是很像的"
+    },
+    {
+      "end_ms": 723140,
+      "sid": 311,
+      "source_segment_index": 310,
+      "start_ms": 721600,
+      "text": "他们都是卖给了巨头"
+    },
+    {
+      "end_ms": 726060,
+      "sid": 312,
+      "source_segment_index": 311,
+      "start_ms": 723140,
+      "text": "OK因为他这个网络肯定是对于这些巨头来说"
+    },
+    {
+      "end_ms": 727880,
+      "sid": 313,
+      "source_segment_index": 312,
+      "start_ms": 726060,
+      "text": "是有当地网络的补充意义的"
+    },
+    {
+      "end_ms": 729220,
+      "sid": 314,
+      "source_segment_index": 313,
+      "start_ms": 727880,
+      "text": "有的卖给了visa"
+    },
+    {
+      "end_ms": 733090,
+      "sid": 315,
+      "source_segment_index": 314,
+      "start_ms": 729220,
+      "text": "然后呃有的就是呃卖给了PAYPAL"
+    },
+    {
+      "end_ms": 736390,
+      "sid": 316,
+      "source_segment_index": 315,
+      "start_ms": 733090,
+      "text": "然后也有的是说他这个呃"
+    },
+    {
+      "end_ms": 739010,
+      "sid": 317,
+      "source_segment_index": 316,
+      "start_ms": 736390,
+      "text": "现在在一些这个整合合并的过程"
+    },
+    {
+      "end_ms": 741750,
+      "sid": 318,
+      "source_segment_index": 317,
+      "start_ms": 739010,
+      "text": "但是你很容易能够看到这东西呃"
+    },
+    {
+      "end_ms": 743430,
+      "sid": 319,
+      "source_segment_index": 318,
+      "start_ms": 741750,
+      "text": "最后是很局限的嗯"
+    },
+    {
+      "end_ms": 746980,
+      "sid": 320,
+      "source_segment_index": 319,
+      "start_ms": 743430,
+      "text": "嗯你过早的去停止你网络的扩张"
+    },
+    {
+      "end_ms": 748940,
+      "sid": 321,
+      "source_segment_index": 320,
+      "start_ms": 746980,
+      "text": "便在在上面去做应用"
+    },
+    {
+      "end_ms": 750240,
+      "sid": 322,
+      "source_segment_index": 321,
+      "start_ms": 748940,
+      "text": "那你的变现很快"
+    },
+    {
+      "end_ms": 753570,
+      "sid": 323,
+      "source_segment_index": 322,
+      "start_ms": 750240,
+      "text": "但是你后面的呃路是走不长的"
+    },
+    {
+      "end_ms": 754370,
+      "sid": 324,
+      "source_segment_index": 323,
+      "start_ms": 753570,
+      "text": "了解嗯"
+    },
+    {
+      "end_ms": 755570,
+      "sid": 325,
+      "source_segment_index": 324,
+      "start_ms": 754370,
+      "text": "所以愿景很重要"
+    },
+    {
+      "end_ms": 758090,
+      "sid": 326,
+      "source_segment_index": 325,
+      "start_ms": 755570,
+      "text": "那刚才说这是愿景的第一部分就是day one"
+    },
+    {
+      "end_ms": 759370,
+      "sid": 327,
+      "source_segment_index": 326,
+      "start_ms": 758090,
+      "text": "就要做全球全球"
+    },
+    {
+      "end_ms": 760970,
+      "sid": 328,
+      "source_segment_index": 327,
+      "start_ms": 759370,
+      "text": "然后另外一部分就是说"
+    },
+    {
+      "end_ms": 766970,
+      "sid": 329,
+      "source_segment_index": 328,
+      "start_ms": 760970,
+      "text": "我们发现只做资金的转移是比较差的一个生意"
+    },
+    {
+      "end_ms": 769870,
+      "sid": 330,
+      "source_segment_index": 329,
+      "start_ms": 766970,
+      "text": "原因是因为你变得太底层了"
+    },
+    {
+      "end_ms": 773020,
+      "sid": 331,
+      "source_segment_index": 330,
+      "start_ms": 769870,
+      "text": "只有很有限的B端客户能直接用你的产品"
+    },
+    {
+      "end_ms": 776560,
+      "sid": 332,
+      "source_segment_index": 331,
+      "start_ms": 773020,
+      "text": "但我们就发现说你要有这个B 端的流量的话"
+    },
+    {
+      "end_ms": 779680,
+      "sid": 333,
+      "source_segment_index": 332,
+      "start_ms": 776560,
+      "text": "最后最最本质是你要回回头来做一个"
+    },
+    {
+      "end_ms": 781550,
+      "sid": 334,
+      "source_segment_index": 333,
+      "start_ms": 779680,
+      "text": "全球银行的产品啊"
+    },
+    {
+      "end_ms": 782910,
+      "sid": 335,
+      "source_segment_index": 334,
+      "start_ms": 781550,
+      "text": "那么你需要的能力"
+    },
+    {
+      "end_ms": 785030,
+      "sid": 336,
+      "source_segment_index": 335,
+      "start_ms": 782910,
+      "text": "就不单单是说一个资金转移的"
+    },
+    {
+      "end_ms": 786230,
+      "sid": 337,
+      "source_segment_index": 336,
+      "start_ms": 785030,
+      "text": "那么这么一个网络了"
+    },
+    {
+      "end_ms": 787770,
+      "sid": 338,
+      "source_segment_index": 337,
+      "start_ms": 786230,
+      "text": "你上层要搭应用"
+    },
+    {
+      "end_ms": 790810,
+      "sid": 339,
+      "source_segment_index": 338,
+      "start_ms": 787770,
+      "text": "然后呢你在收付两端"
+    },
+    {
+      "end_ms": 793090,
+      "sid": 340,
+      "source_segment_index": 339,
+      "start_ms": 790810,
+      "text": "你都要有更丰富的产品"
+    },
+    {
+      "end_ms": 795250,
+      "sid": 341,
+      "source_segment_index": 340,
+      "start_ms": 793090,
+      "text": "来满足客户的全部的需求"
+    },
+    {
+      "end_ms": 798360,
+      "sid": 342,
+      "source_segment_index": 341,
+      "start_ms": 795250,
+      "text": "举个例子就是说你比如说在付款这一端"
+    },
+    {
+      "end_ms": 801200,
+      "sid": 343,
+      "source_segment_index": 342,
+      "start_ms": 798360,
+      "text": "那你如果只是支持转账的话"
+    },
+    {
+      "end_ms": 802520,
+      "sid": 344,
+      "source_segment_index": 343,
+      "start_ms": 801200,
+      "text": "其实客户是不够用的"
+    },
+    {
+      "end_ms": 804970,
+      "sid": 345,
+      "source_segment_index": 344,
+      "start_ms": 802520,
+      "text": "它需要由企业卡来实现"
+    },
+    {
+      "end_ms": 808450,
+      "sid": 346,
+      "source_segment_index": 345,
+      "start_ms": 804970,
+      "text": "说很多这个支付是通过卡来完成的"
+    },
+    {
+      "end_ms": 812340,
+      "sid": 347,
+      "source_segment_index": 346,
+      "start_ms": 808450,
+      "text": "嗯然后他需要说对接一些呃钱包啊"
+    },
+    {
+      "end_ms": 815180,
+      "sid": 348,
+      "source_segment_index": 347,
+      "start_ms": 812340,
+      "text": "因为有有很多他比如说付工资啊等等"
+    },
+    {
+      "end_ms": 818470,
+      "sid": 349,
+      "source_segment_index": 348,
+      "start_ms": 815180,
+      "text": "他是付到呃这些钱包这些地方去的"
+    },
+    {
+      "end_ms": 819950,
+      "sid": 350,
+      "source_segment_index": 349,
+      "start_ms": 818470,
+      "text": "然后在收这一端的话"
+    },
+    {
+      "end_ms": 822530,
+      "sid": 351,
+      "source_segment_index": 350,
+      "start_ms": 819950,
+      "text": "它也不单单是通过银行转账进来啊"
+    },
+    {
+      "end_ms": 824990,
+      "sid": 352,
+      "source_segment_index": 351,
+      "start_ms": 822530,
+      "text": "他有可能是通过收单的方式啊"
+    },
+    {
+      "end_ms": 828730,
+      "sid": 353,
+      "source_segment_index": 352,
+      "start_ms": 824990,
+      "text": "就是呃让呃这个他的客户啊"
+    },
+    {
+      "end_ms": 831810,
+      "sid": 354,
+      "source_segment_index": 353,
+      "start_ms": 828730,
+      "text": "通过一个支付的网关啊来去做一个支付"
+    },
+    {
+      "end_ms": 835600,
+      "sid": 355,
+      "source_segment_index": 354,
+      "start_ms": 831810,
+      "text": "所以你需要把这些端到端所有的产品都去建好"
+    },
+    {
+      "end_ms": 838960,
+      "sid": 356,
+      "source_segment_index": 355,
+      "start_ms": 835600,
+      "text": "那当时这个来说在我们的很多投资人来说"
+    },
+    {
+      "end_ms": 841000,
+      "sid": 357,
+      "source_segment_index": 356,
+      "start_ms": 838960,
+      "text": "是觉得是非常crazy的啊"
+    },
+    {
+      "end_ms": 844610,
+      "sid": 358,
+      "source_segment_index": 357,
+      "start_ms": 841000,
+      "text": "因为他们就觉得说呃就是你要专注"
+    },
+    {
+      "end_ms": 846550,
+      "sid": 359,
+      "source_segment_index": 358,
+      "start_ms": 844610,
+      "text": "不可能同时做那么多产品"
+    },
+    {
+      "end_ms": 850510,
+      "sid": 360,
+      "source_segment_index": 359,
+      "start_ms": 846550,
+      "text": "那我我觉得我们就是呃特点就是说比较勤奋"
+    },
+    {
+      "end_ms": 852600,
+      "sid": 361,
+      "source_segment_index": 360,
+      "start_ms": 850510,
+      "text": "然后执行力很强"
+    },
+    {
+      "end_ms": 855660,
+      "sid": 362,
+      "source_segment_index": 361,
+      "start_ms": 852600,
+      "text": "然后这些产品其实我们后面啊全部都做出来"
+    },
+    {
+      "end_ms": 858580,
+      "sid": 363,
+      "source_segment_index": 362,
+      "start_ms": 855660,
+      "text": "所以这么一个呃全球银行的愿景很重要"
+    },
+    {
+      "end_ms": 864540,
+      "sid": 364,
+      "source_segment_index": 363,
+      "start_ms": 858580,
+      "text": "使得说你真正能够站在同一个起点和赛道上"
+    },
+    {
+      "end_ms": 866540,
+      "sid": 365,
+      "source_segment_index": 364,
+      "start_ms": 864540,
+      "text": "去跟那些传统的银行竞争"
+    },
+    {
+      "end_ms": 868420,
+      "sid": 366,
+      "source_segment_index": 365,
+      "start_ms": 866540,
+      "text": "否则你的产品是不全的"
+    },
+    {
+      "end_ms": 870260,
+      "sid": 367,
+      "source_segment_index": 366,
+      "start_ms": 868420,
+      "text": "如果你现在看我们的产品的话"
+    },
+    {
+      "end_ms": 872220,
+      "sid": 368,
+      "source_segment_index": 367,
+      "start_ms": 870260,
+      "text": "所有交易银行类的产品"
+    },
+    {
+      "end_ms": 873910,
+      "sid": 369,
+      "source_segment_index": 368,
+      "start_ms": 872220,
+      "text": "我们本质上都有呃"
+    },
+    {
+      "end_ms": 876490,
+      "sid": 370,
+      "source_segment_index": 369,
+      "start_ms": 873910,
+      "text": "你从银行的账户呃"
+    },
+    {
+      "end_ms": 879490,
+      "sid": 371,
+      "source_segment_index": 370,
+      "start_ms": 876490,
+      "text": "到这个呃资金的转移"
+    },
+    {
+      "end_ms": 882220,
+      "sid": 372,
+      "source_segment_index": 371,
+      "start_ms": 879490,
+      "text": "外汇付款啊"
+    },
+    {
+      "end_ms": 883500,
+      "sid": 373,
+      "source_segment_index": 372,
+      "start_ms": 882220,
+      "text": "这个卡"
+    },
+    {
+      "end_ms": 887300,
+      "sid": 374,
+      "source_segment_index": 373,
+      "start_ms": 883500,
+      "text": "然后收单高收益账户呃"
+    },
+    {
+      "end_ms": 889920,
+      "sid": 375,
+      "source_segment_index": 374,
+      "start_ms": 887300,
+      "text": "然后信用类的产品这都有"
+    },
+    {
+      "end_ms": 892620,
+      "sid": 376,
+      "source_segment_index": 375,
+      "start_ms": 889920,
+      "text": "所以你基本上就是说在云的架构上面"
+    },
+    {
+      "end_ms": 895560,
+      "sid": 377,
+      "source_segment_index": 376,
+      "start_ms": 892620,
+      "text": "搭建了一整套新的一个全球银行"
+    },
+    {
+      "end_ms": 897960,
+      "sid": 378,
+      "source_segment_index": 377,
+      "start_ms": 895560,
+      "text": "那么这个过程其实非常长"
+    },
+    {
+      "end_ms": 899360,
+      "sid": 379,
+      "source_segment_index": 378,
+      "start_ms": 897960,
+      "text": "就是你如果去看的话"
+    },
+    {
+      "end_ms": 901780,
+      "sid": 380,
+      "source_segment_index": 379,
+      "start_ms": 899360,
+      "text": "我觉得可能我们到了嗯"
+    },
+    {
+      "end_ms": 906160,
+      "sid": 381,
+      "source_segment_index": 380,
+      "start_ms": 901780,
+      "text": "2021年才在全球银行这个赛道上"
+    },
+    {
+      "end_ms": 909469,
+      "sid": 382,
+      "source_segment_index": 381,
+      "start_ms": 906160,
+      "text": "我觉得呃我们算是有part a market fit啊"
+    },
+    {
+      "end_ms": 910909,
+      "sid": 383,
+      "source_segment_index": 382,
+      "start_ms": 909469,
+      "text": "之前的话就一八到21年"
+    },
+    {
+      "end_ms": 914329,
+      "sid": 384,
+      "source_segment_index": 383,
+      "start_ms": 910909,
+      "text": "我们其实只能做很多就是呃付款类的事情"
+    },
+    {
+      "end_ms": 916549,
+      "sid": 385,
+      "source_segment_index": 384,
+      "start_ms": 914329,
+      "text": "那那个事情我们后来看到就是呃"
+    },
+    {
+      "end_ms": 918260,
+      "sid": 386,
+      "source_segment_index": 385,
+      "start_ms": 916549,
+      "text": "天花板是有限的"
+    },
+    {
+      "end_ms": 922390,
+      "sid": 387,
+      "source_segment_index": 386,
+      "start_ms": 918260,
+      "text": "就是因为你能触达到客户的种类被取消了"
+    },
+    {
+      "end_ms": 926950,
+      "sid": 388,
+      "source_segment_index": 387,
+      "start_ms": 922390,
+      "text": "所以这个听起来和一些创业的时候所讲的理论"
+    },
+    {
+      "end_ms": 928710,
+      "sid": 389,
+      "source_segment_index": 388,
+      "start_ms": 926950,
+      "text": "有一点点不一样"
+    },
+    {
+      "end_ms": 930250,
+      "sid": 390,
+      "source_segment_index": 389,
+      "start_ms": 928710,
+      "text": "因为之前大家会说啊"
+    },
+    {
+      "end_ms": 935170,
+      "sid": 391,
+      "source_segment_index": 390,
+      "start_ms": 930250,
+      "text": "创业聊先在一个非常垂直的一个地方把它做深"
+    },
+    {
+      "end_ms": 936510,
+      "sid": 392,
+      "source_segment_index": 391,
+      "start_ms": 935170,
+      "text": "然后再去扩张"
+    },
+    {
+      "end_ms": 937750,
+      "sid": 393,
+      "source_segment_index": 392,
+      "start_ms": 936510,
+      "text": "但是咱们一开始"
+    },
+    {
+      "end_ms": 941350,
+      "sid": 394,
+      "source_segment_index": 393,
+      "start_ms": 937750,
+      "text": "其实就是这个战略是全线要铺开的"
+    },
+    {
+      "end_ms": 944520,
+      "sid": 395,
+      "source_segment_index": 394,
+      "start_ms": 941350,
+      "text": "这是呃我觉得对公司的挑战也更大"
+    },
+    {
+      "end_ms": 949880,
+      "sid": 396,
+      "source_segment_index": 395,
+      "start_ms": 944520,
+      "text": "我觉得就是你到底是做一个很垂直的呃功能"
+    },
+    {
+      "end_ms": 954360,
+      "sid": 397,
+      "source_segment_index": 396,
+      "start_ms": 949880,
+      "text": "还是说你要做一个呃更权限的一个功能呃"
+    },
+    {
+      "end_ms": 955560,
+      "sid": 398,
+      "source_segment_index": 397,
+      "start_ms": 954360,
+      "text": "他的第一性原理"
+    },
+    {
+      "end_ms": 957780,
+      "sid": 399,
+      "source_segment_index": 398,
+      "start_ms": 955560,
+      "text": "是取决于你能不能满足客户的需求"
+    },
+    {
+      "end_ms": 961100,
+      "sid": 400,
+      "source_segment_index": 399,
+      "start_ms": 957780,
+      "text": "就是呃在我们铺权限产品的时候"
+    },
+    {
+      "end_ms": 964089,
+      "sid": 401,
+      "source_segment_index": 400,
+      "start_ms": 961100,
+      "text": "我们依然是说呃在每一条路径上"
+    },
+    {
+      "end_ms": 966630,
+      "sid": 402,
+      "source_segment_index": 401,
+      "start_ms": 964089,
+      "text": "我们都是希望把功能尽可能砍砍砍砍砍"
+    },
+    {
+      "end_ms": 970150,
+      "sid": 403,
+      "source_segment_index": 402,
+      "start_ms": 966630,
+      "text": "砍到一个呃最小可用的一个状态啊"
+    },
+    {
+      "end_ms": 971650,
+      "sid": 404,
+      "source_segment_index": 403,
+      "start_ms": 970150,
+      "text": "这个我觉得在任何时候"
+    },
+    {
+      "end_ms": 973680,
+      "sid": 405,
+      "source_segment_index": 404,
+      "start_ms": 971650,
+      "text": "对于创业公司都是一模一样"
+    },
+    {
+      "end_ms": 975060,
+      "sid": 406,
+      "source_segment_index": 405,
+      "start_ms": 973680,
+      "text": "但是你会发现说"
+    },
+    {
+      "end_ms": 979150,
+      "sid": 407,
+      "source_segment_index": 406,
+      "start_ms": 975060,
+      "text": "当你砍掉有一些主线的能力的时候"
+    },
+    {
+      "end_ms": 980650,
+      "sid": 408,
+      "source_segment_index": 407,
+      "start_ms": 979150,
+      "text": "你的客户没法用你的产品"
+    },
+    {
+      "end_ms": 983650,
+      "sid": 409,
+      "source_segment_index": 408,
+      "start_ms": 980650,
+      "text": "嗯啊那你就不能去做这么一个妥协"
+    },
+    {
+      "end_ms": 987930,
+      "sid": 410,
+      "source_segment_index": 409,
+      "start_ms": 983650,
+      "text": "嗯你最后的出发点还是呃客户的需求呃"
+    },
+    {
+      "end_ms": 990050,
+      "sid": 411,
+      "source_segment_index": 410,
+      "start_ms": 987930,
+      "text": "以及说这个客户需求对应的"
+    },
+    {
+      "end_ms": 992570,
+      "sid": 412,
+      "source_segment_index": 411,
+      "start_ms": 990050,
+      "text": "你的这个未来可能的营收的规模对"
+    },
+    {
+      "end_ms": 995520,
+      "sid": 413,
+      "source_segment_index": 412,
+      "start_ms": 992570,
+      "text": "所以刚才说这个一个节点是18年嗯"
+    },
+    {
+      "end_ms": 997320,
+      "sid": 414,
+      "source_segment_index": 413,
+      "start_ms": 995520,
+      "text": "嗯然后另外一个节点是21年"
+    },
+    {
+      "end_ms": 1000040,
+      "sid": 415,
+      "source_segment_index": 414,
+      "start_ms": 997320,
+      "text": "然后18年的时候咱们是这个全球网络铺好了"
+    },
+    {
+      "end_ms": 1000300,
+      "sid": 416,
+      "source_segment_index": 415,
+      "start_ms": 1000040,
+      "text": "对"
+    },
+    {
+      "end_ms": 1002390,
+      "sid": 417,
+      "source_segment_index": 416,
+      "start_ms": 1000300,
+      "text": "开始开始做很多客户"
+    },
+    {
+      "end_ms": 1003610,
+      "sid": 418,
+      "source_segment_index": 417,
+      "start_ms": 1002390,
+      "text": "我们当时有很多呃"
+    },
+    {
+      "end_ms": 1005990,
+      "sid": 419,
+      "source_segment_index": 418,
+      "start_ms": 1003610,
+      "text": "比如说呃呃教育平台"
+    },
+    {
+      "end_ms": 1009470,
+      "sid": 420,
+      "source_segment_index": 419,
+      "start_ms": 1005990,
+      "text": "然后他们需要付全球的这个在线的老"
+    },
+    {
+      "end_ms": 1011080,
+      "sid": 421,
+      "source_segment_index": 420,
+      "start_ms": 1009470,
+      "text": "师的工资呃"
+    },
+    {
+      "end_ms": 1014160,
+      "sid": 422,
+      "source_segment_index": 421,
+      "start_ms": 1011080,
+      "text": "然后有一些呃当时很多的共享经济"
+    },
+    {
+      "end_ms": 1015720,
+      "sid": 423,
+      "source_segment_index": 422,
+      "start_ms": 1014160,
+      "text": "然后他们要付这个"
+    },
+    {
+      "end_ms": 1019080,
+      "sid": 424,
+      "source_segment_index": 423,
+      "start_ms": 1015720,
+      "text": "比如说嗯这个平台上的一些房东啊等等"
+    },
+    {
+      "end_ms": 1022280,
+      "sid": 425,
+      "source_segment_index": 424,
+      "start_ms": 1019080,
+      "text": "所以我们做了很多呃这样类型的客户"
+    },
+    {
+      "end_ms": 1024730,
+      "sid": 426,
+      "source_segment_index": 425,
+      "start_ms": 1022280,
+      "text": "还有比如说呃一些留学教育"
+    },
+    {
+      "end_ms": 1027290,
+      "sid": 427,
+      "source_segment_index": 426,
+      "start_ms": 1024730,
+      "text": "然后这个呃一些学生"
+    },
+    {
+      "end_ms": 1031150,
+      "sid": 428,
+      "source_segment_index": 427,
+      "start_ms": 1027290,
+      "text": "然后他们需要去付这个海外的学费等等"
+    },
+    {
+      "end_ms": 1034330,
+      "sid": 429,
+      "source_segment_index": 428,
+      "start_ms": 1031150,
+      "text": "所以这样的一个资金转移网络"
+    },
+    {
+      "end_ms": 1036919,
+      "sid": 430,
+      "source_segment_index": 429,
+      "start_ms": 1034330,
+      "text": "是我们在对18年后面的"
+    },
+    {
+      "end_ms": 1039899,
+      "sid": 431,
+      "source_segment_index": 430,
+      "start_ms": 1036919,
+      "text": "可能两年时间吧啊主要的一个产品平台"
+    },
+    {
+      "end_ms": 1043019,
+      "sid": 432,
+      "source_segment_index": 431,
+      "start_ms": 1039899,
+      "text": "然后到21年的时候就成了一个这个线上银行"
+    },
+    {
+      "end_ms": 1044670,
+      "sid": 433,
+      "source_segment_index": 432,
+      "start_ms": 1043019,
+      "text": "就更全面了"
+    },
+    {
+      "end_ms": 1045430,
+      "sid": 434,
+      "source_segment_index": 433,
+      "start_ms": 1044670,
+      "text": "是的呃"
+    },
+    {
+      "end_ms": 1047590,
+      "sid": 435,
+      "source_segment_index": 434,
+      "start_ms": 1045430,
+      "text": "然后再往后呢还有关键的阶段吗"
+    },
+    {
+      "end_ms": 1049270,
+      "sid": 436,
+      "source_segment_index": 435,
+      "start_ms": 1047590,
+      "text": "呃其实再往后的话"
+    },
+    {
+      "end_ms": 1052650,
+      "sid": 437,
+      "source_segment_index": 436,
+      "start_ms": 1049270,
+      "text": "我觉得嗯到了AI之前"
+    },
+    {
+      "end_ms": 1056870,
+      "sid": 438,
+      "source_segment_index": 437,
+      "start_ms": 1052650,
+      "text": "其实我们没有那么觉得很兴奋的产品机会"
+    },
+    {
+      "end_ms": 1059010,
+      "sid": 439,
+      "source_segment_index": 438,
+      "start_ms": 1056870,
+      "text": "当然全球银行可以做的很深了"
+    },
+    {
+      "end_ms": 1062920,
+      "sid": 440,
+      "source_segment_index": 439,
+      "start_ms": 1059010,
+      "text": "然后我们后面就逐渐把资本类的产品"
+    },
+    {
+      "end_ms": 1063720,
+      "sid": 441,
+      "source_segment_index": 440,
+      "start_ms": 1062920,
+      "text": "去给他补足"
+    },
+    {
+      "end_ms": 1066810,
+      "sid": 442,
+      "source_segment_index": 441,
+      "start_ms": 1063720,
+      "text": "因为银行还有一个很传统的呃能力"
+    },
+    {
+      "end_ms": 1067650,
+      "sid": 443,
+      "source_segment_index": 442,
+      "start_ms": 1066810,
+      "text": "就是资本类产品"
+    },
+    {
+      "end_ms": 1069050,
+      "sid": 444,
+      "source_segment_index": 443,
+      "start_ms": 1067650,
+      "text": "我刚刚讲到高收益的账户"
+    },
+    {
+      "end_ms": 1072100,
+      "sid": 445,
+      "source_segment_index": 444,
+      "start_ms": 1070130,
+      "text": "客户的钱呃闲置"
+    },
+    {
+      "end_ms": 1074200,
+      "sid": 446,
+      "source_segment_index": 445,
+      "start_ms": 1072100,
+      "text": "你怎么能够给他产生收益对吧"
+    },
+    {
+      "end_ms": 1078670,
+      "sid": 447,
+      "source_segment_index": 446,
+      "start_ms": 1074200,
+      "text": "但是呃同时又是一个呃非常非常极低风险啊"
+    },
+    {
+      "end_ms": 1080950,
+      "sid": 448,
+      "source_segment_index": 447,
+      "start_ms": 1078670,
+      "text": "很高评级的这么一个产品"
+    },
+    {
+      "end_ms": 1085350,
+      "sid": 449,
+      "source_segment_index": 448,
+      "start_ms": 1080950,
+      "text": "然后你怎么能够满足企业的流动资金的需求啊"
+    },
+    {
+      "end_ms": 1088010,
+      "sid": 450,
+      "source_segment_index": 449,
+      "start_ms": 1085350,
+      "text": "通过你给他的这个信用等等"
+    },
+    {
+      "end_ms": 1090050,
+      "sid": 451,
+      "source_segment_index": 450,
+      "start_ms": 1088010,
+      "text": "就是把这些产品去补齐"
+    },
+    {
+      "end_ms": 1092370,
+      "sid": 452,
+      "source_segment_index": 451,
+      "start_ms": 1090050,
+      "text": "就当咱们说我们是全球银行的时候"
+    },
+    {
+      "end_ms": 1095330,
+      "sid": 453,
+      "source_segment_index": 452,
+      "start_ms": 1092370,
+      "text": "其实我们面对的竞争其实就不是别的全球银行"
+    },
+    {
+      "end_ms": 1098180,
+      "sid": 454,
+      "source_segment_index": 453,
+      "start_ms": 1095330,
+      "text": "而可能就是一些真的银行对啊"
+    },
+    {
+      "end_ms": 1099040,
+      "sid": 455,
+      "source_segment_index": 454,
+      "start_ms": 1098180,
+      "text": "然后在那个时候"
+    },
+    {
+      "end_ms": 1102240,
+      "sid": 456,
+      "source_segment_index": 455,
+      "start_ms": 1099040,
+      "text": "比如说最去说服我们当时的客户用咱们"
+    },
+    {
+      "end_ms": 1105240,
+      "sid": 457,
+      "source_segment_index": 456,
+      "start_ms": 1102240,
+      "text": "而不是用其他这个古典银行的"
+    },
+    {
+      "end_ms": 1106940,
+      "sid": 458,
+      "source_segment_index": 457,
+      "start_ms": 1105240,
+      "text": "一些主要的卖点是什么"
+    },
+    {
+      "end_ms": 1107520,
+      "sid": 459,
+      "source_segment_index": 458,
+      "start_ms": 1106940,
+      "text": "两点"
+    },
+    {
+      "end_ms": 1113470,
+      "sid": 460,
+      "source_segment_index": 459,
+      "start_ms": 1107520,
+      "text": "第一是说嗯从覆盖的就是能力的规模上来说呃"
+    },
+    {
+      "end_ms": 1116870,
+      "sid": 461,
+      "source_segment_index": 460,
+      "start_ms": 1113470,
+      "text": "应该现在全球没有一家银行的整个网络覆盖"
+    },
+    {
+      "end_ms": 1119240,
+      "sid": 462,
+      "source_segment_index": 461,
+      "start_ms": 1116870,
+      "text": "能够做到像我们这样啊"
+    },
+    {
+      "end_ms": 1124560,
+      "sid": 463,
+      "source_segment_index": 462,
+      "start_ms": 1119240,
+      "text": "因为它是一个呃纯靠自己去建自己网点"
+    },
+    {
+      "end_ms": 1126620,
+      "sid": 464,
+      "source_segment_index": 463,
+      "start_ms": 1124560,
+      "text": "然后去铺网络的方式"
+    },
+    {
+      "end_ms": 1128520,
+      "sid": 465,
+      "source_segment_index": 464,
+      "start_ms": 1126620,
+      "text": "所以成本是非常高的"
+    },
+    {
+      "end_ms": 1131900,
+      "sid": 466,
+      "source_segment_index": 465,
+      "start_ms": 1128520,
+      "text": "并且就是最后的运行的效率是比较差的"
+    },
+    {
+      "end_ms": 1133690,
+      "sid": 467,
+      "source_segment_index": 466,
+      "start_ms": 1131900,
+      "text": "第二呢就是在使用体验上面"
+    },
+    {
+      "end_ms": 1136970,
+      "sid": 468,
+      "source_segment_index": 467,
+      "start_ms": 1133690,
+      "text": "就无论是说我们的网页端的应用"
+    },
+    {
+      "end_ms": 1139190,
+      "sid": 469,
+      "source_segment_index": 468,
+      "start_ms": 1136970,
+      "text": "或者移动端的应用啊"
+    },
+    {
+      "end_ms": 1141010,
+      "sid": 470,
+      "source_segment_index": 469,
+      "start_ms": 1139190,
+      "text": "再到我们的API"
+    },
+    {
+      "end_ms": 1143690,
+      "sid": 471,
+      "source_segment_index": 470,
+      "start_ms": 1141010,
+      "text": "就是这些是银行完全不具备的"
+    },
+    {
+      "end_ms": 1145890,
+      "sid": 472,
+      "source_segment_index": 471,
+      "start_ms": 1143690,
+      "text": "当很多平台类的客户"
+    },
+    {
+      "end_ms": 1150040,
+      "sid": 473,
+      "source_segment_index": 472,
+      "start_ms": 1145890,
+      "text": "他要嗯比较灵活可控"
+    },
+    {
+      "end_ms": 1152600,
+      "sid": 474,
+      "source_segment_index": 473,
+      "start_ms": 1150040,
+      "text": "并且低成本的支付方式的时候"
+    },
+    {
+      "end_ms": 1153960,
+      "sid": 475,
+      "source_segment_index": 474,
+      "start_ms": 1152600,
+      "text": "他其实没有太多选择"
+    },
+    {
+      "end_ms": 1157200,
+      "sid": 476,
+      "source_segment_index": 475,
+      "start_ms": 1153960,
+      "text": "我解释一下什么叫这个呃灵活和可控啊"
+    },
+    {
+      "end_ms": 1158640,
+      "sid": 477,
+      "source_segment_index": 476,
+      "start_ms": 1157200,
+      "text": "就是呃两个点"
+    },
+    {
+      "end_ms": 1161520,
+      "sid": 478,
+      "source_segment_index": 477,
+      "start_ms": 1158640,
+      "text": "第一个来说是说能够跟他的财务系统"
+    },
+    {
+      "end_ms": 1163120,
+      "sid": 479,
+      "source_segment_index": 478,
+      "start_ms": 1161520,
+      "text": "做一个比较好的集成"
+    },
+    {
+      "end_ms": 1165780,
+      "sid": 480,
+      "source_segment_index": 479,
+      "start_ms": 1163120,
+      "text": "比如说当他要付账单的时候呃"
+    },
+    {
+      "end_ms": 1168020,
+      "sid": 481,
+      "source_segment_index": 480,
+      "start_ms": 1165780,
+      "text": "你可能一个企业里面的ERP"
+    },
+    {
+      "end_ms": 1170260,
+      "sid": 482,
+      "source_segment_index": 481,
+      "start_ms": 1168020,
+      "text": "他一个月拉出来的账单有几百份"
+    },
+    {
+      "end_ms": 1173750,
+      "sid": 483,
+      "source_segment_index": 482,
+      "start_ms": 1170260,
+      "text": "你通过银行来付这些账单是很痛苦的啊"
+    },
+    {
+      "end_ms": 1177510,
+      "sid": 484,
+      "source_segment_index": 483,
+      "start_ms": 1173750,
+      "text": "因为你需要一个一个去输入这个账单啊对吧"
+    },
+    {
+      "end_ms": 1179510,
+      "sid": 485,
+      "source_segment_index": 484,
+      "start_ms": 1177510,
+      "text": "然后你要确认金额"
+    },
+    {
+      "end_ms": 1181190,
+      "sid": 486,
+      "source_segment_index": 485,
+      "start_ms": 1179510,
+      "text": "然后再要付款"
+    },
+    {
+      "end_ms": 1184740,
+      "sid": 487,
+      "source_segment_index": 486,
+      "start_ms": 1181190,
+      "text": "我们不需要我们做完跟他的ERP的"
+    },
+    {
+      "end_ms": 1185900,
+      "sid": 488,
+      "source_segment_index": 487,
+      "start_ms": 1184740,
+      "text": "这个对接以后啊"
+    },
+    {
+      "end_ms": 1187620,
+      "sid": 489,
+      "source_segment_index": 488,
+      "start_ms": 1185900,
+      "text": "当然这都是一些标准件呃"
+    },
+    {
+      "end_ms": 1189840,
+      "sid": 490,
+      "source_segment_index": 489,
+      "start_ms": 1187620,
+      "text": "我们做完对接也不是每一个客户去对接"
+    },
+    {
+      "end_ms": 1191870,
+      "sid": 491,
+      "source_segment_index": 490,
+      "start_ms": 1189840,
+      "text": "我们做完这个ERP的对接以后"
+    },
+    {
+      "end_ms": 1194430,
+      "sid": 492,
+      "source_segment_index": 491,
+      "start_ms": 1191870,
+      "text": "我们跟给客户的体验是说"
+    },
+    {
+      "end_ms": 1197050,
+      "sid": 493,
+      "source_segment_index": 492,
+      "start_ms": 1194430,
+      "text": "客户从他的ERP里面导入他的账单"
+    },
+    {
+      "end_ms": 1198290,
+      "sid": 494,
+      "source_segment_index": 493,
+      "start_ms": 1197050,
+      "text": "到我们的系统"
+    },
+    {
+      "end_ms": 1200210,
+      "sid": 495,
+      "source_segment_index": 494,
+      "start_ms": 1198290,
+      "text": "然后选择哪些账单"
+    },
+    {
+      "end_ms": 1201210,
+      "sid": 496,
+      "source_segment_index": 495,
+      "start_ms": 1200210,
+      "text": "他需要付的"
+    },
+    {
+      "end_ms": 1203770,
+      "sid": 497,
+      "source_segment_index": 496,
+      "start_ms": 1201210,
+      "text": "然后一键有钱就出去了"
+    },
+    {
+      "end_ms": 1205610,
+      "sid": 498,
+      "source_segment_index": 497,
+      "start_ms": 1203770,
+      "text": "所以看上去就是这些需求"
+    },
+    {
+      "end_ms": 1207930,
+      "sid": 499,
+      "source_segment_index": 498,
+      "start_ms": 1205610,
+      "text": "其实不是特别需要去发掘的需求"
+    },
+    {
+      "end_ms": 1208760,
+      "sid": 500,
+      "source_segment_index": 499,
+      "start_ms": 1207930,
+      "text": "就在那对"
+    },
+    {
+      "end_ms": 1211880,
+      "sid": 501,
+      "source_segment_index": 500,
+      "start_ms": 1208760,
+      "text": "只是我们用一个什么样的组织去把它给做到"
+    },
+    {
+      "end_ms": 1213800,
+      "sid": 502,
+      "source_segment_index": 501,
+      "start_ms": 1211880,
+      "text": "并且保证执行力对"
+    },
+    {
+      "end_ms": 1215460,
+      "sid": 503,
+      "source_segment_index": 502,
+      "start_ms": 1213800,
+      "text": "因为我觉得对于银行来说"
+    },
+    {
+      "end_ms": 1220230,
+      "sid": 504,
+      "source_segment_index": 503,
+      "start_ms": 1215460,
+      "text": "其实都是真的在五六十年代开始做出来的东西"
+    },
+    {
+      "end_ms": 1223330,
+      "sid": 505,
+      "source_segment_index": 504,
+      "start_ms": 1220230,
+      "text": "它的核心系统可能就是上个世纪80年代"
+    },
+    {
+      "end_ms": 1224230,
+      "sid": 506,
+      "source_segment_index": 505,
+      "start_ms": 1223330,
+      "text": "做出来的东西"
+    },
+    {
+      "end_ms": 1226070,
+      "sid": 507,
+      "source_segment_index": 506,
+      "start_ms": 1224230,
+      "text": "但到了云时代的时候"
+    },
+    {
+      "end_ms": 1228330,
+      "sid": 508,
+      "source_segment_index": 507,
+      "start_ms": 1226070,
+      "text": "其实大家去这个写代码"
+    },
+    {
+      "end_ms": 1230430,
+      "sid": 509,
+      "source_segment_index": 508,
+      "start_ms": 1228330,
+      "text": "是解决问题最高效的方式"
+    },
+    {
+      "end_ms": 1234660,
+      "sid": 510,
+      "source_segment_index": 509,
+      "start_ms": 1230430,
+      "text": "那API就是这个系统之间通过代码沟通呃"
+    },
+    {
+      "end_ms": 1236140,
+      "sid": 511,
+      "source_segment_index": 510,
+      "start_ms": 1234660,
+      "text": "最最高效的一个方式了"
+    },
+    {
+      "end_ms": 1239380,
+      "sid": 512,
+      "source_segment_index": 511,
+      "start_ms": 1236140,
+      "text": "所以我们的产品最开始都是基于AAPI的"
+    },
+    {
+      "end_ms": 1243190,
+      "sid": 513,
+      "source_segment_index": 512,
+      "start_ms": 1239380,
+      "text": "那既然自然就是对于所有这种现代科技的企业"
+    },
+    {
+      "end_ms": 1244920,
+      "sid": 514,
+      "source_segment_index": 513,
+      "start_ms": 1243190,
+      "text": "他用我们的产品是最简单的"
+    },
+    {
+      "end_ms": 1247780,
+      "sid": 515,
+      "source_segment_index": 514,
+      "start_ms": 1244920,
+      "text": "你要保证的是你的API的接口足够的灵活"
+    },
+    {
+      "end_ms": 1250580,
+      "sid": 516,
+      "source_segment_index": 515,
+      "start_ms": 1247780,
+      "text": "你有足够多的这个这个呃参数"
+    },
+    {
+      "end_ms": 1253620,
+      "sid": 517,
+      "source_segment_index": 516,
+      "start_ms": 1250580,
+      "text": "去让你的这个这个呃使用方去做控制"
+    },
+    {
+      "end_ms": 1255460,
+      "sid": 518,
+      "source_segment_index": 517,
+      "start_ms": 1253620,
+      "text": "其实后面的事情都不用管嗯"
+    },
+    {
+      "end_ms": 1258060,
+      "sid": 519,
+      "source_segment_index": 518,
+      "start_ms": 1255460,
+      "text": "呃这个用户他自己会想办法去解决"
+    },
+    {
+      "end_ms": 1261810,
+      "sid": 520,
+      "source_segment_index": 519,
+      "start_ms": 1258060,
+      "text": "我最近看到比如说也有一些新的呃面向"
+    },
+    {
+      "end_ms": 1263370,
+      "sid": 521,
+      "source_segment_index": 520,
+      "start_ms": 1261810,
+      "text": "比如说startup的银行"
+    },
+    {
+      "end_ms": 1265580,
+      "sid": 522,
+      "source_segment_index": 521,
+      "start_ms": 1263370,
+      "text": "比如说mercury这样的银行"
+    },
+    {
+      "end_ms": 1267300,
+      "sid": 523,
+      "source_segment_index": 522,
+      "start_ms": 1265580,
+      "text": "就他们做的事情和你们做的事情"
+    },
+    {
+      "end_ms": 1268900,
+      "sid": 524,
+      "source_segment_index": 523,
+      "start_ms": 1267300,
+      "text": "是不是底层理论有点像"
+    },
+    {
+      "end_ms": 1270480,
+      "sid": 525,
+      "source_segment_index": 524,
+      "start_ms": 1268900,
+      "text": "就做古典银行满足不了"
+    },
+    {
+      "end_ms": 1274210,
+      "sid": 526,
+      "source_segment_index": 525,
+      "start_ms": 1270480,
+      "text": "但是又今天大家大量存在的需求对是的"
+    },
+    {
+      "end_ms": 1278520,
+      "sid": 527,
+      "source_segment_index": 526,
+      "start_ms": 1274210,
+      "text": "然后嗯但当中呢就有一个区别点"
+    },
+    {
+      "end_ms": 1280360,
+      "sid": 528,
+      "source_segment_index": 527,
+      "start_ms": 1278520,
+      "text": "就是mercury这样的银行"
+    },
+    {
+      "end_ms": 1283500,
+      "sid": 529,
+      "source_segment_index": 528,
+      "start_ms": 1280360,
+      "text": "它其实并不是以API为先的"
+    },
+    {
+      "end_ms": 1286220,
+      "sid": 530,
+      "source_segment_index": 529,
+      "start_ms": 1283500,
+      "text": "他服务的主要是非常中小型的客户"
+    },
+    {
+      "end_ms": 1287540,
+      "sid": 531,
+      "source_segment_index": 530,
+      "start_ms": 1286220,
+      "text": "很中小型的客户"
+    },
+    {
+      "end_ms": 1291070,
+      "sid": 532,
+      "source_segment_index": 531,
+      "start_ms": 1287540,
+      "text": "他其实不希望投入任何技术资源呃"
+    },
+    {
+      "end_ms": 1293730,
+      "sid": 533,
+      "source_segment_index": 532,
+      "start_ms": 1291070,
+      "text": "来做太多的财务端的自动化"
+    },
+    {
+      "end_ms": 1295550,
+      "sid": 534,
+      "source_segment_index": 533,
+      "start_ms": 1293730,
+      "text": "但是我我觉得到了AI时代"
+    },
+    {
+      "end_ms": 1297490,
+      "sid": 535,
+      "source_segment_index": 534,
+      "start_ms": 1295550,
+      "text": "这个就有发生变化嗯"
+    },
+    {
+      "end_ms": 1299310,
+      "sid": 536,
+      "source_segment_index": 535,
+      "start_ms": 1297490,
+      "text": "AI时代会发生什么样的变化"
+    },
+    {
+      "end_ms": 1301340,
+      "sid": 537,
+      "source_segment_index": 536,
+      "start_ms": 1299310,
+      "text": "原来只有中大型的公司"
+    },
+    {
+      "end_ms": 1304100,
+      "sid": 538,
+      "source_segment_index": 537,
+      "start_ms": 1301340,
+      "text": "他会对于财务的自动化有需求"
+    },
+    {
+      "end_ms": 1306320,
+      "sid": 539,
+      "source_segment_index": 538,
+      "start_ms": 1304100,
+      "text": "因为这还是一个有一定门槛的东西"
+    },
+    {
+      "end_ms": 1307860,
+      "sid": 540,
+      "source_segment_index": 539,
+      "start_ms": 1306320,
+      "text": "我得搭一个工程团队"
+    },
+    {
+      "end_ms": 1309320,
+      "sid": 541,
+      "source_segment_index": 540,
+      "start_ms": 1307860,
+      "text": "对你需要一个工程团队"
+    },
+    {
+      "end_ms": 1310640,
+      "sid": 542,
+      "source_segment_index": 541,
+      "start_ms": 1309320,
+      "text": "但在AI时代不是了"
+    },
+    {
+      "end_ms": 1313980,
+      "sid": 543,
+      "source_segment_index": 542,
+      "start_ms": 1310640,
+      "text": "原来可能需要一个工程师团队来解决的问题"
+    },
+    {
+      "end_ms": 1318340,
+      "sid": 544,
+      "source_segment_index": 543,
+      "start_ms": 1313980,
+      "text": "现在可能一个呃财务的一个这个呃运营人员"
+    },
+    {
+      "end_ms": 1319920,
+      "sid": 545,
+      "source_segment_index": 544,
+      "start_ms": 1318340,
+      "text": "他就可以足够来帮你解决了"
+    },
+    {
+      "end_ms": 1321260,
+      "sid": 546,
+      "source_segment_index": 545,
+      "start_ms": 1319920,
+      "text": "在这个情况下的话"
+    },
+    {
+      "end_ms": 1323690,
+      "sid": 547,
+      "source_segment_index": 546,
+      "start_ms": 1321260,
+      "text": "很多呃中小的企业"
+    },
+    {
+      "end_ms": 1326190,
+      "sid": 548,
+      "source_segment_index": 547,
+      "start_ms": 1323690,
+      "text": "他的财务自动化也变得普惠了啊"
+    },
+    {
+      "end_ms": 1327730,
+      "sid": 549,
+      "source_segment_index": 548,
+      "start_ms": 1326190,
+      "text": "大家也都可以用嗯"
+    },
+    {
+      "end_ms": 1329330,
+      "sid": 550,
+      "source_segment_index": 549,
+      "start_ms": 1327730,
+      "text": "所以在这个背景之下"
+    },
+    {
+      "end_ms": 1333010,
+      "sid": 551,
+      "source_segment_index": 550,
+      "start_ms": 1329330,
+      "text": "Airwallex最近也发布了一些AI加金融领域的产品嘛"
+    },
+    {
+      "end_ms": 1334820,
+      "sid": 552,
+      "source_segment_index": 551,
+      "start_ms": 1333010,
+      "text": "这个可不可以也请吴恺介绍一下"
+    },
+    {
+      "end_ms": 1337420,
+      "sid": 553,
+      "source_segment_index": 552,
+      "start_ms": 1334820,
+      "text": "对我们有两部分产品呃"
+    },
+    {
+      "end_ms": 1339060,
+      "sid": 554,
+      "source_segment_index": 553,
+      "start_ms": 1337420,
+      "text": "第一部分呢是呃"
+    },
+    {
+      "end_ms": 1343340,
+      "sid": 555,
+      "source_segment_index": 554,
+      "start_ms": 1339060,
+      "text": "我们一个叫K的一个呃AI的助手呃"
+    },
+    {
+      "end_ms": 1347200,
+      "sid": 556,
+      "source_segment_index": 555,
+      "start_ms": 1343340,
+      "text": "原生在我们的网页端的应用里面"
+    },
+    {
+      "end_ms": 1350890,
+      "sid": 557,
+      "source_segment_index": 556,
+      "start_ms": 1347200,
+      "text": "从而说能够帮客户直接去啊"
+    },
+    {
+      "end_ms": 1353250,
+      "sid": 558,
+      "source_segment_index": 557,
+      "start_ms": 1350890,
+      "text": "让他的这个财务的流程啊"
+    },
+    {
+      "end_ms": 1356250,
+      "sid": 559,
+      "source_segment_index": 558,
+      "start_ms": 1353250,
+      "text": "这个通过agent的方式做得更好"
+    },
+    {
+      "end_ms": 1361130,
+      "sid": 560,
+      "source_segment_index": 559,
+      "start_ms": 1356250,
+      "text": "你包括说啊对你的啊财务政策的分析啊"
+    },
+    {
+      "end_ms": 1364510,
+      "sid": 561,
+      "source_segment_index": 560,
+      "start_ms": 1361130,
+      "text": "包括说对你的流动资金的这么一个优化啊"
+    },
+    {
+      "end_ms": 1367540,
+      "sid": 562,
+      "source_segment_index": 561,
+      "start_ms": 1364510,
+      "text": "你什么时候把这个钱最好去放在高收益"
+    },
+    {
+      "end_ms": 1370300,
+      "sid": 563,
+      "source_segment_index": 562,
+      "start_ms": 1367540,
+      "text": "什么时候这个钱你马上要去付这个啊"
+    },
+    {
+      "end_ms": 1371020,
+      "sid": 564,
+      "source_segment_index": 563,
+      "start_ms": 1370300,
+      "text": "哪些账单"
+    },
+    {
+      "end_ms": 1374420,
+      "sid": 565,
+      "source_segment_index": 564,
+      "start_ms": 1371020,
+      "text": "他能帮你去做一个可用资金流的一个最优化"
+    },
+    {
+      "end_ms": 1377880,
+      "sid": 566,
+      "source_segment_index": 565,
+      "start_ms": 1374420,
+      "text": "然后他也可以帮你去做各种各样的这个呃"
+    },
+    {
+      "end_ms": 1378700,
+      "sid": 567,
+      "source_segment_index": 566,
+      "start_ms": 1377880,
+      "text": "费用控制"
+    },
+    {
+      "end_ms": 1381530,
+      "sid": 568,
+      "source_segment_index": 567,
+      "start_ms": 1378700,
+      "text": "以及说对应这个费用控制的呃"
+    },
+    {
+      "end_ms": 1384330,
+      "sid": 569,
+      "source_segment_index": 568,
+      "start_ms": 1381530,
+      "text": "这个财务工作流的搭建等等等等啊"
+    },
+    {
+      "end_ms": 1386450,
+      "sid": 570,
+      "source_segment_index": 569,
+      "start_ms": 1384330,
+      "text": "这是在我们的ca里面能实现的"
+    },
+    {
+      "end_ms": 1388610,
+      "sid": 571,
+      "source_segment_index": 570,
+      "start_ms": 1386450,
+      "text": "当你在遇到呃问题的时候"
+    },
+    {
+      "end_ms": 1391510,
+      "sid": 572,
+      "source_segment_index": 571,
+      "start_ms": 1388610,
+      "text": "比如说哎我这个资金为什么没有到账啊"
+    },
+    {
+      "end_ms": 1394070,
+      "sid": 573,
+      "source_segment_index": 572,
+      "start_ms": 1391510,
+      "text": "或者说为什么这个地方的这个付款"
+    },
+    {
+      "end_ms": 1396240,
+      "sid": 574,
+      "source_segment_index": 573,
+      "start_ms": 1394070,
+      "text": "我这个输入的信息始终报错"
+    },
+    {
+      "end_ms": 1398280,
+      "sid": 575,
+      "source_segment_index": 574,
+      "start_ms": 1396240,
+      "text": "它也可以帮你做这个错误分析"
+    },
+    {
+      "end_ms": 1399420,
+      "sid": 576,
+      "source_segment_index": 575,
+      "start_ms": 1398280,
+      "text": "这是一部分啊"
+    },
+    {
+      "end_ms": 1402310,
+      "sid": 577,
+      "source_segment_index": 576,
+      "start_ms": 1399420,
+      "text": "在我们原生在我们的网页端的应用"
+    },
+    {
+      "end_ms": 1404530,
+      "sid": 578,
+      "source_segment_index": 577,
+      "start_ms": 1402310,
+      "text": "然后另外一部分呢我们叫做agent os"
+    },
+    {
+      "end_ms": 1407550,
+      "sid": 579,
+      "source_segment_index": 578,
+      "start_ms": 1404530,
+      "text": "就是说你如果自己就做了一个你的"
+    },
+    {
+      "end_ms": 1408970,
+      "sid": 580,
+      "source_segment_index": 579,
+      "start_ms": 1407550,
+      "text": "比如说财务运营人员"
+    },
+    {
+      "end_ms": 1413260,
+      "sid": 581,
+      "source_segment_index": 580,
+      "start_ms": 1408970,
+      "text": "他自己写了一个呃小的一个这个程序啊"
+    },
+    {
+      "end_ms": 1416000,
+      "sid": 582,
+      "source_segment_index": 581,
+      "start_ms": 1413260,
+      "text": "然后呃来帮他去做各种自动化的"
+    },
+    {
+      "end_ms": 1419960,
+      "sid": 583,
+      "source_segment_index": 582,
+      "start_ms": 1416000,
+      "text": "那么我们提供了像这个命令行也包含"
+    },
+    {
+      "end_ms": 1422900,
+      "sid": 584,
+      "source_segment_index": 583,
+      "start_ms": 1419960,
+      "text": "当然是我们的基于API的MCP的接口"
+    },
+    {
+      "end_ms": 1426660,
+      "sid": 585,
+      "source_segment_index": 584,
+      "start_ms": 1422900,
+      "text": "让他的代理人直接去调用我们的这个呃"
+    },
+    {
+      "end_ms": 1428260,
+      "sid": 586,
+      "source_segment_index": 585,
+      "start_ms": 1426660,
+      "text": "下面底层的所有的能力"
+    },
+    {
+      "end_ms": 1430840,
+      "sid": 587,
+      "source_segment_index": 586,
+      "start_ms": 1428260,
+      "text": "来实现他的财务的自动化和可控"
+    },
+    {
+      "end_ms": 1433880,
+      "sid": 588,
+      "source_segment_index": 587,
+      "start_ms": 1430840,
+      "text": "OK所以后者是针对更大型的客户呃"
+    },
+    {
+      "end_ms": 1436560,
+      "sid": 589,
+      "source_segment_index": 588,
+      "start_ms": 1433880,
+      "text": "也不一定很多startup可能他也会做我"
+    },
+    {
+      "end_ms": 1439000,
+      "sid": 590,
+      "source_segment_index": 589,
+      "start_ms": 1436560,
+      "text": "我觉得完全就取决于说他的财务人员"
+    },
+    {
+      "end_ms": 1440640,
+      "sid": 591,
+      "source_segment_index": 590,
+      "start_ms": 1439000,
+      "text": "是什么样的财务人员啊"
+    },
+    {
+      "end_ms": 1443120,
+      "sid": 592,
+      "source_segment_index": 591,
+      "start_ms": 1440640,
+      "text": "我觉得这个财务人员如果他是有一些啊"
+    },
+    {
+      "end_ms": 1444180,
+      "sid": 593,
+      "source_segment_index": 592,
+      "start_ms": 1443120,
+      "text": "产品思维的话"
+    },
+    {
+      "end_ms": 1447160,
+      "sid": 594,
+      "source_segment_index": 593,
+      "start_ms": 1444180,
+      "text": "他可能就会想要自己去用这个agent os"
+    },
+    {
+      "end_ms": 1449960,
+      "sid": 595,
+      "source_segment_index": 594,
+      "start_ms": 1447160,
+      "text": "然来去做这样的自动化嗯"
+    },
+    {
+      "end_ms": 1452880,
+      "sid": 596,
+      "source_segment_index": 595,
+      "start_ms": 1449960,
+      "text": "唉所以咱们这个K作为一个agent"
+    },
+    {
+      "end_ms": 1456200,
+      "sid": 597,
+      "source_segment_index": 596,
+      "start_ms": 1452880,
+      "text": "就大家和他交互的界面还是一个对话界面"
+    },
+    {
+      "end_ms": 1457200,
+      "sid": 598,
+      "source_segment_index": 597,
+      "start_ms": 1456200,
+      "text": "对是个对话界面"
+    },
+    {
+      "end_ms": 1459540,
+      "sid": 599,
+      "source_segment_index": 598,
+      "start_ms": 1457200,
+      "text": "一完全一个自然语言的一个对话界面"
+    },
+    {
+      "end_ms": 1462500,
+      "sid": 600,
+      "source_segment_index": 599,
+      "start_ms": 1459540,
+      "text": "嗯现在上线之后大概有多长时间呀"
+    },
+    {
+      "end_ms": 1465300,
+      "sid": 601,
+      "source_segment_index": 600,
+      "start_ms": 1462500,
+      "text": "就你们观察到了一些什么样的用户数据"
+    },
+    {
+      "end_ms": 1466850,
+      "sid": 602,
+      "source_segment_index": 601,
+      "start_ms": 1465300,
+      "text": "或者一些典型场景"
+    },
+    {
+      "end_ms": 1470470,
+      "sid": 603,
+      "source_segment_index": 602,
+      "start_ms": 1466850,
+      "text": "对我们上线差不多一个月左右吧"
+    },
+    {
+      "end_ms": 1475430,
+      "sid": 604,
+      "source_segment_index": 603,
+      "start_ms": 1470470,
+      "text": "目前是呃逐渐开始开放给到所有的客户嗯"
+    },
+    {
+      "end_ms": 1476670,
+      "sid": 605,
+      "source_segment_index": 604,
+      "start_ms": 1475430,
+      "text": "然后目前来看的话"
+    },
+    {
+      "end_ms": 1480580,
+      "sid": 606,
+      "source_segment_index": 605,
+      "start_ms": 1476670,
+      "text": "我们觉得就是整个留存其实是相当不错的"
+    },
+    {
+      "end_ms": 1482460,
+      "sid": 607,
+      "source_segment_index": 606,
+      "start_ms": 1480580,
+      "text": "客户一旦开始用以后"
+    },
+    {
+      "end_ms": 1484679,
+      "sid": 608,
+      "source_segment_index": 607,
+      "start_ms": 1482460,
+      "text": "我们发现它的粘性是很强的"
+    },
+    {
+      "end_ms": 1488339,
+      "sid": 609,
+      "source_segment_index": 608,
+      "start_ms": 1484679,
+      "text": "很难会说他再回到非常以前的方式去"
+    },
+    {
+      "end_ms": 1489439,
+      "sid": 610,
+      "source_segment_index": 609,
+      "start_ms": 1488339,
+      "text": "点点点点点去玩"
+    },
+    {
+      "end_ms": 1491400,
+      "sid": 611,
+      "source_segment_index": 610,
+      "start_ms": 1489439,
+      "text": "就比如说我要创建一个支付"
+    },
+    {
+      "end_ms": 1494100,
+      "sid": 612,
+      "source_segment_index": 611,
+      "start_ms": 1491400,
+      "text": "那么我其实给K叔一个指令"
+    },
+    {
+      "end_ms": 1496280,
+      "sid": 613,
+      "source_segment_index": 612,
+      "start_ms": 1494100,
+      "text": "他就可以去为你创建一个支付了啊"
+    },
+    {
+      "end_ms": 1500660,
+      "sid": 614,
+      "source_segment_index": 613,
+      "start_ms": 1496280,
+      "text": "我要去呃建立一个基于我财务政策的工作流"
+    },
+    {
+      "end_ms": 1502480,
+      "sid": 615,
+      "source_segment_index": 614,
+      "start_ms": 1500660,
+      "text": "我把我的财务政策呃"
+    },
+    {
+      "end_ms": 1503200,
+      "sid": 616,
+      "source_segment_index": 615,
+      "start_ms": 1502480,
+      "text": "报销政策"
+    },
+    {
+      "end_ms": 1505330,
+      "sid": 617,
+      "source_segment_index": 616,
+      "start_ms": 1503200,
+      "text": "审批政策等等上传上去"
+    },
+    {
+      "end_ms": 1507410,
+      "sid": 618,
+      "source_segment_index": 617,
+      "start_ms": 1505330,
+      "text": "其实ca就可以给你生成一个工作流"
+    },
+    {
+      "end_ms": 1507890,
+      "sid": 619,
+      "source_segment_index": 618,
+      "start_ms": 1507410,
+      "text": "让你确认"
+    },
+    {
+      "end_ms": 1510390,
+      "sid": 620,
+      "source_segment_index": 619,
+      "start_ms": 1507890,
+      "text": "所以当它开始使用以后呃"
+    },
+    {
+      "end_ms": 1511610,
+      "sid": 621,
+      "source_segment_index": 620,
+      "start_ms": 1510390,
+      "text": "粘性是很高的"
+    },
+    {
+      "end_ms": 1516609,
+      "sid": 622,
+      "source_segment_index": 621,
+      "start_ms": 1511610,
+      "text": "嗯你会觉得之后会不会从支付宝到所有的银行"
+    },
+    {
+      "end_ms": 1518949,
+      "sid": 623,
+      "source_segment_index": 622,
+      "start_ms": 1516609,
+      "text": "大家都出现这样的AI助手啊"
+    },
+    {
+      "end_ms": 1522860,
+      "sid": 624,
+      "source_segment_index": 623,
+      "start_ms": 1518949,
+      "text": "对于有技术能力的金融机构来说"
+    },
+    {
+      "end_ms": 1524180,
+      "sid": 625,
+      "source_segment_index": 624,
+      "start_ms": 1522860,
+      "text": "基本上是个B选项"
+    },
+    {
+      "end_ms": 1527560,
+      "sid": 626,
+      "source_segment_index": 625,
+      "start_ms": 1524180,
+      "text": "因为它对于用户的体验的提升"
+    },
+    {
+      "end_ms": 1528980,
+      "sid": 627,
+      "source_segment_index": 626,
+      "start_ms": 1527560,
+      "text": "我觉得是非常直接的"
+    },
+    {
+      "end_ms": 1531969,
+      "sid": 628,
+      "source_segment_index": 627,
+      "start_ms": 1528980,
+      "text": "对确实因为银行app每次找一个功能"
+    },
+    {
+      "end_ms": 1535909,
+      "sid": 629,
+      "source_segment_index": 628,
+      "start_ms": 1531969,
+      "text": "就是因为它功能可能有几百个甚至上千个对吧"
+    },
+    {
+      "end_ms": 1537009,
+      "sid": 630,
+      "source_segment_index": 629,
+      "start_ms": 1535909,
+      "text": "而且你根本不知道在哪"
+    },
+    {
+      "end_ms": 1538289,
+      "sid": 631,
+      "source_segment_index": 630,
+      "start_ms": 1537009,
+      "text": "你如果用过手机网银"
+    },
+    {
+      "end_ms": 1539240,
+      "sid": 632,
+      "source_segment_index": 631,
+      "start_ms": 1538289,
+      "text": "你就对"
+    },
+    {
+      "end_ms": 1540480,
+      "sid": 633,
+      "source_segment_index": 632,
+      "start_ms": 1539240,
+      "text": "而且甚至有时候你都不知道"
+    },
+    {
+      "end_ms": 1542200,
+      "sid": 634,
+      "source_segment_index": 633,
+      "start_ms": 1540480,
+      "text": "那个功能叫什么名字啊"
+    },
+    {
+      "end_ms": 1544900,
+      "sid": 635,
+      "source_segment_index": 634,
+      "start_ms": 1542200,
+      "text": "所以搜那个功能的名字也不一定搜得出来"
+    },
+    {
+      "end_ms": 1548950,
+      "sid": 636,
+      "source_segment_index": 635,
+      "start_ms": 1544900,
+      "text": "所以我觉得确实会比较自然就有这样的能力呃"
+    },
+    {
+      "end_ms": 1549710,
+      "sid": 637,
+      "source_segment_index": 636,
+      "start_ms": 1548950,
+      "text": "但在你看来"
+    },
+    {
+      "end_ms": 1550870,
+      "sid": 638,
+      "source_segment_index": 637,
+      "start_ms": 1549710,
+      "text": "比如说拥有这样的能力"
+    },
+    {
+      "end_ms": 1552910,
+      "sid": 639,
+      "source_segment_index": 638,
+      "start_ms": 1550870,
+      "text": "对于air ox来说意味着什么呢"
+    },
+    {
+      "end_ms": 1556570,
+      "sid": 640,
+      "source_segment_index": 639,
+      "start_ms": 1552910,
+      "text": "这个其实还是是交互界面的一个变化而已"
+    },
+    {
+      "end_ms": 1558590,
+      "sid": 641,
+      "source_segment_index": 640,
+      "start_ms": 1556570,
+      "text": "对但这个交互界面的变化"
+    },
+    {
+      "end_ms": 1561420,
+      "sid": 642,
+      "source_segment_index": 641,
+      "start_ms": 1558590,
+      "text": "其实背后产生了很多新的能力"
+    },
+    {
+      "end_ms": 1564840,
+      "sid": 643,
+      "source_segment_index": 642,
+      "start_ms": 1561420,
+      "text": "所有全球银行的核心的能力我们其实都有了"
+    },
+    {
+      "end_ms": 1568940,
+      "sid": 644,
+      "source_segment_index": 643,
+      "start_ms": 1564840,
+      "text": "但是在这个上层呢有很多原来软件类的逻辑"
+    },
+    {
+      "end_ms": 1570820,
+      "sid": 645,
+      "source_segment_index": 644,
+      "start_ms": 1568940,
+      "text": "其实你是需要去做的嗯"
+    },
+    {
+      "end_ms": 1574250,
+      "sid": 646,
+      "source_segment_index": 645,
+      "start_ms": 1570820,
+      "text": "呃比如说资金的这个对账呃"
+    },
+    {
+      "end_ms": 1575910,
+      "sid": 647,
+      "source_segment_index": 646,
+      "start_ms": 1574250,
+      "text": "客户的收入的确认"
+    },
+    {
+      "end_ms": 1578150,
+      "sid": 648,
+      "source_segment_index": 647,
+      "start_ms": 1575910,
+      "text": "这些东西我们原来需要一个个做"
+    },
+    {
+      "end_ms": 1580550,
+      "sid": 649,
+      "source_segment_index": 648,
+      "start_ms": 1578150,
+      "text": "而且可能很耗时间"
+    },
+    {
+      "end_ms": 1582430,
+      "sid": 650,
+      "source_segment_index": 649,
+      "start_ms": 1580550,
+      "text": "但是现在对于客户来说"
+    },
+    {
+      "end_ms": 1584050,
+      "sid": 651,
+      "source_segment_index": 650,
+      "start_ms": 1582430,
+      "text": "他可能不关心过程了"
+    },
+    {
+      "end_ms": 1585170,
+      "sid": 652,
+      "source_segment_index": 651,
+      "start_ms": 1584050,
+      "text": "他只需要结果"
+    },
+    {
+      "end_ms": 1587710,
+      "sid": 653,
+      "source_segment_index": 652,
+      "start_ms": 1585170,
+      "text": "所以当agent发展到现在"
+    },
+    {
+      "end_ms": 1588990,
+      "sid": 654,
+      "source_segment_index": 653,
+      "start_ms": 1587710,
+      "text": "我们原来没做的软件"
+    },
+    {
+      "end_ms": 1590670,
+      "sid": 655,
+      "source_segment_index": 654,
+      "start_ms": 1588990,
+      "text": "你发现不需要做了呃"
+    },
+    {
+      "end_ms": 1592930,
+      "sid": 656,
+      "source_segment_index": 655,
+      "start_ms": 1590670,
+      "text": "因为原来软件呢还是说呃"
+    },
+    {
+      "end_ms": 1595560,
+      "sid": 657,
+      "source_segment_index": 656,
+      "start_ms": 1592930,
+      "text": "代替源去实现一些功能化"
+    },
+    {
+      "end_ms": 1598080,
+      "sid": 658,
+      "source_segment_index": 657,
+      "start_ms": 1595560,
+      "text": "当AI在某些专业领域"
+    },
+    {
+      "end_ms": 1601310,
+      "sid": 659,
+      "source_segment_index": 658,
+      "start_ms": 1598080,
+      "text": "他的智能越来越接近人的时候"
+    },
+    {
+      "end_ms": 1603370,
+      "sid": 660,
+      "source_segment_index": 659,
+      "start_ms": 1601310,
+      "text": "你没必要去给他绕路"
+    },
+    {
+      "end_ms": 1605790,
+      "sid": 661,
+      "source_segment_index": 660,
+      "start_ms": 1603370,
+      "text": "去说再给他一个软件去用agent"
+    },
+    {
+      "end_ms": 1607030,
+      "sid": 662,
+      "source_segment_index": 661,
+      "start_ms": 1605790,
+      "text": "它不需要用软件"
+    },
+    {
+      "end_ms": 1610930,
+      "sid": 663,
+      "source_segment_index": 662,
+      "start_ms": 1607030,
+      "text": "当你让agent能理解一个做事情逻辑的时候"
+    },
+    {
+      "end_ms": 1612260,
+      "sid": 664,
+      "source_segment_index": 663,
+      "start_ms": 1610930,
+      "text": "他自己就能做了"
+    },
+    {
+      "end_ms": 1614480,
+      "sid": 665,
+      "source_segment_index": 664,
+      "start_ms": 1612260,
+      "text": "所以省掉我们很多"
+    },
+    {
+      "end_ms": 1617930,
+      "sid": 666,
+      "source_segment_index": 665,
+      "start_ms": 1614480,
+      "text": "原来去做软件的这么一个呃功夫"
+    },
+    {
+      "end_ms": 1621510,
+      "sid": 667,
+      "source_segment_index": 666,
+      "start_ms": 1617930,
+      "text": "我相信也不单是我们大家都看到同样的事情"
+    },
+    {
+      "end_ms": 1624690,
+      "sid": 668,
+      "source_segment_index": 667,
+      "start_ms": 1621510,
+      "text": "所以原来可能有十个不同的财务软件"
+    },
+    {
+      "end_ms": 1626230,
+      "sid": 669,
+      "source_segment_index": 668,
+      "start_ms": 1624690,
+      "text": "有做费控的啊"
+    },
+    {
+      "end_ms": 1627820,
+      "sid": 670,
+      "source_segment_index": 669,
+      "start_ms": 1626230,
+      "text": "有做会计的啊"
+    },
+    {
+      "end_ms": 1631420,
+      "sid": 671,
+      "source_segment_index": 670,
+      "start_ms": 1627820,
+      "text": "有做这个额收入确认对账的啊"
+    },
+    {
+      "end_ms": 1633420,
+      "sid": 672,
+      "source_segment_index": 671,
+      "start_ms": 1631420,
+      "text": "然后有做计费的等等等等"
+    },
+    {
+      "end_ms": 1634370,
+      "sid": 673,
+      "source_segment_index": 672,
+      "start_ms": 1633420,
+      "text": "非常多"
+    },
+    {
+      "end_ms": 1636650,
+      "sid": 674,
+      "source_segment_index": 673,
+      "start_ms": 1634370,
+      "text": "其实未来可能这些软件"
+    },
+    {
+      "end_ms": 1640230,
+      "sid": 675,
+      "source_segment_index": 674,
+      "start_ms": 1636650,
+      "text": "它都被一个大的入口所替代"
+    },
+    {
+      "end_ms": 1642880,
+      "sid": 676,
+      "source_segment_index": 675,
+      "start_ms": 1640230,
+      "text": "这入口背后对应了很多agent"
+    },
+    {
+      "end_ms": 1646460,
+      "sid": 677,
+      "source_segment_index": 676,
+      "start_ms": 1642880,
+      "text": "他能实现刚刚讲的所有的这些软件的能力"
+    },
+    {
+      "end_ms": 1649380,
+      "sid": 678,
+      "source_segment_index": 677,
+      "start_ms": 1646460,
+      "text": "因为他已经有知道说这些软件的逻辑"
+    },
+    {
+      "end_ms": 1650620,
+      "sid": 679,
+      "source_segment_index": 678,
+      "start_ms": 1649380,
+      "text": "对于用户来说"
+    },
+    {
+      "end_ms": 1652860,
+      "sid": 680,
+      "source_segment_index": 679,
+      "start_ms": 1650620,
+      "text": "他关心的说他要的是一个结果"
+    },
+    {
+      "end_ms": 1656520,
+      "sid": 681,
+      "source_segment_index": 680,
+      "start_ms": 1652860,
+      "text": "所以我们会发现说你如果再往后面看5年"
+    },
+    {
+      "end_ms": 1660730,
+      "sid": 682,
+      "source_segment_index": 681,
+      "start_ms": 1656520,
+      "text": "可能这十个原来独立的赛道会合并成一个"
+    },
+    {
+      "end_ms": 1662910,
+      "sid": 683,
+      "source_segment_index": 682,
+      "start_ms": 1660730,
+      "text": "原来是五个财务人员"
+    },
+    {
+      "end_ms": 1664570,
+      "sid": 684,
+      "source_segment_index": 683,
+      "start_ms": 1662910,
+      "text": "他用十个不同的软件"
+    },
+    {
+      "end_ms": 1667020,
+      "sid": 685,
+      "source_segment_index": 684,
+      "start_ms": 1664570,
+      "text": "未来可能变成三个财务人员"
+    },
+    {
+      "end_ms": 1669140,
+      "sid": 686,
+      "source_segment_index": 685,
+      "start_ms": 1667020,
+      "text": "他用一个agent系统嗯"
+    },
+    {
+      "end_ms": 1671120,
+      "sid": 687,
+      "source_segment_index": 686,
+      "start_ms": 1669140,
+      "text": "来实现这十个软件的功能"
+    },
+    {
+      "end_ms": 1674460,
+      "sid": 688,
+      "source_segment_index": 687,
+      "start_ms": 1671500,
+      "text": "嗯所以你是非常不看好金融类SaaS的未来"
+    },
+    {
+      "end_ms": 1675740,
+      "sid": 689,
+      "source_segment_index": 688,
+      "start_ms": 1674460,
+      "text": "金融类SaaS的未来"
+    },
+    {
+      "end_ms": 1676880,
+      "sid": 690,
+      "source_segment_index": 689,
+      "start_ms": 1675740,
+      "text": "我觉得他们需要变"
+    },
+    {
+      "end_ms": 1679840,
+      "sid": 691,
+      "source_segment_index": 690,
+      "start_ms": 1676880,
+      "text": "而且嗯他们还有一个很大的问题"
+    },
+    {
+      "end_ms": 1681820,
+      "sid": 692,
+      "source_segment_index": 691,
+      "start_ms": 1679840,
+      "text": "就是原来可能不存在的"
+    },
+    {
+      "end_ms": 1683350,
+      "sid": 693,
+      "source_segment_index": 692,
+      "start_ms": 1681820,
+      "text": "现在也变得有了"
+    },
+    {
+      "end_ms": 1685750,
+      "sid": 694,
+      "source_segment_index": 693,
+      "start_ms": 1683350,
+      "text": "原来对于这些金融类的SaaS来说"
+    },
+    {
+      "end_ms": 1687390,
+      "sid": 695,
+      "source_segment_index": 694,
+      "start_ms": 1685750,
+      "text": "它的数据割裂不是一个大问题"
+    },
+    {
+      "end_ms": 1689340,
+      "sid": 696,
+      "source_segment_index": 695,
+      "start_ms": 1687390,
+      "text": "反正就是另外一个SaaS"
+    },
+    {
+      "end_ms": 1691480,
+      "sid": 697,
+      "source_segment_index": 696,
+      "start_ms": 1689340,
+      "text": "也实现不了你这个SaaS的能力"
+    },
+    {
+      "end_ms": 1692600,
+      "sid": 698,
+      "source_segment_index": 697,
+      "start_ms": 1691480,
+      "text": "但在AI时代"
+    },
+    {
+      "end_ms": 1697460,
+      "sid": 699,
+      "source_segment_index": 698,
+      "start_ms": 1692600,
+      "text": "你原来只做费控软件的这个呃工具嗯"
+    },
+    {
+      "end_ms": 1700800,
+      "sid": 700,
+      "source_segment_index": 699,
+      "start_ms": 1697460,
+      "text": "他不再说他有其他的数据"
+    },
+    {
+      "end_ms": 1703720,
+      "sid": 701,
+      "source_segment_index": 700,
+      "start_ms": 1700800,
+      "text": "所以导致说他的AI的能力很受限"
+    },
+    {
+      "end_ms": 1705600,
+      "sid": 702,
+      "source_segment_index": 701,
+      "start_ms": 1703720,
+      "text": "所有的自动化都是割裂的"
+    },
+    {
+      "end_ms": 1708470,
+      "sid": 703,
+      "source_segment_index": 702,
+      "start_ms": 1705600,
+      "text": "他的AI是比较笨的了解"
+    },
+    {
+      "end_ms": 1709710,
+      "sid": 704,
+      "source_segment_index": 703,
+      "start_ms": 1708470,
+      "text": "所以其实他们要变"
+    },
+    {
+      "end_ms": 1710990,
+      "sid": 705,
+      "source_segment_index": 704,
+      "start_ms": 1709710,
+      "text": "他们也很难变呀"
+    },
+    {
+      "end_ms": 1714330,
+      "sid": 706,
+      "source_segment_index": 705,
+      "start_ms": 1710990,
+      "text": "对他们要变需要花很大的力气"
+    },
+    {
+      "end_ms": 1716930,
+      "sid": 707,
+      "source_segment_index": 706,
+      "start_ms": 1714330,
+      "text": "我看到咱们除了刚才说到的这些产品之外"
+    },
+    {
+      "end_ms": 1718060,
+      "sid": 708,
+      "source_segment_index": 707,
+      "start_ms": 1716930,
+      "text": "还有一个叫T0的"
+    },
+    {
+      "end_ms": 1719140,
+      "sid": 709,
+      "source_segment_index": 708,
+      "start_ms": 1718060,
+      "text": "另外一个叫艾瑞的"
+    },
+    {
+      "end_ms": 1722380,
+      "sid": 710,
+      "source_segment_index": 709,
+      "start_ms": 1719140,
+      "text": "可以分别讲讲这两个他们也是AI相关的产品吗"
+    },
+    {
+      "end_ms": 1723820,
+      "sid": 711,
+      "source_segment_index": 710,
+      "start_ms": 1722380,
+      "text": "他们具体是什么"
+    },
+    {
+      "end_ms": 1725350,
+      "sid": 712,
+      "source_segment_index": 711,
+      "start_ms": 1723820,
+      "text": "明白嗯"
+    },
+    {
+      "end_ms": 1726910,
+      "sid": 713,
+      "source_segment_index": 712,
+      "start_ms": 1725350,
+      "text": "T0这个产品的话"
+    },
+    {
+      "end_ms": 1730409,
+      "sid": 714,
+      "source_segment_index": 713,
+      "start_ms": 1726910,
+      "text": "是我们做的一个AI原生的财务平台"
+    },
+    {
+      "end_ms": 1731129,
+      "sid": 715,
+      "source_segment_index": 714,
+      "start_ms": 1730409,
+      "text": "T0的"
+    },
+    {
+      "end_ms": 1733649,
+      "sid": 716,
+      "source_segment_index": 715,
+      "start_ms": 1731129,
+      "text": "当时这个名字的出发点就是说呃"
+    },
+    {
+      "end_ms": 1736089,
+      "sid": 717,
+      "source_segment_index": 716,
+      "start_ms": 1733649,
+      "text": "企业从他第零天开始"
+    },
+    {
+      "end_ms": 1738620,
+      "sid": 718,
+      "source_segment_index": 717,
+      "start_ms": 1736089,
+      "text": "就能有这样一个迷你的CFO"
+    },
+    {
+      "end_ms": 1741980,
+      "sid": 719,
+      "source_segment_index": 718,
+      "start_ms": 1738620,
+      "text": "一个迷你的一个这个这个财务运营团队"
+    },
+    {
+      "end_ms": 1743820,
+      "sid": 720,
+      "source_segment_index": 719,
+      "start_ms": 1741980,
+      "text": "去帮助到这个创始人"
+    },
+    {
+      "end_ms": 1747350,
+      "sid": 721,
+      "source_segment_index": 720,
+      "start_ms": 1743820,
+      "text": "帮助到这个CEO来管理他的财务能力"
+    },
+    {
+      "end_ms": 1749690,
+      "sid": 722,
+      "source_segment_index": 721,
+      "start_ms": 1747350,
+      "text": "原来你需要一个两三个人"
+    },
+    {
+      "end_ms": 1751430,
+      "sid": 723,
+      "source_segment_index": 722,
+      "start_ms": 1749690,
+      "text": "财务团队才能实现的东西"
+    },
+    {
+      "end_ms": 1754100,
+      "sid": 724,
+      "source_segment_index": 723,
+      "start_ms": 1751430,
+      "text": "包括说财务的记账呃"
+    },
+    {
+      "end_ms": 1756920,
+      "sid": 725,
+      "source_segment_index": 724,
+      "start_ms": 1754100,
+      "text": "包括说财务的队长啊"
+    },
+    {
+      "end_ms": 1759520,
+      "sid": 726,
+      "source_segment_index": 725,
+      "start_ms": 1756920,
+      "text": "财务报告的生成呃"
+    },
+    {
+      "end_ms": 1761990,
+      "sid": 727,
+      "source_segment_index": 726,
+      "start_ms": 1759520,
+      "text": "然后财务的政策啊"
+    },
+    {
+      "end_ms": 1765210,
+      "sid": 728,
+      "source_segment_index": 727,
+      "start_ms": 1761990,
+      "text": "以及说你的各种的这个啊"
+    },
+    {
+      "end_ms": 1767150,
+      "sid": 729,
+      "source_segment_index": 728,
+      "start_ms": 1765210,
+      "text": "财务上面的一些管理的动作"
+    },
+    {
+      "end_ms": 1769780,
+      "sid": 730,
+      "source_segment_index": 729,
+      "start_ms": 1767150,
+      "text": "比如说预测你的财务的现金流啊"
+    },
+    {
+      "end_ms": 1774580,
+      "sid": 731,
+      "source_segment_index": 730,
+      "start_ms": 1769780,
+      "text": "包括说啊预测你的这个呃呃收支情况啊等等啊"
+    },
+    {
+      "end_ms": 1776170,
+      "sid": 732,
+      "source_segment_index": 731,
+      "start_ms": 1774580,
+      "text": "这些他都能够做啊"
+    },
+    {
+      "end_ms": 1777990,
+      "sid": 733,
+      "source_segment_index": 732,
+      "start_ms": 1776170,
+      "text": "这是我们这个T0这个产品"
+    },
+    {
+      "end_ms": 1779639,
+      "sid": 734,
+      "source_segment_index": 733,
+      "start_ms": 1777990,
+      "text": "那目前来说呃"
+    },
+    {
+      "end_ms": 1782139,
+      "sid": 735,
+      "source_segment_index": 734,
+      "start_ms": 1779639,
+      "text": "呃我们先在北美做了发布"
+    },
+    {
+      "end_ms": 1785519,
+      "sid": 736,
+      "source_segment_index": 735,
+      "start_ms": 1782139,
+      "text": "其实在硅谷这边还是反响非常不错的"
+    },
+    {
+      "end_ms": 1789790,
+      "sid": 737,
+      "source_segment_index": 736,
+      "start_ms": 1785519,
+      "text": "嗯嗯另外一个产品是AIAI"
+    },
+    {
+      "end_ms": 1791530,
+      "sid": 738,
+      "source_segment_index": 737,
+      "start_ms": 1789790,
+      "text": "我们从一键结账"
+    },
+    {
+      "end_ms": 1794720,
+      "sid": 739,
+      "source_segment_index": 738,
+      "start_ms": 1791530,
+      "text": "所谓的one click check out起步"
+    },
+    {
+      "end_ms": 1796960,
+      "sid": 740,
+      "source_segment_index": 739,
+      "start_ms": 1794720,
+      "text": "它的使用体验是说"
+    },
+    {
+      "end_ms": 1799920,
+      "sid": 741,
+      "source_segment_index": 740,
+      "start_ms": 1796960,
+      "text": "当一个消费者在我们的商户"
+    },
+    {
+      "end_ms": 1803350,
+      "sid": 742,
+      "source_segment_index": 741,
+      "start_ms": 1799920,
+      "text": "客户的平台上面做了一次支付结算以后"
+    },
+    {
+      "end_ms": 1805410,
+      "sid": 743,
+      "source_segment_index": 742,
+      "start_ms": 1803350,
+      "text": "当他下一次再回来的时候"
+    },
+    {
+      "end_ms": 1809560,
+      "sid": 744,
+      "source_segment_index": 743,
+      "start_ms": 1805410,
+      "text": "他不需要再把支付的这个这个卡片的信息啊"
+    },
+    {
+      "end_ms": 1812300,
+      "sid": 745,
+      "source_segment_index": 744,
+      "start_ms": 1809560,
+      "text": "或者说其他的信息再重新的去做输入"
+    },
+    {
+      "end_ms": 1815220,
+      "sid": 746,
+      "source_segment_index": 745,
+      "start_ms": 1812300,
+      "text": "而能够实现一键结账的功能"
+    },
+    {
+      "end_ms": 1819100,
+      "sid": 747,
+      "source_segment_index": 746,
+      "start_ms": 1815220,
+      "text": "那我们的差异点在愿景上面"
+    },
+    {
+      "end_ms": 1823160,
+      "sid": 748,
+      "source_segment_index": 747,
+      "start_ms": 1819100,
+      "text": "希望说一键结账只是呃"
+    },
+    {
+      "end_ms": 1825530,
+      "sid": 749,
+      "source_segment_index": 748,
+      "start_ms": 1823160,
+      "text": "我们这个产品的一个起点"
+    },
+    {
+      "end_ms": 1828310,
+      "sid": 750,
+      "source_segment_index": 749,
+      "start_ms": 1825530,
+      "text": "我们最后的呃最终形态"
+    },
+    {
+      "end_ms": 1833020,
+      "sid": 751,
+      "source_segment_index": 750,
+      "start_ms": 1828310,
+      "text": "希望它变成一个呃面向消费者的智能体钱包"
+    },
+    {
+      "end_ms": 1834840,
+      "sid": 752,
+      "source_segment_index": 751,
+      "start_ms": 1833020,
+      "text": "然后里面希望有余额"
+    },
+    {
+      "end_ms": 1839269,
+      "sid": 753,
+      "source_segment_index": 752,
+      "start_ms": 1834840,
+      "text": "未来可能随着智能商业的发展"
+    },
+    {
+      "end_ms": 1844310,
+      "sid": 754,
+      "source_segment_index": 753,
+      "start_ms": 1839269,
+      "text": "比如说通过agent做一些这个消费和购买的决策"
+    },
+    {
+      "end_ms": 1846510,
+      "sid": 755,
+      "source_segment_index": 754,
+      "start_ms": 1844310,
+      "text": "那么在这个过程当中"
+    },
+    {
+      "end_ms": 1849380,
+      "sid": 756,
+      "source_segment_index": 755,
+      "start_ms": 1846510,
+      "text": "他需要一个呃财务的钱包"
+    },
+    {
+      "end_ms": 1850900,
+      "sid": 757,
+      "source_segment_index": 756,
+      "start_ms": 1849380,
+      "text": "然后帮他来做结算"
+    },
+    {
+      "end_ms": 1854980,
+      "sid": 758,
+      "source_segment_index": 757,
+      "start_ms": 1850900,
+      "text": "所以他是未来希望可以做agent to agent的配呃"
+    },
+    {
+      "end_ms": 1856200,
+      "sid": 759,
+      "source_segment_index": 758,
+      "start_ms": 1854980,
+      "text": "对那说到SaaS"
+    },
+    {
+      "end_ms": 1858560,
+      "sid": 760,
+      "source_segment_index": 759,
+      "start_ms": 1856200,
+      "text": "我看到这个Airwallex最近也收购了两家"
+    },
+    {
+      "end_ms": 1860040,
+      "sid": 761,
+      "source_segment_index": 760,
+      "start_ms": 1858560,
+      "text": "一家叫lip fame"
+    },
+    {
+      "end_ms": 1861230,
+      "sid": 762,
+      "source_segment_index": 761,
+      "start_ms": 1860040,
+      "text": "另外一家叫open pay"
+    },
+    {
+      "end_ms": 1864199,
+      "sid": 763,
+      "source_segment_index": 762,
+      "start_ms": 1861230,
+      "text": "所以你们收购他们背后的逻辑是什么"
+    },
+    {
+      "end_ms": 1865839,
+      "sid": 764,
+      "source_segment_index": 763,
+      "start_ms": 1864199,
+      "text": "其实我我觉得在AI时代"
+    },
+    {
+      "end_ms": 1866839,
+      "sid": 765,
+      "source_segment_index": 764,
+      "start_ms": 1865839,
+      "text": "我们去收购的话"
+    },
+    {
+      "end_ms": 1867859,
+      "sid": 766,
+      "source_segment_index": 765,
+      "start_ms": 1866839,
+      "text": "就两个逻辑"
+    },
+    {
+      "end_ms": 1869319,
+      "sid": 767,
+      "source_segment_index": 766,
+      "start_ms": 1867859,
+      "text": "一个是数据"
+    },
+    {
+      "end_ms": 1870399,
+      "sid": 768,
+      "source_segment_index": 767,
+      "start_ms": 1869319,
+      "text": "一个是人才"
+    },
+    {
+      "end_ms": 1872990,
+      "sid": 769,
+      "source_segment_index": 768,
+      "start_ms": 1870399,
+      "text": "嗯嗯先说数据"
+    },
+    {
+      "end_ms": 1874830,
+      "sid": 770,
+      "source_segment_index": 769,
+      "start_ms": 1872990,
+      "text": "有大量的专有数据"
+    },
+    {
+      "end_ms": 1877550,
+      "sid": 771,
+      "source_segment_index": 770,
+      "start_ms": 1874830,
+      "text": "它不在公共的网络上面"
+    },
+    {
+      "end_ms": 1879990,
+      "sid": 772,
+      "source_segment_index": 771,
+      "start_ms": 1877550,
+      "text": "然后当你没有这些数据的时候"
+    },
+    {
+      "end_ms": 1882660,
+      "sid": 773,
+      "source_segment_index": 772,
+      "start_ms": 1879990,
+      "text": "你没有办法训练你的这个agent"
+    },
+    {
+      "end_ms": 1883200,
+      "sid": 774,
+      "source_segment_index": 773,
+      "start_ms": 1882660,
+      "text": "我都不说"
+    },
+    {
+      "end_ms": 1883940,
+      "sid": 775,
+      "source_segment_index": 774,
+      "start_ms": 1883200,
+      "text": "训练模型"
+    },
+    {
+      "end_ms": 1885640,
+      "sid": 776,
+      "source_segment_index": 775,
+      "start_ms": 1883940,
+      "text": "像我们收购的这个lip f"
+    },
+    {
+      "end_ms": 1887960,
+      "sid": 777,
+      "source_segment_index": 776,
+      "start_ms": 1885640,
+      "text": "它是一个收入确认公司"
+    },
+    {
+      "end_ms": 1890680,
+      "sid": 778,
+      "source_segment_index": 777,
+      "start_ms": 1888200,
+      "text": "当我们在涉足这个领域之前"
+    },
+    {
+      "end_ms": 1893120,
+      "sid": 779,
+      "source_segment_index": 778,
+      "start_ms": 1890680,
+      "text": "我们没意识到收入确认这么复杂"
+    },
+    {
+      "end_ms": 1895110,
+      "sid": 780,
+      "source_segment_index": 779,
+      "start_ms": 1893120,
+      "text": "对于一个制造业企业"
+    },
+    {
+      "end_ms": 1898750,
+      "sid": 781,
+      "source_segment_index": 780,
+      "start_ms": 1895110,
+      "text": "它的应收应付和一个软件类企业的"
+    },
+    {
+      "end_ms": 1903400,
+      "sid": 782,
+      "source_segment_index": 781,
+      "start_ms": 1898750,
+      "text": "这个收入确认权责发生和一个呃做服务类企业"
+    },
+    {
+      "end_ms": 1904480,
+      "sid": 783,
+      "source_segment_index": 782,
+      "start_ms": 1903400,
+      "text": "比如做物流的"
+    },
+    {
+      "end_ms": 1905740,
+      "sid": 784,
+      "source_segment_index": 783,
+      "start_ms": 1904480,
+      "text": "它都是不一样的"
+    },
+    {
+      "end_ms": 1909509,
+      "sid": 785,
+      "source_segment_index": 784,
+      "start_ms": 1905740,
+      "text": "那这些东西你在网络上真是找不到数据"
+    },
+    {
+      "end_ms": 1911929,
+      "sid": 786,
+      "source_segment_index": 785,
+      "start_ms": 1909509,
+      "text": "但是这些SaaS他们有很多"
+    },
+    {
+      "end_ms": 1915799,
+      "sid": 787,
+      "source_segment_index": 786,
+      "start_ms": 1911929,
+      "text": "原来这些客户在他们这里操作的实例"
+    },
+    {
+      "end_ms": 1916959,
+      "sid": 788,
+      "source_segment_index": 787,
+      "start_ms": 1915799,
+      "text": "带来的数据"
+    },
+    {
+      "end_ms": 1921590,
+      "sid": 789,
+      "source_segment_index": 788,
+      "start_ms": 1916959,
+      "text": "你让你的agent去学习这些实例"
+    },
+    {
+      "end_ms": 1925710,
+      "sid": 790,
+      "source_segment_index": 789,
+      "start_ms": 1921590,
+      "text": "能够非常快地帮助他们建立收入确认这个能力"
+    },
+    {
+      "end_ms": 1928750,
+      "sid": 791,
+      "source_segment_index": 790,
+      "start_ms": 1926250,
+      "text": "所以咱们买lip fame和open pay"
+    },
+    {
+      "end_ms": 1931390,
+      "sid": 792,
+      "source_segment_index": 791,
+      "start_ms": 1928750,
+      "text": "都是背后为了他们的数据和人才"
+    },
+    {
+      "end_ms": 1931710,
+      "sid": 793,
+      "source_segment_index": 792,
+      "start_ms": 1931390,
+      "text": "对"
+    },
+    {
+      "end_ms": 1932790,
+      "sid": 794,
+      "source_segment_index": 793,
+      "start_ms": 1931710,
+      "text": "还有另外一个就是人才"
+    },
+    {
+      "end_ms": 1935960,
+      "sid": 795,
+      "source_segment_index": 794,
+      "start_ms": 1932790,
+      "text": "人才就是嗯很多还是创始人嘛"
+    },
+    {
+      "end_ms": 1939420,
+      "sid": 796,
+      "source_segment_index": 795,
+      "start_ms": 1935960,
+      "text": "然后这些创始人能力在现AI时代是被放大的"
+    },
+    {
+      "end_ms": 1943150,
+      "sid": 797,
+      "source_segment_index": 796,
+      "start_ms": 1939420,
+      "text": "因为这个代码生成变得比较的简单"
+    },
+    {
+      "end_ms": 1945970,
+      "sid": 798,
+      "source_segment_index": 797,
+      "start_ms": 1943150,
+      "text": "原来的产品经理他只能写文档"
+    },
+    {
+      "end_ms": 1948030,
+      "sid": 799,
+      "source_segment_index": 798,
+      "start_ms": 1945970,
+      "text": "现在变成它能产生原型对吧"
+    },
+    {
+      "end_ms": 1951300,
+      "sid": 800,
+      "source_segment_index": 799,
+      "start_ms": 1948030,
+      "text": "这就是很大的这个生产力的提升了"
+    },
+    {
+      "end_ms": 1954760,
+      "sid": 801,
+      "source_segment_index": 800,
+      "start_ms": 1951300,
+      "text": "那我们能吸引到这些最好的人才"
+    },
+    {
+      "end_ms": 1957040,
+      "sid": 802,
+      "source_segment_index": 801,
+      "start_ms": 1954760,
+      "text": "我们其实为这个人才愿意付的溢价"
+    },
+    {
+      "end_ms": 1959050,
+      "sid": 803,
+      "source_segment_index": 802,
+      "start_ms": 1957040,
+      "text": "比原来要高很多很多嗯"
+    },
+    {
+      "end_ms": 1961170,
+      "sid": 804,
+      "source_segment_index": 803,
+      "start_ms": 1959050,
+      "text": "我最近自己突然有一天"
+    },
+    {
+      "end_ms": 1962570,
+      "sid": 805,
+      "source_segment_index": 804,
+      "start_ms": 1961170,
+      "text": "这个打开XJPT的时候"
+    },
+    {
+      "end_ms": 1964650,
+      "sid": 806,
+      "source_segment_index": 805,
+      "start_ms": 1962570,
+      "text": "他就推了一个大弹窗给我说"
+    },
+    {
+      "end_ms": 1966740,
+      "sid": 807,
+      "source_segment_index": 806,
+      "start_ms": 1964650,
+      "text": "他们发布了这个功能"
+    },
+    {
+      "end_ms": 1969060,
+      "sid": 808,
+      "source_segment_index": 807,
+      "start_ms": 1966740,
+      "text": "然后希望我能够连接我的银行"
+    },
+    {
+      "end_ms": 1970000,
+      "sid": 809,
+      "source_segment_index": 808,
+      "start_ms": 1969060,
+      "text": "连了之后呢"
+    },
+    {
+      "end_ms": 1971540,
+      "sid": 810,
+      "source_segment_index": 809,
+      "start_ms": 1970000,
+      "text": "我就可以在CHRGBT里面"
+    },
+    {
+      "end_ms": 1974230,
+      "sid": 811,
+      "source_segment_index": 810,
+      "start_ms": 1971540,
+      "text": "去这个下发各种指令"
+    },
+    {
+      "end_ms": 1975830,
+      "sid": 812,
+      "source_segment_index": 811,
+      "start_ms": 1974230,
+      "text": "比如说查查我最近的流水啊"
+    },
+    {
+      "end_ms": 1977350,
+      "sid": 813,
+      "source_segment_index": 812,
+      "start_ms": 1975830,
+      "text": "然后帮我分析一下最近一个月"
+    },
+    {
+      "end_ms": 1978590,
+      "sid": 814,
+      "source_segment_index": 813,
+      "start_ms": 1977350,
+      "text": "为什么我开支变多"
+    },
+    {
+      "end_ms": 1980390,
+      "sid": 815,
+      "source_segment_index": 814,
+      "start_ms": 1978590,
+      "text": "接下来半年我要怎么省出"
+    },
+    {
+      "end_ms": 1982150,
+      "sid": 816,
+      "source_segment_index": 815,
+      "start_ms": 1980390,
+      "text": "比如说10万美金吧"
+    },
+    {
+      "end_ms": 1985970,
+      "sid": 817,
+      "source_segment_index": 816,
+      "start_ms": 1982150,
+      "text": "听起来和你们做的这个key agent是一样的"
+    },
+    {
+      "end_ms": 1989340,
+      "sid": 818,
+      "source_segment_index": 817,
+      "start_ms": 1985970,
+      "text": "那现在当我注意到他还不能接Airwallex"
+    },
+    {
+      "end_ms": 1991020,
+      "sid": 819,
+      "source_segment_index": 818,
+      "start_ms": 1989340,
+      "text": "我不知道这个你们会怎么看"
+    },
+    {
+      "end_ms": 1994179,
+      "sid": 820,
+      "source_segment_index": 819,
+      "start_ms": 1991020,
+      "text": "会有一天让XJBT也可以接Airwallex"
+    },
+    {
+      "end_ms": 1996899,
+      "sid": 821,
+      "source_segment_index": 820,
+      "start_ms": 1994179,
+      "text": "让我在chi g b t里面也可以操作"
+    },
+    {
+      "end_ms": 1998279,
+      "sid": 822,
+      "source_segment_index": 821,
+      "start_ms": 1996899,
+      "text": "Airwallex里面的功能吗"
+    },
+    {
+      "end_ms": 2001940,
+      "sid": 823,
+      "source_segment_index": 822,
+      "start_ms": 1998279,
+      "text": "我我觉得这是一个很战略的讨论"
+    },
+    {
+      "end_ms": 2006740,
+      "sid": 824,
+      "source_segment_index": 823,
+      "start_ms": 2001940,
+      "text": "而且很多的这个嗯大型的公司都在思考"
+    },
+    {
+      "end_ms": 2008480,
+      "sid": 825,
+      "source_segment_index": 824,
+      "start_ms": 2006740,
+      "text": "先回答你第一个问题"
+    },
+    {
+      "end_ms": 2011000,
+      "sid": 826,
+      "source_segment_index": 825,
+      "start_ms": 2008760,
+      "text": "叉GBT现在你去让他用你的功能"
+    },
+    {
+      "end_ms": 2012409,
+      "sid": 827,
+      "source_segment_index": 826,
+      "start_ms": 2011000,
+      "text": "肯定是非常不好用的"
+    },
+    {
+      "end_ms": 2016789,
+      "sid": 828,
+      "source_segment_index": 827,
+      "start_ms": 2012409,
+      "text": "原因在于说嗯你连一个账户或者一个银行"
+    },
+    {
+      "end_ms": 2018649,
+      "sid": 829,
+      "source_segment_index": 828,
+      "start_ms": 2016789,
+      "text": "他就能看到那一个银行的数据"
+    },
+    {
+      "end_ms": 2020830,
+      "sid": 830,
+      "source_segment_index": 829,
+      "start_ms": 2018649,
+      "text": "但是比如说像你讲的问题"
+    },
+    {
+      "end_ms": 2023970,
+      "sid": 831,
+      "source_segment_index": 830,
+      "start_ms": 2020830,
+      "text": "就差GBD很想去跟像我们这样的公司"
+    },
+    {
+      "end_ms": 2027040,
+      "sid": 832,
+      "source_segment_index": 831,
+      "start_ms": 2023970,
+      "text": "包括其他的金融科技公司去接"
+    },
+    {
+      "end_ms": 2028800,
+      "sid": 833,
+      "source_segment_index": 832,
+      "start_ms": 2027040,
+      "text": "但是你看有谁会跟他接呢"
+    },
+    {
+      "end_ms": 2029720,
+      "sid": 834,
+      "source_segment_index": 833,
+      "start_ms": 2028800,
+      "text": "暂时没有对吧"
+    },
+    {
+      "end_ms": 2034719,
+      "sid": 835,
+      "source_segment_index": 834,
+      "start_ms": 2029720,
+      "text": "因为嗯就是嗯这是一个很大的这个呃"
+    },
+    {
+      "end_ms": 2036359,
+      "sid": 836,
+      "source_segment_index": 835,
+      "start_ms": 2034719,
+      "text": "战略选择上的考虑"
+    },
+    {
+      "end_ms": 2039039,
+      "sid": 837,
+      "source_segment_index": 836,
+      "start_ms": 2036359,
+      "text": "可能我不用我们的行业去举个例子啊"
+    },
+    {
+      "end_ms": 2041800,
+      "sid": 838,
+      "source_segment_index": 837,
+      "start_ms": 2039039,
+      "text": "就是呃因为我也有点想迂回这个问题"
+    },
+    {
+      "end_ms": 2044000,
+      "sid": 839,
+      "source_segment_index": 838,
+      "start_ms": 2041800,
+      "text": "因为我没有特别明确的答案"
+    },
+    {
+      "end_ms": 2045400,
+      "sid": 840,
+      "source_segment_index": 839,
+      "start_ms": 2044000,
+      "text": "但是我可以给你举一个例子"
+    },
+    {
+      "end_ms": 2047790,
+      "sid": 841,
+      "source_segment_index": 840,
+      "start_ms": 2045400,
+      "text": "能够嗯去思考"
+    },
+    {
+      "end_ms": 2050650,
+      "sid": 842,
+      "source_segment_index": 841,
+      "start_ms": 2047790,
+      "text": "原来这些AI的大模型"
+    },
+    {
+      "end_ms": 2053930,
+      "sid": 843,
+      "source_segment_index": 842,
+      "start_ms": 2050650,
+      "text": "其实都很想做所谓的agenda commerce啊"
+    },
+    {
+      "end_ms": 2055390,
+      "sid": 844,
+      "source_segment_index": 843,
+      "start_ms": 2053930,
+      "text": "去做电商的这个事情"
+    },
+    {
+      "end_ms": 2058610,
+      "sid": 845,
+      "source_segment_index": 844,
+      "start_ms": 2055390,
+      "text": "首先所有的大电商平台不会跟他玩儿嗯"
+    },
+    {
+      "end_ms": 2060830,
+      "sid": 846,
+      "source_segment_index": 845,
+      "start_ms": 2058610,
+      "text": "呃无论是亚马逊啊"
+    },
+    {
+      "end_ms": 2061430,
+      "sid": 847,
+      "source_segment_index": 846,
+      "start_ms": 2060830,
+      "text": "沃尔玛"
+    },
+    {
+      "end_ms": 2066140,
+      "sid": 848,
+      "source_segment_index": 847,
+      "start_ms": 2061430,
+      "text": "因为原因在于说他的数据是他的最宝贵财富"
+    },
+    {
+      "end_ms": 2069800,
+      "sid": 849,
+      "source_segment_index": 848,
+      "start_ms": 2066140,
+      "text": "可能跟他去合作的呢是像SHOPIFY这样的公司"
+    },
+    {
+      "end_ms": 2071050,
+      "sid": 850,
+      "source_segment_index": 849,
+      "start_ms": 2069800,
+      "text": "就是他不带流量"
+    },
+    {
+      "end_ms": 2072250,
+      "sid": 851,
+      "source_segment_index": 850,
+      "start_ms": 2071050,
+      "text": "因为你想叉GBT"
+    },
+    {
+      "end_ms": 2075430,
+      "sid": 852,
+      "source_segment_index": 851,
+      "start_ms": 2072250,
+      "text": "在这当中它最大的价值在于它的流量"
+    },
+    {
+      "end_ms": 2078370,
+      "sid": 853,
+      "source_segment_index": 852,
+      "start_ms": 2075430,
+      "text": "但是你在这样的一个大时代下"
+    },
+    {
+      "end_ms": 2081170,
+      "sid": 854,
+      "source_segment_index": 853,
+      "start_ms": 2078370,
+      "text": "你想不想自己做一个超级应用入口呢"
+    },
+    {
+      "end_ms": 2085080,
+      "sid": 855,
+      "source_segment_index": 854,
+      "start_ms": 2081170,
+      "text": "因为底层的模型未来也是一个通用商品嘛"
+    },
+    {
+      "end_ms": 2088240,
+      "sid": 856,
+      "source_segment_index": 855,
+      "start_ms": 2085080,
+      "text": "那我为什么不自己做一个超级入口出来"
+    },
+    {
+      "end_ms": 2090420,
+      "sid": 857,
+      "source_segment_index": 856,
+      "start_ms": 2088240,
+      "text": "而我要把这个入口放在别人这里"
+    },
+    {
+      "end_ms": 2091680,
+      "sid": 858,
+      "source_segment_index": 857,
+      "start_ms": 2090420,
+      "text": "这是一个战略问题"
+    },
+    {
+      "end_ms": 2093020,
+      "sid": 859,
+      "source_segment_index": 858,
+      "start_ms": 2091680,
+      "text": "你要去想的"
+    },
+    {
+      "end_ms": 2093620,
+      "sid": 860,
+      "source_segment_index": 859,
+      "start_ms": 2093020,
+      "text": "举个例子"
+    },
+    {
+      "end_ms": 2095280,
+      "sid": 861,
+      "source_segment_index": 860,
+      "start_ms": 2093620,
+      "text": "比如说现在是10亿人在用"
+    },
+    {
+      "end_ms": 2097400,
+      "sid": 862,
+      "source_segment_index": 861,
+      "start_ms": 2095280,
+      "text": "但是他每天可能只用20分钟"
+    },
+    {
+      "end_ms": 2098840,
+      "sid": 863,
+      "source_segment_index": 862,
+      "start_ms": 2097400,
+      "text": "他变成AGI以后"
+    },
+    {
+      "end_ms": 2100660,
+      "sid": 864,
+      "source_segment_index": 863,
+      "start_ms": 2098840,
+      "text": "我每天跟他用一个半小时"
+    },
+    {
+      "end_ms": 2101550,
+      "sid": 865,
+      "source_segment_index": 864,
+      "start_ms": 2100660,
+      "text": "两个小时"
+    },
+    {
+      "end_ms": 2103670,
+      "sid": 866,
+      "source_segment_index": 865,
+      "start_ms": 2101550,
+      "text": "我真的是让他帮我去做事情"
+    },
+    {
+      "end_ms": 2106100,
+      "sid": 867,
+      "source_segment_index": 866,
+      "start_ms": 2103670,
+      "text": "那这就很不一样了"
+    },
+    {
+      "end_ms": 2107220,
+      "sid": 868,
+      "source_segment_index": 867,
+      "start_ms": 2106100,
+      "text": "所以在这个阶段"
+    },
+    {
+      "end_ms": 2110720,
+      "sid": 869,
+      "source_segment_index": 868,
+      "start_ms": 2107220,
+      "text": "我觉得很多人都会都会去观望呃"
+    },
+    {
+      "end_ms": 2114270,
+      "sid": 870,
+      "source_segment_index": 869,
+      "start_ms": 2110720,
+      "text": "互相之间都不是有绝对的壁垒的"
+    },
+    {
+      "end_ms": 2115630,
+      "sid": 871,
+      "source_segment_index": 870,
+      "start_ms": 2114270,
+      "text": "像我们这样的公司"
+    },
+    {
+      "end_ms": 2116910,
+      "sid": 872,
+      "source_segment_index": 871,
+      "start_ms": 2115630,
+      "text": "像shop five这样的公司"
+    },
+    {
+      "end_ms": 2118609,
+      "sid": 873,
+      "source_segment_index": 872,
+      "start_ms": 2116910,
+      "text": "我们的壁垒在于我们的数据"
+    },
+    {
+      "end_ms": 2122169,
+      "sid": 874,
+      "source_segment_index": 873,
+      "start_ms": 2118609,
+      "text": "但是我们背后呢又需要靠他的这个流量"
+    },
+    {
+      "end_ms": 2124269,
+      "sid": 875,
+      "source_segment_index": 874,
+      "start_ms": 2122169,
+      "text": "因为智能根本不是一个关键点"
+    },
+    {
+      "end_ms": 2126649,
+      "sid": 876,
+      "source_segment_index": 875,
+      "start_ms": 2124269,
+      "text": "就是它流量对我来说可能很有意义"
+    },
+    {
+      "end_ms": 2129670,
+      "sid": 877,
+      "source_segment_index": 876,
+      "start_ms": 2126649,
+      "text": "比如说我现在服务了这个几10万客户诶"
+    },
+    {
+      "end_ms": 2131670,
+      "sid": 878,
+      "source_segment_index": 877,
+      "start_ms": 2129670,
+      "text": "我可能通过他一下子就服务几百万"
+    },
+    {
+      "end_ms": 2133000,
+      "sid": 879,
+      "source_segment_index": 878,
+      "start_ms": 2131670,
+      "text": "上千万的客户了"
+    },
+    {
+      "end_ms": 2134960,
+      "sid": 880,
+      "source_segment_index": 879,
+      "start_ms": 2133000,
+      "text": "那那我就要去去权衡嘛"
+    },
+    {
+      "end_ms": 2136140,
+      "sid": 881,
+      "source_segment_index": 880,
+      "start_ms": 2134960,
+      "text": "在这个过程当中"
+    },
+    {
+      "end_ms": 2137860,
+      "sid": 882,
+      "source_segment_index": 881,
+      "start_ms": 2136140,
+      "text": "智能不是一个考虑点嗯"
+    },
+    {
+      "end_ms": 2141380,
+      "sid": 883,
+      "source_segment_index": 882,
+      "start_ms": 2137860,
+      "text": "流流量和商业是这个也是要一边走一边看对"
+    },
+    {
+      "end_ms": 2144720,
+      "sid": 884,
+      "source_segment_index": 883,
+      "start_ms": 2141380,
+      "text": "因为你就看最后到底这个超级入口在哪里对吧"
+    },
+    {
+      "end_ms": 2146800,
+      "sid": 885,
+      "source_segment_index": 884,
+      "start_ms": 2144720,
+      "text": "那你像电商也是一样"
+    },
+    {
+      "end_ms": 2148520,
+      "sid": 886,
+      "source_segment_index": 885,
+      "start_ms": 2146800,
+      "text": "就是原来如果我已经是入口了"
+    },
+    {
+      "end_ms": 2150520,
+      "sid": 887,
+      "source_segment_index": 886,
+      "start_ms": 2148520,
+      "text": "我根本不会考虑跟拆去BT玩"
+    },
+    {
+      "end_ms": 2151800,
+      "sid": 888,
+      "source_segment_index": 887,
+      "start_ms": 2150520,
+      "text": "我原来还不是入口的"
+    },
+    {
+      "end_ms": 2152800,
+      "sid": 889,
+      "source_segment_index": 888,
+      "start_ms": 2151800,
+      "text": "比如说你像shop five"
+    },
+    {
+      "end_ms": 2154840,
+      "sid": 890,
+      "source_segment_index": 889,
+      "start_ms": 2152800,
+      "text": "那我就要考虑我是不是要绑一个流量大腿"
+    },
+    {
+      "end_ms": 2157380,
+      "sid": 891,
+      "source_segment_index": 890,
+      "start_ms": 2154840,
+      "text": "但是他也在想我自己为啥不变成一个大腿嗯"
+    },
+    {
+      "end_ms": 2161250,
+      "sid": 892,
+      "source_segment_index": 891,
+      "start_ms": 2157380,
+      "text": "嗯如果我能够做成商业领域的超级智能的话"
+    },
+    {
+      "end_ms": 2164640,
+      "sid": 893,
+      "source_segment_index": 892,
+      "start_ms": 2161250,
+      "text": "那你会认为这个在Airwallex发展到现在"
+    },
+    {
+      "end_ms": 2167040,
+      "sid": 894,
+      "source_segment_index": 893,
+      "start_ms": 2164640,
+      "text": "有没有一些比较难做的决定啊"
+    },
+    {
+      "end_ms": 2170170,
+      "sid": 895,
+      "source_segment_index": 894,
+      "start_ms": 2167040,
+      "text": "就选择我觉得是嗯难的"
+    },
+    {
+      "end_ms": 2171710,
+      "sid": 896,
+      "source_segment_index": 895,
+      "start_ms": 2170170,
+      "text": "但是做起来就还好"
+    },
+    {
+      "end_ms": 2175560,
+      "sid": 897,
+      "source_segment_index": 896,
+      "start_ms": 2171710,
+      "text": "选择你比如说要不要早点赚钱上市啊"
+    },
+    {
+      "end_ms": 2178200,
+      "sid": 898,
+      "source_segment_index": 897,
+      "start_ms": 2175560,
+      "text": "甚至我们中间还有一个机会是把公司去卖掉"
+    },
+    {
+      "end_ms": 2178560,
+      "sid": 899,
+      "source_segment_index": 898,
+      "start_ms": 2178200,
+      "text": "对吧"
+    },
+    {
+      "end_ms": 2181370,
+      "sid": 900,
+      "source_segment_index": 899,
+      "start_ms": 2178560,
+      "text": "就是呃还在公司B轮的时候"
+    },
+    {
+      "end_ms": 2182970,
+      "sid": 901,
+      "source_segment_index": 900,
+      "start_ms": 2181370,
+      "text": "那Stripe 想要收购我们公司"
+    },
+    {
+      "end_ms": 2185050,
+      "sid": 902,
+      "source_segment_index": 901,
+      "start_ms": 2182970,
+      "text": "我们也可以去就把公司给卖了"
+    },
+    {
+      "end_ms": 2188490,
+      "sid": 903,
+      "source_segment_index": 902,
+      "start_ms": 2185050,
+      "text": "这这些决定可能是可能是男的"
+    },
+    {
+      "end_ms": 2192530,
+      "sid": 904,
+      "source_segment_index": 903,
+      "start_ms": 2188490,
+      "text": "就是抵御这些短期利益的诱惑"
+    },
+    {
+      "end_ms": 2195700,
+      "sid": 905,
+      "source_segment_index": 904,
+      "start_ms": 2192530,
+      "text": "因为我在公司原来做过CFO3年多的时间"
+    },
+    {
+      "end_ms": 2198980,
+      "sid": 906,
+      "source_segment_index": 905,
+      "start_ms": 2195700,
+      "text": "然后18年在我做那个财务模型的时候"
+    },
+    {
+      "end_ms": 2200830,
+      "sid": 907,
+      "source_segment_index": 906,
+      "start_ms": 2198980,
+      "text": "那然后其中一个投资人"
+    },
+    {
+      "end_ms": 2203930,
+      "sid": 908,
+      "source_segment_index": 907,
+      "start_ms": 2200830,
+      "text": "他又说你这个模型肯定是太离谱了"
+    },
+    {
+      "end_ms": 2208210,
+      "sid": 909,
+      "source_segment_index": 908,
+      "start_ms": 2203930,
+      "text": "呃不可能做到6年后呃"
+    },
+    {
+      "end_ms": 2209210,
+      "sid": 910,
+      "source_segment_index": 909,
+      "start_ms": 2208210,
+      "text": "我们去回顾嘛"
+    },
+    {
+      "end_ms": 2210650,
+      "sid": 911,
+      "source_segment_index": 910,
+      "start_ms": 2209210,
+      "text": "18~24的时候啊"
+    },
+    {
+      "end_ms": 2214010,
+      "sid": 912,
+      "source_segment_index": 911,
+      "start_ms": 2210650,
+      "text": "我们基本上是贴着这个当时的模型的预测"
+    },
+    {
+      "end_ms": 2218090,
+      "sid": 913,
+      "source_segment_index": 912,
+      "start_ms": 2214010,
+      "text": "走的差了一个半季度呃的这个呃增长"
+    },
+    {
+      "end_ms": 2221510,
+      "sid": 914,
+      "source_segment_index": 913,
+      "start_ms": 2218090,
+      "text": "所以就是嗯当你有一个愿景"
+    },
+    {
+      "end_ms": 2224200,
+      "sid": 915,
+      "source_segment_index": 914,
+      "start_ms": 2221510,
+      "text": "然后你也知道市场这么大呃"
+    },
+    {
+      "end_ms": 2227280,
+      "sid": 916,
+      "source_segment_index": 915,
+      "start_ms": 2224200,
+      "text": "以及你已经在这个赛道上面就位的时候"
+    },
+    {
+      "end_ms": 2230090,
+      "sid": 917,
+      "source_segment_index": 916,
+      "start_ms": 2227280,
+      "text": "其实就是说你的一个执行力"
+    },
+    {
+      "end_ms": 2234090,
+      "sid": 918,
+      "source_segment_index": 917,
+      "start_ms": 2230090,
+      "text": "你的一个毅力能不能去支撑你去走到这个终点"
+    },
+    {
+      "end_ms": 2234890,
+      "sid": 919,
+      "source_segment_index": 918,
+      "start_ms": 2234090,
+      "text": "我现在去看"
+    },
+    {
+      "end_ms": 2235650,
+      "sid": 920,
+      "source_segment_index": 919,
+      "start_ms": 2234890,
+      "text": "回头看看"
+    },
+    {
+      "end_ms": 2238320,
+      "sid": 921,
+      "source_segment_index": 920,
+      "start_ms": 2235650,
+      "text": "我拍那个模型肯定也是运气比较好啊"
+    },
+    {
+      "end_ms": 2240600,
+      "sid": 922,
+      "source_segment_index": 921,
+      "start_ms": 2238320,
+      "text": "因为我们18年根本就可以认为"
+    },
+    {
+      "end_ms": 2241880,
+      "sid": 923,
+      "source_segment_index": 922,
+      "start_ms": 2240600,
+      "text": "收入几乎是为零的"
+    },
+    {
+      "end_ms": 2242780,
+      "sid": 924,
+      "source_segment_index": 923,
+      "start_ms": 2241880,
+      "text": "没有什么收入的"
+    },
+    {
+      "end_ms": 2245200,
+      "sid": 925,
+      "source_segment_index": 924,
+      "start_ms": 2242780,
+      "text": "然后我需要去拍一个说对吧"
+    },
+    {
+      "end_ms": 2246500,
+      "sid": 926,
+      "source_segment_index": 925,
+      "start_ms": 2245200,
+      "text": "最后的呃"
+    },
+    {
+      "end_ms": 2250180,
+      "sid": 927,
+      "source_segment_index": 926,
+      "start_ms": 2246500,
+      "text": "收入能涨到十几亿美金这么一个规模的嗯"
+    },
+    {
+      "end_ms": 2252060,
+      "sid": 928,
+      "source_segment_index": 927,
+      "start_ms": 2250180,
+      "text": "然后又贴着那根线嗯"
+    },
+    {
+      "end_ms": 2253990,
+      "sid": 929,
+      "source_segment_index": 928,
+      "start_ms": 2252060,
+      "text": "其实挺神奇的一件事情"
+    },
+    {
+      "end_ms": 2254570,
+      "sid": 930,
+      "source_segment_index": 929,
+      "start_ms": 2253990,
+      "text": "对啊"
+    },
+    {
+      "end_ms": 2256870,
+      "sid": 931,
+      "source_segment_index": 930,
+      "start_ms": 2254570,
+      "text": "你最近AR应该是13亿美金"
+    },
+    {
+      "end_ms": 2257470,
+      "sid": 932,
+      "source_segment_index": 931,
+      "start_ms": 2256870,
+      "text": "对13亿美金"
+    },
+    {
+      "end_ms": 2259280,
+      "sid": 933,
+      "source_segment_index": 932,
+      "start_ms": 2257470,
+      "text": "所以其实和你当时的预测比较准"
+    },
+    {
+      "end_ms": 2261360,
+      "sid": 934,
+      "source_segment_index": 933,
+      "start_ms": 2259280,
+      "text": "就当时那个预测是怎么做的呢"
+    },
+    {
+      "end_ms": 2262760,
+      "sid": 935,
+      "source_segment_index": 934,
+      "start_ms": 2261360,
+      "text": "就还是非常愿景驱动"
+    },
+    {
+      "end_ms": 2263600,
+      "sid": 936,
+      "source_segment_index": 935,
+      "start_ms": 2262760,
+      "text": "因为你啥都没有"
+    },
+    {
+      "end_ms": 2266840,
+      "sid": 937,
+      "source_segment_index": 936,
+      "start_ms": 2263600,
+      "text": "你就只能是说呃对着一个愿景去干"
+    },
+    {
+      "end_ms": 2268640,
+      "sid": 938,
+      "source_segment_index": 937,
+      "start_ms": 2266840,
+      "text": "你的愿景就是你的客户嘛"
+    },
+    {
+      "end_ms": 2271220,
+      "sid": 939,
+      "source_segment_index": 938,
+      "start_ms": 2268640,
+      "text": "所以你就问说到底哪些是我的客户"
+    },
+    {
+      "end_ms": 2274640,
+      "sid": 940,
+      "source_segment_index": 939,
+      "start_ms": 2271220,
+      "text": "这些客户最后现在他们有多大的交易量"
+    },
+    {
+      "end_ms": 2276140,
+      "sid": 941,
+      "source_segment_index": 940,
+      "start_ms": 2274640,
+      "text": "有多少盘子"
+    },
+    {
+      "end_ms": 2279460,
+      "sid": 942,
+      "source_segment_index": 941,
+      "start_ms": 2276140,
+      "text": "可能会在我这里让我来去做他们的交易"
+    },
+    {
+      "end_ms": 2281100,
+      "sid": 943,
+      "source_segment_index": 942,
+      "start_ms": 2279460,
+      "text": "以及说对应的这些交易"
+    },
+    {
+      "end_ms": 2282600,
+      "sid": 944,
+      "source_segment_index": 943,
+      "start_ms": 2281100,
+      "text": "我大概能收上来多少钱"
+    },
+    {
+      "end_ms": 2287900,
+      "sid": 945,
+      "source_segment_index": 944,
+      "start_ms": 2282600,
+      "text": "以及说我们可能会在哪些这个呃市场上去运营"
+    },
+    {
+      "end_ms": 2288900,
+      "sid": 946,
+      "source_segment_index": 945,
+      "start_ms": 2287900,
+      "text": "大概就这些东西"
+    },
+    {
+      "end_ms": 2292600,
+      "sid": 947,
+      "source_segment_index": 946,
+      "start_ms": 2288900,
+      "text": "咱们最近我看到这个公开数据说交易量在翻倍"
+    },
+    {
+      "end_ms": 2293810,
+      "sid": 948,
+      "source_segment_index": 947,
+      "start_ms": 2292600,
+      "text": "翻倍还多呃"
+    },
+    {
+      "end_ms": 2295690,
+      "sid": 949,
+      "source_segment_index": 948,
+      "start_ms": 2293810,
+      "text": "这个那么大的增长"
+    },
+    {
+      "end_ms": 2297420,
+      "sid": 950,
+      "source_segment_index": 949,
+      "start_ms": 2295690,
+      "text": "它背后的driver是什么"
+    },
+    {
+      "end_ms": 2298220,
+      "sid": 951,
+      "source_segment_index": 950,
+      "start_ms": 2297420,
+      "text": "那就是两个"
+    },
+    {
+      "end_ms": 2300420,
+      "sid": 952,
+      "source_segment_index": 951,
+      "start_ms": 2298220,
+      "text": "第一是说我们还在进入一些新市场"
+    },
+    {
+      "end_ms": 2301580,
+      "sid": 953,
+      "source_segment_index": 952,
+      "start_ms": 2300420,
+      "text": "但越来越少了"
+    },
+    {
+      "end_ms": 2305000,
+      "sid": 954,
+      "source_segment_index": 953,
+      "start_ms": 2301580,
+      "text": "我们在每一个市场里面还在非常快的去渗透"
+    },
+    {
+      "end_ms": 2307020,
+      "sid": 955,
+      "source_segment_index": 954,
+      "start_ms": 2305000,
+      "text": "第二就是产品的迭代吧"
+    },
+    {
+      "end_ms": 2308230,
+      "sid": 956,
+      "source_segment_index": 955,
+      "start_ms": 2307020,
+      "text": "产品的叠加"
+    },
+    {
+      "end_ms": 2310270,
+      "sid": 957,
+      "source_segment_index": 956,
+      "start_ms": 2308230,
+      "text": "我们的客户刚开始使用"
+    },
+    {
+      "end_ms": 2312980,
+      "sid": 958,
+      "source_segment_index": 957,
+      "start_ms": 2310270,
+      "text": "可能只使用额账户类的产品"
+    },
+    {
+      "end_ms": 2315520,
+      "sid": 959,
+      "source_segment_index": 958,
+      "start_ms": 2312980,
+      "text": "慢慢延伸到所有的交易类"
+    },
+    {
+      "end_ms": 2320330,
+      "sid": 960,
+      "source_segment_index": 959,
+      "start_ms": 2315520,
+      "text": "然后交易类再延伸到各种这个软件类资本类"
+    },
+    {
+      "end_ms": 2323550,
+      "sid": 961,
+      "source_segment_index": 960,
+      "start_ms": 2320330,
+      "text": "所以单个客户在我们整个平台上的价值"
+    },
+    {
+      "end_ms": 2327720,
+      "sid": 962,
+      "source_segment_index": 961,
+      "start_ms": 2323550,
+      "text": "可能每年以一个嗯20%多"
+    },
+    {
+      "end_ms": 2329320,
+      "sid": 963,
+      "source_segment_index": 962,
+      "start_ms": 2327720,
+      "text": "接近30%的速度"
+    },
+    {
+      "end_ms": 2330460,
+      "sid": 964,
+      "source_segment_index": 963,
+      "start_ms": 2329320,
+      "text": "它的价值在增长"
+    },
+    {
+      "end_ms": 2331220,
+      "sid": 965,
+      "source_segment_index": 964,
+      "start_ms": 2330460,
+      "text": "我也有注意到"
+    },
+    {
+      "end_ms": 2334100,
+      "sid": 966,
+      "source_segment_index": 965,
+      "start_ms": 2331220,
+      "text": "咱们这一次110亿美金估值的融资的新闻"
+    },
+    {
+      "end_ms": 2334860,
+      "sid": 967,
+      "source_segment_index": 966,
+      "start_ms": 2334100,
+      "text": "发的时候啊"
+    },
+    {
+      "end_ms": 2336540,
+      "sid": 968,
+      "source_segment_index": 967,
+      "start_ms": 2334860,
+      "text": "Airwallex的CEO jack zhang"
+    },
+    {
+      "end_ms": 2338400,
+      "sid": 969,
+      "source_segment_index": 968,
+      "start_ms": 2336540,
+      "text": "他的一句话是说呃"
+    },
+    {
+      "end_ms": 2342180,
+      "sid": 970,
+      "source_segment_index": 969,
+      "start_ms": 2338400,
+      "text": "我们认为当下正值全球金融发展史上"
+    },
+    {
+      "end_ms": 2344140,
+      "sid": 971,
+      "source_segment_index": 970,
+      "start_ms": 2342180,
+      "text": "一个至关重要的节点"
+    },
+    {
+      "end_ms": 2345460,
+      "sid": 972,
+      "source_segment_index": 971,
+      "start_ms": 2344140,
+      "text": "这个可以展开讲一下吗"
+    },
+    {
+      "end_ms": 2348380,
+      "sid": 973,
+      "source_segment_index": 972,
+      "start_ms": 2345460,
+      "text": "为什么会认为在此刻是一个至关重要的节点"
+    },
+    {
+      "end_ms": 2350560,
+      "sid": 974,
+      "source_segment_index": 973,
+      "start_ms": 2348380,
+      "text": "就还是AI带来的嗯"
+    },
+    {
+      "end_ms": 2355010,
+      "sid": 975,
+      "source_segment_index": 974,
+      "start_ms": 2350560,
+      "text": "刚刚讲到的说在AI的这个时代下面呃"
+    },
+    {
+      "end_ms": 2357410,
+      "sid": 976,
+      "source_segment_index": 975,
+      "start_ms": 2355010,
+      "text": "原来很多传统的金融的"
+    },
+    {
+      "end_ms": 2360150,
+      "sid": 977,
+      "source_segment_index": 976,
+      "start_ms": 2357410,
+      "text": "锤类的软件可能都会被替代"
+    },
+    {
+      "end_ms": 2364750,
+      "sid": 978,
+      "source_segment_index": 977,
+      "start_ms": 2360150,
+      "text": "那么有一个做金融智能超级入口的一个机会"
+    },
+    {
+      "end_ms": 2365830,
+      "sid": 979,
+      "source_segment_index": 978,
+      "start_ms": 2364750,
+      "text": "当大家在争议说"
+    },
+    {
+      "end_ms": 2367210,
+      "sid": 980,
+      "source_segment_index": 979,
+      "start_ms": 2365830,
+      "text": "这个超级智能的入口"
+    },
+    {
+      "end_ms": 2370200,
+      "sid": 981,
+      "source_segment_index": 980,
+      "start_ms": 2367210,
+      "text": "是在通用智能这个这个层面的"
+    },
+    {
+      "end_ms": 2372020,
+      "sid": 982,
+      "source_segment_index": 981,
+      "start_ms": 2370200,
+      "text": "没有一个金融智能"
+    },
+    {
+      "end_ms": 2372840,
+      "sid": 983,
+      "source_segment_index": 982,
+      "start_ms": 2372020,
+      "text": "医疗智能"
+    },
+    {
+      "end_ms": 2373860,
+      "sid": 984,
+      "source_segment_index": 983,
+      "start_ms": 2372840,
+      "text": "这个工业智能"
+    },
+    {
+      "end_ms": 2374980,
+      "sid": 985,
+      "source_segment_index": 984,
+      "start_ms": 2373860,
+      "text": "它就是通用智能"
+    },
+    {
+      "end_ms": 2376270,
+      "sid": 986,
+      "source_segment_index": 985,
+      "start_ms": 2374980,
+      "text": "我们认为可能不是"
+    },
+    {
+      "end_ms": 2380360,
+      "sid": 987,
+      "source_segment_index": 986,
+      "start_ms": 2376270,
+      "text": "我们认为它在每一个这个大行业板块里面"
+    },
+    {
+      "end_ms": 2383760,
+      "sid": 988,
+      "source_segment_index": 987,
+      "start_ms": 2380360,
+      "text": "他还是会有他的专业能力的非公开数据的壁垒"
+    },
+    {
+      "end_ms": 2386500,
+      "sid": 989,
+      "source_segment_index": 988,
+      "start_ms": 2383760,
+      "text": "那我们希望去努力去做这个啊"
+    },
+    {
+      "end_ms": 2387980,
+      "sid": 990,
+      "source_segment_index": 989,
+      "start_ms": 2386500,
+      "text": "金融超级智能入口"
+    },
+    {
+      "end_ms": 2390440,
+      "sid": 991,
+      "source_segment_index": 990,
+      "start_ms": 2387980,
+      "text": "对这个金融超级智能的入口"
+    },
+    {
+      "end_ms": 2391660,
+      "sid": 992,
+      "source_segment_index": 991,
+      "start_ms": 2390440,
+      "text": "除了Airwallex"
+    },
+    {
+      "end_ms": 2394240,
+      "sid": 993,
+      "source_segment_index": 992,
+      "start_ms": 2391660,
+      "text": "你觉得还有谁拿到了入场券啊"
+    },
+    {
+      "end_ms": 2395560,
+      "sid": 994,
+      "source_segment_index": 993,
+      "start_ms": 2394240,
+      "text": "strap肯定在做嘛"
+    },
+    {
+      "end_ms": 2397640,
+      "sid": 995,
+      "source_segment_index": 994,
+      "start_ms": 2395560,
+      "text": "那strap它的布局也是很广"
+    },
+    {
+      "end_ms": 2401830,
+      "sid": 996,
+      "source_segment_index": 995,
+      "start_ms": 2397640,
+      "text": "strap它的特点是说原来他们做的产品很垂直"
+    },
+    {
+      "end_ms": 2402790,
+      "sid": 997,
+      "source_segment_index": 996,
+      "start_ms": 2401830,
+      "text": "就很聚焦"
+    },
+    {
+      "end_ms": 2404530,
+      "sid": 998,
+      "source_segment_index": 997,
+      "start_ms": 2402790,
+      "text": "他们其实就做一个支付网关"
+    },
+    {
+      "end_ms": 2407200,
+      "sid": 999,
+      "source_segment_index": 998,
+      "start_ms": 2405150,
+      "text": "他们可能头10年都在做这个事情"
+    },
+    {
+      "end_ms": 2409400,
+      "sid": 1000,
+      "source_segment_index": 999,
+      "start_ms": 2407200,
+      "text": "但是在最近的三到4年"
+    },
+    {
+      "end_ms": 2412740,
+      "sid": 1001,
+      "source_segment_index": 1000,
+      "start_ms": 2409400,
+      "text": "他们的产品线是在急剧地扩张的啊"
+    },
+    {
+      "end_ms": 2414780,
+      "sid": 1002,
+      "source_segment_index": 1001,
+      "start_ms": 2412740,
+      "text": "原因就是因为你要做一个金融超级智能入口"
+    },
+    {
+      "end_ms": 2416220,
+      "sid": 1003,
+      "source_segment_index": 1002,
+      "start_ms": 2414780,
+      "text": "你不可能只做一个产品"
+    },
+    {
+      "end_ms": 2419240,
+      "sid": 1004,
+      "source_segment_index": 1003,
+      "start_ms": 2416220,
+      "text": "因为智能它不是这么不是这么工作的嗯"
+    },
+    {
+      "end_ms": 2420960,
+      "sid": 1005,
+      "source_segment_index": 1004,
+      "start_ms": 2419240,
+      "text": "他是很泛化的嗯"
+    },
+    {
+      "end_ms": 2422440,
+      "sid": 1006,
+      "source_segment_index": 1005,
+      "start_ms": 2420960,
+      "text": "所以我觉得strip可能是"
+    },
+    {
+      "end_ms": 2424890,
+      "sid": 1007,
+      "source_segment_index": 1006,
+      "start_ms": 2422440,
+      "text": "然后REVOLUTE好处是它流量很大"
+    },
+    {
+      "end_ms": 2427910,
+      "sid": 1008,
+      "source_segment_index": 1007,
+      "start_ms": 2424890,
+      "text": "他有这个几千万的C端的用户"
+    },
+    {
+      "end_ms": 2430729,
+      "sid": 1009,
+      "source_segment_index": 1008,
+      "start_ms": 2427910,
+      "text": "所以他可能是一个这个呃"
+    },
+    {
+      "end_ms": 2432569,
+      "sid": 1010,
+      "source_segment_index": 1009,
+      "start_ms": 2430729,
+      "text": "潜在有入场券的一个玩家"
+    },
+    {
+      "end_ms": 2433989,
+      "sid": 1011,
+      "source_segment_index": 1010,
+      "start_ms": 2432569,
+      "text": "在其他就比较少吧"
+    },
+    {
+      "end_ms": 2436209,
+      "sid": 1012,
+      "source_segment_index": 1011,
+      "start_ms": 2433989,
+      "text": "还有一些可能就是一些区域类的嗯"
+    },
+    {
+      "end_ms": 2438610,
+      "sid": 1013,
+      "source_segment_index": 1012,
+      "start_ms": 2436209,
+      "text": "嗯所以咱们这个110亿美金的估值"
+    },
+    {
+      "end_ms": 2440390,
+      "sid": 1014,
+      "source_segment_index": 1013,
+      "start_ms": 2438610,
+      "text": "它的这个背后的支撑是什么"
+    },
+    {
+      "end_ms": 2441400,
+      "sid": 1015,
+      "source_segment_index": 1014,
+      "start_ms": 2440390,
+      "text": "可以分享吗"
+    },
+    {
+      "end_ms": 2443600,
+      "sid": 1016,
+      "source_segment_index": 1015,
+      "start_ms": 2441400,
+      "text": "首先社会的支撑是很完整的"
+    },
+    {
+      "end_ms": 2446230,
+      "sid": 1017,
+      "source_segment_index": 1016,
+      "start_ms": 2443600,
+      "text": "是我们这里的PS呃"
+    },
+    {
+      "end_ms": 2447150,
+      "sid": 1018,
+      "source_segment_index": 1017,
+      "start_ms": 2446230,
+      "text": "13亿美金AR"
+    },
+    {
+      "end_ms": 2448550,
+      "sid": 1019,
+      "source_segment_index": 1018,
+      "start_ms": 2447150,
+      "text": "但关键这13亿的美金的AAR"
+    },
+    {
+      "end_ms": 2451270,
+      "sid": 1020,
+      "source_segment_index": 1019,
+      "start_ms": 2448550,
+      "text": "他以90%的死速度在增加啊"
+    },
+    {
+      "end_ms": 2453210,
+      "sid": 1021,
+      "source_segment_index": 1020,
+      "start_ms": 2451270,
+      "text": "所以这个PS倍速不算高啊"
+    },
+    {
+      "end_ms": 2454010,
+      "sid": 1022,
+      "source_segment_index": 1021,
+      "start_ms": 2453210,
+      "text": "完完全不算高"
+    },
+    {
+      "end_ms": 2456670,
+      "sid": 1023,
+      "source_segment_index": 1022,
+      "start_ms": 2454010,
+      "text": "因为你把这个增速考虑进去以后"
+    },
+    {
+      "end_ms": 2458560,
+      "sid": 1024,
+      "source_segment_index": 1023,
+      "start_ms": 2456670,
+      "text": "其其实相对是比较低的"
+    },
+    {
+      "end_ms": 2461240,
+      "sid": 1025,
+      "source_segment_index": 1024,
+      "start_ms": 2458560,
+      "text": "然后本身公司的毛利是很高的嘛"
+    },
+    {
+      "end_ms": 2464680,
+      "sid": 1026,
+      "source_segment_index": 1025,
+      "start_ms": 2461240,
+      "text": "我们这个行业的呃毛利普遍在七成左右"
+    },
+    {
+      "end_ms": 2467410,
+      "sid": 1027,
+      "source_segment_index": 1026,
+      "start_ms": 2464680,
+      "text": "其实你跟那些顶尖的科技公"
+    },
+    {
+      "end_ms": 2469150,
+      "sid": 1028,
+      "source_segment_index": 1027,
+      "start_ms": 2467410,
+      "text": "司的毛利是差不多的"
+    },
+    {
+      "end_ms": 2472310,
+      "sid": 1029,
+      "source_segment_index": 1028,
+      "start_ms": 2469150,
+      "text": "那剩下的都是一些运营成本的这么一些啊"
+    },
+    {
+      "end_ms": 2474140,
+      "sid": 1030,
+      "source_segment_index": 1029,
+      "start_ms": 2472310,
+      "text": "人力啊等等这些东西"
+    },
+    {
+      "end_ms": 2477220,
+      "sid": 1031,
+      "source_segment_index": 1030,
+      "start_ms": 2474140,
+      "text": "所以呃本身基本面的支撑是"
+    },
+    {
+      "end_ms": 2479340,
+      "sid": 1032,
+      "source_segment_index": 1031,
+      "start_ms": 2477220,
+      "text": "我觉得是完全完全足够了"
+    },
+    {
+      "end_ms": 2481819,
+      "sid": 1033,
+      "source_segment_index": 1032,
+      "start_ms": 2479340,
+      "text": "然后另外一方面就是说嗯"
+    },
+    {
+      "end_ms": 2485779,
+      "sid": 1034,
+      "source_segment_index": 1033,
+      "start_ms": 2481819,
+      "text": "我们其实呃融资的主要目的还是尽快的去呃"
+    },
+    {
+      "end_ms": 2487830,
+      "sid": 1035,
+      "source_segment_index": 1034,
+      "start_ms": 2485779,
+      "text": "找到一些优秀的人才"
+    },
+    {
+      "end_ms": 2490920,
+      "sid": 1036,
+      "source_segment_index": 1035,
+      "start_ms": 2487830,
+      "text": "找到一些好的高质量的数据啊"
+    },
+    {
+      "end_ms": 2494400,
+      "sid": 1037,
+      "source_segment_index": 1036,
+      "start_ms": 2490920,
+      "text": "那资本能够帮我们在这些事情上面去做加速嗯"
+    },
+    {
+      "end_ms": 2496760,
+      "sid": 1038,
+      "source_segment_index": 1037,
+      "start_ms": 2494400,
+      "text": "所以听起来接下来会有很多并购的动作"
+    },
+    {
+      "end_ms": 2501089,
+      "sid": 1039,
+      "source_segment_index": 1038,
+      "start_ms": 2496760,
+      "text": "对我们也在在不断的在看这些并购的机会"
+    },
+    {
+      "end_ms": 2502689,
+      "sid": 1040,
+      "source_segment_index": 1039,
+      "start_ms": 2501089,
+      "text": "主要就是瞄准人口数据"
+    },
+    {
+      "end_ms": 2506609,
+      "sid": 1041,
+      "source_segment_index": 1040,
+      "start_ms": 2502689,
+      "text": "咱们也是一个非常早就开始做全球化的公司"
+    },
+    {
+      "end_ms": 2508809,
+      "sid": 1042,
+      "source_segment_index": 1041,
+      "start_ms": 2506609,
+      "text": "所以今天也想听您分享一下"
+    },
+    {
+      "end_ms": 2510389,
+      "sid": 1043,
+      "source_segment_index": 1042,
+      "start_ms": 2508809,
+      "text": "就咱们做全球化的一些经验"
+    },
+    {
+      "end_ms": 2513529,
+      "sid": 1044,
+      "source_segment_index": 1043,
+      "start_ms": 2510389,
+      "text": "尤其咱们现在呃一个那么复杂的金融业务"
+    },
+    {
+      "end_ms": 2514929,
+      "sid": 1045,
+      "source_segment_index": 1044,
+      "start_ms": 2513529,
+      "text": "要扑到那么多的国家"
+    },
+    {
+      "end_ms": 2518149,
+      "sid": 1046,
+      "source_segment_index": 1045,
+      "start_ms": 2514929,
+      "text": "我们有一些什么样的心得可以分享吗"
+    },
+    {
+      "end_ms": 2524460,
+      "sid": 1047,
+      "source_segment_index": 1046,
+      "start_ms": 2518149,
+      "text": "心得就是呃一个是说要坚持本地化"
+    },
+    {
+      "end_ms": 2528400,
+      "sid": 1048,
+      "source_segment_index": 1047,
+      "start_ms": 2524460,
+      "text": "就是还是要相信说懂当地的人"
+    },
+    {
+      "end_ms": 2531790,
+      "sid": 1049,
+      "source_segment_index": 1048,
+      "start_ms": 2528400,
+      "text": "他能最好地做出你的客户体验"
+    },
+    {
+      "end_ms": 2534530,
+      "sid": 1050,
+      "source_segment_index": 1049,
+      "start_ms": 2531790,
+      "text": "所以我们从19年开始"
+    },
+    {
+      "end_ms": 2538630,
+      "sid": 1051,
+      "source_segment_index": 1050,
+      "start_ms": 2534530,
+      "text": "我们就开始招很多这个当地的gm啊"
+    },
+    {
+      "end_ms": 2542490,
+      "sid": 1052,
+      "source_segment_index": 1051,
+      "start_ms": 2538630,
+      "text": "所谓的当地的总经理general manager也是屡败屡战"
+    },
+    {
+      "end_ms": 2543310,
+      "sid": 1053,
+      "source_segment_index": 1052,
+      "start_ms": 2542490,
+      "text": "屡战屡败"
+    },
+    {
+      "end_ms": 2544530,
+      "sid": 1054,
+      "source_segment_index": 1053,
+      "start_ms": 2543310,
+      "text": "然后再战对吧"
+    },
+    {
+      "end_ms": 2546310,
+      "sid": 1055,
+      "source_segment_index": 1054,
+      "start_ms": 2544530,
+      "text": "就直到能够找到对的人"
+    },
+    {
+      "end_ms": 2550160,
+      "sid": 1056,
+      "source_segment_index": 1055,
+      "start_ms": 2546310,
+      "text": "因为原因在于说他一开始的选择是逆向选择"
+    },
+    {
+      "end_ms": 2553529,
+      "sid": 1057,
+      "source_segment_index": 1056,
+      "start_ms": 2550160,
+      "text": "你在当地没有什么特别好的品牌的知名度"
+    },
+    {
+      "end_ms": 2556209,
+      "sid": 1058,
+      "source_segment_index": 1057,
+      "start_ms": 2553529,
+      "text": "所以你吸引到一开始来愿意加入你的人"
+    },
+    {
+      "end_ms": 2558349,
+      "sid": 1059,
+      "source_segment_index": 1058,
+      "start_ms": 2556209,
+      "text": "他的能力是非常参差不齐的"
+    },
+    {
+      "end_ms": 2560300,
+      "sid": 1060,
+      "source_segment_index": 1059,
+      "start_ms": 2558349,
+      "text": "你需要去甄别"
+    },
+    {
+      "end_ms": 2563820,
+      "sid": 1061,
+      "source_segment_index": 1060,
+      "start_ms": 2560300,
+      "text": "在美国这边gm也是来回的换"
+    },
+    {
+      "end_ms": 2564840,
+      "sid": 1062,
+      "source_segment_index": 1061,
+      "start_ms": 2563820,
+      "text": "我们现在还在看"
+    },
+    {
+      "end_ms": 2567860,
+      "sid": 1063,
+      "source_segment_index": 1062,
+      "start_ms": 2564840,
+      "text": "我们当时有一个整个商务的负责人"
+    },
+    {
+      "end_ms": 2571450,
+      "sid": 1064,
+      "source_segment_index": 1063,
+      "start_ms": 2567860,
+      "text": "他应该这个呃人应该是在旧金山的"
+    },
+    {
+      "end_ms": 2573230,
+      "sid": 1065,
+      "source_segment_index": 1064,
+      "start_ms": 2571450,
+      "text": "但是呢他家不在旧金山"
+    },
+    {
+      "end_ms": 2575750,
+      "sid": 1066,
+      "source_segment_index": 1065,
+      "start_ms": 2573230,
+      "text": "在旧金山旁边一个地方叫SEHSI"
+    },
+    {
+      "end_ms": 2579350,
+      "sid": 1067,
+      "source_segment_index": 1066,
+      "start_ms": 2575750,
+      "text": "有一次呢我跟jack就过去提前也没没打招呼"
+    },
+    {
+      "end_ms": 2582750,
+      "sid": 1068,
+      "source_segment_index": 1067,
+      "start_ms": 2579350,
+      "text": "然后我们过去说哎就是我们在旧金山碰一下啊"
+    },
+    {
+      "end_ms": 2584090,
+      "sid": 1069,
+      "source_segment_index": 1068,
+      "start_ms": 2582750,
+      "text": "聊一下我这边怎么做"
+    },
+    {
+      "end_ms": 2586150,
+      "sid": 1070,
+      "source_segment_index": 1069,
+      "start_ms": 2584090,
+      "text": "他说他这个家里有急事"
+    },
+    {
+      "end_ms": 2588030,
+      "sid": 1071,
+      "source_segment_index": 1070,
+      "start_ms": 2586150,
+      "text": "然后在圣何塞今天赶不过来"
+    },
+    {
+      "end_ms": 2589890,
+      "sid": 1072,
+      "source_segment_index": 1071,
+      "start_ms": 2588030,
+      "text": "我们这边特别往心里去"
+    },
+    {
+      "end_ms": 2592290,
+      "sid": 1073,
+      "source_segment_index": 1072,
+      "start_ms": 2589890,
+      "text": "所以呢嗯就就算了"
+    },
+    {
+      "end_ms": 2595350,
+      "sid": 1074,
+      "source_segment_index": 1073,
+      "start_ms": 2592290,
+      "text": "但后来我们在那建当地建投资人呐什么的"
+    },
+    {
+      "end_ms": 2597240,
+      "sid": 1075,
+      "source_segment_index": 1074,
+      "start_ms": 2595350,
+      "text": "反正辗转吧啊"
+    },
+    {
+      "end_ms": 2598820,
+      "sid": 1076,
+      "source_segment_index": 1075,
+      "start_ms": 2597240,
+      "text": "多留了两三天"
+    },
+    {
+      "end_ms": 2601020,
+      "sid": 1077,
+      "source_segment_index": 1076,
+      "start_ms": 2598820,
+      "text": "但他一直不出现"
+    },
+    {
+      "end_ms": 2603180,
+      "sid": 1078,
+      "source_segment_index": 1077,
+      "start_ms": 2601300,
+      "text": "这人也过不来"
+    },
+    {
+      "end_ms": 2604420,
+      "sid": 1079,
+      "source_segment_index": 1078,
+      "start_ms": 2603180,
+      "text": "后来她跟我说"
+    },
+    {
+      "end_ms": 2605940,
+      "sid": 1080,
+      "source_segment_index": 1079,
+      "start_ms": 2604420,
+      "text": "她其实人在迈阿密"
+    },
+    {
+      "end_ms": 2608660,
+      "sid": 1081,
+      "source_segment_index": 1080,
+      "start_ms": 2605940,
+      "text": "正在跟家人度假远程工作"
+    },
+    {
+      "end_ms": 2613520,
+      "sid": 1082,
+      "source_segment_index": 1081,
+      "start_ms": 2608660,
+      "text": "所以就是就这个就是我们立刻就决定让他走了"
+    },
+    {
+      "end_ms": 2614180,
+      "sid": 1083,
+      "source_segment_index": 1082,
+      "start_ms": 2613520,
+      "text": "嗯对吧"
+    },
+    {
+      "end_ms": 2614980,
+      "sid": 1084,
+      "source_segment_index": 1083,
+      "start_ms": 2614180,
+      "text": "就是不靠谱"
+    },
+    {
+      "end_ms": 2618800,
+      "sid": 1085,
+      "source_segment_index": 1084,
+      "start_ms": 2614980,
+      "text": "但是你知道就呃在这样的一个啊"
+    },
+    {
+      "end_ms": 2623520,
+      "sid": 1086,
+      "source_segment_index": 1085,
+      "start_ms": 2618800,
+      "text": "建立对一个嗯当地呃管理者的一个信任啊"
+    },
+    {
+      "end_ms": 2625780,
+      "sid": 1087,
+      "source_segment_index": 1086,
+      "start_ms": 2623520,
+      "text": "再到这个信任这个不成立"
+    },
+    {
+      "end_ms": 2626680,
+      "sid": 1088,
+      "source_segment_index": 1087,
+      "start_ms": 2625780,
+      "text": "重新去招人"
+    },
+    {
+      "end_ms": 2630500,
+      "sid": 1089,
+      "source_segment_index": 1088,
+      "start_ms": 2626680,
+      "text": "这过程当中是非常嗯非常精神内耗的"
+    },
+    {
+      "end_ms": 2632500,
+      "sid": 1090,
+      "source_segment_index": 1089,
+      "start_ms": 2630500,
+      "text": "但我们希望去做对的事情"
+    },
+    {
+      "end_ms": 2633140,
+      "sid": 1091,
+      "source_segment_index": 1090,
+      "start_ms": 2632500,
+      "text": "我们即使这样"
+    },
+    {
+      "end_ms": 2635180,
+      "sid": 1092,
+      "source_segment_index": 1091,
+      "start_ms": 2633140,
+      "text": "我们也不希望说啊派一个总部"
+    },
+    {
+      "end_ms": 2635660,
+      "sid": 1093,
+      "source_segment_index": 1092,
+      "start_ms": 2635180,
+      "text": "派一个人"
+    },
+    {
+      "end_ms": 2639600,
+      "sid": 1094,
+      "source_segment_index": 1093,
+      "start_ms": 2635660,
+      "text": "无论是澳洲或者呃哪儿去派一个人去管这个呃"
+    },
+    {
+      "end_ms": 2641980,
+      "sid": 1095,
+      "source_segment_index": 1094,
+      "start_ms": 2639600,
+      "text": "美国我们觉得这东西还是不行"
+    },
+    {
+      "end_ms": 2644120,
+      "sid": 1096,
+      "source_segment_index": 1095,
+      "start_ms": 2641980,
+      "text": "就还是坚持找本地的人管本地"
+    },
+    {
+      "end_ms": 2646430,
+      "sid": 1097,
+      "source_segment_index": 1096,
+      "start_ms": 2644120,
+      "text": "我觉得这可能是比较重要的"
+    },
+    {
+      "end_ms": 2649790,
+      "sid": 1098,
+      "source_segment_index": 1097,
+      "start_ms": 2646430,
+      "text": "然后第二就是说嗯大家可能都会去想的"
+    },
+    {
+      "end_ms": 2651569,
+      "sid": 1099,
+      "source_segment_index": 1098,
+      "start_ms": 2649790,
+      "text": "进入市场的一个优先级"
+    },
+    {
+      "end_ms": 2653429,
+      "sid": 1100,
+      "source_segment_index": 1099,
+      "start_ms": 2651569,
+      "text": "到底资源放在哪"
+    },
+    {
+      "end_ms": 2658480,
+      "sid": 1101,
+      "source_segment_index": 1100,
+      "start_ms": 2653429,
+      "text": "原来我们一开始觉得是一个呃矩阵叫two by two"
+    },
+    {
+      "end_ms": 2660400,
+      "sid": 1102,
+      "source_segment_index": 1101,
+      "start_ms": 2658480,
+      "text": "就是说市场的规模"
+    },
+    {
+      "end_ms": 2661820,
+      "sid": 1103,
+      "source_segment_index": 1102,
+      "start_ms": 2660400,
+      "text": "进入的难易程度"
+    },
+    {
+      "end_ms": 2663590,
+      "sid": 1104,
+      "source_segment_index": 1103,
+      "start_ms": 2661820,
+      "text": "两个当中去选"
+    },
+    {
+      "end_ms": 2665110,
+      "sid": 1105,
+      "source_segment_index": 1104,
+      "start_ms": 2663590,
+      "text": "后来发现没必要呃"
+    },
+    {
+      "end_ms": 2666130,
+      "sid": 1106,
+      "source_segment_index": 1105,
+      "start_ms": 2665110,
+      "text": "或者说选不出来"
+    },
+    {
+      "end_ms": 2669210,
+      "sid": 1107,
+      "source_segment_index": 1106,
+      "start_ms": 2666130,
+      "text": "因为你最好的是说市场又大"
+    },
+    {
+      "end_ms": 2670540,
+      "sid": 1108,
+      "source_segment_index": 1107,
+      "start_ms": 2669210,
+      "text": "进入又容易呃"
+    },
+    {
+      "end_ms": 2672120,
+      "sid": 1109,
+      "source_segment_index": 1108,
+      "start_ms": 2670540,
+      "text": "没这种市场它不存在"
+    },
+    {
+      "end_ms": 2673220,
+      "sid": 1110,
+      "source_segment_index": 1109,
+      "start_ms": 2672120,
+      "text": "所以我们后来发现"
+    },
+    {
+      "end_ms": 2677030,
+      "sid": 1111,
+      "source_segment_index": 1110,
+      "start_ms": 2673220,
+      "text": "就是说呃不需要去考虑这些进入难难度的问题"
+    },
+    {
+      "end_ms": 2678610,
+      "sid": 1112,
+      "source_segment_index": 1111,
+      "start_ms": 2677030,
+      "text": "只要考虑市场规模就行了"
+    },
+    {
+      "end_ms": 2682840,
+      "sid": 1113,
+      "source_segment_index": 1112,
+      "start_ms": 2678910,
+      "text": "就是市场规模是决定我们市场进入优先级的"
+    },
+    {
+      "end_ms": 2683900,
+      "sid": 1114,
+      "source_segment_index": 1113,
+      "start_ms": 2682840,
+      "text": "唯一的考虑标准"
+    },
+    {
+      "end_ms": 2686700,
+      "sid": 1115,
+      "source_segment_index": 1114,
+      "start_ms": 2683900,
+      "text": "然后市场规模也不用去搞太复杂"
+    },
+    {
+      "end_ms": 2689140,
+      "sid": 1116,
+      "source_segment_index": 1115,
+      "start_ms": 2686700,
+      "text": "后来就是说看GDP去排个序"
+    },
+    {
+      "end_ms": 2692080,
+      "sid": 1117,
+      "source_segment_index": 1116,
+      "start_ms": 2689140,
+      "text": "所以全球GDP排名前十的国家"
+    },
+    {
+      "end_ms": 2693340,
+      "sid": 1118,
+      "source_segment_index": 1117,
+      "start_ms": 2692080,
+      "text": "我们首先都要进"
+    },
+    {
+      "end_ms": 2697110,
+      "sid": 1119,
+      "source_segment_index": 1118,
+      "start_ms": 2693340,
+      "text": "然后前十名进入完了10~20名"
+    },
+    {
+      "end_ms": 2700930,
+      "sid": 1120,
+      "source_segment_index": 1119,
+      "start_ms": 2697110,
+      "text": "20名开外看情况特别简单呃"
+    },
+    {
+      "end_ms": 2702390,
+      "sid": 1121,
+      "source_segment_index": 1120,
+      "start_ms": 2700930,
+      "text": "这样给了我们很多"
+    },
+    {
+      "end_ms": 2705930,
+      "sid": 1122,
+      "source_segment_index": 1121,
+      "start_ms": 2702390,
+      "text": "就是在这个呃发展过程当中的"
+    },
+    {
+      "end_ms": 2707330,
+      "sid": 1123,
+      "source_segment_index": 1122,
+      "start_ms": 2705930,
+      "text": "一个战略的一个定力吧"
+    },
+    {
+      "end_ms": 2708490,
+      "sid": 1124,
+      "source_segment_index": 1123,
+      "start_ms": 2707330,
+      "text": "就说不会变来变去"
+    },
+    {
+      "end_ms": 2711320,
+      "sid": 1125,
+      "source_segment_index": 1124,
+      "start_ms": 2708490,
+      "text": "因为你最怕的是说资源投入一会儿多"
+    },
+    {
+      "end_ms": 2712580,
+      "sid": 1126,
+      "source_segment_index": 1125,
+      "start_ms": 2711320,
+      "text": "一会儿少变来变去"
+    },
+    {
+      "end_ms": 2713620,
+      "sid": 1127,
+      "source_segment_index": 1126,
+      "start_ms": 2712580,
+      "text": "这就不太理想"
+    },
+    {
+      "end_ms": 2716349,
+      "sid": 1128,
+      "source_segment_index": 1127,
+      "start_ms": 2713620,
+      "text": "嗯还有一个我觉得很大的一个问题"
+    },
+    {
+      "end_ms": 2718170,
+      "sid": 1129,
+      "source_segment_index": 1128,
+      "start_ms": 2716349,
+      "text": "你如果作为一个空降的话"
+    },
+    {
+      "end_ms": 2720450,
+      "sid": 1130,
+      "source_segment_index": 1129,
+      "start_ms": 2718170,
+      "text": "你很难去扩展当地的人才"
+    },
+    {
+      "end_ms": 2723690,
+      "sid": 1131,
+      "source_segment_index": 1130,
+      "start_ms": 2720450,
+      "text": "我去跑到英国去吸引到的人"
+    },
+    {
+      "end_ms": 2726290,
+      "sid": 1132,
+      "source_segment_index": 1131,
+      "start_ms": 2723690,
+      "text": "和我在英国招一个最优秀的gm"
+    },
+    {
+      "end_ms": 2728950,
+      "sid": 1133,
+      "source_segment_index": 1132,
+      "start_ms": 2726290,
+      "text": "它能够吸引到的人是不一样的"
+    },
+    {
+      "end_ms": 2731150,
+      "sid": 1134,
+      "source_segment_index": 1133,
+      "start_ms": 2728950,
+      "text": "那如果你在一个当地"
+    },
+    {
+      "end_ms": 2733870,
+      "sid": 1135,
+      "source_segment_index": 1134,
+      "start_ms": 2731150,
+      "text": "你没有办法在很高人才密度的情况下"
+    },
+    {
+      "end_ms": 2735600,
+      "sid": 1136,
+      "source_segment_index": 1135,
+      "start_ms": 2733870,
+      "text": "规模化地建立起来"
+    },
+    {
+      "end_ms": 2736960,
+      "sid": 1137,
+      "source_segment_index": 1136,
+      "start_ms": 2735600,
+      "text": "去当地也走不远"
+    },
+    {
+      "end_ms": 2739480,
+      "sid": 1138,
+      "source_segment_index": 1137,
+      "start_ms": 2736960,
+      "text": "当我们看到不管是这个韩国企业"
+    },
+    {
+      "end_ms": 2741600,
+      "sid": 1139,
+      "source_segment_index": 1138,
+      "start_ms": 2739480,
+      "text": "日本企业还是像华为这样的企业"
+    },
+    {
+      "end_ms": 2743900,
+      "sid": 1140,
+      "source_segment_index": 1139,
+      "start_ms": 2741600,
+      "text": "他们走向全国的时候是大量的空降"
+    },
+    {
+      "end_ms": 2746810,
+      "sid": 1141,
+      "source_segment_index": 1140,
+      "start_ms": 2743900,
+      "text": "这个和咱们的这个刚才讲的理论"
+    },
+    {
+      "end_ms": 2748470,
+      "sid": 1142,
+      "source_segment_index": 1141,
+      "start_ms": 2746810,
+      "text": "它有哪些相同不同啊"
+    },
+    {
+      "end_ms": 2749570,
+      "sid": 1143,
+      "source_segment_index": 1142,
+      "start_ms": 2748470,
+      "text": "啊对我有想过"
+    },
+    {
+      "end_ms": 2754170,
+      "sid": 1144,
+      "source_segment_index": 1143,
+      "start_ms": 2749570,
+      "text": "就是我们本质上因为我个人的看法是说"
+    },
+    {
+      "end_ms": 2755910,
+      "sid": 1145,
+      "source_segment_index": 1144,
+      "start_ms": 2754170,
+      "text": "如果你是一个制造业企业"
+    },
+    {
+      "end_ms": 2757110,
+      "sid": 1146,
+      "source_segment_index": 1145,
+      "start_ms": 2755910,
+      "text": "这个特别通"
+    },
+    {
+      "end_ms": 2759010,
+      "sid": 1147,
+      "source_segment_index": 1146,
+      "start_ms": 2757110,
+      "text": "我需要去当地建个厂吗"
+    },
+    {
+      "end_ms": 2761470,
+      "sid": 1148,
+      "source_segment_index": 1147,
+      "start_ms": 2759010,
+      "text": "那你在建厂这件事情上面"
+    },
+    {
+      "end_ms": 2763710,
+      "sid": 1149,
+      "source_segment_index": 1148,
+      "start_ms": 2761470,
+      "text": "你知道总部的流程"
+    },
+    {
+      "end_ms": 2765960,
+      "sid": 1150,
+      "source_segment_index": 1149,
+      "start_ms": 2763710,
+      "text": "知道最好的建厂的经验"
+    },
+    {
+      "end_ms": 2769020,
+      "sid": 1151,
+      "source_segment_index": 1150,
+      "start_ms": 2765960,
+      "text": "知道这个最好的工厂的管理"
+    },
+    {
+      "end_ms": 2772090,
+      "sid": 1152,
+      "source_segment_index": 1151,
+      "start_ms": 2769020,
+      "text": "比你知道当地文化重要多得多"
+    },
+    {
+      "end_ms": 2774190,
+      "sid": 1153,
+      "source_segment_index": 1152,
+      "start_ms": 2772090,
+      "text": "我们在当地最主要的工作"
+    },
+    {
+      "end_ms": 2776450,
+      "sid": 1154,
+      "source_segment_index": 1153,
+      "start_ms": 2774190,
+      "text": "一个是合规"
+    },
+    {
+      "end_ms": 2778660,
+      "sid": 1155,
+      "source_segment_index": 1154,
+      "start_ms": 2776450,
+      "text": "另外一个是营销"
+    },
+    {
+      "end_ms": 2784020,
+      "sid": 1156,
+      "source_segment_index": 1155,
+      "start_ms": 2778660,
+      "text": "跟对于当地的文化和规则的了解"
+    },
+    {
+      "end_ms": 2787960,
+      "sid": 1157,
+      "source_segment_index": 1156,
+      "start_ms": 2784180,
+      "text": "会比对你总部产品的了解重要的多得多"
+    },
+    {
+      "end_ms": 2790520,
+      "sid": 1158,
+      "source_segment_index": 1157,
+      "start_ms": 2787960,
+      "text": "因为我们的产品不是在当地生产的"
+    },
+    {
+      "end_ms": 2793050,
+      "sid": 1159,
+      "source_segment_index": 1158,
+      "start_ms": 2790520,
+      "text": "我们的产品完全是这个"
+    },
+    {
+      "end_ms": 2794870,
+      "sid": 1160,
+      "source_segment_index": 1159,
+      "start_ms": 2793050,
+      "text": "就他就是个金融科技产品嘛"
+    },
+    {
+      "end_ms": 2798330,
+      "sid": 1161,
+      "source_segment_index": 1160,
+      "start_ms": 2794870,
+      "text": "它完全是这个这个总部去去做出来的"
+    },
+    {
+      "end_ms": 2799250,
+      "sid": 1162,
+      "source_segment_index": 1161,
+      "start_ms": 2798330,
+      "text": "那这样的情况下"
+    },
+    {
+      "end_ms": 2802640,
+      "sid": 1163,
+      "source_segment_index": 1162,
+      "start_ms": 2799250,
+      "text": "其实你去总部去空降人是没什么太大必要的"
+    },
+    {
+      "end_ms": 2805490,
+      "sid": 1164,
+      "source_segment_index": 1163,
+      "start_ms": 2802640,
+      "text": "然后咱们在不同的国家都需要做营销"
+    },
+    {
+      "end_ms": 2808570,
+      "sid": 1165,
+      "source_segment_index": 1164,
+      "start_ms": 2805490,
+      "text": "然后目前看来这个比如说触达客户的方式"
+    },
+    {
+      "end_ms": 2811520,
+      "sid": 1166,
+      "source_segment_index": 1165,
+      "start_ms": 2808570,
+      "text": "在不同的国家有非常大的区别吗"
+    },
+    {
+      "end_ms": 2814110,
+      "sid": 1167,
+      "source_segment_index": 1166,
+      "start_ms": 2811520,
+      "text": "其实是有的"
+    },
+    {
+      "end_ms": 2817230,
+      "sid": 1168,
+      "source_segment_index": 1167,
+      "start_ms": 2814110,
+      "text": "嗯在于说营销的成本不一样"
+    },
+    {
+      "end_ms": 2820990,
+      "sid": 1169,
+      "source_segment_index": 1168,
+      "start_ms": 2817230,
+      "text": "嗯那在呃亚洲的话"
+    },
+    {
+      "end_ms": 2825010,
+      "sid": 1170,
+      "source_segment_index": 1169,
+      "start_ms": 2820990,
+      "text": "你会发现其实流量的成本挺贵的"
+    },
+    {
+      "end_ms": 2828600,
+      "sid": 1171,
+      "source_segment_index": 1170,
+      "start_ms": 2825010,
+      "text": "因为线上经济高度发达嗯"
+    },
+    {
+      "end_ms": 2830440,
+      "sid": 1172,
+      "source_segment_index": 1171,
+      "start_ms": 2828600,
+      "text": "但是反而呢"
+    },
+    {
+      "end_ms": 2835010,
+      "sid": 1173,
+      "source_segment_index": 1172,
+      "start_ms": 2830440,
+      "text": "人的成本没有像这个西方国家那么高"
+    },
+    {
+      "end_ms": 2839310,
+      "sid": 1174,
+      "source_segment_index": 1173,
+      "start_ms": 2835510,
+      "text": "所以呢你其实通过很多线上营销的方式去做"
+    },
+    {
+      "end_ms": 2839950,
+      "sid": 1175,
+      "source_segment_index": 1174,
+      "start_ms": 2839310,
+      "text": "效果"
+    },
+    {
+      "end_ms": 2844650,
+      "sid": 1176,
+      "source_segment_index": 1175,
+      "start_ms": 2839950,
+      "text": "还可能不如说你通过营销人员呃"
+    },
+    {
+      "end_ms": 2847280,
+      "sid": 1177,
+      "source_segment_index": 1176,
+      "start_ms": 2844650,
+      "text": "类似于递推的方式去做呃"
+    },
+    {
+      "end_ms": 2848000,
+      "sid": 1178,
+      "source_segment_index": 1177,
+      "start_ms": 2847280,
+      "text": "来得好"
+    },
+    {
+      "end_ms": 2850120,
+      "sid": 1179,
+      "source_segment_index": 1178,
+      "start_ms": 2848000,
+      "text": "你跑到这个西方国家"
+    },
+    {
+      "end_ms": 2851110,
+      "sid": 1180,
+      "source_segment_index": 1179,
+      "start_ms": 2850120,
+      "text": "它就不是"
+    },
+    {
+      "end_ms": 2853870,
+      "sid": 1181,
+      "source_segment_index": 1180,
+      "start_ms": 2851110,
+      "text": "当然他的线上成本也是贵的"
+    },
+    {
+      "end_ms": 2858700,
+      "sid": 1182,
+      "source_segment_index": 1181,
+      "start_ms": 2853870,
+      "text": "但是呢当你把它的线上的这个营销的成本"
+    },
+    {
+      "end_ms": 2861880,
+      "sid": 1183,
+      "source_segment_index": 1182,
+      "start_ms": 2858700,
+      "text": "或者说流量的成本去跟人去做比较的时候"
+    },
+    {
+      "end_ms": 2863500,
+      "sid": 1184,
+      "source_segment_index": 1183,
+      "start_ms": 2861880,
+      "text": "诶它线上其实没那么贵"
+    },
+    {
+      "end_ms": 2866130,
+      "sid": 1185,
+      "source_segment_index": 1184,
+      "start_ms": 2863500,
+      "text": "嗯所以我们当进入说英国"
+    },
+    {
+      "end_ms": 2867150,
+      "sid": 1186,
+      "source_segment_index": 1185,
+      "start_ms": 2866130,
+      "text": "欧洲呃"
+    },
+    {
+      "end_ms": 2868820,
+      "sid": 1187,
+      "source_segment_index": 1186,
+      "start_ms": 2867150,
+      "text": "北美这些国家的时候"
+    },
+    {
+      "end_ms": 2872970,
+      "sid": 1188,
+      "source_segment_index": 1187,
+      "start_ms": 2868820,
+      "text": "搭建了一个线上营销的团队去做很多线上增长"
+    },
+    {
+      "end_ms": 2874370,
+      "sid": 1189,
+      "source_segment_index": 1188,
+      "start_ms": 2872970,
+      "text": "那咱们最后一个问题啊"
+    },
+    {
+      "end_ms": 2876810,
+      "sid": 1190,
+      "source_segment_index": 1189,
+      "start_ms": 2874370,
+      "text": "就是因为咱们用了11年时间"
+    },
+    {
+      "end_ms": 2878490,
+      "sid": 1191,
+      "source_segment_index": 1190,
+      "start_ms": 2876810,
+      "text": "做到了110亿美金啊"
+    },
+    {
+      "end_ms": 2881910,
+      "sid": 1192,
+      "source_segment_index": 1191,
+      "start_ms": 2878490,
+      "text": "当然现在这个加速曲线在不断的变得更快"
+    },
+    {
+      "end_ms": 2883790,
+      "sid": 1193,
+      "source_segment_index": 1192,
+      "start_ms": 2882730,
+      "text": "我很好奇"
+    },
+    {
+      "end_ms": 2885090,
+      "sid": 1194,
+      "source_segment_index": 1193,
+      "start_ms": 2883790,
+      "text": "就是在你看来"
+    },
+    {
+      "end_ms": 2887760,
+      "sid": 1195,
+      "source_segment_index": 1194,
+      "start_ms": 2885090,
+      "text": "如果有一天我们到1000亿美金的时候"
+    },
+    {
+      "end_ms": 2891600,
+      "sid": 1196,
+      "source_segment_index": 1195,
+      "start_ms": 2887760,
+      "text": "这中间要迈过哪几个关键的里程碑"
+    },
+    {
+      "end_ms": 2896680,
+      "sid": 1197,
+      "source_segment_index": 1196,
+      "start_ms": 2891600,
+      "text": "我觉得第一个里程碑是说呃我们的用户规模啊"
+    },
+    {
+      "end_ms": 2900710,
+      "sid": 1198,
+      "source_segment_index": 1197,
+      "start_ms": 2896680,
+      "text": "还要有一个这个台阶式的一个增长"
+    },
+    {
+      "end_ms": 2904430,
+      "sid": 1199,
+      "source_segment_index": 1198,
+      "start_ms": 2900710,
+      "text": "我们希望说是能够实现一个百万的一个"
+    },
+    {
+      "end_ms": 2905610,
+      "sid": 1200,
+      "source_segment_index": 1199,
+      "start_ms": 2904430,
+      "text": "客户规模啊"
+    },
+    {
+      "end_ms": 2909040,
+      "sid": 1201,
+      "source_segment_index": 1200,
+      "start_ms": 2905610,
+      "text": "现在是一个20多万量级的这么一个客户规模"
+    },
+    {
+      "end_ms": 2911460,
+      "sid": 1202,
+      "source_segment_index": 1201,
+      "start_ms": 2909040,
+      "text": "希望实现到100万的客户规模"
+    },
+    {
+      "end_ms": 2912260,
+      "sid": 1203,
+      "source_segment_index": 1202,
+      "start_ms": 2911460,
+      "text": "其次呢"
+    },
+    {
+      "end_ms": 2915120,
+      "sid": 1204,
+      "source_segment_index": 1203,
+      "start_ms": 2912260,
+      "text": "我们希望说我们的产品"
+    },
+    {
+      "end_ms": 2919470,
+      "sid": 1205,
+      "source_segment_index": 1204,
+      "start_ms": 2915120,
+      "text": "不单单服务到客户的财务的操作"
+    },
+    {
+      "end_ms": 2923050,
+      "sid": 1206,
+      "source_segment_index": 1205,
+      "start_ms": 2919470,
+      "text": "而是真正能够帮他实现啊"
+    },
+    {
+      "end_ms": 2925290,
+      "sid": 1207,
+      "source_segment_index": 1206,
+      "start_ms": 2923050,
+      "text": "我们叫intelligent finance"
+    },
+    {
+      "end_ms": 2927350,
+      "sid": 1208,
+      "source_segment_index": 1207,
+      "start_ms": 2925290,
+      "text": "就是智能的金融"
+    },
+    {
+      "end_ms": 2929390,
+      "sid": 1209,
+      "source_segment_index": 1208,
+      "start_ms": 2927350,
+      "text": "在这个智能金融的背后呢"
+    },
+    {
+      "end_ms": 2931489,
+      "sid": 1210,
+      "source_segment_index": 1209,
+      "start_ms": 2929390,
+      "text": "我们就能够看到说呃"
+    },
+    {
+      "end_ms": 2935789,
+      "sid": 1211,
+      "source_segment_index": 1210,
+      "start_ms": 2931489,
+      "text": "客户的财务人员的效率能够啊被我们赋能"
+    },
+    {
+      "end_ms": 2936960,
+      "sid": 1212,
+      "source_segment_index": 1211,
+      "start_ms": 2935789,
+      "text": "从而提升"
+    },
+    {
+      "end_ms": 2939320,
+      "sid": 1213,
+      "source_segment_index": 1212,
+      "start_ms": 2936960,
+      "text": "那我们简单的一个算术"
+    },
+    {
+      "end_ms": 2942630,
+      "sid": 1214,
+      "source_segment_index": 1213,
+      "start_ms": 2939320,
+      "text": "就是说我希望单个客户大概能够呃"
+    },
+    {
+      "end_ms": 2947050,
+      "sid": 1215,
+      "source_segment_index": 1214,
+      "start_ms": 2942630,
+      "text": "贡献到我们差不多一年1万美金的收入"
+    },
+    {
+      "end_ms": 2951389,
+      "sid": 1216,
+      "source_segment_index": 1215,
+      "start_ms": 2947050,
+      "text": "那你100万个客户和单个客户1万美金的收入"
+    },
+    {
+      "end_ms": 2956759,
+      "sid": 1217,
+      "source_segment_index": 1216,
+      "start_ms": 2951389,
+      "text": "能够支撑起一个100亿美金的一个啊收入规模"
+    },
+    {
+      "end_ms": 2960199,
+      "sid": 1218,
+      "source_segment_index": 1217,
+      "start_ms": 2956759,
+      "text": "那从而就是实现到刚刚讲的"
+    },
+    {
+      "end_ms": 2962960,
+      "sid": 1219,
+      "source_segment_index": 1218,
+      "start_ms": 2960199,
+      "text": "希望的这个未来的一个千亿美金的一个"
+    },
+    {
+      "end_ms": 2964440,
+      "sid": 1220,
+      "source_segment_index": 1219,
+      "start_ms": 2962960,
+      "text": "智能金融的一个平台"
+    },
+    {
+      "end_ms": 2965040,
+      "sid": 1221,
+      "source_segment_index": 1220,
+      "start_ms": 2964440,
+      "text": "OK好"
+    },
+    {
+      "end_ms": 2965640,
+      "sid": 1222,
+      "source_segment_index": 1221,
+      "start_ms": 2965040,
+      "text": "谢谢吴恺"
+    },
+    {
+      "end_ms": 2969440,
+      "sid": 1223,
+      "source_segment_index": 1222,
+      "start_ms": 2965640,
+      "text": "那也祝福Airwallex早日到达千亿美金的估值"
+    },
+    {
+      "end_ms": 2970240,
+      "sid": 1224,
+      "source_segment_index": 1223,
+      "start_ms": 2969440,
+      "text": "好谢谢 Koji"
+    },
+    {
+      "end_ms": 2970740,
+      "sid": 1225,
+      "source_segment_index": 1224,
+      "start_ms": 2970240,
+      "text": "谢谢 Koji"
+    },
+    {
+      "end_ms": 2971680,
+      "sid": 1226,
+      "source_segment_index": 1225,
+      "start_ms": 2970740,
+      "text": "特别高兴嗯"
+    },
+    {
+      "end_ms": 2973620,
+      "sid": 1227,
+      "source_segment_index": 1226,
+      "start_ms": 2971680,
+      "text": "好拜拜拜拜"
+    }
+  ],
+  "source": {
+    "normalization": "bilibili-ai-subtitle-body-v1",
+    "raw_path": "shows/crossing/episodes/bili-bv1bf3k6jexi-wu-kai/asr/bilibili-subtitles/raw.json",
+    "raw_sha256": "925df63fb126b74a3ab546f84e615f9e1c92703e92fcac7b77be97046404150e"
+  }
+}
