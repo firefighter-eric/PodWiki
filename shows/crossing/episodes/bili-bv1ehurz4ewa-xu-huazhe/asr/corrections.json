@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "episode_id": "crossing:bili-bv1ehurz4ewa",
+  "version": 1,
+  "input_asr_sha256": "e425c6808424ea62f5466670c1c165fb4b4cdead78d311780e7640e71dfdd8ac",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "我是co姐",
+      "replacement": "我是 Koji",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-002",
+      "match": "二哈moments",
+      "replacement": "Aha Moments",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-003",
+      "match": "华泽",
+      "replacement": "华哲",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-004",
+      "match": "阿斯CHARA",
+      "replacement": "Astra",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-005",
+      "match": "谢谢科技",
+      "replacement": "谢谢 Koji",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-006",
+      "match": "爱哈莫文斯",
+      "replacement": "Aha Moments",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    }
+  ]
+}

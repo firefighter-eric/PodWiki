@@ -50,3 +50,4 @@ last_verified_at: 2026-12-26
 | 标题 | 播客名称 | 日期 | 总结链接 | 逐字稿链接 |
 | --- | --- | --- | --- | --- |
 | [【十字路口】巨头环伺之下，如何做出世界第一的视频模型？｜对谈 Sand AI，复盘 MAGI-2 的几个关键决策【视频播客】](https://www.bilibili.com/video/BV1aSUQz6EHA/) | 十字路口Crossing | 2026-12-24 | [总结](./episodes/bili-bv1asuqz6eha-sand-ai/summary.zh-CN.md) | [逐字稿](./episodes/bili-bv1asuqz6eha-sand-ai/transcript.zh-CN.md) |
+| [【十字路口】【年终复盘⑤】AI 带给我的 10 个 Aha Moments｜许华哲的 2026：破壳创业第一年，物理 AI 与人的底层 DNA【视频播客】](https://www.bilibili.com/video/BV1EHURz4EwA/) | 十字路口Crossing | 2026-12-21 | [总结](./episodes/bili-bv1ehurz4ewa-xu-huazhe/summary.zh-CN.md) | [逐字稿](./episodes/bili-bv1ehurz4ewa-xu-huazhe/transcript.zh-CN.md) |
