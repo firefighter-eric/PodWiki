@@ -17,6 +17,7 @@ import {
 } from "@/lib/content";
 import type { TranscriptSegment } from "@/lib/types";
 import { getCorePointTable, getMarkdownSection } from "@/lib/markdown";
+import { indexedHrefs } from "@/lib/wiki-index.test-helper";
 
 type ContentModule = typeof import("@/lib/content");
 
@@ -296,7 +297,7 @@ describe("PodWiki content loader", () => {
         typeof file === "string" && file.endsWith(".md") ? [path.resolve(file)] : []
       ));
 
-      expect(cards).toHaveLength(250);
+      expect(cards.map((card) => card.href).sort()).toEqual(indexedHrefs);
       expect(markdownReads.some((file) => path.basename(file).startsWith("summary."))).toBe(true);
       expect(markdownReads.filter((file) => path.basename(file).startsWith("transcript."))).toEqual([]);
     } finally {
@@ -826,21 +827,14 @@ workflow:`,
       "alanshao",
       "xuhuazhe",
       "dwarkesh",
+      "crossing",
     ]);
-    expect(episodes).toHaveLength(250);
-    expect(Object.fromEntries(shows.map((show) => [show.id, show.episodeCount]))).toEqual({
-      zhangxiaojun: 42,
-      sv101: 39,
-      svvector: 17,
-      latetalk: 32,
-      luoyonghao: 40,
-      moonuncle: 11,
-      whynottv: 5,
-      yiqitietalk: 24,
-      alanshao: 1,
-      xuhuazhe: 4,
-      dwarkesh: 35,
-    });
+    expect(episodes.map((episode) => episode.href).sort()).toEqual(indexedHrefs);
+    for (const show of shows) {
+      expect(show.episodeCount).toBe(
+        indexedHrefs.filter((href) => href.startsWith(`${show.href}/episodes/`)).length,
+      );
+    }
     expect(shows.every((show) => show.episodeCount > 0)).toBe(true);
     expect(episodes.every((episode) => episode.summaryRaw && episode.transcriptSegments.length > 0)).toBe(true);
     const publishedTimes = episodes.map((episode) => Date.parse(episode.publishedAt));

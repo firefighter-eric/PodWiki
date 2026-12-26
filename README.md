@@ -59,11 +59,13 @@ npm run check
 | [许华哲的自定义地图](https://www.xiaoyuzhoufm.com/podcast/68e683b4152f6199cd806824) | 从 AI、机器人和技术职业出发，访谈研究者与创业者的经历和判断。 | [README](./shows/xuhuazhe/) |
 | [Dwarkesh Podcast](https://www.dwarkesh.com/) | Dwarkesh Patel 主持的英文长篇访谈播客，以深入准备的对谈讨论人工智能、科学、历史及其长期影响。 | [README](./shows/dwarkesh/) |
 | [邵艾伦Alan播客栏目](https://www.xiaoyuzhoufm.com/podcast/6ac9b4c0ea31d4852ed6bf04) | 邵艾伦 Alan 主持的深度对话，围绕商业、科技、财富、成长和人生选择展开讨论。 | [README](./shows/alanshao/) |
+| [十字路口Crossing](https://space.bilibili.com/505301413/) | 杨远骋（Koji）与 AI 创业者、研究者和创作者对谈，关注技术突破如何影响产品、团队和创业选择。 | [README](./shows/crossing/) |
 
 ## 单集索引
 
 | 标题 | 访谈人物 | 播客名称 | 日期 | 总结 | 逐字稿 |
 | --- | --- | --- | --- | --- | --- |
+| [【十字路口】巨头环伺之下，如何做出世界第一的视频模型？｜对谈 Sand AI，复盘 MAGI-2 的几个关键决策【视频播客】](https://www.bilibili.com/video/BV1aSUQz6EHA/) | 李凌志、王佳 | [十字路口Crossing](./shows/crossing/) | 2026-12-24 | [总结](./shows/crossing/episodes/bili-bv1asuqz6eha-sand-ai/summary.zh-CN.md) | [逐字稿](./shows/crossing/episodes/bili-bv1asuqz6eha-sand-ai/transcript.zh-CN.md) |
 | [Are the big labs about to eat robotics? – Sergey Levine](https://www.youtube.com/watch?v=ZEheHVY89Iw) | Sergey Levine | [Dwarkesh Podcast](./shows/dwarkesh/) | 2026-12-22 | [总结](./shows/dwarkesh/episodes/youtube-5a45686548565938394977-sergey-levine/summary.zh-CN.md) | [英文逐字稿](./shows/dwarkesh/episodes/youtube-5a45686548565938394977-sergey-levine/transcript.en.md) · [中文译稿](./shows/dwarkesh/episodes/youtube-5a45686548565938394977-sergey-levine/transcript.zh-CN.md) |
 | [对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来](https://www.xiaoyuzhoufm.com/episode/6b28e2f7f59d3cbe22727da9) | 丛乐 | [张小珺商业访谈录](./shows/zhangxiaojun/) | 2026-12-21 | [总结](./shows/zhangxiaojun/episodes/161-cong-le/summary.zh-CN.md) | [逐字稿](./shows/zhangxiaojun/episodes/161-cong-le/transcript.zh-CN.md) |
 | [AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型【硅谷101播客】](https://www.bilibili.com/video/BV1jTUdzdE18/) | 黄东旭、Henry Yin | [硅谷101](./shows/sv101/) | 2026-12-21 | [总结](./shows/sv101/episodes/265-skydive-astra/summary.zh-CN.md) | [逐字稿](./shows/sv101/episodes/265-skydive-astra/transcript.zh-CN.md) |

@@ -634,6 +634,7 @@ const showOrder = [
   "alanshao",
   "xuhuazhe",
   "dwarkesh",
+  "crossing",
 ];
 const showOrderIndex = new Map(showOrder.map((id, index) => [id, index]));
 

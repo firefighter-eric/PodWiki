@@ -14,6 +14,7 @@ const sidebarShowTagLabels: Readonly<Record<string, string>> = {
   xuhuazhe: "许华哲",
   dwarkesh: "Dwarkesh",
   alanshao: "邵艾伦",
+  crossing: "Crossing",
 };
 
 type SidebarShowRoute = {
