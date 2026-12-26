@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "episode_id": "crossing:bili-bv1amo7bcefi",
+  "version": 1,
+  "input_asr_sha256": "1d56f9e874f0b4ce37e86000a0506e34535d478dc80095d44b9d4d7a527569f3",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "我是COI",
+      "replacement": "我是 Koji",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-002",
+      "match": "百容智能",
+      "replacement": "百融智能",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-003",
+      "match": "百荣",
+      "replacement": "百融",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 17,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-004",
+      "match": "CEEO",
+      "replacement": "CEO",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-005",
+      "match": "邵峰",
+      "replacement": "韶峰",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 4,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-006",
+      "match": "谢谢科姐",
+      "replacement": "谢谢 Koji",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-007",
+      "match": "open cloud",
+      "replacement": "OpenClaw",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 2,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-008",
+      "match": "规矩",
+      "replacement": "硅基",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 7,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-009",
+      "match": "AIA证",
+      "replacement": "AI Agent",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-010",
+      "match": "BPU公司",
+      "replacement": "BPO 公司",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 2,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-011",
+      "match": "我给你按键",
+      "replacement": "我给你按件",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-012",
+      "match": "因为它是按键",
+      "replacement": "因为它是按件",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-013",
+      "match": "钱置费用",
+      "replacement": "前置费用",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-014",
+      "match": "他有公理",
+      "replacement": "他有工龄",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-015",
+      "match": "把它归结化",
+      "replacement": "把它硅基化",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-016",
+      "match": "省份合同",
+      "replacement": "审份合同",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-017",
+      "match": "FK申扣",
+      "replacement": "function call",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-018",
+      "match": "funk tion扣",
+      "replacement": "function call",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-019",
+      "match": "deep seek",
+      "replacement": "DeepSeek",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-020",
+      "match": "企业看RI",
+      "replacement": "企业看 ROI",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-021",
+      "match": "大模型的方科",
+      "replacement": "大模型的 function",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-022",
+      "match": "渗购能力还没有",
+      "replacement": "call 能力还没有",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-023",
+      "match": "方块性能力不强",
+      "replacement": "function 能力不强",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    }
+  ]
+}
