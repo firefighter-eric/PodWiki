@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "episode_id": "crossing:bili-bv1dhqjbdeoy",
+  "version": 1,
+  "input_asr_sha256": "c3d6938676575e3021fb3de19f6a98288ae10e0c44f324e8244811107e42f4d9",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "你好杨杰",
+      "replacement": "你好杨洁",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-002",
+      "match": "投了有51加minus",
+      "replacement": "投了有 51 家。Manus",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-003",
+      "match": "minus",
+      "replacement": "Manus",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 3,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-004",
+      "match": "聚生",
+      "replacement": "具身",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-005",
+      "match": "巨生",
+      "replacement": "具身",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 2,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-006",
+      "match": "巨声",
+      "replacement": "具身",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-007",
+      "match": "巨深",
+      "replacement": "具身",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 4,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-008",
+      "match": "剧生",
+      "replacement": "具身",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-009",
+      "match": "肖红带着",
+      "replacement": "肖弘带着",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-010",
+      "match": "请求",
+      "replacement": "锦秋",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 10,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-011",
+      "match": "锦州的ts",
+      "replacement": "锦秋的 TS",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-012",
+      "match": "恰RGBT",
+      "replacement": "ChatGPT",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-013",
+      "match": "拆GBT",
+      "replacement": "ChatGPT",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 4,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-014",
+      "match": "XJBT",
+      "replacement": "ChatGPT",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-015",
+      "match": "高领",
+      "replacement": "高瓴",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-016",
+      "match": "余树这种很后期的",
+      "replacement": "宇树这种很后期的。",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-017",
+      "match": "剧声呢",
+      "replacement": "具身呢",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-018",
+      "match": "阿哈蒙蒙",
+      "replacement": "aha moment",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-019",
+      "match": "阿默默特",
+      "replacement": "aha moment",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-020",
+      "match": "一个formal的动物",
+      "replacement": "一个FOMO的动物",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-021",
+      "match": "把信息都拉起",
+      "replacement": "把信息都拉齐",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-022",
+      "match": "我是科技",
+      "replacement": "我是 Koji",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    }
+  ]
+}
