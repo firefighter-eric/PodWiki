@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "episode_id": "crossing:bili-bv1ys8x6femi",
+  "input_asr_sha256": "a6a9d4886e8cab982fc5d810a2f3e34577bd23f2d37443c12be28e926e28c46f",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "我是科技",
+      "replacement": "我是 Koji",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-002",
+      "match": "萝卜派对",
+      "replacement": "萝博派对",
+      "expected_hits": 5,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-003",
+      "match": "巨声",
+      "replacement": "具身",
+      "expected_hits": 13,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-004",
+      "match": "巨神",
+      "replacement": "具身",
+      "expected_hits": 10,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-005",
+      "match": "巨深",
+      "replacement": "具身",
+      "expected_hits": 5,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-006",
+      "match": "杭大",
+      "replacement": "哈工大",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-007",
+      "match": "质谱",
+      "replacement": "智谱",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-008",
+      "match": "十年以后的黄衣",
+      "replacement": "十年以后的黄一",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-009",
+      "match": "全站都要开源",
+      "replacement": "全栈都要开源",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-010",
+      "match": "RPO One",
+      "replacement": "RP1",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-011",
+      "match": "RP One",
+      "replacement": "RP1",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-012",
+      "match": "Cloud Code",
+      "replacement": "Claude Code",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-013",
+      "match": "未来那个牛house",
+      "replacement": "蔚来那个 NIO House",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    }
+  ]
+}
