@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "episode_id": "crossing:bili-bv1bep36uepy",
+  "input_asr_sha256": "6478f00196030a77c394a5b8a506cbff93b19429f871b28a305d547edb10d02d",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "嗨，我是科技",
+      "replacement": "嗨，我是 Koji",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-002",
+      "match": "嗨，科技，",
+      "replacement": "嗨，Koji，",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-003",
+      "match": "谢谢科技",
+      "replacement": "谢谢 Koji",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-004",
+      "match": "Open Cloud",
+      "replacement": "OpenClaw",
+      "expected_hits": 3,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-005",
+      "match": "Manas",
+      "replacement": "Manus",
+      "expected_hits": 4,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-006",
+      "match": "J E V",
+      "replacement": "Jev",
+      "expected_hits": 5,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-007",
+      "match": "JEV",
+      "replacement": "Jev",
+      "expected_hits": 9,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-008",
+      "match": "Grokbot",
+      "replacement": "Grok Bot",
+      "expected_hits": 4,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-009",
+      "match": "公路博客",
+      "replacement": "公路播客",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-010",
+      "match": "录播课",
+      "replacement": "录播客",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-011",
+      "match": "Open A I",
+      "replacement": "OpenAI",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-012",
+      "match": "巨深智能",
+      "replacement": "具身智能",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-013",
+      "match": "面对面的录博客",
+      "replacement": "面对面的录播客",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    }
+  ]
+}
