@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "episode_id": "crossing:bili-bv11vkkzqe24",
+  "version": 1,
+  "input_asr_sha256": "dcdf5d4f2126a5becd6393c017ee5a8b4f0dec714de0402306e86b62ec5e8de5",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "我是COGE",
+      "replacement": "我是 Koji",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-002",
+      "match": "2号moment",
+      "replacement": "Aha Moment",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-003",
+      "match": "卡斯科",
+      "replacement": "卡兹克",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-004",
+      "match": "谢谢coo姐",
+      "replacement": "谢谢 Koji",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    }
+  ]
+}
