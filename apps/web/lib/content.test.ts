@@ -296,7 +296,7 @@ describe("PodWiki content loader", () => {
         typeof file === "string" && file.endsWith(".md") ? [path.resolve(file)] : []
       ));
 
-      expect(cards).toHaveLength(244);
+      expect(cards).toHaveLength(250);
       expect(markdownReads.some((file) => path.basename(file).startsWith("summary."))).toBe(true);
       expect(markdownReads.filter((file) => path.basename(file).startsWith("transcript."))).toEqual([]);
     } finally {
@@ -827,19 +827,19 @@ workflow:`,
       "xuhuazhe",
       "dwarkesh",
     ]);
-    expect(episodes).toHaveLength(244);
+    expect(episodes).toHaveLength(250);
     expect(Object.fromEntries(shows.map((show) => [show.id, show.episodeCount]))).toEqual({
       zhangxiaojun: 42,
-      sv101: 37,
+      sv101: 39,
       svvector: 17,
-      latetalk: 29,
+      latetalk: 32,
       luoyonghao: 40,
       moonuncle: 11,
       whynottv: 5,
       yiqitietalk: 24,
       alanshao: 1,
       xuhuazhe: 4,
-      dwarkesh: 34,
+      dwarkesh: 35,
     });
     expect(shows.every((show) => show.episodeCount > 0)).toBe(true);
     expect(episodes.every((episode) => episode.summaryRaw && episode.transcriptSegments.length > 0)).toBe(true);
