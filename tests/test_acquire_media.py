@@ -516,7 +516,7 @@ class XiaoyuzhouAccessTests(unittest.TestCase):
         for field, value in (
             ("media_url", "https://example.com/public-media.m4a"),
             ("enclosure_url", "https://media.xyzcdn.net/other.m4a"),
-            ("mime_type", "audio/mpeg"),
+            ("mime_type", "audio/ogg"),
             ("size_bytes", 0),
         ):
             metadata = copy.deepcopy(self.metadata())
