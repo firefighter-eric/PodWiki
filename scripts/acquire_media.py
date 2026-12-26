@@ -34,7 +34,7 @@ YOUTUBE_ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
 XIAOYUZHOU_ID_RE = re.compile(r"^[0-9a-f]{24}$")
 XIAOYUZHOU_EPISODE_RE = re.compile(r"^/episode/([0-9a-f]{24})/?$")
 XIAOYUZHOU_MEDIA_ID_RE = re.compile(
-    r"^([0-9a-f]{24})/([A-Za-z0-9_-]+\.m4a)$"
+    r"^([0-9a-f]{24})/([A-Za-z0-9_-]+\.(?:m4a|mp3))$"
 )
 XIAOYUZHOU_MAX_PAGE_BYTES = 16 * 1024 * 1024
 XIAOYUZHOU_PUBLIC_TRANSCRIPT_FIELDS = {
@@ -480,11 +480,24 @@ def xiaoyuzhou_public_track_from_scalar(
     return [track]
 
 
+def xiaoyuzhou_cdn_media_id(media_url: Any) -> str | None:
+    if not isinstance(media_url, str) or not media_url.strip():
+        return None
+    parsed = urlparse(media_url.strip())
+    if parsed.scheme != "https" or parsed.netloc != "media.xyzcdn.net":
+        return None
+    cdn_path = parsed.path.lstrip("/")
+    if not cdn_path or ".." in cdn_path.split("/"):
+        return None
+    return cdn_path
+
+
 def xiaoyuzhou_public_track_from_object(
     track: dict[str, Any],
     *,
     source_field: str,
     media_id: str,
+    alternate_media_ids: frozenset[str] = frozenset(),
     inherited_language: str | None,
     default_automatic: bool,
 ) -> list[dict[str, Any]]:
@@ -528,7 +541,7 @@ def xiaoyuzhou_public_track_from_object(
         if (
             source_field.startswith("transcript")
             and set(track) == {"mediaId"}
-            and track_media_id == media_id
+            and track_media_id in {media_id, *alternate_media_ids}
         ):
             return []
         raise ValueError(
@@ -581,6 +594,7 @@ def parse_xiaoyuzhou_public_track_value(
     *,
     source_field: str,
     media_id: str,
+    alternate_media_ids: frozenset[str] = frozenset(),
     default_automatic: bool,
     inherited_language: str | None = None,
     depth: int = 0,
@@ -607,6 +621,7 @@ def parse_xiaoyuzhou_public_track_value(
                     item,
                     source_field=source_field,
                     media_id=media_id,
+                    alternate_media_ids=alternate_media_ids,
                     default_automatic=default_automatic,
                     inherited_language=inherited_language,
                     depth=depth + 1,
@@ -631,7 +646,11 @@ def parse_xiaoyuzhou_public_track_value(
             not isinstance(container_media_id, str) or not container_media_id
         ):
             raise ValueError(f"Xiaoyuzhou {source_field}.mediaId is not text")
-        if not raw_tracks and container_media_id not in {None, media_id}:
+        if not raw_tracks and container_media_id not in {
+            None,
+            media_id,
+            *alternate_media_ids,
+        }:
             raise ValueError(
                 f"Xiaoyuzhou {source_field} has an ambiguous transcript media id"
             )
@@ -659,6 +678,7 @@ def parse_xiaoyuzhou_public_track_value(
                     item,
                     source_field=source_field,
                     media_id=media_id,
+                    alternate_media_ids=alternate_media_ids,
                     default_automatic=container_automatic,
                     inherited_language=container_language,
                     depth=depth + 1,
@@ -678,6 +698,7 @@ def parse_xiaoyuzhou_public_track_value(
                     item,
                     source_field=source_field,
                     media_id=media_id,
+                    alternate_media_ids=alternate_media_ids,
                     default_automatic=default_automatic,
                     inherited_language=language,
                     depth=depth + 1,
@@ -689,13 +710,17 @@ def parse_xiaoyuzhou_public_track_value(
         value,
         source_field=source_field,
         media_id=media_id,
+        alternate_media_ids=alternate_media_ids,
         inherited_language=inherited_language,
         default_automatic=default_automatic,
     )
 
 
 def extract_xiaoyuzhou_public_transcripts(
-    episode: dict[str, Any], *, media_id: str
+    episode: dict[str, Any],
+    *,
+    media_id: str,
+    alternate_media_ids: frozenset[str] = frozenset(),
 ) -> dict[str, Any]:
     allowed_fields = {
         *XIAOYUZHOU_PUBLIC_TRANSCRIPT_FIELDS,
@@ -730,6 +755,7 @@ def extract_xiaoyuzhou_public_transcripts(
                 episode[field],
                 source_field=field,
                 media_id=media_id,
+                alternate_media_ids=alternate_media_ids,
                 default_automatic=automatic,
             )
         )
@@ -742,7 +768,10 @@ def extract_xiaoyuzhou_public_transcripts(
         if transcript_media_id is not None:
             if not isinstance(transcript_media_id, str) or not transcript_media_id:
                 raise ValueError("Xiaoyuzhou transcriptMediaId is malformed")
-            if transcript_media_id != media_id and not tracks:
+            if (
+                transcript_media_id not in {media_id, *alternate_media_ids}
+                and not tracks
+            ):
                 raise ValueError(
                     "Xiaoyuzhou transcriptMediaId is ambiguous without a public track"
                 )
@@ -806,7 +835,18 @@ def parse_xiaoyuzhou_episode_metadata(
         )
     if not isinstance(media_id, str):
         raise ValueError("Xiaoyuzhou episode metadata has no media id")
-    subtitle = extract_xiaoyuzhou_public_transcripts(episode, media_id=media_id)
+    cdn_media_id = xiaoyuzhou_cdn_media_id(media_source.get("url"))
+    enclosure_cdn_media_id = xiaoyuzhou_cdn_media_id(enclosure.get("url"))
+    alternate_media_ids = (
+        frozenset({cdn_media_id})
+        if cdn_media_id is not None and cdn_media_id == enclosure_cdn_media_id
+        else frozenset()
+    )
+    subtitle = extract_xiaoyuzhou_public_transcripts(
+        episode,
+        media_id=media_id,
+        alternate_media_ids=alternate_media_ids,
+    )
 
     title = episode.get("title")
     if not isinstance(title, str) or not title.strip():
@@ -868,9 +908,16 @@ def validate_xiaoyuzhou_public_access(
     if not isinstance(media_url, str) or not media_url:
         raise PermissionError("Xiaoyuzhou public media URL is missing")
     media_id = media.get("id")
-    media_id_match = (
-        XIAOYUZHOU_MEDIA_ID_RE.fullmatch(media_id)
+    cdn_media_id = xiaoyuzhou_cdn_media_id(media_url)
+    effective_media_id = (
+        media_id
         if isinstance(media_id, str)
+        and XIAOYUZHOU_MEDIA_ID_RE.fullmatch(media_id) is not None
+        else cdn_media_id
+    )
+    media_id_match = (
+        XIAOYUZHOU_MEDIA_ID_RE.fullmatch(effective_media_id)
+        if isinstance(effective_media_id, str)
         else None
     )
     if media_id_match is None or media_id_match.group(1) != platform_metadata.get(
@@ -883,7 +930,7 @@ def validate_xiaoyuzhou_public_access(
         or parsed_media_url.netloc != "media.xyzcdn.net"
         or parsed_media_url.username is not None
         or parsed_media_url.password is not None
-        or parsed_media_url.path != f"/{media_id}"
+        or parsed_media_url.path != f"/{effective_media_id}"
         or bool(parsed_media_url.query)
         or bool(parsed_media_url.fragment)
     ):
@@ -896,8 +943,13 @@ def validate_xiaoyuzhou_public_access(
         raise ValueError("Xiaoyuzhou public media size is missing")
     if size_bytes <= 0:
         raise ValueError("Xiaoyuzhou public media size is not positive")
-    if media.get("mime_type") not in {"audio/mp4", "audio/m4a", "audio/x-m4a"}:
-        raise ValueError("Xiaoyuzhou public media is not an M4A audio resource")
+    if media.get("mime_type") not in {
+        "audio/mp4",
+        "audio/m4a",
+        "audio/x-m4a",
+        "audio/mpeg",
+    }:
+        raise ValueError("Xiaoyuzhou public media is not an M4A/MP3 audio resource")
 
 
 def xiaoyuzhou_platform_metadata(episode_id: str) -> dict[str, Any]:
@@ -1670,10 +1722,15 @@ def _download_xiaoyuzhou_public_audio_locked(
                 if (
                     content_type is not None
                     and content_type.split(";", 1)[0].strip().lower()
-                    not in {"audio/mp4", "audio/m4a", "audio/x-m4a"}
+                    not in {
+                        "audio/mp4",
+                        "audio/m4a",
+                        "audio/x-m4a",
+                        "audio/mpeg",
+                    }
                 ):
                     raise ValueError(
-                        "Xiaoyuzhou public media response is not M4A audio"
+                        "Xiaoyuzhou public media response is not M4A/MP3 audio"
                     )
 
                 with partial_path.open("ab" if partial_size else "wb") as stream:
