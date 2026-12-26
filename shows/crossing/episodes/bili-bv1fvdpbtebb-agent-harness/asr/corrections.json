@@ -1,0 +1,344 @@
+{
+  "schema_version": 1,
+  "episode_id": "crossing:bili-bv1fvdpbtebb",
+  "version": 1,
+  "input_asr_sha256": "a0548666c8cc5b40de727dd5933e03d656a0acbae579fc770e6aabc6131ff52d",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "阿道",
+      "replacement": "阿岛",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-002",
+      "match": "黑max",
+      "replacement": "MiniMax",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-003",
+      "match": "mid max",
+      "replacement": "MiniMax",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 4,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-004",
+      "match": "mini max",
+      "replacement": "MiniMax",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 9,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-005",
+      "match": "mi max",
+      "replacement": "MiniMax",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-006",
+      "match": "泽音",
+      "replacement": "择因",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-007",
+      "match": "泽英",
+      "replacement": "择因",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 4,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-008",
+      "match": "hermes agent",
+      "replacement": "Hermes Agent",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 20,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-009",
+      "match": "谢谢科技",
+      "replacement": "谢谢 Koji",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 2,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-010",
+      "match": "cloud code",
+      "replacement": "Claude Code",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 12,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-011",
+      "match": "open cloud",
+      "replacement": "OpenClaw",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 12,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-012",
+      "match": "Open cloud",
+      "replacement": "OpenClaw",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-013",
+      "match": "阿导",
+      "replacement": "阿岛",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 3,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-014",
+      "match": "arms agent",
+      "replacement": "Hermes Agent",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 4,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-015",
+      "match": "armmonagent",
+      "replacement": "Hermes Agent",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-016",
+      "match": "A键",
+      "replacement": "Agent",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 19,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-017",
+      "match": "A证",
+      "replacement": "Agent",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 10,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-018",
+      "match": "A卷",
+      "replacement": "Agent",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 2,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-019",
+      "match": "news research",
+      "replacement": "Nous Research",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 4,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-020",
+      "match": "Herme's agent",
+      "replacement": "Hermes Agent",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-021",
+      "match": "哈里斯",
+      "replacement": "Harness",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 6,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-022",
+      "match": "自净化",
+      "replacement": "自进化",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-023",
+      "match": "资金化",
+      "replacement": "自进化",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 5,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-024",
+      "match": "艺人公司",
+      "replacement": "一人公司",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 3,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-025",
+      "match": "真刘同事",
+      "replacement": "蒸馏同事",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-026",
+      "match": "真留一些名人",
+      "replacement": "蒸馏一些名人",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-027",
+      "match": "不能真留他",
+      "replacement": "不能蒸馏他",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-028",
+      "match": "真留了各种名人",
+      "replacement": "蒸馏了各种名人",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-029",
+      "match": "COCODE",
+      "replacement": "Claude Code",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 3,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-030",
+      "match": "CLCD自己的",
+      "replacement": "Claude Code 自己的",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-031",
+      "match": "open CORE",
+      "replacement": "OpenClaw",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 3,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-032",
+      "match": "open call",
+      "replacement": "OpenClaw",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-033",
+      "match": "open crow",
+      "replacement": "OpenClaw",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 2,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-034",
+      "match": "open cord",
+      "replacement": "OpenClaw",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-035",
+      "match": "open cw",
+      "replacement": "OpenClaw",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-036",
+      "match": "Open claw",
+      "replacement": "OpenClaw",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-037",
+      "match": "open claw",
+      "replacement": "OpenClaw",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 2,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-038",
+      "match": "crow hub",
+      "replacement": "ClawHub",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-039",
+      "match": "CLUUP",
+      "replacement": "ClawHub",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-040",
+      "match": "IJTIC",
+      "replacement": "Agentic",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 3,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-041",
+      "match": "ATGETIC",
+      "replacement": "Agentic",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-042",
+      "match": "NO号",
+      "replacement": "know-how",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    }
+  ]
+}
