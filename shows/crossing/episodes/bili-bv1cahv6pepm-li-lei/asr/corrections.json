@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "episode_id": "crossing:bili-bv1cahv6pepm",
+  "version": 1,
+  "input_asr_sha256": "40aac475e7c548ddbf73802ca2a4cdf967dfab5228f9c3137dcf2d2203586dea",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "我是COGE",
+      "replacement": "我是 Koji",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-002",
+      "match": "谢谢科晴",
+      "replacement": "谢谢 Koji",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-003",
+      "match": "巨生",
+      "replacement": "具身",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 2,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-004",
+      "match": "聚生",
+      "replacement": "具身",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-005",
+      "match": "28岁的nb ti",
+      "replacement": "28 岁的 MBTI",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-006",
+      "match": "PHD",
+      "replacement": "PhD",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 36,
+      "case_sensitive": true
+    }
+  ]
+}
