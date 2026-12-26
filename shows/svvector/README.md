@@ -46,6 +46,7 @@ last_verified_at: 2026-08-26
 | 标题 | 播客名称 | 日期 | 总结链接 | 逐字稿链接 |
 | --- | --- | --- | --- | --- |
 | [硅谷坐标X密码学专家张嘉恒：AI攻破密码学？Anthropic是全球最大网络安全公司？](https://www.xiaoyuzhoufm.com/episode/6b14963c1cf81347ed838e4e) | 硅谷坐标 SV-Vector | 2026-12-06 | [总结](./episodes/xiaoyuzhou-6b14963c1cf81347ed838e4e-zhang-jiaheng/summary.zh-CN.md) | [逐字稿](./episodes/xiaoyuzhou-6b14963c1cf81347ed838e4e-zhang-jiaheng/transcript.zh-CN.md) |
+| [跟硅谷校长聊：AI时代，如何培育天赋儿童｜对话Tessellations校长Luthern Williams](https://www.bilibili.com/video/BV1vG15z8EzG/) | 硅谷坐标 SV-Vector | 2026-11-29 | [总结](./episodes/bili-bv1vg15z8ezg-luthern-williams/summary.zh-CN.md) | [英文逐字稿](./episodes/bili-bv1vg15z8ezg-luthern-williams/transcript.en.md) / [中文译稿](./episodes/bili-bv1vg15z8ezg-luthern-williams/transcript.zh-CN.md) |
 | [硅谷坐标 × FundaAI 周默：深度拆解科技巨头 Q3 财报｜AI 投资进入验证期](https://www.bilibili.com/video/BV1upWh6wEHT/) | 硅谷坐标 SV-Vector | 2026-11-13 | [总结](./episodes/bili-bv1upwh6weht-zhou-mo-q3/summary.zh-CN.md) | [逐字稿](./episodes/bili-bv1upwh6weht-zhou-mo-q3/transcript.zh-CN.md) |
 | [硅谷坐标 x 谷歌DeepMind研究副总裁 Ed H. Chi（纪怀新）：个性化通用助理的未来](https://www.bilibili.com/video/BV135ng6KEfQ/) | 硅谷坐标 SV-Vector | 2026-10-18 | [总结](./episodes/bili-bv135ng6kefq-ed-chi/summary.zh-CN.md) | [逐字稿](./episodes/bili-bv135ng6kefq-ed-chi/transcript.zh-CN.md) |
 | [硅谷坐标 x Datadog首席产品官｜HYSTA主席李严冰: AI 落地进入 ROI 时代](https://www.bilibili.com/video/BV1DnJS66E44/) | 硅谷坐标 SV-Vector | 2026-10-16 | [总结](./episodes/bili-bv1dnjs66e44-li-yanbing/summary.zh-CN.md) | [逐字稿](./episodes/bili-bv1dnjs66e44-li-yanbing/transcript.zh-CN.md) |
