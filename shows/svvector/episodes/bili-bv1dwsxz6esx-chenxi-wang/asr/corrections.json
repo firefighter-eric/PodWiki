@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "episode_id": "svvector:bili-bv1dwsxz6esx",
+  "input_asr_sha256": "513ae4796dfe90bc07a251f93b05d3ff16b2deb8f4fabb64a08ffd263c010664",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "他曾任教于卡内基梅隆大学",
+      "replacement": "她曾任教于卡内基梅隆大学",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本期发布者简介及主持开场，核对王晨曦的介绍、名字与专有名词。"
+    },
+    {
+      "id": "term-002",
+      "match": "Greg Bolkman",
+      "replacement": "Greg Brockman",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本期发布者简介及主持开场，核对王晨曦的介绍、名字与专有名词。"
+    },
+    {
+      "id": "term-003",
+      "match": "Anthropic Cloud Methos",
+      "replacement": "Anthropic Claude Mythos",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本期发布者简介及主持开场，核对王晨曦的介绍、名字与专有名词。"
+    },
+    {
+      "id": "term-004",
+      "match": "like Methos",
+      "replacement": "like Mythos",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本期发布者简介及主持开场，核对王晨曦的介绍、名字与专有名词。"
+    },
+    {
+      "id": "term-005",
+      "match": "Palo Alto Network among",
+      "replacement": "Palo Alto Networks among",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本期发布者简介及主持开场，核对王晨曦的介绍、名字与专有名词。"
+    },
+    {
+      "id": "term-006",
+      "match": "acquired by Palo Alto Network.",
+      "replacement": "acquired by Palo Alto Networks.",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本期发布者简介及主持开场，核对王晨曦的介绍、名字与专有名词。"
+    },
+    {
+      "id": "term-007",
+      "match": "post train their models",
+      "replacement": "post-train their models",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本期发布者简介及主持开场，核对王晨曦的介绍、名字与专有名词。"
+    },
+    {
+      "id": "term-008",
+      "match": "fifteen twenty dollars",
+      "replacement": "fifteen, twenty dollars",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "对照前后两次相同表述和原声核实预算分配区间、追问和片头剪辑。"
+    },
+    {
+      "id": "term-009",
+      "match": "six nine months",
+      "replacement": "six, nine months",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "对照前后两次相同表述和原声核实预算分配区间、追问和片头剪辑。"
+    },
+    {
+      "id": "term-010",
+      "match": "it could be split.欢迎",
+      "replacement": "it could be flipped. 欢迎",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "对照前后两次相同表述和原声核实预算分配区间、追问和片头剪辑。"
+    },
+    {
+      "id": "term-011",
+      "match": "don't know.随着",
+      "replacement": "don't know. 随着",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "对照前后两次相同表述和原声核实预算分配区间、追问和片头剪辑。"
+    },
+    {
+      "id": "term-012",
+      "match": "two years.而未来",
+      "replacement": "two years. 而未来",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "对照前后两次相同表述和原声核实预算分配区间、追问和片头剪辑。"
+    },
+    {
+      "id": "term-013",
+      "match": "Like U.S.",
+      "replacement": "Like, you estimate",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "对照前后两次相同表述和原声核实预算分配区间、追问和片头剪辑。"
+    },
+    {
+      "id": "term-014",
+      "match": "may probably half and half.",
+      "replacement": "probably half and half?",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "对照前后两次相同表述和原声核实预算分配区间、追问和片头剪辑。"
+    },
+    {
+      "id": "term-015",
+      "match": "If you give an estimate of the their budgets, oh, budget, yeah, years.",
+      "replacement": "If you give an estimate of their budgets increase in the next few years? Oh, budget, yeah.",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "对照前后两次相同表述和原声核实预算分配区间、追问和片头剪辑。"
+    },
+    {
+      "id": "term-016",
+      "match": "Cisco, Checkpoint, Zscaler",
+      "replacement": "Cisco, Check Point, Zscaler",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "结合访谈原声与对应行业语境，校正安全厂商、身份产品名称和发布者术语表中的缩写。"
+    },
+    {
+      "id": "term-017",
+      "match": "like Semantic, McAfee",
+      "replacement": "like Symantec, McAfee",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "结合访谈原声与对应行业语境，校正安全厂商、身份产品名称和发布者术语表中的缩写。"
+    },
+    {
+      "id": "term-018",
+      "match": "Cyra",
+      "replacement": "Cyera",
+      "expected_hits": 4,
+      "case_sensitive": true,
+      "reason": "结合访谈原声与对应行业语境，校正安全厂商、身份产品名称和发布者术语表中的缩写。"
+    },
+    {
+      "id": "term-019",
+      "match": "Elite City",
+      "replacement": "Elisity",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "结合访谈原声与对应行业语境，校正安全厂商、身份产品名称和发布者术语表中的缩写。"
+    },
+    {
+      "id": "term-020",
+      "match": "DARPA's AICC Global Challenge",
+      "replacement": "DARPA's AIxCC Global Challenge",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "结合访谈原声与对应行业语境，校正安全厂商、身份产品名称和发布者术语表中的缩写。"
+    },
+    {
+      "id": "term-021",
+      "match": "company called Striker",
+      "replacement": "company called Straiker",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "结合访谈原声与对应行业语境，校正安全厂商、身份产品名称和发布者术语表中的缩写。"
+    },
+    {
+      "id": "term-022",
+      "match": "Octa",
+      "replacement": "Okta",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "结合访谈原声与对应行业语境，校正安全厂商、身份产品名称和发布者术语表中的缩写。"
+    },
+    {
+      "id": "term-023",
+      "match": "Sailpoint, Savvy",
+      "replacement": "SailPoint, Saviynt",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "结合访谈原声与对应行业语境，校正安全厂商、身份产品名称和发布者术语表中的缩写。"
+    },
+    {
+      "id": "term-024",
+      "match": "advice to Cisco's security leaders",
+      "replacement": "advice to CISOs, security leaders",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "结合访谈原声与对应行业语境，校正安全厂商、身份产品名称和发布者术语表中的缩写。"
+    },
+    {
+      "id": "term-025",
+      "match": "operations or to agentic operations",
+      "replacement": "operations all to agentic operations",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "结合访谈原声与对应行业语境，校正安全厂商、身份产品名称和发布者术语表中的缩写。"
+    },
+    {
+      "id": "term-026",
+      "match": "t here is",
+      "replacement": "there is",
+      "expected_hits": 4,
+      "case_sensitive": true,
+      "reason": "按原声停顿和语句上下文修复断词及引号，保留剪辑处未说完的提问。"
+    },
+    {
+      "id": "term-027",
+      "match": "AI can replace the?",
+      "replacement": "AI can replace the…",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "按原声停顿和语句上下文修复断词及引号，保留剪辑处未说完的提问。"
+    },
+    {
+      "id": "term-028",
+      "match": "replace the current Labs today?",
+      "replacement": "replace the current… Labs today,",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "按原声停顿和语句上下文修复断词及引号，保留剪辑处未说完的提问。"
+    },
+    {
+      "id": "term-029",
+      "match": "only say, \"Have you done X?",
+      "replacement": "only say, \"Have you done X?\"",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "按原声停顿和语句上下文修复断词及引号，保留剪辑处未说完的提问。"
+    },
+    {
+      "id": "term-030",
+      "match": "\" Yes, I've done X, but it doesn't tell you, \"Oh, I've done X and Y, \" right?",
+      "replacement": "\"Yes, I've done X,\" but it doesn't tell you, \"Oh, I've done X and Y,\" right?",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "按原声停顿和语句上下文修复断词及引号，保留剪辑处未说完的提问。"
+    }
+  ]
+}
