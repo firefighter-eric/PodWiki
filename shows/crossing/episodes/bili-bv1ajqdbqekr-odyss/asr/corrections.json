@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "episode_id": "crossing:bili-bv1ajqdbqekr",
+  "input_asr_sha256": "ba7f458f5a9500f3fb436c58a5af244cd51263a6a6a5cadbc1ce5b4bee1bad6d",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "做二十四世纪，",
+      "replacement": "最 harsh 的质疑，",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-002",
+      "match": "极小的异构",
+      "replacement": "极小的 ego",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-003",
+      "match": "宇阳",
+      "replacement": "宇扬",
+      "expected_hits": 28,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-004",
+      "match": "宇洋",
+      "replacement": "宇扬",
+      "expected_hits": 6,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-005",
+      "match": "雨阳",
+      "replacement": "宇扬",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-006",
+      "match": "宇航",
+      "replacement": "宇扬",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-007",
+      "match": "一好",
+      "replacement": "一豪",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-008",
+      "match": "一号也提到",
+      "replacement": "一豪也提到",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-009",
+      "match": "感谢国际",
+      "replacement": "感谢 Koji",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-010",
+      "match": "感谢柯基",
+      "replacement": "感谢 Koji",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-011",
+      "match": "Creekstone",
+      "replacement": "CreekStone",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-012",
+      "match": "Quickstone",
+      "replacement": "CreekStone",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-013",
+      "match": "AI 首链",
+      "replacement": "AI 项链",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-014",
+      "match": "这个Odys啊",
+      "replacement": "这个 Odyss 啊",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-015",
+      "match": "Odys 啊 AI",
+      "replacement": "Odyss 啊 AI",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-016",
+      "match": "带着Odys。",
+      "replacement": "戴着 Odyss。",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-017",
+      "match": "Odys, and I",
+      "replacement": "Odyss, and I",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-018",
+      "match": "Odys Life",
+      "replacement": "Odyss Life",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-019",
+      "match": "Thanks, Adis.",
+      "replacement": "Thanks, Odyss.",
+      "expected_hits": 4,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-020",
+      "match": "易豪",
+      "replacement": "一豪",
+      "expected_hits": 3,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-021",
+      "match": "多林国",
+      "replacement": "多邻国",
+      "expected_hits": 4,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-022",
+      "match": "下面还 ribbon",
+      "replacement": "像 Meta Ray-Ban",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-023",
+      "match": "Quickstorm",
+      "replacement": "CreekStone",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    }
+  ]
+}
