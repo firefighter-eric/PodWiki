@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "episode_id": "crossing:bili-bv1a3yzz5e3c",
+  "version": 1,
+  "input_asr_sha256": "aa6b0dca6fa434cc5f5d967a3a888b920d402757fcf27c2a00005e4acb968389",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "我是co基",
+      "replacement": "我是 Koji",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-002",
+      "match": "你好小东",
+      "replacement": "你好晓东",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-003",
+      "match": "请问小东",
+      "replacement": "请问晓东",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-004",
+      "match": "你好科技嗨",
+      "replacement": "你好 Koji 嗨",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-005",
+      "match": "端测",
+      "replacement": "端侧",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 68,
+      "case_sensitive": true
+    }
+  ]
+}
