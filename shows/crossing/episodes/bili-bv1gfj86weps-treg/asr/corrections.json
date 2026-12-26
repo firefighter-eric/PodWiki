@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "episode_id": "crossing:bili-bv1gfj86weps",
+  "version": 1,
+  "input_asr_sha256": "5b4581e06d81d13d96a4697c0cfadf09627830a6a2d6101fb765f5c667f7c16e",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "我是COI",
+      "replacement": "我是 Koji",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-002",
+      "match": "石天欣",
+      "replacement": "石天鑫",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-003",
+      "match": "石天星",
+      "replacement": "石天鑫",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-004",
+      "match": "trig这个公司",
+      "replacement": "Treg 这个公司",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-005",
+      "match": "fd engineer",
+      "replacement": "Founding Engineer",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-006",
+      "match": "TRIICK",
+      "replacement": "Treg",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-007",
+      "match": "cloud code",
+      "replacement": "Claude Code",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 23,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-008",
+      "match": "open router",
+      "replacement": "OpenRouter",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 2,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-009",
+      "match": "介绍一下trick",
+      "replacement": "介绍一下 Treg",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-010",
+      "match": "super design",
+      "replacement": "SuperDesign",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 15,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-011",
+      "match": "track",
+      "replacement": "Treg",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 9,
+      "case_sensitive": true
+    }
+  ]
+}
