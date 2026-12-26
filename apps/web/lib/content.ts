@@ -86,7 +86,7 @@ const sourceIdentifiersSchema = z
     episode_number: z.string().min(1).optional(),
     feed_url: z.url().optional(),
     guid: z.string().min(1).optional(),
-    media_id: z.string().regex(/^[0-9a-f]{24}\/[^/]+\.m4a$/u).optional(),
+    media_id: z.string().regex(/^[0-9a-f]{24}\/[^/]+\.(?:m4a|mp3)$/u).optional(),
     mid: z.string().regex(/^[1-9]\d*$/u).optional(),
     page: z.number().int().positive().optional(),
     page_id: z.string().min(1).optional(),

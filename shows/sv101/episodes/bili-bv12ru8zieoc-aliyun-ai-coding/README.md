@@ -4,6 +4,7 @@ kind: episode
 id: sv101:bili-bv12ru8zieoc
 show_id: sv101
 episode_key: bili-bv12ru8zieoc
+episode_number: null
 slug: bili-bv12ru8zieoc-aliyun-ai-coding
 release_type: regular
 numbering:
