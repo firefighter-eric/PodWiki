@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "episode_id": "crossing:bili-bv1x718bhems",
+  "version": 1,
+  "input_asr_sha256": "76a0db53273c7e9e0297404b2aecd6f90477c47521d2fb829a4de8139b9ae582",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "书童",
+      "replacement": "叔同",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 5,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-002",
+      "match": "花名舒童",
+      "replacement": "花名叔同",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-003",
+      "match": "coder",
+      "replacement": "Qoder",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 34,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-004",
+      "match": "录播课",
+      "replacement": "录播客",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 2,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-005",
+      "match": "A证",
+      "replacement": "Agent",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 3,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-006",
+      "match": "cloud code",
+      "replacement": "Claude Code",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 3,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-007",
+      "match": "to do li子",
+      "replacement": "to-do list",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-008",
+      "match": "大圆模型",
+      "replacement": "大语言模型",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 11,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-009",
+      "match": "单元模型",
+      "replacement": "大语言模型",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 3,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-010",
+      "match": "大学模型",
+      "replacement": "大语言模型",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-011",
+      "match": "Web coding",
+      "replacement": "Vibe Coding",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-012",
+      "match": "web coding",
+      "replacement": "Vibe Coding",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-013",
+      "match": "林骂",
+      "replacement": "灵码",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-014",
+      "match": "技术站",
+      "replacement": "技术栈",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-015",
+      "match": "ripple wiki",
+      "replacement": "Repo Wiki",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-016",
+      "match": "rap wiki",
+      "replacement": "Repo Wiki",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-017",
+      "match": "quest mode",
+      "replacement": "Quest Mode",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 3,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-018",
+      "match": "DAVIN",
+      "replacement": "Devin",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-019",
+      "match": "MANUS",
+      "replacement": "Manus",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 2,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-020",
+      "match": "重启绘画",
+      "replacement": "重启会话",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-021",
+      "match": "新兴起一个绘画",
+      "replacement": "新起一个会话",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-022",
+      "match": "这个A键干活",
+      "replacement": "这个Agent干活",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-023",
+      "match": "启动IDEE",
+      "replacement": "启动IDE",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    }
+  ]
+}
