@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "episode_id": "crossing:bili-bv1qbbpblese",
+  "input_asr_sha256": "f59d2bfa2d643d0fbac7b240a643c21e73890051bd82688b9d6c88f160d600fa",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "我是科技",
+      "replacement": "我是 Koji",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-002",
+      "match": "Hello科技",
+      "replacement": "Hello Koji",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-003",
+      "match": "其实科技前面",
+      "replacement": "其实 Koji 前面",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-004",
+      "match": "密生科技",
+      "replacement": "觅深科技",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-005",
+      "match": "Quickstone",
+      "replacement": "CreekStone",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-006",
+      "match": "用户研究公司Mizen",
+      "replacement": "用户研究公司 Nielsen",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-007",
+      "match": "Mizen是不是一个非常劳动密集型",
+      "replacement": "Nielsen 是不是一个非常劳动密集型",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-008",
+      "match": "Newson",
+      "replacement": "Nielsen",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-009",
+      "match": "Mizen",
+      "replacement": "Mizzen",
+      "expected_hits": 11,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-010",
+      "match": "Mizan",
+      "replacement": "Mizzen",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-011",
+      "match": "Mason",
+      "replacement": "Mizzen",
+      "expected_hits": 3,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-012",
+      "match": "柯强",
+      "replacement": "克强",
+      "expected_hits": 5,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-013",
+      "match": "柯姐",
+      "replacement": "Koji",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-014",
+      "match": "Musicly",
+      "replacement": "musical.ly",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-015",
+      "match": "Lesson Labs",
+      "replacement": "Listen Labs",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-016",
+      "match": "U叉U X",
+      "replacement": "UX",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-017",
+      "match": "Cody",
+      "replacement": "Koji",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-018",
+      "match": "线左茶饮",
+      "replacement": "现做茶饮",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-019",
+      "match": "一个好的role model",
+      "replacement": "一个好的reward model",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-020",
+      "match": "我们要做好role model",
+      "replacement": "我们要做好reward model",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-021",
+      "match": "Creekstone",
+      "replacement": "CreekStone",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    }
+  ]
+}
