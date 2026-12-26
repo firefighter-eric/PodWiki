@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "episode_id": "crossing:bili-bv1drvo6meg8",
+  "version": 1,
+  "input_asr_sha256": "c5c6af4a970e3bbc837e4d3ba13738d6b2dbd27a285fc8f74619afdadae36d86",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "我是COGE",
+      "replacement": "我是 Koji",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-002",
+      "match": "rolling AI",
+      "replacement": "Rolling AI",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 3,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-003",
+      "match": "我和刘凯",
+      "replacement": "我和刘开",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-004",
+      "match": "说说凯哥",
+      "replacement": "说说开哥",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-005",
+      "match": "公投",
+      "replacement": "工头",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 4,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-006",
+      "match": "人力外包公司的空头",
+      "replacement": "人力外包公司的工头",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-007",
+      "match": "人和鸡的关系",
+      "replacement": "人和机的关系",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-008",
+      "match": "主动光环",
+      "replacement": "主动关怀",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-009",
+      "match": "button up",
+      "replacement": "bottom up",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-010",
+      "match": "i it",
+      "replacement": "IT",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 5,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-011",
+      "match": "思维定制",
+      "replacement": "思维定势",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-012",
+      "match": "整个卢平",
+      "replacement": "整个乳品",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-013",
+      "match": "FD这个词",
+      "replacement": "FDE 这个词",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 2,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-014",
+      "match": "FD做的事情",
+      "replacement": "FDE 做的事情",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-015",
+      "match": "这是FD要干",
+      "replacement": "这是 FDE 要干",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-016",
+      "match": "FD在企业",
+      "replacement": "FDE 在企业",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-017",
+      "match": "FD在现场",
+      "replacement": "FDE 在现场",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-018",
+      "match": "不好的FD",
+      "replacement": "不好的 FDE",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-019",
+      "match": "Rolling ai",
+      "replacement": "Rolling AI",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-020",
+      "match": "rolling i就卷AI",
+      "replacement": "Rolling AI 就卷 AI",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    }
+  ]
+}
