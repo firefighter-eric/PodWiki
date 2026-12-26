@@ -1,0 +1,52 @@
+---
+schema_version: 1
+kind: show
+id: crossing
+title: 十字路口Crossing
+aliases:
+  - 十字路口 Crossing
+  - 十字路口
+language: zh-CN
+status: active
+formats:
+  - interview
+topics:
+  - artificial-intelligence
+  - technology
+  - startups
+sources:
+  - platform: bilibili
+    kind: channel
+    url: https://space.bilibili.com/505301413/
+    title: Koji杨远骋at十字路口
+    preferred: true
+    identifiers:
+      mid: "505301413"
+  - platform: xiaoyuzhou
+    kind: podcast
+    url: https://www.xiaoyuzhoufm.com/podcast/60502e253c92d4f62c2a9577
+    identifiers:
+      pid: 60502e253c92d4f62c2a9577
+  - platform: apple-podcasts
+    kind: podcast
+    url: https://podcasts.apple.com/podcast/id1729552193
+    identifiers:
+      apple_podcasts_id: "1729552193"
+  - platform: rss
+    kind: feed
+    url: https://feed.xyzfm.space/68fyjknth9hj
+last_verified_at: 2026-12-26
+---
+
+# 十字路口Crossing
+
+杨远骋（Koji）与 AI 创业者、研究者和创作者对谈，关注技术突破如何影响产品、团队和创业选择。
+
+[小宇宙节目页](https://www.xiaoyuzhoufm.com/podcast/60502e253c92d4f62c2a9577)说明视频播客同步发布于 Koji 杨远骋的哔哩哔哩账号。
+以[该账号的视频投稿](https://space.bilibili.com/505301413/)发现新集，逐条与发布者播客目录中的单集核对。只收录能对应到正式完整单集的视频版，排除切片、预告、普通投稿和未作为播客单集发布的活动录像。系列内的主题编号不作为整档节目期号。
+
+## 单集
+
+| 标题 | 播客名称 | 日期 | 总结链接 | 逐字稿链接 |
+| --- | --- | --- | --- | --- |
+| [【十字路口】巨头环伺之下，如何做出世界第一的视频模型？｜对谈 Sand AI，复盘 MAGI-2 的几个关键决策【视频播客】](https://www.bilibili.com/video/BV1aSUQz6EHA/) | 十字路口Crossing | 2026-12-24 | [总结](./episodes/bili-bv1asuqz6eha-sand-ai/summary.zh-CN.md) | [逐字稿](./episodes/bili-bv1asuqz6eha-sand-ai/transcript.zh-CN.md) |
