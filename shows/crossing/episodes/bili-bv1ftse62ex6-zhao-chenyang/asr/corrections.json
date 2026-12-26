@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "episode_id": "crossing:bili-bv1ftse62ex6",
+  "version": 1,
+  "input_asr_sha256": "8f8ca2292ed0c5755b4559d47ea5311dc3ac5e2b8b65e1583f9ab9fa506de718",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "我是co基",
+      "replacement": "我是 Koji",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-002",
+      "match": "陈阳",
+      "replacement": "晨阳",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 5,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-003",
+      "match": "radix arc",
+      "replacement": "RadixArk",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-004",
+      "match": "S7LANG",
+      "replacement": "SGLang",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-005",
+      "match": "感谢COI的邀请",
+      "replacement": "感谢 Koji 的邀请",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    }
+  ]
+}
