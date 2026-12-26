@@ -52,6 +52,7 @@ last_verified_at: 2026-10-02
 | 标题 | 播客名称 | 日期 | 总结链接 | 逐字稿链接 |
 | --- | --- | --- | --- | --- |
 | [AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型【硅谷101播客】](https://www.bilibili.com/video/BV1jTUdzdE18/) | 硅谷101 | 2026-12-21 | [总结](./episodes/265-skydive-astra/summary.zh-CN.md) | [逐字稿](./episodes/265-skydive-astra/transcript.zh-CN.md) |
+| [代码不再稀缺：AI如何真正成为一家企业的生产力？｜对话阿里云【101对话】](https://www.bilibili.com/video/BV12rU8ziEoc/) | 硅谷101 | 2026-12-18 | [总结](./episodes/bili-bv12ru8zieoc-aliyun-ai-coding/summary.zh-CN.md) | [逐字稿](./episodes/bili-bv12ru8zieoc-aliyun-ai-coding/transcript.zh-CN.md) |
 | [密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来【硅谷101播客】](https://www.bilibili.com/video/BV1Q4kRzhEcy/) | 硅谷101 | 2026-12-08 | [总结](./episodes/264-ai-safety-cryptography/summary.zh-CN.md) | [逐字稿](./episodes/264-ai-safety-cryptography/transcript.zh-CN.md) |
 | [数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉【硅谷101播客】](https://www.bilibili.com/video/BV1fN1qzYE9y/) | 硅谷101 | 2026-12-02 | [总结](./episodes/263-yang-chuanhui/summary.zh-CN.md) | [逐字稿](./episodes/263-yang-chuanhui/transcript.zh-CN.md) |
 | [Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美【硅谷101播客】](https://www.bilibili.com/video/BV1s51mzME55/) | 硅谷101 | 2026-11-30 | [总结](./episodes/262-claude-riemann/summary.zh-CN.md) | [逐字稿](./episodes/262-claude-riemann/transcript.zh-CN.md) |
