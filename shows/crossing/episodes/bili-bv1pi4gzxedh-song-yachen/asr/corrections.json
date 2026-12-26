@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "episode_id": "crossing:bili-bv1pi4gzxedh",
+  "version": 1,
+  "input_asr_sha256": "c308b0ce1eae4de123293c676c4cb97064d7279a8bc50a9342a56b31d26caeec",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "宋亚辰",
+      "replacement": "宋亚宸",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-002",
+      "match": "vast",
+      "replacement": "VAST",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 6,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-003",
+      "match": "8月底呢west",
+      "replacement": "8 月底呢 VAST",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-004",
+      "match": "Triple3.0",
+      "replacement": "Tripo 3.0",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-005",
+      "match": "triple studio",
+      "replacement": "Tripo Studio",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 21,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-006",
+      "match": "trible studio",
+      "replacement": "Tripo Studio",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-007",
+      "match": "triple",
+      "replacement": "Tripo",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 10,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-008",
+      "match": "3G",
+      "replacement": "3D",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 6,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-009",
+      "match": "三阶的UGC",
+      "replacement": "3D的UGC",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-010",
+      "match": "3万可不可以",
+      "replacement": "Simon可不可以",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-011",
+      "match": "机模",
+      "replacement": "基模",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 2,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-012",
+      "match": "机膜",
+      "replacement": "基模",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-013",
+      "match": "Tripo sf",
+      "replacement": "TripoSF",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-014",
+      "match": "Tripo3.0",
+      "replacement": "Tripo 3.0",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 3,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-015",
+      "match": "Tripo2.0",
+      "replacement": "Tripo 2.0",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-016",
+      "match": "trip的那个",
+      "replacement": "Tripo的那个",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-017",
+      "match": "嗯trip其实",
+      "replacement": "嗯Tripo其实",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-018",
+      "match": "trip studio",
+      "replacement": "Tripo Studio",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-019",
+      "match": "去过studio",
+      "replacement": "Tripo Studio",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 2,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-020",
+      "match": "pg c",
+      "replacement": "PGC",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 4,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-021",
+      "match": "要PPR",
+      "replacement": "要PBR",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-022",
+      "match": "米journey",
+      "replacement": "Midjourney",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    }
+  ]
+}
