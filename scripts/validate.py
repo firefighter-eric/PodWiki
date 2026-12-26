@@ -2057,7 +2057,7 @@ def validate_source_schema(
             media_id = identifiers.get("media_id")
             if "media_id" in identifiers and (
                 not isinstance(media_id, str)
-                or re.fullmatch(r"[0-9a-f]{24}/[^/]+\.m4a", media_id) is None
+                or re.fullmatch(r"[0-9a-f]{24}/[^/]+\.(?:m4a|mp3)", media_id) is None
             ):
                 errors.append(f"{field}.identifiers.media_id has an invalid media identity")
             page = identifiers.get("page")

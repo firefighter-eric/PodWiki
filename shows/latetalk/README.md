@@ -49,6 +49,9 @@ last_verified_at: 2026-10-02
 
 | 标题 | 播客名称 | 日期 | 总结链接 | 逐字稿链接 |
 | --- | --- | --- | --- | --- |
+| [对话妙动杨硕：机器人工程师也可以很浪漫](https://www.xiaoyuzhoufm.com/episode/6b23d550ee39310e2e01dafc) | 晚点聊 LateTalk | 2026-12-18 | [总结](./episodes/193-yang-shuo/summary.zh-CN.md) | [逐字稿](./episodes/193-yang-shuo/transcript.zh-CN.md) |
+| [直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？](https://www.xiaoyuzhoufm.com/episode/6b1098ed3138cd2ccad9b816) | 晚点聊 LateTalk | 2026-12-03 | [总结](./episodes/192-ai-math/summary.zh-CN.md) | [逐字稿](./episodes/192-ai-math/transcript.zh-CN.md) |
+| [详解COINS和BIS算力新规：遏制中国前沿科技的三连招](https://www.xiaoyuzhoufm.com/episode/6b0ca19f37f8a4a2184d1be0) | 晚点聊 LateTalk | 2026-11-30 | [总结](./episodes/191-coins-bis/summary.zh-CN.md) | [逐字稿](./episodes/191-coins-bis/transcript.zh-CN.md) |
 | [对话蚂蚁灵光蔡伟：大厂首个「个人 Agent」，验证了什么](https://www.xiaoyuzhoufm.com/episode/6b0338506f7bbb70cd595a07) | 晚点聊 LateTalk | 2026-11-23 | [总结](./episodes/190-cai-wei/summary.zh-CN.md) | [逐字稿](./episodes/190-cai-wei/transcript.zh-CN.md) |
 | [Geodesic 顾全全：用 Scaling 方法改变 AI 制药【晚点聊 LateTalk】](https://www.bilibili.com/video/BV1xYst6DEwS/) | 晚点聊 LateTalk | 2026-11-19 | [总结](./episodes/189-gu-quanquan/summary.zh-CN.md) | [逐字稿](./episodes/189-gu-quanquan/transcript.zh-CN.md) |
 | [黄仁勋闪电离职之后，英伟达和 AI 行业失去了什么【晚点聊 LateTalk】](https://www.bilibili.com/video/BV1GAsM66E1E/) | 晚点聊 LateTalk | 2026-11-17 | [总结](./episodes/188-liu-yilun-todd/summary.zh-CN.md) | [逐字稿](./episodes/188-liu-yilun-todd/transcript.zh-CN.md) |
