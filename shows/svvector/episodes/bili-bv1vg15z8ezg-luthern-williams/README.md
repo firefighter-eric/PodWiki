@@ -122,14 +122,6 @@ transcript:
     aligner_load_seconds: 0.146
     alignment_seconds: 21.82
   access_context: anonymous
-  platform_subtitle_reference:
-    language: zh-CN
-    version: english_v2
-    role: translation-reference
-    access_context: authenticated
-    first_sid: 0
-    segment_count: 782
-    payload_sha256: "e91ded256c8a9001ac4274cad24223ed0499c2079ab11fe5c19bc4178faa355a"
 asr_artifacts:
   raw:
     path: asr/qwen3-asr/raw.json
@@ -198,6 +190,29 @@ asr_runs:
       generation_tokens_per_second: 61.836
       aligner_load_seconds: 0.146
       alignment_seconds: 21.82
+  - id: bilibili-subtitles
+    selection_status: candidate
+    engine: bilibili-subtitles
+    model: bilibili-ai-subtitle-zh
+    generated_at: "2026-12-26T17:17:01.976450Z"
+    artifacts:
+      raw: asr/bilibili-subtitles/raw.json
+      refined: asr/bilibili-subtitles/refined.json
+      transcript: asr/bilibili-subtitles/transcript.zh-CN.md
+    options:
+      acquisition_method: platform-ai-subtitle
+      access_context: authenticated
+      language: zh-CN
+      role: translation-reference
+      version: english_v2
+      payload_sha256: "e91ded256c8a9001ac4274cad24223ed0499c2079ab11fe5c19bc4178faa355a"
+    quality:
+      first_start_ms: 11780
+      last_end_ms: 2570680
+      max_edge_gap_seconds: 30
+      rendered_lines: 782
+      source_duration_ms: 2571000
+      source_segments: 782
 local_audio_cache:
   path: .cache/media/svvector/bili-bv1vg15z8ezg-luthern-williams/source.m4a
   metadata_path: .cache/media/svvector/bili-bv1vg15z8ezg-luthern-williams/source.metadata.json
@@ -215,7 +230,7 @@ last_verified_at: '2026-12-27'
 
 # 跟硅谷校长聊：AI时代，如何培育天赋儿童｜对话Tessellations校长Luthern Williams
 
-> 总结依据完整机器逐字稿撰写，尚未完成人工核听。B 站提供的独立字幕为从英文翻译的中文轨（`english_v2`），编号从 0 开始。原件已在本地留作校对参考，正文按英语原声对齐。本机使用 Qwen3-ASR 转写英文，ForcedAligner 对齐时间，Codex Luna 逐段中译。已确认的识别修正见[校正规则](./asr/corrections.json)。
+> 总结依据完整机器逐字稿撰写，尚未完成人工核听。播放器仅提供从英语翻译的[平台中文译轨](./asr/bilibili-subtitles/transcript.zh-CN.md)，没有独立英文轨。平台译轨已完整导入并保留原始分段，独立于下方按英语原声逐段对齐的中译稿。本机使用 Qwen3-ASR 转写英文，ForcedAligner 对齐时间，Codex Luna 逐段中译。已确认的识别修正见[校正规则](./asr/corrections.json)。
 
 ## 单集信息
 

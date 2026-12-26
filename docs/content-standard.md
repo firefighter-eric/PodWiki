@@ -552,7 +552,10 @@ selected 英文稿和中文译稿，英文原稿发生变化后必须重新生�
 1. 检查平台人工字幕或自动字幕。
 2. Bilibili 在用户授权登录态中存在中文 `AIsubtitle` 时，优先保存原始响应 body，
    绑定 BVID/aid/cid/page 与公开免费 metadata sidecar，并导入 tracked raw/refined 与
-   字节一致的根中文稿；带 `auth_key` 的签名 URL、Cookie 和账号标识不得持久化。
+   字节一致的根中文稿。若核实该轨是英语原声的 `english_v2` 中文译轨，应
+   [单独导入并保留平台译轨](./episode-processing.md#bilibili-登录态-ai-字幕)，
+   英文原稿与逐段中译仍使用第 6 节的配对要求。带 `auth_key` 的签名 URL、
+   Cookie 和账号标识不得持久化。
 3. YouTube 存在发布者英文字幕时，优先导入 `json3` 原始载荷，并用同一事件时间轴
    生成 selected 英文稿。按[处理流程第 8 节](./episode-processing.md#8-英文正式稿生成逐行中文译稿)
    用 Luna 子代理生成 `status: machine` 的中文逐段译稿，并记录两份载荷哈希。导入

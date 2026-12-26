@@ -14,6 +14,7 @@ from pathlib import Path, PurePosixPath
 from typing import Any
 from urllib.parse import urlsplit
 
+from import_bilibili_subtitles import subtitle_segments, transcript_bytes, validate_edge_coverage
 from podwiki_validate.markdown_contracts import (
     BILIBILI_URL_RE as BILIBILI_URL_RE,
     CANONICAL_BILIBILI_URL_RE as CANONICAL_BILIBILI_URL_RE,
@@ -3449,6 +3450,38 @@ def validate_bilibili_subtitle_chain(
         segment_count = len(segments)
     if isinstance(body, list) and segment_count is not None and len(body) != segment_count:
         errors.append("Bilibili subtitle raw and refined segment counts do not match")
+
+    # The platform translation has its own timeline. Reconstruct it from the captured
+    # cues, independently of the selected English transcript and its aligned translation.
+    options = runs[0].get("options")
+    options = options if isinstance(options, dict) else {}
+    is_reference = options.get("role") == "translation-reference"
+    if is_reference or (
+        isinstance(body, list) and body and isinstance(body[0], dict) and body[0].get("sid") == 0
+    ):
+        if (
+            not is_reference
+            or len(runs) != 1
+            or runs[0].get("selection_status") != "candidate"
+            or payload.get("version") != "english_v2"
+            or nested_front_matter_scalar(lines, "transcript", "path") != "transcript.en.md"
+        ):
+            errors.append(
+                "Bilibili translation reference requires an english_v2 candidate and English original"
+            )
+        try:
+            expected_cues = subtitle_segments(payload)
+            duration = top_level_front_matter_value(lines, "duration_ms")
+            title = top_level_front_matter_value(lines, "title")
+            if not isinstance(duration, int) or not isinstance(title, str):
+                raise ValueError("missing duration or title")
+            validate_edge_coverage(expected_cues, duration_ms=duration)
+            if segments != expected_cues or transcript_path.read_bytes() != transcript_bytes(
+                title, expected_cues
+            ):
+                errors.append("Bilibili translation reference does not reproduce the source cues")
+        except ValueError as error:
+            errors.append(f"invalid Bilibili translation reference: {error}")
 
     rendered_raw = refined.get("rendered_transcript")
     rendered: dict[str, Any] = rendered_raw if isinstance(rendered_raw, dict) else {}

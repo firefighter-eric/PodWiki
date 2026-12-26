@@ -45,6 +45,11 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument("--title")
     parser.add_argument("--episode-id", help="Required when the episode has a correction map")
+    parser.add_argument(
+        "--translation-reference",
+        action="store_true",
+        help="Keep the english_v2 Chinese translation in its own run, apart from the root files.",
+    )
     parser.add_argument("--overwrite", action="store_true")
     return parser.parse_args()
 
@@ -174,12 +179,22 @@ def subtitle_segments(document: dict[str, Any]) -> list[dict[str, Any]]:
     result: list[dict[str, Any]] = []
     previous_start = -1
     seen_sids: set[int] = set()
+    # The translated track numbers its own cues from zero. Keep those source IDs intact.
+    zero_based = (
+        document.get("version") == "english_v2"
+        and isinstance(body[0], dict)
+        and body[0].get("sid") == 0
+    )
     for index, item in enumerate(body):
         field = f"subtitle.body[{index}]"
         if not isinstance(item, dict):
             raise ValueError(f"{field} must be an object")
         sid = item.get("sid")
-        if isinstance(sid, bool) or not isinstance(sid, int) or sid <= 0:
+        if isinstance(sid, bool) or not isinstance(sid, int):
+            raise ValueError(f"{field}.sid must be an integer")
+        if zero_based and sid != index:
+            raise ValueError(f"{field}.sid must match its zero-based index")
+        if not zero_based and sid <= 0:
             raise ValueError(f"{field}.sid must be a positive integer")
         if sid in seen_sids:
             raise ValueError(f"{field}.sid is duplicated")
@@ -282,9 +297,15 @@ def build_outputs(
     raw_repository_path: str,
     transcript_repository_path: str,
     correction_map: CorrectionMap | None = None,
+    translation_reference: bool = False,
 ) -> tuple[bytes, bytes, bytes]:
     payload = load_json(subtitle_payload_bytes, label="subtitle JSON")
     segments = subtitle_segments(payload)
+    if translation_reference:
+        if payload.get("version") != "english_v2" or correction_map is not None:
+            raise ValueError("a translation reference requires an unmodified english_v2 track")
+    elif segments[0]["sid"] == 0:
+        raise ValueError("use --translation-reference for a zero-based english_v2 track")
     duration_ms = source_duration_ms(info)
     validate_edge_coverage(segments, duration_ms=duration_ms)
     payload_sha256 = sha256_bytes(subtitle_payload_bytes)
@@ -403,7 +424,8 @@ def main() -> int:
     run_relative = run_dir.relative_to(ROOT).as_posix()
     map_path = run_dir.parent / "corrections.json"
     correction_map = None
-    if map_path.exists():
+    # A correction map for the English recording belongs to its own ASR run.
+    if not args.translation_reference and map_path.exists():
         if not args.episode_id:
             raise ValueError("--episode-id is required to apply the existing correction map")
         correction_map = load_correction_map(map_path, episode_id=args.episode_id)
@@ -422,6 +444,7 @@ def main() -> int:
         raw_repository_path=f"{run_relative}/raw.json",
         transcript_repository_path=f"{run_relative}/transcript.{DEFAULT_LANGUAGE}.md",
         correction_map=correction_map,
+        translation_reference=args.translation_reference,
     )
     if original_raw is not None and original_raw != raw:
         raise ValueError("applying corrections would change the recorded raw Bilibili subtitle")
@@ -429,8 +452,9 @@ def main() -> int:
         raw_path: raw,
         run_dir / "refined.json": refined,
         run_dir / f"transcript.{DEFAULT_LANGUAGE}.md": transcript,
-        episode_dir / f"transcript.{DEFAULT_LANGUAGE}.md": transcript,
     }
+    if not args.translation_reference:
+        outputs[episode_dir / f"transcript.{DEFAULT_LANGUAGE}.md"] = transcript
     reject_output_conflicts(outputs, overwrite=args.overwrite)
     for path, payload in outputs.items():
         write_atomically(path, payload, overwrite=args.overwrite)
