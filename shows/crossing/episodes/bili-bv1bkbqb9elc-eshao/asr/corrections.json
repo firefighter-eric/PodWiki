@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "episode_id": "crossing:bili-bv1bkbqb9elc",
+  "version": 1,
+  "input_asr_sha256": "f4bc8d4f720170df5acca74e5371cfaa12bd4481d2311cd8b931e17264795dd7",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "我是容慧啊",
+      "replacement": "我是 Ronghui 啊",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-002",
+      "match": "刚才融会问",
+      "replacement": "刚才 Ronghui 问",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-003",
+      "match": "二少",
+      "replacement": "恶少",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 4,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-004",
+      "match": "crane",
+      "replacement": "Krene",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 5,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-005",
+      "match": "自己的沙俄",
+      "replacement": "自己的沙盒",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-006",
+      "match": "蟹人他们",
+      "replacement": "这些人他们",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-007",
+      "match": "就是得靠机智",
+      "replacement": "就是得靠机制",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-008",
+      "match": "如果是说到机智",
+      "replacement": "如果是说到机制",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-009",
+      "match": "我是科技",
+      "replacement": "我是 Koji",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    }
+  ]
+}
