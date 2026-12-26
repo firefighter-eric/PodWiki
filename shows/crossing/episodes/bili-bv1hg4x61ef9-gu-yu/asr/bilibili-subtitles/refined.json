@@ -1,0 +1,8364 @@
+{
+  "corrections": {
+    "input_asr_sha256": "8f57a34322466406f1d2d606a571db3f9f9ec6fe43892c00bb8c03bf8ff4691e",
+    "map_path": "shows/crossing/episodes/bili-bv1hg4x61ef9-gu-yu/asr/corrections.json",
+    "map_sha256": "84abda23c3e76d133a0c571a20bfa9b585e29eaf1d3243da1205b46455047e04",
+    "rules": [
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "term-001",
+        "match": "我是靠基本周",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "我是 Koji 本周"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "term-002",
+        "match": "啊哈moments词",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "Aha Moments"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "term-003",
+        "match": "MPTI核心作",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "MBTI 和星座"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "term-004",
+        "match": "neo cognition",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "NeoCognition"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "term-005",
+        "match": "总之轮4000万",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "种子轮 4000 万"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 3,
+        "hits": 3,
+        "id": "term-006",
+        "match": "new lab",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "NeoLab"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "term-007",
+        "match": "neo lab",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "NeoLab"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "term-008",
+        "match": "cloud code",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "Claude Code"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "term-009",
+        "match": "open cloud",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "OpenClaw"
+      },
+      {
+        "case_sensitive": true,
+        "expected_hits": 1,
+        "hits": 1,
+        "id": "term-010",
+        "match": "拆GBT或者cloud",
+        "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+        "replacement": "ChatGPT 或者 Claude"
+      }
+    ],
+    "schema_version": 1,
+    "status": "applied",
+    "total_hits": 12,
+    "version": 1
+  },
+  "generated_at": "2026-12-26T06:47:38.246556Z",
+  "kind": "podwiki-bilibili-subtitle-refined",
+  "quality": {
+    "first_start_ms": 100,
+    "last_end_ms": 2445580,
+    "max_edge_gap_seconds": 30,
+    "rendered_lines": 1177,
+    "source_duration_ms": 2449000,
+    "source_segments": 1177
+  },
+  "rendered_transcript": {
+    "path": "shows/crossing/episodes/bili-bv1hg4x61ef9-gu-yu/asr/bilibili-subtitles/transcript.zh-CN.md",
+    "sha256": "6a5a7618fabea660701f9035743136fca7d5be2e7bbaa4d0aa31163626017d75"
+  },
+  "schema_version": 1,
+  "segments": [
+    {
+      "end_ms": 3120,
+      "sid": 1,
+      "source_segment_index": 0,
+      "start_ms": 100,
+      "text": "嗨我是 Koji 本周十字路口的嘉宾是谷雨"
+    },
+    {
+      "end_ms": 4800,
+      "sid": 2,
+      "source_segment_index": 1,
+      "start_ms": 3120,
+      "text": "那我们今天又是一期"
+    },
+    {
+      "end_ms": 6400,
+      "sid": 3,
+      "source_segment_index": 2,
+      "start_ms": 4800,
+      "text": "到了年底的2026"
+    },
+    {
+      "end_ms": 9600,
+      "sid": 4,
+      "source_segment_index": 3,
+      "start_ms": 6400,
+      "text": "请谷雨来做他的十个Aha Moments的分享"
+    },
+    {
+      "end_ms": 10160,
+      "sid": 5,
+      "source_segment_index": 4,
+      "start_ms": 9600,
+      "text": "你好谷雨"
+    },
+    {
+      "end_ms": 11240,
+      "sid": 6,
+      "source_segment_index": 5,
+      "start_ms": 10160,
+      "text": "欢迎来到十字路口"
+    },
+    {
+      "end_ms": 11910,
+      "sid": 7,
+      "source_segment_index": 6,
+      "start_ms": 11240,
+      "text": "大家好"
+    },
+    {
+      "end_ms": 12950,
+      "sid": 8,
+      "source_segment_index": 7,
+      "start_ms": 11910,
+      "text": "嗯好"
+    },
+    {
+      "end_ms": 14510,
+      "sid": 9,
+      "source_segment_index": 8,
+      "start_ms": 12950,
+      "text": "那我们还是先从快问快答开始"
+    },
+    {
+      "end_ms": 15670,
+      "sid": 10,
+      "source_segment_index": 9,
+      "start_ms": 14510,
+      "text": "帮助大家了解你啊"
+    },
+    {
+      "end_ms": 16790,
+      "sid": 11,
+      "source_segment_index": 10,
+      "start_ms": 15670,
+      "text": "请问你的年龄啊"
+    },
+    {
+      "end_ms": 18500,
+      "sid": 12,
+      "source_segment_index": 11,
+      "start_ms": 16790,
+      "text": "31毕业的院校"
+    },
+    {
+      "end_ms": 19580,
+      "sid": 13,
+      "source_segment_index": 12,
+      "start_ms": 18500,
+      "text": "南京大学本科"
+    },
+    {
+      "end_ms": 21140,
+      "sid": 14,
+      "source_segment_index": 13,
+      "start_ms": 19580,
+      "text": "然后俄亥俄州立大学博士"
+    },
+    {
+      "end_ms": 23160,
+      "sid": 15,
+      "source_segment_index": 14,
+      "start_ms": 21140,
+      "text": "你的这个MBTI 和星座呢"
+    },
+    {
+      "end_ms": 25060,
+      "sid": 16,
+      "source_segment_index": 15,
+      "start_ms": 23160,
+      "text": "INTP天蝎座"
+    },
+    {
+      "end_ms": 27740,
+      "sid": 17,
+      "source_segment_index": 16,
+      "start_ms": 25060,
+      "text": "谷雨也是NeoCognition的COFOUNDER啊"
+    },
+    {
+      "end_ms": 30260,
+      "sid": 18,
+      "source_segment_index": 17,
+      "start_ms": 27740,
+      "text": "这可不可以一句话介绍一下你们公司啊"
+    },
+    {
+      "end_ms": 32810,
+      "sid": 19,
+      "source_segment_index": 18,
+      "start_ms": 30260,
+      "text": "我们公司做肯定learning new life"
+    },
+    {
+      "end_ms": 34050,
+      "sid": 20,
+      "source_segment_index": 19,
+      "start_ms": 32810,
+      "text": "你们的融资情况"
+    },
+    {
+      "end_ms": 37090,
+      "sid": 21,
+      "source_segment_index": 20,
+      "start_ms": 34050,
+      "text": "种子轮 4000 万美元很快会开始A轮对"
+    },
+    {
+      "end_ms": 40740,
+      "sid": 22,
+      "source_segment_index": 21,
+      "start_ms": 37090,
+      "text": "OK然后目前团队的规模17个全职"
+    },
+    {
+      "end_ms": 43080,
+      "sid": 23,
+      "source_segment_index": 22,
+      "start_ms": 40740,
+      "text": "然后还有四个实习生那样子对"
+    },
+    {
+      "end_ms": 45580,
+      "sid": 24,
+      "source_segment_index": 23,
+      "start_ms": 43080,
+      "text": "然后在这一次创业之前还做过一些什么"
+    },
+    {
+      "end_ms": 48540,
+      "sid": 25,
+      "source_segment_index": 24,
+      "start_ms": 45580,
+      "text": "我其实自己也是一个博客的联合发起人"
+    },
+    {
+      "end_ms": 50409,
+      "sid": 26,
+      "source_segment_index": 25,
+      "start_ms": 48540,
+      "text": "我知道UNDERGROUNDED"
+    },
+    {
+      "end_ms": 51449,
+      "sid": 27,
+      "source_segment_index": 26,
+      "start_ms": 50409,
+      "text": "UNDERGROUNDED不着边际"
+    },
+    {
+      "end_ms": 52849,
+      "sid": 28,
+      "source_segment_index": 27,
+      "start_ms": 51449,
+      "text": "然后欢迎大家关注一下"
+    },
+    {
+      "end_ms": 55449,
+      "sid": 29,
+      "source_segment_index": 28,
+      "start_ms": 52849,
+      "text": "我们这一期是快年底了嘛对吧"
+    },
+    {
+      "end_ms": 57169,
+      "sid": 30,
+      "source_segment_index": 29,
+      "start_ms": 55449,
+      "text": "所以我们最近在做一个系列内容"
+    },
+    {
+      "end_ms": 60520,
+      "sid": 31,
+      "source_segment_index": 30,
+      "start_ms": 57169,
+      "text": "就请朋友们来分享他们非常个人的经历"
+    },
+    {
+      "end_ms": 64220,
+      "sid": 32,
+      "source_segment_index": 31,
+      "start_ms": 60520,
+      "text": "了这一年下来自己有哪些AI带来的aha moments"
+    },
+    {
+      "end_ms": 66440,
+      "sid": 33,
+      "source_segment_index": 32,
+      "start_ms": 64220,
+      "text": "然后想请每个人都分享十个"
+    },
+    {
+      "end_ms": 68200,
+      "sid": 34,
+      "source_segment_index": 33,
+      "start_ms": 66440,
+      "text": "然后我其实提前看到谷雨"
+    },
+    {
+      "end_ms": 70600,
+      "sid": 35,
+      "source_segment_index": 34,
+      "start_ms": 68200,
+      "text": "你发给我的那个十个二哈moments词"
+    },
+    {
+      "end_ms": 73229,
+      "sid": 36,
+      "source_segment_index": 35,
+      "start_ms": 70600,
+      "text": "我觉得和多数人的都很不一样"
+    },
+    {
+      "end_ms": 75269,
+      "sid": 37,
+      "source_segment_index": 36,
+      "start_ms": 73229,
+      "text": "要不我们还是先从第一个开始好不好"
+    },
+    {
+      "end_ms": 76129,
+      "sid": 38,
+      "source_segment_index": 37,
+      "start_ms": 75269,
+      "text": "第一个是什么"
+    },
+    {
+      "end_ms": 77349,
+      "sid": 39,
+      "source_segment_index": 38,
+      "start_ms": 76129,
+      "text": "就是RSI"
+    },
+    {
+      "end_ms": 77989,
+      "sid": 40,
+      "source_segment_index": 39,
+      "start_ms": 77349,
+      "text": "这个事情"
+    },
+    {
+      "end_ms": 80830,
+      "sid": 41,
+      "source_segment_index": 40,
+      "start_ms": 77989,
+      "text": "就是上个月当时还说我搞不懂"
+    },
+    {
+      "end_ms": 84510,
+      "sid": 42,
+      "source_segment_index": 41,
+      "start_ms": 80830,
+      "text": "为什么就是会有这个创业公司在做RSI这件事"
+    },
+    {
+      "end_ms": 86510,
+      "sid": 43,
+      "source_segment_index": 42,
+      "start_ms": 84510,
+      "text": "最近发现我确实被打脸了"
+    },
+    {
+      "end_ms": 88530,
+      "sid": 44,
+      "source_segment_index": 43,
+      "start_ms": 86510,
+      "text": "所以我觉得这是一个很大的hard moment"
+    },
+    {
+      "end_ms": 90850,
+      "sid": 45,
+      "source_segment_index": 44,
+      "start_ms": 88530,
+      "text": "就是现在我发现就是startup"
+    },
+    {
+      "end_ms": 94950,
+      "sid": 46,
+      "source_segment_index": 45,
+      "start_ms": 90850,
+      "text": "做RSI确实有他的一条逻辑"
+    },
+    {
+      "end_ms": 97870,
+      "sid": 47,
+      "source_segment_index": 46,
+      "start_ms": 94950,
+      "text": "就是比如说前阵子recursive跟MIRANDO发布"
+    },
+    {
+      "end_ms": 100030,
+      "sid": 48,
+      "source_segment_index": 47,
+      "start_ms": 97870,
+      "text": "确实给了我很大的惊喜吧"
+    },
+    {
+      "end_ms": 101490,
+      "sid": 49,
+      "source_segment_index": 48,
+      "start_ms": 100030,
+      "text": "这扭转了你的想法"
+    },
+    {
+      "end_ms": 104340,
+      "sid": 50,
+      "source_segment_index": 49,
+      "start_ms": 101490,
+      "text": "对对就是我发现诶他们还真的能做出来"
+    },
+    {
+      "end_ms": 105840,
+      "sid": 51,
+      "source_segment_index": 50,
+      "start_ms": 104340,
+      "text": "还真的有这种机会对"
+    },
+    {
+      "end_ms": 107020,
+      "sid": 52,
+      "source_segment_index": 51,
+      "start_ms": 105840,
+      "text": "所以你原来觉得star"
+    },
+    {
+      "end_ms": 108700,
+      "sid": 53,
+      "source_segment_index": 52,
+      "start_ms": 107020,
+      "text": "他们做RSI没有机会的原因"
+    },
+    {
+      "end_ms": 110120,
+      "sid": 54,
+      "source_segment_index": 53,
+      "start_ms": 108700,
+      "text": "原来的逻辑非常的粗暴"
+    },
+    {
+      "end_ms": 112050,
+      "sid": 55,
+      "source_segment_index": 54,
+      "start_ms": 110120,
+      "text": "就是首先我觉得第一个"
+    },
+    {
+      "end_ms": 114850,
+      "sid": 56,
+      "source_segment_index": 55,
+      "start_ms": 112050,
+      "text": "因为这你做RCA你本质是模型叙事是对吧"
+    },
+    {
+      "end_ms": 117400,
+      "sid": 57,
+      "source_segment_index": 56,
+      "start_ms": 114850,
+      "text": "我觉得你要追这个最前沿的模型场"
+    },
+    {
+      "end_ms": 118840,
+      "sid": 58,
+      "source_segment_index": 57,
+      "start_ms": 117400,
+      "text": "你别说新的start up"
+    },
+    {
+      "end_ms": 122580,
+      "sid": 59,
+      "source_segment_index": 58,
+      "start_ms": 118840,
+      "text": "你就比如说你除了这个O跟A其他的某音厂"
+    },
+    {
+      "end_ms": 124600,
+      "sid": 60,
+      "source_segment_index": 59,
+      "start_ms": 122580,
+      "text": "这这么长时间还在后面赶着呢"
+    },
+    {
+      "end_ms": 125820,
+      "sid": 61,
+      "source_segment_index": 60,
+      "start_ms": 124600,
+      "text": "你是STARUP上哪做"
+    },
+    {
+      "end_ms": 126340,
+      "sid": 62,
+      "source_segment_index": 61,
+      "start_ms": 125820,
+      "text": "这是第一点"
+    },
+    {
+      "end_ms": 126660,
+      "sid": 63,
+      "source_segment_index": 62,
+      "start_ms": 126340,
+      "text": "第二点"
+    },
+    {
+      "end_ms": 127820,
+      "sid": 64,
+      "source_segment_index": 63,
+      "start_ms": 126660,
+      "text": "我觉得你要RSA"
+    },
+    {
+      "end_ms": 129980,
+      "sid": 65,
+      "source_segment_index": 64,
+      "start_ms": 127820,
+      "text": "那recursive你首先得有起点对吧"
+    },
+    {
+      "end_ms": 131400,
+      "sid": 66,
+      "source_segment_index": 65,
+      "start_ms": 129980,
+      "text": "起点你得有自己的模型"
+    },
+    {
+      "end_ms": 133900,
+      "sid": 67,
+      "source_segment_index": 66,
+      "start_ms": 131400,
+      "text": "所以我觉得这两点我当时非常的天真"
+    },
+    {
+      "end_ms": 136469,
+      "sid": 68,
+      "source_segment_index": 67,
+      "start_ms": 133900,
+      "text": "我就觉得start up做这个不是很靠谱"
+    },
+    {
+      "end_ms": 138829,
+      "sid": 69,
+      "source_segment_index": 68,
+      "start_ms": 136469,
+      "text": "但最近确实还是超出了我的想象"
+    },
+    {
+      "end_ms": 141109,
+      "sid": 70,
+      "source_segment_index": 69,
+      "start_ms": 138829,
+      "text": "就是recursive跟别人队友的发布"
+    },
+    {
+      "end_ms": 143949,
+      "sid": 71,
+      "source_segment_index": 70,
+      "start_ms": 141109,
+      "text": "比如说每人都有一个人搞三个多月呃"
+    },
+    {
+      "end_ms": 146569,
+      "sid": 72,
+      "source_segment_index": 71,
+      "start_ms": 143949,
+      "text": "训出的这个pretraining model比K3还要强"
+    },
+    {
+      "end_ms": 147710,
+      "sid": 73,
+      "source_segment_index": 72,
+      "start_ms": 146569,
+      "text": "就是就这些事情"
+    },
+    {
+      "end_ms": 149310,
+      "sid": 74,
+      "source_segment_index": 73,
+      "start_ms": 147710,
+      "text": "我觉得很还是很刷新认知的"
+    },
+    {
+      "end_ms": 150550,
+      "sid": 75,
+      "source_segment_index": 74,
+      "start_ms": 149310,
+      "text": "你觉得是什么原因呢"
+    },
+    {
+      "end_ms": 154140,
+      "sid": 76,
+      "source_segment_index": 75,
+      "start_ms": 150550,
+      "text": "他们可以在就是NeoLab的背景之下也做RSI"
+    },
+    {
+      "end_ms": 156700,
+      "sid": 77,
+      "source_segment_index": 76,
+      "start_ms": 154140,
+      "text": "大家可能现在渐渐达成了共识"
+    },
+    {
+      "end_ms": 159910,
+      "sid": 78,
+      "source_segment_index": 77,
+      "start_ms": 156700,
+      "text": "就本质上是确实AI现代研发能力越来越强"
+    },
+    {
+      "end_ms": 161790,
+      "sid": 79,
+      "source_segment_index": 78,
+      "start_ms": 159910,
+      "text": "然后就你可以想象"
+    },
+    {
+      "end_ms": 163530,
+      "sid": 80,
+      "source_segment_index": 79,
+      "start_ms": 161790,
+      "text": "总有一天他写这些"
+    },
+    {
+      "end_ms": 164410,
+      "sid": 81,
+      "source_segment_index": 80,
+      "start_ms": 163530,
+      "text": "比如training infa"
+    },
+    {
+      "end_ms": 166390,
+      "sid": 82,
+      "source_segment_index": 81,
+      "start_ms": 164410,
+      "text": "写这些training recipe能力会超过人"
+    },
+    {
+      "end_ms": 168310,
+      "sid": 83,
+      "source_segment_index": 82,
+      "start_ms": 166390,
+      "text": "那当这一天到来的时候"
+    },
+    {
+      "end_ms": 171430,
+      "sid": 84,
+      "source_segment_index": 83,
+      "start_ms": 168310,
+      "text": "大的模型公司之前积累下来的这些INFA"
+    },
+    {
+      "end_ms": 174690,
+      "sid": 85,
+      "source_segment_index": 84,
+      "start_ms": 171430,
+      "text": "或者这些recipe反而可能会成为一种累赘"
+    },
+    {
+      "end_ms": 176490,
+      "sid": 86,
+      "source_segment_index": 85,
+      "start_ms": 174690,
+      "text": "就一个非常具体的例子"
+    },
+    {
+      "end_ms": 179760,
+      "sid": 87,
+      "source_segment_index": 86,
+      "start_ms": 176490,
+      "text": "就是我在国内某家模型厂的一个朋友嗯"
+    },
+    {
+      "end_ms": 181440,
+      "sid": 88,
+      "source_segment_index": 87,
+      "start_ms": 179760,
+      "text": "就是前两周跟我聊天"
+    },
+    {
+      "end_ms": 184200,
+      "sid": 89,
+      "source_segment_index": 88,
+      "start_ms": 181440,
+      "text": "就最近大家都知道plan那个score centring"
+    },
+    {
+      "end_ms": 185470,
+      "sid": 90,
+      "source_segment_index": 89,
+      "start_ms": 184200,
+      "text": "大家都知道那个有用"
+    },
+    {
+      "end_ms": 187110,
+      "sid": 91,
+      "source_segment_index": 90,
+      "start_ms": 185470,
+      "text": "然后他们也知道有用"
+    },
+    {
+      "end_ms": 188990,
+      "sid": 92,
+      "source_segment_index": 91,
+      "start_ms": 187110,
+      "text": "他们知道用了可能会提个一两个点"
+    },
+    {
+      "end_ms": 192230,
+      "sid": 93,
+      "source_segment_index": 92,
+      "start_ms": 188990,
+      "text": "但是他们为了用这个需要去适配他们"
+    },
+    {
+      "end_ms": 193750,
+      "sid": 94,
+      "source_segment_index": 93,
+      "start_ms": 192230,
+      "text": "info需要花的代价太大"
+    },
+    {
+      "end_ms": 195420,
+      "sid": 95,
+      "source_segment_index": 94,
+      "start_ms": 193750,
+      "text": "所以他们不愿意去做这个事情"
+    },
+    {
+      "end_ms": 197460,
+      "sid": 96,
+      "source_segment_index": 95,
+      "start_ms": 195420,
+      "text": "所以我觉得这是一个非常非常具体的例子"
+    },
+    {
+      "end_ms": 200000,
+      "sid": 97,
+      "source_segment_index": 96,
+      "start_ms": 197460,
+      "text": "但对于一个从零开始的startup来说"
+    },
+    {
+      "end_ms": 201240,
+      "sid": 98,
+      "source_segment_index": 97,
+      "start_ms": 200000,
+      "text": "他们就没有这种负担"
+    },
+    {
+      "end_ms": 204409,
+      "sid": 99,
+      "source_segment_index": 98,
+      "start_ms": 201240,
+      "text": "我反正都是AI去搜一套新的recipe"
+    },
+    {
+      "end_ms": 205729,
+      "sid": 100,
+      "source_segment_index": 99,
+      "start_ms": 204409,
+      "text": "去搞一套新的INFA"
+    },
+    {
+      "end_ms": 206689,
+      "sid": 101,
+      "source_segment_index": 100,
+      "start_ms": 205729,
+      "text": "我随时可以迭代它"
+    },
+    {
+      "end_ms": 207820,
+      "sid": 102,
+      "source_segment_index": 101,
+      "start_ms": 206689,
+      "text": "随时可以丢掉它"
+    },
+    {
+      "end_ms": 211100,
+      "sid": 103,
+      "source_segment_index": 102,
+      "start_ms": 207820,
+      "text": "OK所以就是因为还在不断的变化"
+    },
+    {
+      "end_ms": 212540,
+      "sid": 104,
+      "source_segment_index": 103,
+      "start_ms": 211100,
+      "text": "所以如果你的info"
+    },
+    {
+      "end_ms": 216160,
+      "sid": 105,
+      "source_segment_index": 104,
+      "start_ms": 212540,
+      "text": "或者你过去的一些sop或团队的这个组织架构"
+    },
+    {
+      "end_ms": 217600,
+      "sid": 106,
+      "source_segment_index": 105,
+      "start_ms": 216160,
+      "text": "它已经成型了"
+    },
+    {
+      "end_ms": 220660,
+      "sid": 107,
+      "source_segment_index": 106,
+      "start_ms": 217600,
+      "text": "你就比较难调整去适配新的变化"
+    },
+    {
+      "end_ms": 221400,
+      "sid": 108,
+      "source_segment_index": 107,
+      "start_ms": 220660,
+      "text": "是的是的"
+    },
+    {
+      "end_ms": 223800,
+      "sid": 109,
+      "source_segment_index": 108,
+      "start_ms": 221400,
+      "text": "反而这个时候NeoLab是有它的灵活性的"
+    },
+    {
+      "end_ms": 226770,
+      "sid": 110,
+      "source_segment_index": 109,
+      "start_ms": 223800,
+      "text": "对就是它可能会有更大的加速度"
+    },
+    {
+      "end_ms": 229530,
+      "sid": 111,
+      "source_segment_index": 110,
+      "start_ms": 226770,
+      "text": "但前提是不是NeoLab还是得融到更多的钱"
+    },
+    {
+      "end_ms": 231830,
+      "sid": 112,
+      "source_segment_index": 111,
+      "start_ms": 229530,
+      "text": "才能够有钱有资源"
+    },
+    {
+      "end_ms": 233230,
+      "sid": 113,
+      "source_segment_index": 112,
+      "start_ms": 231830,
+      "text": "有卡有数据啊"
+    },
+    {
+      "end_ms": 234990,
+      "sid": 114,
+      "source_segment_index": 113,
+      "start_ms": 233230,
+      "text": "那是因为你要走模型趋势"
+    },
+    {
+      "end_ms": 239190,
+      "sid": 115,
+      "source_segment_index": 114,
+      "start_ms": 234990,
+      "text": "你要做这种完整的就是full stack的模型训练"
+    },
+    {
+      "end_ms": 240270,
+      "sid": 116,
+      "source_segment_index": 115,
+      "start_ms": 239190,
+      "text": "你肯定需要大量的"
+    },
+    {
+      "end_ms": 242710,
+      "sid": 117,
+      "source_segment_index": 116,
+      "start_ms": 240270,
+      "text": "所以RECURY跟MIENDER他们确实拿了很多钱"
+    },
+    {
+      "end_ms": 244210,
+      "sid": 118,
+      "source_segment_index": 117,
+      "start_ms": 242710,
+      "text": "那除了这两家"
+    },
+    {
+      "end_ms": 245050,
+      "sid": 119,
+      "source_segment_index": 118,
+      "start_ms": 244210,
+      "text": "你还看好谁"
+    },
+    {
+      "end_ms": 247530,
+      "sid": 120,
+      "source_segment_index": 119,
+      "start_ms": 245050,
+      "text": "包括jeff dean discovery loop对吧"
+    },
+    {
+      "end_ms": 250629,
+      "sid": 121,
+      "source_segment_index": 120,
+      "start_ms": 247530,
+      "text": "我觉得就是可能都挺有机会的"
+    },
+    {
+      "end_ms": 251820,
+      "sid": 122,
+      "source_segment_index": 121,
+      "start_ms": 250629,
+      "text": "就是这种阿塞公司"
+    },
+    {
+      "end_ms": 253100,
+      "sid": 123,
+      "source_segment_index": 122,
+      "start_ms": 251820,
+      "text": "但我们国内也有一些了"
+    },
+    {
+      "end_ms": 255860,
+      "sid": 124,
+      "source_segment_index": 123,
+      "start_ms": 253100,
+      "text": "但是但是可能可以再观察观察对"
+    },
+    {
+      "end_ms": 257620,
+      "sid": 125,
+      "source_segment_index": 124,
+      "start_ms": 255860,
+      "text": "这是第一个啊哈moment吧"
+    },
+    {
+      "end_ms": 261540,
+      "sid": 126,
+      "source_segment_index": 125,
+      "start_ms": 257620,
+      "text": "这其实是一个就是你的认知被改编的一个时刻"
+    },
+    {
+      "end_ms": 264200,
+      "sid": 127,
+      "source_segment_index": 126,
+      "start_ms": 261540,
+      "text": "对我觉得AHARMOMENT的意思就是"
+    },
+    {
+      "end_ms": 268500,
+      "sid": 128,
+      "source_segment_index": 127,
+      "start_ms": 264200,
+      "text": "这个就是就是你感到惊讶才会好对嗯"
+    },
+    {
+      "end_ms": 269200,
+      "sid": 129,
+      "source_segment_index": 128,
+      "start_ms": 268500,
+      "text": "OK好"
+    },
+    {
+      "end_ms": 270380,
+      "sid": 130,
+      "source_segment_index": 129,
+      "start_ms": 269200,
+      "text": "那第二个是什么"
+    },
+    {
+      "end_ms": 273660,
+      "sid": 131,
+      "source_segment_index": 130,
+      "start_ms": 270380,
+      "text": "第二个就是我们团队一直在做computer uagent"
+    },
+    {
+      "end_ms": 276500,
+      "sid": 132,
+      "source_segment_index": 131,
+      "start_ms": 273660,
+      "text": "然后今年确实我们发现computer uagent"
+    },
+    {
+      "end_ms": 278030,
+      "sid": 133,
+      "source_segment_index": 132,
+      "start_ms": 276500,
+      "text": "确实这个事情快解决了"
+    },
+    {
+      "end_ms": 279390,
+      "sid": 134,
+      "source_segment_index": 133,
+      "start_ms": 278030,
+      "text": "就他真的泛化了"
+    },
+    {
+      "end_ms": 282310,
+      "sid": 135,
+      "source_segment_index": 134,
+      "start_ms": 279390,
+      "text": "就是比如说在去年我们一直在聊"
+    },
+    {
+      "end_ms": 283110,
+      "sid": 136,
+      "source_segment_index": 135,
+      "start_ms": 282310,
+      "text": "就是computer use"
+    },
+    {
+      "end_ms": 285500,
+      "sid": 137,
+      "source_segment_index": 136,
+      "start_ms": 283110,
+      "text": "最大问题是泛化性问题和可靠性问题"
+    },
+    {
+      "end_ms": 287140,
+      "sid": 138,
+      "source_segment_index": 137,
+      "start_ms": 285500,
+      "text": "从去年年底到今年年初"
+    },
+    {
+      "end_ms": 288060,
+      "sid": 139,
+      "source_segment_index": 138,
+      "start_ms": 287140,
+      "text": "大家就发现了个区域"
+    },
+    {
+      "end_ms": 291500,
+      "sid": 140,
+      "source_segment_index": 139,
+      "start_ms": 288060,
+      "text": "common use的这种所谓的操作层面的问题"
+    },
+    {
+      "end_ms": 292680,
+      "sid": 141,
+      "source_segment_index": 140,
+      "start_ms": 291500,
+      "text": "基本解决完了"
+    },
+    {
+      "end_ms": 295680,
+      "sid": 142,
+      "source_segment_index": 141,
+      "start_ms": 292680,
+      "text": "然后这个很大的一个原因是因为coding"
+    },
+    {
+      "end_ms": 298280,
+      "sid": 143,
+      "source_segment_index": 142,
+      "start_ms": 295680,
+      "text": "coding的这个训练规模上去了"
+    },
+    {
+      "end_ms": 301760,
+      "sid": 144,
+      "source_segment_index": 143,
+      "start_ms": 298280,
+      "text": "然后你这个放话到的就是很多这种软件操作"
+    },
+    {
+      "end_ms": 302919,
+      "sid": 145,
+      "source_segment_index": 144,
+      "start_ms": 301760,
+      "text": "或者网页操作"
+    },
+    {
+      "end_ms": 305479,
+      "sid": 146,
+      "source_segment_index": 145,
+      "start_ms": 302919,
+      "text": "然后具体来说就是同意思"
+    },
+    {
+      "end_ms": 308240,
+      "sid": 147,
+      "source_segment_index": 146,
+      "start_ms": 305479,
+      "text": "现在到了一个就是手已经基本解决了"
+    },
+    {
+      "end_ms": 310920,
+      "sid": 148,
+      "source_segment_index": 147,
+      "start_ms": 308240,
+      "text": "但是可能下一步就是这种cognitive level"
+    },
+    {
+      "end_ms": 312520,
+      "sid": 149,
+      "source_segment_index": 148,
+      "start_ms": 310920,
+      "text": "就是认知层面或者脑子层面"
+    },
+    {
+      "end_ms": 314480,
+      "sid": 150,
+      "source_segment_index": 149,
+      "start_ms": 312520,
+      "text": "还有一些需要去解决问题"
+    },
+    {
+      "end_ms": 315400,
+      "sid": 151,
+      "source_segment_index": 150,
+      "start_ms": 314480,
+      "text": "就是我们公司在做的事情"
+    },
+    {
+      "end_ms": 316040,
+      "sid": 152,
+      "source_segment_index": 151,
+      "start_ms": 315400,
+      "text": "就具体来说"
+    },
+    {
+      "end_ms": 320260,
+      "sid": 153,
+      "source_segment_index": 152,
+      "start_ms": 316040,
+      "text": "比如说就是他要知道这件事情该怎么去处理"
+    },
+    {
+      "end_ms": 322920,
+      "sid": 154,
+      "source_segment_index": 153,
+      "start_ms": 320260,
+      "text": "然后对应到这个软件或者这个网页操作"
+    },
+    {
+      "end_ms": 323800,
+      "sid": 155,
+      "source_segment_index": 154,
+      "start_ms": 322920,
+      "text": "他完全可以做对"
+    },
+    {
+      "end_ms": 325240,
+      "sid": 156,
+      "source_segment_index": 155,
+      "start_ms": 323800,
+      "text": "但很多时候的难点在于"
+    },
+    {
+      "end_ms": 328000,
+      "sid": 157,
+      "source_segment_index": 156,
+      "start_ms": 325240,
+      "text": "比如说他不太知道一个事情应该怎么去处理"
+    },
+    {
+      "end_ms": 330340,
+      "sid": 158,
+      "source_segment_index": 157,
+      "start_ms": 328000,
+      "text": "比如说你可能每个公司内部"
+    },
+    {
+      "end_ms": 332080,
+      "sid": 159,
+      "source_segment_index": 158,
+      "start_ms": 330340,
+      "text": "它会有一套自己的业务流程"
+    },
+    {
+      "end_ms": 333400,
+      "sid": 160,
+      "source_segment_index": 159,
+      "start_ms": 332080,
+      "text": "这个事情他可能不太清楚"
+    },
+    {
+      "end_ms": 335080,
+      "sid": 161,
+      "source_segment_index": 160,
+      "start_ms": 333400,
+      "text": "但他一旦清楚这个事情"
+    },
+    {
+      "end_ms": 337160,
+      "sid": 162,
+      "source_segment_index": 161,
+      "start_ms": 335080,
+      "text": "就认知层面他知道要怎么处理之后"
+    },
+    {
+      "end_ms": 338480,
+      "sid": 163,
+      "source_segment_index": 162,
+      "start_ms": 337160,
+      "text": "他的操作是没有问题的"
+    },
+    {
+      "end_ms": 342430,
+      "sid": 164,
+      "source_segment_index": 163,
+      "start_ms": 338480,
+      "text": "对就我觉得这个也是过去这个一年"
+    },
+    {
+      "end_ms": 344980,
+      "sid": 165,
+      "source_segment_index": 164,
+      "start_ms": 342430,
+      "text": "就是我们对COMPUDUCE的认知的一个转变"
+    },
+    {
+      "end_ms": 348060,
+      "sid": 166,
+      "source_segment_index": 165,
+      "start_ms": 344980,
+      "text": "所以这个认知层面已经不是computer youth"
+    },
+    {
+      "end_ms": 348820,
+      "sid": 167,
+      "source_segment_index": 166,
+      "start_ms": 348060,
+      "text": "的范畴了"
+    },
+    {
+      "end_ms": 350020,
+      "sid": 168,
+      "source_segment_index": 167,
+      "start_ms": 348820,
+      "text": "其实是ARITHOGLE的对"
+    },
+    {
+      "end_ms": 354150,
+      "sid": 169,
+      "source_segment_index": 168,
+      "start_ms": 350020,
+      "text": "但是它需要体现在就是他具体需要体现在"
+    },
+    {
+      "end_ms": 357350,
+      "sid": 170,
+      "source_segment_index": 169,
+      "start_ms": 354150,
+      "text": "就是和这个软件或者网页的操作的交互上"
+    },
+    {
+      "end_ms": 360110,
+      "sid": 171,
+      "source_segment_index": 170,
+      "start_ms": 357350,
+      "text": "比如说你要解决做数字世界的一些工作对吧"
+    },
+    {
+      "end_ms": 363440,
+      "sid": 172,
+      "source_segment_index": 171,
+      "start_ms": 360110,
+      "text": "你最终还是落到这个computer意思上面了解嗯"
+    },
+    {
+      "end_ms": 364940,
+      "sid": 173,
+      "source_segment_index": 172,
+      "start_ms": 363440,
+      "text": "所以这个对你来说是一个爱好"
+    },
+    {
+      "end_ms": 366240,
+      "sid": 174,
+      "source_segment_index": 173,
+      "start_ms": 364940,
+      "text": "moment的原因是什么"
+    },
+    {
+      "end_ms": 370420,
+      "sid": 175,
+      "source_segment_index": 174,
+      "start_ms": 366240,
+      "text": "是因为就是我们公司其实刚成立的时候"
+    },
+    {
+      "end_ms": 371820,
+      "sid": 176,
+      "source_segment_index": 175,
+      "start_ms": 370420,
+      "text": "花了几个月时间"
+    },
+    {
+      "end_ms": 372980,
+      "sid": 177,
+      "source_segment_index": 176,
+      "start_ms": 371820,
+      "text": "一直想要去解决"
+    },
+    {
+      "end_ms": 375490,
+      "sid": 178,
+      "source_segment_index": 177,
+      "start_ms": 372980,
+      "text": "就是这个操作层面的问题"
+    },
+    {
+      "end_ms": 377310,
+      "sid": 179,
+      "source_segment_index": 178,
+      "start_ms": 375490,
+      "text": "所以当时你们的解题思路是"
+    },
+    {
+      "end_ms": 379630,
+      "sid": 180,
+      "source_segment_index": 179,
+      "start_ms": 377310,
+      "text": "我们当时就是操作层面有个很大的问题"
+    },
+    {
+      "end_ms": 380870,
+      "sid": 181,
+      "source_segment_index": 180,
+      "start_ms": 379630,
+      "text": "就是所谓的reliability"
+    },
+    {
+      "end_ms": 383610,
+      "sid": 182,
+      "source_segment_index": 181,
+      "start_ms": 380870,
+      "text": "就是他可能做一次能做对"
+    },
+    {
+      "end_ms": 384910,
+      "sid": 183,
+      "source_segment_index": 182,
+      "start_ms": 383610,
+      "text": "第二次可能会做错"
+    },
+    {
+      "end_ms": 388429,
+      "sid": 184,
+      "source_segment_index": 183,
+      "start_ms": 384910,
+      "text": "是所以说我们当时的做法就是我们让他做几次"
+    },
+    {
+      "end_ms": 390869,
+      "sid": 185,
+      "source_segment_index": 184,
+      "start_ms": 388429,
+      "text": "然后把做对的那个挑出来"
+    },
+    {
+      "end_ms": 393100,
+      "sid": 186,
+      "source_segment_index": 185,
+      "start_ms": 390869,
+      "text": "把把它封装成一个reuseful skill"
+    },
+    {
+      "end_ms": 396280,
+      "sid": 187,
+      "source_segment_index": 186,
+      "start_ms": 393100,
+      "text": "然后当时我们是搭了一套pipeline来做这个事情"
+    },
+    {
+      "end_ms": 398620,
+      "sid": 188,
+      "source_segment_index": 187,
+      "start_ms": 396280,
+      "text": "但现在的话发现完全不需要"
+    },
+    {
+      "end_ms": 401340,
+      "sid": 189,
+      "source_segment_index": 188,
+      "start_ms": 398620,
+      "text": "就可能比如说你让office5.5"
+    },
+    {
+      "end_ms": 403730,
+      "sid": 190,
+      "source_segment_index": 189,
+      "start_ms": 401340,
+      "text": "他自己去实现一下这个流程"
+    },
+    {
+      "end_ms": 405010,
+      "sid": 191,
+      "source_segment_index": 190,
+      "start_ms": 403730,
+      "text": "其实很快也对"
+    },
+    {
+      "end_ms": 405670,
+      "sid": 192,
+      "source_segment_index": 191,
+      "start_ms": 405010,
+      "text": "没错嗯"
+    },
+    {
+      "end_ms": 407630,
+      "sid": 193,
+      "source_segment_index": 192,
+      "start_ms": 405670,
+      "text": "而且他会在这过程中自己纠错"
+    },
+    {
+      "end_ms": 409260,
+      "sid": 194,
+      "source_segment_index": 193,
+      "start_ms": 407630,
+      "text": "一旦如果有错的话"
+    },
+    {
+      "end_ms": 411460,
+      "sid": 195,
+      "source_segment_index": 194,
+      "start_ms": 409260,
+      "text": "要不要再讲一下咱们在做的这个bench"
+    },
+    {
+      "end_ms": 412380,
+      "sid": 196,
+      "source_segment_index": 195,
+      "start_ms": 411460,
+      "text": "Apprentice bench"
+    },
+    {
+      "end_ms": 412800,
+      "sid": 197,
+      "source_segment_index": 196,
+      "start_ms": 412380,
+      "text": "对"
+    },
+    {
+      "end_ms": 413920,
+      "sid": 198,
+      "source_segment_index": 197,
+      "start_ms": 412800,
+      "text": "就是martin bench"
+    },
+    {
+      "end_ms": 416340,
+      "sid": 199,
+      "source_segment_index": 198,
+      "start_ms": 413920,
+      "text": "就是像我们说我们公司做can new learning嘛"
+    },
+    {
+      "end_ms": 419200,
+      "sid": 200,
+      "source_segment_index": 199,
+      "start_ms": 416340,
+      "text": "然后我们要真正的去就解决"
+    },
+    {
+      "end_ms": 422409,
+      "sid": 201,
+      "source_segment_index": 200,
+      "start_ms": 419200,
+      "text": "比如说这个agent或者模型部署之后"
+    },
+    {
+      "end_ms": 425289,
+      "sid": 202,
+      "source_segment_index": 201,
+      "start_ms": 422409,
+      "text": "在这个生产过程中怎么样持续的去迭代自己"
+    },
+    {
+      "end_ms": 426209,
+      "sid": 203,
+      "source_segment_index": 202,
+      "start_ms": 425289,
+      "text": "就这件事情"
+    },
+    {
+      "end_ms": 428249,
+      "sid": 204,
+      "source_segment_index": 203,
+      "start_ms": 426209,
+      "text": "现在并没有一个现成的benchmark"
+    },
+    {
+      "end_ms": 430190,
+      "sid": 205,
+      "source_segment_index": 204,
+      "start_ms": 428249,
+      "text": "能很好的去学习它"
+    },
+    {
+      "end_ms": 430550,
+      "sid": 206,
+      "source_segment_index": 205,
+      "start_ms": 430190,
+      "text": "或者看好"
+    },
+    {
+      "end_ms": 431250,
+      "sid": 207,
+      "source_segment_index": 206,
+      "start_ms": 430550,
+      "text": "去评估它"
+    },
+    {
+      "end_ms": 431910,
+      "sid": 208,
+      "source_segment_index": 207,
+      "start_ms": 431250,
+      "text": "这是为什么"
+    },
+    {
+      "end_ms": 433210,
+      "sid": 209,
+      "source_segment_index": 208,
+      "start_ms": 431910,
+      "text": "我们定义了这个benchmark"
+    },
+    {
+      "end_ms": 435210,
+      "sid": 210,
+      "source_segment_index": 209,
+      "start_ms": 433210,
+      "text": "我们这benchmark其实做的是这个"
+    },
+    {
+      "end_ms": 437960,
+      "sid": 211,
+      "source_segment_index": 210,
+      "start_ms": 435210,
+      "text": "就是建筑行业的这种会计场景"
+    },
+    {
+      "end_ms": 440540,
+      "sid": 212,
+      "source_segment_index": 211,
+      "start_ms": 437960,
+      "text": "我非常垂直建筑行业的会计问题啊"
+    },
+    {
+      "end_ms": 441540,
+      "sid": 213,
+      "source_segment_index": 212,
+      "start_ms": 440540,
+      "text": "因为它很真实"
+    },
+    {
+      "end_ms": 443150,
+      "sid": 214,
+      "source_segment_index": 213,
+      "start_ms": 441540,
+      "text": "然后有多少道题呃"
+    },
+    {
+      "end_ms": 443850,
+      "sid": 215,
+      "source_segment_index": 214,
+      "start_ms": 443150,
+      "text": "100道题"
+    },
+    {
+      "end_ms": 446030,
+      "sid": 216,
+      "source_segment_index": 215,
+      "start_ms": 443850,
+      "text": "这100道题是一个什么样的分布"
+    },
+    {
+      "end_ms": 449470,
+      "sid": 217,
+      "source_segment_index": 216,
+      "start_ms": 446030,
+      "text": "这100道题就是他其实都是在做一件事"
+    },
+    {
+      "end_ms": 451230,
+      "sid": 218,
+      "source_segment_index": 217,
+      "start_ms": 449470,
+      "text": "就都是做这个会计报账这件事"
+    },
+    {
+      "end_ms": 452510,
+      "sid": 219,
+      "source_segment_index": 218,
+      "start_ms": 451230,
+      "text": "但是他每道题背后"
+    },
+    {
+      "end_ms": 454490,
+      "sid": 220,
+      "source_segment_index": 219,
+      "start_ms": 452510,
+      "text": "他可能会涉及到一些不同的规则"
+    },
+    {
+      "end_ms": 457350,
+      "sid": 221,
+      "source_segment_index": 220,
+      "start_ms": 454490,
+      "text": "比如说你这个公司会有一些不同的"
+    },
+    {
+      "end_ms": 459490,
+      "sid": 222,
+      "source_segment_index": 221,
+      "start_ms": 457350,
+      "text": "比如说处理事情的convention啊"
+    },
+    {
+      "end_ms": 461010,
+      "sid": 223,
+      "source_segment_index": 222,
+      "start_ms": 459490,
+      "text": "一些specific workflow呀"
+    },
+    {
+      "end_ms": 463770,
+      "sid": 224,
+      "source_segment_index": 223,
+      "start_ms": 461010,
+      "text": "一些这种特别的审批流程之类的"
+    },
+    {
+      "end_ms": 465410,
+      "sid": 225,
+      "source_segment_index": 224,
+      "start_ms": 463770,
+      "text": "然后各个题目之后会包含这些"
+    },
+    {
+      "end_ms": 467330,
+      "sid": 226,
+      "source_segment_index": 225,
+      "start_ms": 465410,
+      "text": "但有一个很特别的点是"
+    },
+    {
+      "end_ms": 470160,
+      "sid": 227,
+      "source_segment_index": 226,
+      "start_ms": 467330,
+      "text": "我们这个任务和现在的很多AJ编程码"
+    },
+    {
+      "end_ms": 471200,
+      "sid": 228,
+      "source_segment_index": 227,
+      "start_ms": 470160,
+      "text": "有个本质的不同"
+    },
+    {
+      "end_ms": 472710,
+      "sid": 229,
+      "source_segment_index": 228,
+      "start_ms": 471200,
+      "text": "就是我们这100个任务不是独立的"
+    },
+    {
+      "end_ms": 473510,
+      "sid": 230,
+      "source_segment_index": 229,
+      "start_ms": 472710,
+      "text": "不是独立的"
+    },
+    {
+      "end_ms": 474110,
+      "sid": 231,
+      "source_segment_index": 230,
+      "start_ms": 473510,
+      "text": "不是独立的"
+    },
+    {
+      "end_ms": 475230,
+      "sid": 232,
+      "source_segment_index": 231,
+      "start_ms": 474110,
+      "text": "就你现在的本尼马"
+    },
+    {
+      "end_ms": 477370,
+      "sid": 233,
+      "source_segment_index": 232,
+      "start_ms": 475230,
+      "text": "正常就是比如说一些独立的题目"
+    },
+    {
+      "end_ms": 478550,
+      "sid": 234,
+      "source_segment_index": 233,
+      "start_ms": 477370,
+      "text": "这个是你得连着做"
+    },
+    {
+      "end_ms": 480180,
+      "sid": 235,
+      "source_segment_index": 234,
+      "start_ms": 478550,
+      "text": "你得一个一个in a dream"
+    },
+    {
+      "end_ms": 482420,
+      "sid": 236,
+      "source_segment_index": 235,
+      "start_ms": 480180,
+      "text": "连着做100个哦"
+    },
+    {
+      "end_ms": 484180,
+      "sid": 237,
+      "source_segment_index": 236,
+      "start_ms": 482420,
+      "text": "是这么设计的"
+    },
+    {
+      "end_ms": 484920,
+      "sid": 238,
+      "source_segment_index": 237,
+      "start_ms": 484180,
+      "text": "原因是什么"
+    },
+    {
+      "end_ms": 487580,
+      "sid": 239,
+      "source_segment_index": 238,
+      "start_ms": 484920,
+      "text": "就是这100个题之间"
+    },
+    {
+      "end_ms": 490960,
+      "sid": 240,
+      "source_segment_index": 239,
+      "start_ms": 487580,
+      "text": "它其实你连着做是一种边干边学的一个过程"
+    },
+    {
+      "end_ms": 493020,
+      "sid": 241,
+      "source_segment_index": 240,
+      "start_ms": 490960,
+      "text": "就是你可能做了前面的题目"
+    },
+    {
+      "end_ms": 495730,
+      "sid": 242,
+      "source_segment_index": 241,
+      "start_ms": 493020,
+      "text": "你从前面题目得到的反馈或者学到的知识"
+    },
+    {
+      "end_ms": 497270,
+      "sid": 243,
+      "source_segment_index": 242,
+      "start_ms": 495730,
+      "text": "你才能继续去做后面的"
+    },
+    {
+      "end_ms": 499770,
+      "sid": 244,
+      "source_segment_index": 243,
+      "start_ms": 497270,
+      "text": "所以预期是它是一个持续学习的过程"
+    },
+    {
+      "end_ms": 502390,
+      "sid": 245,
+      "source_segment_index": 244,
+      "start_ms": 499770,
+      "text": "就是我们去evaluate其实是一个持续学习的故事"
+    },
+    {
+      "end_ms": 503670,
+      "sid": 246,
+      "source_segment_index": 245,
+      "start_ms": 502390,
+      "text": "而这其实也涉及到"
+    },
+    {
+      "end_ms": 507050,
+      "sid": 247,
+      "source_segment_index": 246,
+      "start_ms": 503670,
+      "text": "就是我们对于这个long horizon或者长城的看法"
+    },
+    {
+      "end_ms": 509330,
+      "sid": 248,
+      "source_segment_index": 247,
+      "start_ms": 507050,
+      "text": "就是现在其实有很多很多的这种claim"
+    },
+    {
+      "end_ms": 512220,
+      "sid": 249,
+      "source_segment_index": 248,
+      "start_ms": 509330,
+      "text": "自己是做long horizon aging"
+    },
+    {
+      "end_ms": 513780,
+      "sid": 250,
+      "source_segment_index": 249,
+      "start_ms": 512220,
+      "text": "Take tasks the benchmark"
+    },
+    {
+      "end_ms": 515860,
+      "sid": 251,
+      "source_segment_index": 250,
+      "start_ms": 513780,
+      "text": "而现在这些benchmark有个bias是什么"
+    },
+    {
+      "end_ms": 517200,
+      "sid": 252,
+      "source_segment_index": 251,
+      "start_ms": 515860,
+      "text": "就是他可能会去想"
+    },
+    {
+      "end_ms": 520640,
+      "sid": 253,
+      "source_segment_index": 252,
+      "start_ms": 517200,
+      "text": "就是我要去找一堆这种特别难的任务"
+    },
+    {
+      "end_ms": 522640,
+      "sid": 254,
+      "source_segment_index": 253,
+      "start_ms": 520640,
+      "text": "然后一个A景的或者一个人要做半天"
+    },
+    {
+      "end_ms": 526940,
+      "sid": 255,
+      "source_segment_index": 254,
+      "start_ms": 522640,
+      "text": "但我觉得这个事情可能不是就是最理想的状态"
+    },
+    {
+      "end_ms": 527700,
+      "sid": 256,
+      "source_segment_index": 255,
+      "start_ms": 526940,
+      "text": "就是觉得有两点"
+    },
+    {
+      "end_ms": 530020,
+      "sid": 257,
+      "source_segment_index": 256,
+      "start_ms": 527700,
+      "text": "一点是你这种任务很难去找对吧"
+    },
+    {
+      "end_ms": 530890,
+      "sid": 258,
+      "source_segment_index": 257,
+      "start_ms": 530020,
+      "text": "你很难SCUP"
+    },
+    {
+      "end_ms": 532850,
+      "sid": 259,
+      "source_segment_index": 258,
+      "start_ms": 530890,
+      "text": "另外一点是就是我们为什么要长城"
+    },
+    {
+      "end_ms": 534950,
+      "sid": 260,
+      "source_segment_index": 259,
+      "start_ms": 532850,
+      "text": "就是我们对长城的预期是什么"
+    },
+    {
+      "end_ms": 537050,
+      "sid": 261,
+      "source_segment_index": 260,
+      "start_ms": 534950,
+      "text": "就我个人认为就是长城的终局"
+    },
+    {
+      "end_ms": 538880,
+      "sid": 262,
+      "source_segment_index": 261,
+      "start_ms": 537050,
+      "text": "就是你如果真的scale up起来"
+    },
+    {
+      "end_ms": 541360,
+      "sid": 263,
+      "source_segment_index": 262,
+      "start_ms": 538880,
+      "text": "就你最终这个量变会引起的质变时"
+    },
+    {
+      "end_ms": 543800,
+      "sid": 264,
+      "source_segment_index": 263,
+      "start_ms": 541360,
+      "text": "我们会得到这种所谓的lifelong的intelligence"
+    },
+    {
+      "end_ms": 545160,
+      "sid": 265,
+      "source_segment_index": 264,
+      "start_ms": 543800,
+      "text": "就你要lifelong的intelligence"
+    },
+    {
+      "end_ms": 547760,
+      "sid": 266,
+      "source_segment_index": 265,
+      "start_ms": 545160,
+      "text": "其实你就一定不是说我光埋头在那干一件事"
+    },
+    {
+      "end_ms": 548480,
+      "sid": 267,
+      "source_segment_index": 266,
+      "start_ms": 547760,
+      "text": "一直干下去"
+    },
+    {
+      "end_ms": 551000,
+      "sid": 268,
+      "source_segment_index": 267,
+      "start_ms": 548480,
+      "text": "而是他得一直能够边干边学"
+    },
+    {
+      "end_ms": 552050,
+      "sid": 269,
+      "source_segment_index": 268,
+      "start_ms": 551000,
+      "text": "持续迭代自己"
+    },
+    {
+      "end_ms": 553410,
+      "sid": 270,
+      "source_segment_index": 269,
+      "start_ms": 552050,
+      "text": "或者我打个比方"
+    },
+    {
+      "end_ms": 555690,
+      "sid": 271,
+      "source_segment_index": 270,
+      "start_ms": 553410,
+      "text": "就是我们认为真正的长城"
+    },
+    {
+      "end_ms": 558160,
+      "sid": 272,
+      "source_segment_index": 271,
+      "start_ms": 555690,
+      "text": "不是说一个会计一个账"
+    },
+    {
+      "end_ms": 559620,
+      "sid": 273,
+      "source_segment_index": 272,
+      "start_ms": 558160,
+      "text": "他给你报一个星期"
+    },
+    {
+      "end_ms": 562860,
+      "sid": 274,
+      "source_segment_index": 273,
+      "start_ms": 559620,
+      "text": "而说一个会计从这个一个菜鸟公司"
+    },
+    {
+      "end_ms": 565300,
+      "sid": 275,
+      "source_segment_index": 274,
+      "start_ms": 562860,
+      "text": "菜鸟员工变成这个公司的这个老员工"
+    },
+    {
+      "end_ms": 567380,
+      "sid": 276,
+      "source_segment_index": 275,
+      "start_ms": 565300,
+      "text": "这个几个月或者一两年的过程"
+    },
+    {
+      "end_ms": 568680,
+      "sid": 277,
+      "source_segment_index": 276,
+      "start_ms": 567380,
+      "text": "这个才是真正的长城"
+    },
+    {
+      "end_ms": 571220,
+      "sid": 278,
+      "source_segment_index": 277,
+      "start_ms": 568680,
+      "text": "而这种长城scale up起来才能到达"
+    },
+    {
+      "end_ms": 573800,
+      "sid": 279,
+      "source_segment_index": 278,
+      "start_ms": 571220,
+      "text": "所谓的这种这种lifelong的intelligence"
+    },
+    {
+      "end_ms": 574580,
+      "sid": 280,
+      "source_segment_index": 279,
+      "start_ms": 573800,
+      "text": "就像人一样"
+    },
+    {
+      "end_ms": 574720,
+      "sid": 281,
+      "source_segment_index": 280,
+      "start_ms": 574580,
+      "text": "诶"
+    },
+    {
+      "end_ms": 576270,
+      "sid": 282,
+      "source_segment_index": 281,
+      "start_ms": 574720,
+      "text": "我觉得这个非常make sense"
+    },
+    {
+      "end_ms": 580230,
+      "sid": 283,
+      "source_segment_index": 282,
+      "start_ms": 576270,
+      "text": "对我觉得这个也是就我们公司提供的"
+    },
+    {
+      "end_ms": 581270,
+      "sid": 284,
+      "source_segment_index": 283,
+      "start_ms": 580230,
+      "text": "就是一个新的视角"
+    },
+    {
+      "end_ms": 583510,
+      "sid": 285,
+      "source_segment_index": 284,
+      "start_ms": 581270,
+      "text": "同时也是为什么我们定义了这边CHMARK"
+    },
+    {
+      "end_ms": 584670,
+      "sid": 286,
+      "source_segment_index": 285,
+      "start_ms": 583510,
+      "text": "就是希望能告诉大家"
+    },
+    {
+      "end_ms": 588810,
+      "sid": 287,
+      "source_segment_index": 286,
+      "start_ms": 584670,
+      "text": "就是未来应该去追求的方向是什么样的对嗯"
+    },
+    {
+      "end_ms": 591990,
+      "sid": 288,
+      "source_segment_index": 287,
+      "start_ms": 588810,
+      "text": "然后现在这个apprentice bench刚发布的吧"
+    },
+    {
+      "end_ms": 594860,
+      "sid": 289,
+      "source_segment_index": 288,
+      "start_ms": 591990,
+      "text": "你们之前发的bench可不可以介绍一下啊"
+    },
+    {
+      "end_ms": 597200,
+      "sid": 290,
+      "source_segment_index": 289,
+      "start_ms": 594860,
+      "text": "就像我们组就是之前"
+    },
+    {
+      "end_ms": 599840,
+      "sid": 291,
+      "source_segment_index": 290,
+      "start_ms": 597200,
+      "text": "比如就是我们在OSULP的lab"
+    },
+    {
+      "end_ms": 601960,
+      "sid": 292,
+      "source_segment_index": 291,
+      "start_ms": 599840,
+      "text": "其实是发过一些很有影响力的benchmark"
+    },
+    {
+      "end_ms": 605870,
+      "sid": 293,
+      "source_segment_index": 292,
+      "start_ms": 601960,
+      "text": "比如说比如说MMMU一个多模态的一把流行"
+    },
+    {
+      "end_ms": 608609,
+      "sid": 294,
+      "source_segment_index": 293,
+      "start_ms": 605870,
+      "text": "这都是这个这个open aesopic"
+    },
+    {
+      "end_ms": 610009,
+      "sid": 295,
+      "source_segment_index": 294,
+      "start_ms": 608609,
+      "text": "google他们发模型的时候"
+    },
+    {
+      "end_ms": 611409,
+      "sid": 296,
+      "source_segment_index": 295,
+      "start_ms": 610009,
+      "text": "其实都会默认用的"
+    },
+    {
+      "end_ms": 613129,
+      "sid": 297,
+      "source_segment_index": 296,
+      "start_ms": 611409,
+      "text": "然后还有这个A镜的相关"
+    },
+    {
+      "end_ms": 614569,
+      "sid": 298,
+      "source_segment_index": 297,
+      "start_ms": 613129,
+      "text": "就mu web mato web"
+    },
+    {
+      "end_ms": 615369,
+      "sid": 299,
+      "source_segment_index": 298,
+      "start_ms": 614569,
+      "text": "我们做的非常早"
+    },
+    {
+      "end_ms": 617980,
+      "sid": 300,
+      "source_segment_index": 299,
+      "start_ms": 615369,
+      "text": "就是是23年5月份时候发的"
+    },
+    {
+      "end_ms": 620420,
+      "sid": 301,
+      "source_segment_index": 300,
+      "start_ms": 617980,
+      "text": "就是那会算是LM时代最早的这个computer use"
+    },
+    {
+      "end_ms": 622140,
+      "sid": 302,
+      "source_segment_index": 301,
+      "start_ms": 620420,
+      "text": "或者web镜头的一个benchmark"
+    },
+    {
+      "end_ms": 623900,
+      "sid": 303,
+      "source_segment_index": 302,
+      "start_ms": 622140,
+      "text": "然后这个后续以及它的变体"
+    },
+    {
+      "end_ms": 627340,
+      "sid": 304,
+      "source_segment_index": 303,
+      "start_ms": 623900,
+      "text": "比如online my two b也是被这个banopy open i jmini"
+    },
+    {
+      "end_ms": 631060,
+      "sid": 305,
+      "source_segment_index": 304,
+      "start_ms": 627340,
+      "text": "他们在发模型的时候也会去也会去这个啊使用"
+    },
+    {
+      "end_ms": 632580,
+      "sid": 306,
+      "source_segment_index": 305,
+      "start_ms": 631060,
+      "text": "然后另外的话就是嗯"
+    },
+    {
+      "end_ms": 634180,
+      "sid": 307,
+      "source_segment_index": 306,
+      "start_ms": 632580,
+      "text": "就我们之前其实跟国内有合作"
+    },
+    {
+      "end_ms": 637380,
+      "sid": 308,
+      "source_segment_index": 307,
+      "start_ms": 634180,
+      "text": "比如我们之前和清华他们有合作过一个agent bench"
+    },
+    {
+      "end_ms": 638220,
+      "sid": 309,
+      "source_segment_index": 308,
+      "start_ms": 637380,
+      "text": "Agent bench"
+    },
+    {
+      "end_ms": 641219,
+      "sid": 310,
+      "source_segment_index": 309,
+      "start_ms": 638220,
+      "text": "这个可能大家评估用的不是"
+    },
+    {
+      "end_ms": 643219,
+      "sid": 311,
+      "source_segment_index": 310,
+      "start_ms": 641219,
+      "text": "就是发模新时评估用的不是很多"
+    },
+    {
+      "end_ms": 646030,
+      "sid": 312,
+      "source_segment_index": 311,
+      "start_ms": 643219,
+      "text": "但是他确实算是一个就最早期的"
+    },
+    {
+      "end_ms": 648430,
+      "sid": 313,
+      "source_segment_index": 312,
+      "start_ms": 646030,
+      "text": "就是l ma jing的时代的一个一个100流星"
+    },
+    {
+      "end_ms": 650929,
+      "sid": 314,
+      "source_segment_index": 313,
+      "start_ms": 648430,
+      "text": "他确实也相当于给大家提供了一些"
+    },
+    {
+      "end_ms": 653809,
+      "sid": 315,
+      "source_segment_index": 314,
+      "start_ms": 650929,
+      "text": "这个就背景的任务的这种早期的formulation"
+    },
+    {
+      "end_ms": 657050,
+      "sid": 316,
+      "source_segment_index": 315,
+      "start_ms": 653809,
+      "text": "和一些这种额数据上和任务分布上的资源吗"
+    },
+    {
+      "end_ms": 658910,
+      "sid": 317,
+      "source_segment_index": 316,
+      "start_ms": 657050,
+      "text": "我们再说回这apprentice bench啊"
+    },
+    {
+      "end_ms": 661610,
+      "sid": 318,
+      "source_segment_index": 317,
+      "start_ms": 658910,
+      "text": "我觉得要在apprentice bench把分数提上去"
+    },
+    {
+      "end_ms": 663200,
+      "sid": 319,
+      "source_segment_index": 318,
+      "start_ms": 661610,
+      "text": "好像还挺难的"
+    },
+    {
+      "end_ms": 665940,
+      "sid": 320,
+      "source_segment_index": 319,
+      "start_ms": 663200,
+      "text": "就是目前的第一版就是最强的模型"
+    },
+    {
+      "end_ms": 667240,
+      "sid": 321,
+      "source_segment_index": 320,
+      "start_ms": 665940,
+      "text": "就是cloud"
+    },
+    {
+      "end_ms": 669320,
+      "sid": 322,
+      "source_segment_index": 321,
+      "start_ms": 667240,
+      "text": "最强的目前已经做了80分左右对"
+    },
+    {
+      "end_ms": 672110,
+      "sid": 323,
+      "source_segment_index": 322,
+      "start_ms": 669320,
+      "text": "所以比如说要提分要怎么提"
+    },
+    {
+      "end_ms": 673510,
+      "sid": 324,
+      "source_segment_index": 323,
+      "start_ms": 672110,
+      "text": "就是continue learning的能力"
+    },
+    {
+      "end_ms": 676350,
+      "sid": 325,
+      "source_segment_index": 324,
+      "start_ms": 673510,
+      "text": "这一点是现在我们我们觉得非常非常区分"
+    },
+    {
+      "end_ms": 679390,
+      "sid": 326,
+      "source_segment_index": 325,
+      "start_ms": 676350,
+      "text": "就是前沿模型和非前沿模型的一个一个dimension"
+    },
+    {
+      "end_ms": 683040,
+      "sid": 327,
+      "source_segment_index": 326,
+      "start_ms": 679390,
+      "text": "什么样的数据能够在continue learning上面"
+    },
+    {
+      "end_ms": 684220,
+      "sid": 328,
+      "source_segment_index": 327,
+      "start_ms": 683040,
+      "text": "帮他们有大的提升"
+    },
+    {
+      "end_ms": 685740,
+      "sid": 329,
+      "source_segment_index": 328,
+      "start_ms": 684220,
+      "text": "就是最重要的就是能够"
+    },
+    {
+      "end_ms": 689570,
+      "sid": 330,
+      "source_segment_index": 329,
+      "start_ms": 685740,
+      "text": "比如说让他更好的去写memory notes的数据"
+    },
+    {
+      "end_ms": 691990,
+      "sid": 331,
+      "source_segment_index": 330,
+      "start_ms": 689570,
+      "text": "我听说就是open i和N超会"
+    },
+    {
+      "end_ms": 693160,
+      "sid": 332,
+      "source_segment_index": 331,
+      "start_ms": 691990,
+      "text": "都有自己的一些recipe"
+    },
+    {
+      "end_ms": 694640,
+      "sid": 333,
+      "source_segment_index": 332,
+      "start_ms": 693160,
+      "text": "但有一种可能性就是"
+    },
+    {
+      "end_ms": 697770,
+      "sid": 334,
+      "source_segment_index": 333,
+      "start_ms": 694640,
+      "text": "比如说你天然Claude Code和codex这种long session"
+    },
+    {
+      "end_ms": 699930,
+      "sid": 335,
+      "source_segment_index": 334,
+      "start_ms": 697770,
+      "text": "它本来就会伴随这种性质的数据"
+    },
+    {
+      "end_ms": 701290,
+      "sid": 336,
+      "source_segment_index": 335,
+      "start_ms": 699930,
+      "text": "但目前这个recipe"
+    },
+    {
+      "end_ms": 704570,
+      "sid": 337,
+      "source_segment_index": 336,
+      "start_ms": 701290,
+      "text": "我觉得并不是一个非常成熟的东西"
+    },
+    {
+      "end_ms": 706710,
+      "sid": 338,
+      "source_segment_index": 337,
+      "start_ms": 704570,
+      "text": "所以我们我们公司其实也还在探索"
+    },
+    {
+      "end_ms": 709030,
+      "sid": 339,
+      "source_segment_index": 338,
+      "start_ms": 706710,
+      "text": "然后包括其他的这个model lapse"
+    },
+    {
+      "end_ms": 710510,
+      "sid": 340,
+      "source_segment_index": 339,
+      "start_ms": 709030,
+      "text": "其实除了那两家"
+    },
+    {
+      "end_ms": 713099,
+      "sid": 341,
+      "source_segment_index": 340,
+      "start_ms": 710510,
+      "text": "大家这个也没有特别好的solution"
+    },
+    {
+      "end_ms": 714259,
+      "sid": 342,
+      "source_segment_index": 341,
+      "start_ms": 713099,
+      "text": "而包括那两家"
+    },
+    {
+      "end_ms": 715859,
+      "sid": 343,
+      "source_segment_index": 342,
+      "start_ms": 714259,
+      "text": "就是虽然他们现在我们prety spend"
+    },
+    {
+      "end_ms": 717259,
+      "sid": 344,
+      "source_segment_index": 343,
+      "start_ms": 715859,
+      "text": "上面就分数也挺高"
+    },
+    {
+      "end_ms": 720360,
+      "sid": 345,
+      "source_segment_index": 344,
+      "start_ms": 717259,
+      "text": "但是我觉得还是有很大的这个提升空间"
+    },
+    {
+      "end_ms": 723430,
+      "sid": 346,
+      "source_segment_index": 345,
+      "start_ms": 720360,
+      "text": "因为包括我们prince bench后面可能会有呃"
+    },
+    {
+      "end_ms": 725590,
+      "sid": 347,
+      "source_segment_index": 346,
+      "start_ms": 723430,
+      "text": "就很快很快我们会发新的版本"
+    },
+    {
+      "end_ms": 728930,
+      "sid": 348,
+      "source_segment_index": 347,
+      "start_ms": 725590,
+      "text": "然后目前这最强模型其实分数也会低很多"
+    },
+    {
+      "end_ms": 729650,
+      "sid": 349,
+      "source_segment_index": 348,
+      "start_ms": 728930,
+      "text": "但我我在想"
+    },
+    {
+      "end_ms": 732250,
+      "sid": 350,
+      "source_segment_index": 349,
+      "start_ms": 729650,
+      "text": "比如说其实其他的班级都比较容易刷分嘛"
+    },
+    {
+      "end_ms": 733890,
+      "sid": 351,
+      "source_segment_index": 350,
+      "start_ms": 732250,
+      "text": "你们这个是没有那么容易刷分"
+    },
+    {
+      "end_ms": 736280,
+      "sid": 352,
+      "source_segment_index": 351,
+      "start_ms": 733890,
+      "text": "因为他要做一个配套的一些数据"
+    },
+    {
+      "end_ms": 738500,
+      "sid": 353,
+      "source_segment_index": 352,
+      "start_ms": 736280,
+      "text": "DATASET好像要难度要大一点"
+    },
+    {
+      "end_ms": 739300,
+      "sid": 354,
+      "source_segment_index": 353,
+      "start_ms": 738500,
+      "text": "会这样吗"
+    },
+    {
+      "end_ms": 741760,
+      "sid": 355,
+      "source_segment_index": 354,
+      "start_ms": 739300,
+      "text": "对我觉得刷分有两点"
+    },
+    {
+      "end_ms": 742260,
+      "sid": 356,
+      "source_segment_index": 355,
+      "start_ms": 741760,
+      "text": "第一点"
+    },
+    {
+      "end_ms": 744150,
+      "sid": 357,
+      "source_segment_index": 356,
+      "start_ms": 742260,
+      "text": "首先因为我们没有公开"
+    },
+    {
+      "end_ms": 744770,
+      "sid": 358,
+      "source_segment_index": 357,
+      "start_ms": 744150,
+      "text": "没有公开"
+    },
+    {
+      "end_ms": 747910,
+      "sid": 359,
+      "source_segment_index": 358,
+      "start_ms": 744770,
+      "text": "所以说这个书商没有办法追着我们杀"
+    },
+    {
+      "end_ms": 748750,
+      "sid": 360,
+      "source_segment_index": 359,
+      "start_ms": 747910,
+      "text": "这是第一点"
+    },
+    {
+      "end_ms": 752300,
+      "sid": 361,
+      "source_segment_index": 360,
+      "start_ms": 748750,
+      "text": "第二点就是我觉得这个跟你本身这个benchmark"
+    },
+    {
+      "end_ms": 753660,
+      "sid": 362,
+      "source_segment_index": 361,
+      "start_ms": 752300,
+      "text": "定义的challenge有关系"
+    },
+    {
+      "end_ms": 756920,
+      "sid": 363,
+      "source_segment_index": 362,
+      "start_ms": 753660,
+      "text": "你比如说你光去刷我们这个benchmark本身"
+    },
+    {
+      "end_ms": 759480,
+      "sid": 364,
+      "source_segment_index": 363,
+      "start_ms": 756920,
+      "text": "就你只对着我们bt mart这个数据本身去解"
+    },
+    {
+      "end_ms": 759880,
+      "sid": 365,
+      "source_segment_index": 364,
+      "start_ms": 759480,
+      "text": "没有意义"
+    },
+    {
+      "end_ms": 761520,
+      "sid": 366,
+      "source_segment_index": 365,
+      "start_ms": 759880,
+      "text": "就你你让你的这个模型"
+    },
+    {
+      "end_ms": 762140,
+      "sid": 367,
+      "source_segment_index": 366,
+      "start_ms": 761520,
+      "text": "就是"
+    },
+    {
+      "end_ms": 766300,
+      "sid": 368,
+      "source_segment_index": 367,
+      "start_ms": 762140,
+      "text": "就是你去把这个针对这个公司的特定的规则"
+    },
+    {
+      "end_ms": 767580,
+      "sid": 369,
+      "source_segment_index": 368,
+      "start_ms": 766300,
+      "text": "把这个会计报表这件事做好"
+    },
+    {
+      "end_ms": 768220,
+      "sid": 370,
+      "source_segment_index": 369,
+      "start_ms": 767580,
+      "text": "有什么意义呢"
+    },
+    {
+      "end_ms": 770120,
+      "sid": 371,
+      "source_segment_index": 370,
+      "start_ms": 768220,
+      "text": "你刷这个对模型没有任何好处"
+    },
+    {
+      "end_ms": 772200,
+      "sid": 372,
+      "source_segment_index": 371,
+      "start_ms": 770120,
+      "text": "因为我们测的并不是这种level能力"
+    },
+    {
+      "end_ms": 773760,
+      "sid": 373,
+      "source_segment_index": 372,
+      "start_ms": 772200,
+      "text": "我们测的是种meta level能力"
+    },
+    {
+      "end_ms": 775040,
+      "sid": 374,
+      "source_segment_index": 373,
+      "start_ms": 773760,
+      "text": "是更原级别"
+    },
+    {
+      "end_ms": 776560,
+      "sid": 375,
+      "source_segment_index": 374,
+      "start_ms": 775040,
+      "text": "这种能力就是持续学习能力"
+    },
+    {
+      "end_ms": 777920,
+      "sid": 376,
+      "source_segment_index": 375,
+      "start_ms": 776560,
+      "text": "只是持续学习能力做好了"
+    },
+    {
+      "end_ms": 779240,
+      "sid": 377,
+      "source_segment_index": 376,
+      "start_ms": 777920,
+      "text": "他可以体现在这个上面"
+    },
+    {
+      "end_ms": 781160,
+      "sid": 378,
+      "source_segment_index": 377,
+      "start_ms": 779240,
+      "text": "所以你就算要去刷你有意义的刷法"
+    },
+    {
+      "end_ms": 783320,
+      "sid": 379,
+      "source_segment_index": 378,
+      "start_ms": 781160,
+      "text": "应该也去刷这种mata level的"
+    },
+    {
+      "end_ms": 784680,
+      "sid": 380,
+      "source_segment_index": 379,
+      "start_ms": 783320,
+      "text": "你你要真能把它刷上去"
+    },
+    {
+      "end_ms": 785520,
+      "sid": 381,
+      "source_segment_index": 380,
+      "start_ms": 784680,
+      "text": "那我也服了对吧"
+    },
+    {
+      "end_ms": 786200,
+      "sid": 382,
+      "source_segment_index": 381,
+      "start_ms": 785520,
+      "text": "你真把这刷上去"
+    },
+    {
+      "end_ms": 788580,
+      "sid": 383,
+      "source_segment_index": 382,
+      "start_ms": 786200,
+      "text": "那确实也是一个也算积德了"
+    },
+    {
+      "end_ms": 791040,
+      "sid": 384,
+      "source_segment_index": 383,
+      "start_ms": 788580,
+      "text": "OK好这是前两个啊哈moment嗯"
+    },
+    {
+      "end_ms": 794200,
+      "sid": 385,
+      "source_segment_index": 384,
+      "start_ms": 791040,
+      "text": "然后第三个是就最近这个数学嘛对吧"
+    },
+    {
+      "end_ms": 795240,
+      "sid": 386,
+      "source_segment_index": 385,
+      "start_ms": 794200,
+      "text": "数学大家都知道"
+    },
+    {
+      "end_ms": 798800,
+      "sid": 387,
+      "source_segment_index": 386,
+      "start_ms": 795240,
+      "text": "这个千禧年问题都open i一一个接一个解决"
+    },
+    {
+      "end_ms": 801280,
+      "sid": 388,
+      "source_segment_index": 387,
+      "start_ms": 798800,
+      "text": "开始就是之前可能"
+    },
+    {
+      "end_ms": 802340,
+      "sid": 389,
+      "source_segment_index": 388,
+      "start_ms": 801280,
+      "text": "但这个HARMON们呢"
+    },
+    {
+      "end_ms": 804510,
+      "sid": 390,
+      "source_segment_index": 389,
+      "start_ms": 802340,
+      "text": "可能可能更多是去年的HARMON"
+    },
+    {
+      "end_ms": 806510,
+      "sid": 391,
+      "source_segment_index": 390,
+      "start_ms": 804510,
+      "text": "直到今年进一步就是更好了"
+    },
+    {
+      "end_ms": 808710,
+      "sid": 392,
+      "source_segment_index": 391,
+      "start_ms": 806510,
+      "text": "就是放大了50倍"
+    },
+    {
+      "end_ms": 809150,
+      "sid": 393,
+      "source_segment_index": 392,
+      "start_ms": 808710,
+      "text": "100倍"
+    },
+    {
+      "end_ms": 812600,
+      "sid": 394,
+      "source_segment_index": 393,
+      "start_ms": 809150,
+      "text": "24年那个时候就是那大家包括我自己啊"
+    },
+    {
+      "end_ms": 814420,
+      "sid": 395,
+      "source_segment_index": 394,
+      "start_ms": 812600,
+      "text": "你觉得这个数学能做成"
+    },
+    {
+      "end_ms": 817000,
+      "sid": 396,
+      "source_segment_index": 395,
+      "start_ms": 814420,
+      "text": "因为你有formal formal rification对吧"
+    },
+    {
+      "end_ms": 819380,
+      "sid": 397,
+      "source_segment_index": 396,
+      "start_ms": 817000,
+      "text": "你有name这种形式化的系统是"
+    },
+    {
+      "end_ms": 822260,
+      "sid": 398,
+      "source_segment_index": 397,
+      "start_ms": 819380,
+      "text": "然后结果后来发现你这个数据量上去"
+    },
+    {
+      "end_ms": 823740,
+      "sid": 399,
+      "source_segment_index": 398,
+      "start_ms": 822260,
+      "text": "然后你这个质量上去"
+    },
+    {
+      "end_ms": 826760,
+      "sid": 400,
+      "source_segment_index": 399,
+      "start_ms": 823740,
+      "text": "就是去年的时候就已经可以通过informal的方式"
+    },
+    {
+      "end_ms": 828240,
+      "sid": 401,
+      "source_segment_index": 400,
+      "start_ms": 826760,
+      "text": "拿到mo的金牌了"
+    },
+    {
+      "end_ms": 830120,
+      "sid": 402,
+      "source_segment_index": 401,
+      "start_ms": 828240,
+      "text": "就那个时候其实已经很好哈了"
+    },
+    {
+      "end_ms": 831600,
+      "sid": 403,
+      "source_segment_index": 402,
+      "start_ms": 830120,
+      "text": "但没想到今年就更进一步"
+    },
+    {
+      "end_ms": 832960,
+      "sid": 404,
+      "source_segment_index": 403,
+      "start_ms": 831600,
+      "text": "然后你这个前几年问题"
+    },
+    {
+      "end_ms": 836739,
+      "sid": 405,
+      "source_segment_index": 404,
+      "start_ms": 832960,
+      "text": "可能后面就基本上确实就是你informal"
+    },
+    {
+      "end_ms": 838459,
+      "sid": 406,
+      "source_segment_index": 405,
+      "start_ms": 836739,
+      "text": "就是可以把所有的这些问题都能解决"
+    },
+    {
+      "end_ms": 840680,
+      "sid": 407,
+      "source_segment_index": 406,
+      "start_ms": 838459,
+      "text": "这个确实还挺打破"
+    },
+    {
+      "end_ms": 842280,
+      "sid": 408,
+      "source_segment_index": 407,
+      "start_ms": 840680,
+      "text": "至少打破两年前的认知"
+    },
+    {
+      "end_ms": 842640,
+      "sid": 409,
+      "source_segment_index": 408,
+      "start_ms": 842280,
+      "text": "两年前"
+    },
+    {
+      "end_ms": 846540,
+      "sid": 410,
+      "source_segment_index": 409,
+      "start_ms": 842640,
+      "text": "那会觉得你需要有这种formal的形式化的系统"
+    },
+    {
+      "end_ms": 847680,
+      "sid": 411,
+      "source_segment_index": 410,
+      "start_ms": 846540,
+      "text": "来给你这种signal"
+    },
+    {
+      "end_ms": 851380,
+      "sid": 412,
+      "source_segment_index": 411,
+      "start_ms": 847680,
+      "text": "不然你就你TRAINFORMAL就是LM来嫁接自己"
+    },
+    {
+      "end_ms": 853380,
+      "sid": 413,
+      "source_segment_index": 412,
+      "start_ms": 851380,
+      "text": "有点左脚左脚踩右脚的感觉"
+    },
+    {
+      "end_ms": 855940,
+      "sid": 414,
+      "source_segment_index": 413,
+      "start_ms": 853380,
+      "text": "那会觉得这个事情可能上限不会特别高"
+    },
+    {
+      "end_ms": 859360,
+      "sid": 415,
+      "source_segment_index": 414,
+      "start_ms": 855940,
+      "text": "但是发现确实嗯确实还是认知不足对嗯"
+    },
+    {
+      "end_ms": 861600,
+      "sid": 416,
+      "source_segment_index": 415,
+      "start_ms": 859360,
+      "text": "就还是某种bitter lesson吗"
+    },
+    {
+      "end_ms": 862700,
+      "sid": 417,
+      "source_segment_index": 416,
+      "start_ms": 861600,
+      "text": "就我们还是应该相信"
+    },
+    {
+      "end_ms": 866640,
+      "sid": 418,
+      "source_segment_index": 417,
+      "start_ms": 864220,
+      "text": "不得不信不得不信件来的"
+    },
+    {
+      "end_ms": 868800,
+      "sid": 419,
+      "source_segment_index": 418,
+      "start_ms": 866640,
+      "text": "我觉得好像很多就是做数学的人"
+    },
+    {
+      "end_ms": 871340,
+      "sid": 420,
+      "source_segment_index": 419,
+      "start_ms": 868800,
+      "text": "因此陷入了某种虚无主义"
+    },
+    {
+      "end_ms": 871760,
+      "sid": 421,
+      "source_segment_index": 420,
+      "start_ms": 871340,
+      "text": "对啊"
+    },
+    {
+      "end_ms": 873160,
+      "sid": 422,
+      "source_segment_index": 421,
+      "start_ms": 871760,
+      "text": "我觉得很能理解他们"
+    },
+    {
+      "end_ms": 876240,
+      "sid": 423,
+      "source_segment_index": 422,
+      "start_ms": 873160,
+      "text": "就本来他们是这个世界上最聪明的一群人"
+    },
+    {
+      "end_ms": 880089,
+      "sid": 424,
+      "source_segment_index": 423,
+      "start_ms": 876240,
+      "text": "做的是这个世界上对智力要求最高的一件事"
+    },
+    {
+      "end_ms": 881809,
+      "sid": 425,
+      "source_segment_index": 424,
+      "start_ms": 880089,
+      "text": "结果智力突然变得不重要了"
+    },
+    {
+      "end_ms": 883809,
+      "sid": 426,
+      "source_segment_index": 425,
+      "start_ms": 881809,
+      "text": "这那我也听到另外一个说法"
+    },
+    {
+      "end_ms": 886740,
+      "sid": 427,
+      "source_segment_index": 426,
+      "start_ms": 883809,
+      "text": "我知道这个呃是不是多数人都这么看哈"
+    },
+    {
+      "end_ms": 890400,
+      "sid": 428,
+      "source_segment_index": 427,
+      "start_ms": 886740,
+      "text": "就是其实解决问题本身的目的并不是解决问题"
+    },
+    {
+      "end_ms": 892660,
+      "sid": 429,
+      "source_segment_index": 428,
+      "start_ms": 890400,
+      "text": "而是在这个解决过程中不断的探索"
+    },
+    {
+      "end_ms": 894630,
+      "sid": 430,
+      "source_segment_index": 429,
+      "start_ms": 892660,
+      "text": "所发现的一些方法"
+    },
+    {
+      "end_ms": 897070,
+      "sid": 431,
+      "source_segment_index": 430,
+      "start_ms": 894630,
+      "text": "积累下来的一些这种know how"
+    },
+    {
+      "end_ms": 900170,
+      "sid": 432,
+      "source_segment_index": 431,
+      "start_ms": 897070,
+      "text": "它是比这个解决问题本身更加重要的"
+    },
+    {
+      "end_ms": 901730,
+      "sid": 433,
+      "source_segment_index": 432,
+      "start_ms": 900170,
+      "text": "就比如说很多事情"
+    },
+    {
+      "end_ms": 905360,
+      "sid": 434,
+      "source_segment_index": 433,
+      "start_ms": 901730,
+      "text": "比如说运动员在追求身体的极限"
+    },
+    {
+      "end_ms": 907120,
+      "sid": 435,
+      "source_segment_index": 434,
+      "start_ms": 905360,
+      "text": "那你也没有机器快嘛"
+    },
+    {
+      "end_ms": 909830,
+      "sid": 436,
+      "source_segment_index": 435,
+      "start_ms": 907120,
+      "text": "但是这对人来说本身是一种意义"
+    },
+    {
+      "end_ms": 912350,
+      "sid": 437,
+      "source_segment_index": 436,
+      "start_ms": 909830,
+      "text": "我觉得数学可能后面会maybe"
+    },
+    {
+      "end_ms": 914970,
+      "sid": 438,
+      "source_segment_index": 437,
+      "start_ms": 912350,
+      "text": "像一些这种棋类运动一样"
+    },
+    {
+      "end_ms": 918130,
+      "sid": 439,
+      "source_segment_index": 438,
+      "start_ms": 914970,
+      "text": "也成为就是人自己去挑战自己智力的极限"
+    },
+    {
+      "end_ms": 919240,
+      "sid": 440,
+      "source_segment_index": 439,
+      "start_ms": 918130,
+      "text": "我不知道对"
+    },
+    {
+      "end_ms": 922080,
+      "sid": 441,
+      "source_segment_index": 440,
+      "start_ms": 919240,
+      "text": "确实很多时候我们做的事情并不是机器做不到"
+    },
+    {
+      "end_ms": 924560,
+      "sid": 442,
+      "source_segment_index": 441,
+      "start_ms": 922080,
+      "text": "而是做这个事情本身就是对人有价值"
+    },
+    {
+      "end_ms": 925080,
+      "sid": 443,
+      "source_segment_index": 442,
+      "start_ms": 924560,
+      "text": "有意义"
+    },
+    {
+      "end_ms": 925700,
+      "sid": 444,
+      "source_segment_index": 443,
+      "start_ms": 925080,
+      "text": "有快乐"
+    },
+    {
+      "end_ms": 927240,
+      "sid": 445,
+      "source_segment_index": 444,
+      "start_ms": 925700,
+      "text": "我觉得自己开心最重要的"
+    },
+    {
+      "end_ms": 930900,
+      "sid": 446,
+      "source_segment_index": 445,
+      "start_ms": 927240,
+      "text": "我最近发现有一个存在叫拼斗自习室"
+    },
+    {
+      "end_ms": 931500,
+      "sid": 447,
+      "source_segment_index": 446,
+      "start_ms": 930900,
+      "text": "拼豆"
+    },
+    {
+      "end_ms": 933340,
+      "sid": 448,
+      "source_segment_index": 447,
+      "start_ms": 931500,
+      "text": "我知道自习室我也知道合在一起"
+    },
+    {
+      "end_ms": 937280,
+      "sid": 449,
+      "source_segment_index": 448,
+      "start_ms": 933340,
+      "text": "我不是就大家在一个大自习室里面一起拼斗"
+    },
+    {
+      "end_ms": 939240,
+      "sid": 450,
+      "source_segment_index": 449,
+      "start_ms": 937280,
+      "text": "然后那个自习室是做了一些定制的"
+    },
+    {
+      "end_ms": 940880,
+      "sid": 451,
+      "source_segment_index": 450,
+      "start_ms": 939240,
+      "text": "比如说每个人一个小隔间"
+    },
+    {
+      "end_ms": 943960,
+      "sid": 452,
+      "source_segment_index": 451,
+      "start_ms": 940880,
+      "text": "然后小隔间的前面就是放着拼斗的所有的素材"
+    },
+    {
+      "end_ms": 945320,
+      "sid": 453,
+      "source_segment_index": 452,
+      "start_ms": 943960,
+      "text": "然后你什么都不用带"
+    },
+    {
+      "end_ms": 946440,
+      "sid": 454,
+      "source_segment_index": 453,
+      "start_ms": 945320,
+      "text": "你直接去就好了"
+    },
+    {
+      "end_ms": 948290,
+      "sid": 455,
+      "source_segment_index": 454,
+      "start_ms": 946440,
+      "text": "然后那边比如说几百个颜色"
+    },
+    {
+      "end_ms": 949530,
+      "sid": 456,
+      "source_segment_index": 455,
+      "start_ms": 948290,
+      "text": "然后各种图纸"
+    },
+    {
+      "end_ms": 950990,
+      "sid": 457,
+      "source_segment_index": 456,
+      "start_ms": 949530,
+      "text": "然后所有的工具全部都有"
+    },
+    {
+      "end_ms": 952500,
+      "sid": 458,
+      "source_segment_index": 457,
+      "start_ms": 950990,
+      "text": "然后他按小时收费"
+    },
+    {
+      "end_ms": 954820,
+      "sid": 459,
+      "source_segment_index": 458,
+      "start_ms": 952500,
+      "text": "你想象那个画面就是很像一个工厂"
+    },
+    {
+      "end_ms": 956500,
+      "sid": 460,
+      "source_segment_index": 459,
+      "start_ms": 954820,
+      "text": "每个人一个格子是吧"
+    },
+    {
+      "end_ms": 957620,
+      "sid": 461,
+      "source_segment_index": 460,
+      "start_ms": 956500,
+      "text": "然后都很安静"
+    },
+    {
+      "end_ms": 958850,
+      "sid": 462,
+      "source_segment_index": 461,
+      "start_ms": 957620,
+      "text": "然后在劳作"
+    },
+    {
+      "end_ms": 960470,
+      "sid": 463,
+      "source_segment_index": 462,
+      "start_ms": 958850,
+      "text": "然后他们在付费劳作"
+    },
+    {
+      "end_ms": 962650,
+      "sid": 464,
+      "source_segment_index": 463,
+      "start_ms": 960470,
+      "text": "哈哈唉这个模式不错"
+    },
+    {
+      "end_ms": 964370,
+      "sid": 465,
+      "source_segment_index": 464,
+      "start_ms": 963110,
+      "text": "我们公司可以退钱"
+    },
+    {
+      "end_ms": 968505,
+      "sid": 466,
+      "source_segment_index": 465,
+      "start_ms": 965970,
+      "text": "拿付费来上班是吧"
+    },
+    {
+      "end_ms": 971110,
+      "sid": 467,
+      "source_segment_index": 466,
+      "start_ms": 968560,
+      "text": "好这是第三个哈"
+    },
+    {
+      "end_ms": 971510,
+      "sid": 468,
+      "source_segment_index": 467,
+      "start_ms": 971110,
+      "text": "Moment"
+    },
+    {
+      "end_ms": 972990,
+      "sid": 469,
+      "source_segment_index": 468,
+      "start_ms": 971510,
+      "text": "我聊着好像比较搞笑"
+    },
+    {
+      "end_ms": 976150,
+      "sid": 470,
+      "source_segment_index": 469,
+      "start_ms": 972990,
+      "text": "但其实我觉得就这个还是让人想起来"
+    },
+    {
+      "end_ms": 979830,
+      "sid": 471,
+      "source_segment_index": 470,
+      "start_ms": 976150,
+      "text": "挺五味杂陈的嗯好那第四个是什么"
+    },
+    {
+      "end_ms": 982610,
+      "sid": 472,
+      "source_segment_index": 471,
+      "start_ms": 979830,
+      "text": "第四个可能又回到跟我们公司比较相关的"
+    },
+    {
+      "end_ms": 986490,
+      "sid": 473,
+      "source_segment_index": 472,
+      "start_ms": 982610,
+      "text": "就是因为我们公司在做这个country learning嗯"
+    },
+    {
+      "end_ms": 989919,
+      "sid": 474,
+      "source_segment_index": 473,
+      "start_ms": 986490,
+      "text": "然后这其实也是很打我脸的一个事情"
+    },
+    {
+      "end_ms": 993199,
+      "sid": 475,
+      "source_segment_index": 474,
+      "start_ms": 989919,
+      "text": "就我今年上半年就是我我还在到处就是套口"
+    },
+    {
+      "end_ms": 995860,
+      "sid": 476,
+      "source_segment_index": 475,
+      "start_ms": 993199,
+      "text": "当说这个基于memory notes"
+    },
+    {
+      "end_ms": 999360,
+      "sid": 477,
+      "source_segment_index": 476,
+      "start_ms": 995860,
+      "text": "就写memory notes这种方式来做content learning肯定是不靠谱的"
+    },
+    {
+      "end_ms": 1002150,
+      "sid": 478,
+      "source_segment_index": 477,
+      "start_ms": 999360,
+      "text": "当然观点也非常的很research吧"
+    },
+    {
+      "end_ms": 1004030,
+      "sid": 479,
+      "source_segment_index": 478,
+      "start_ms": 1002150,
+      "text": "然后就说你这个memory notes对吧"
+    },
+    {
+      "end_ms": 1006780,
+      "sid": 480,
+      "source_segment_index": 479,
+      "start_ms": 1004030,
+      "text": "你你就是通过rewrite memory NO这种方式"
+    },
+    {
+      "end_ms": 1009160,
+      "sid": 481,
+      "source_segment_index": 480,
+      "start_ms": 1006780,
+      "text": "它并不是一个reliable的optimization orgital"
+    },
+    {
+      "end_ms": 1011389,
+      "sid": 482,
+      "source_segment_index": 481,
+      "start_ms": 1009160,
+      "text": "所以觉得他就是不行哎"
+    },
+    {
+      "end_ms": 1017430,
+      "sid": 483,
+      "source_segment_index": 482,
+      "start_ms": 1014429,
+      "text": "确实就是一个是computer use到临界点"
+    },
+    {
+      "end_ms": 1018470,
+      "sid": 484,
+      "source_segment_index": 483,
+      "start_ms": 1017430,
+      "text": "我们刚提过"
+    },
+    {
+      "end_ms": 1021310,
+      "sid": 485,
+      "source_segment_index": 484,
+      "start_ms": 1018470,
+      "text": "然后另外一个就是这个确实他基于MEMORNOTES"
+    },
+    {
+      "end_ms": 1024560,
+      "sid": 486,
+      "source_segment_index": 485,
+      "start_ms": 1021310,
+      "text": "做control learning这件事情的上限被我们低估了"
+    },
+    {
+      "end_ms": 1026320,
+      "sid": 487,
+      "source_segment_index": 486,
+      "start_ms": 1024560,
+      "text": "然后我们现在觉得OK"
+    },
+    {
+      "end_ms": 1028240,
+      "sid": 488,
+      "source_segment_index": 487,
+      "start_ms": 1026320,
+      "text": "虽然他肯定还是有一些问题"
+    },
+    {
+      "end_ms": 1030580,
+      "sid": 489,
+      "source_segment_index": 488,
+      "start_ms": 1028240,
+      "text": "就是它确实不是一个可靠的优化算法"
+    },
+    {
+      "end_ms": 1032790,
+      "sid": 490,
+      "source_segment_index": 489,
+      "start_ms": 1030580,
+      "text": "但是当你模型越来越强"
+    },
+    {
+      "end_ms": 1034510,
+      "sid": 491,
+      "source_segment_index": 490,
+      "start_ms": 1032790,
+      "text": "因为我之前我之前说过很大的一个问题"
+    },
+    {
+      "end_ms": 1035710,
+      "sid": 492,
+      "source_segment_index": 491,
+      "start_ms": 1034510,
+      "text": "就是你写MEMORNOTES"
+    },
+    {
+      "end_ms": 1039190,
+      "sid": 493,
+      "source_segment_index": 492,
+      "start_ms": 1035710,
+      "text": "他很大程度上是被模型自己能力给包头耐住了"
+    },
+    {
+      "end_ms": 1040790,
+      "sid": 494,
+      "source_segment_index": 493,
+      "start_ms": 1039190,
+      "text": "但现在如果你模型越来越强"
+    },
+    {
+      "end_ms": 1044400,
+      "sid": 495,
+      "source_segment_index": 494,
+      "start_ms": 1040790,
+      "text": "就这个事情的上限确实有可能是还挺可观的对"
+    },
+    {
+      "end_ms": 1046150,
+      "sid": 496,
+      "source_segment_index": 495,
+      "start_ms": 1044400,
+      "text": "嗯但是我还是需要声明一点"
+    },
+    {
+      "end_ms": 1046790,
+      "sid": 497,
+      "source_segment_index": 496,
+      "start_ms": 1046150,
+      "text": "就是so far"
+    },
+    {
+      "end_ms": 1047510,
+      "sid": 498,
+      "source_segment_index": 497,
+      "start_ms": 1046790,
+      "text": "就我们观察到"
+    },
+    {
+      "end_ms": 1049550,
+      "sid": 499,
+      "source_segment_index": 498,
+      "start_ms": 1047510,
+      "text": "其实真正这方面比较强的"
+    },
+    {
+      "end_ms": 1051150,
+      "sid": 500,
+      "source_segment_index": 499,
+      "start_ms": 1049550,
+      "text": "也就是ANOPP公共平台"
+    },
+    {
+      "end_ms": 1052890,
+      "sid": 501,
+      "source_segment_index": 500,
+      "start_ms": 1051150,
+      "text": "其他大家做的都不行的嗯"
+    },
+    {
+      "end_ms": 1056220,
+      "sid": 502,
+      "source_segment_index": 501,
+      "start_ms": 1052890,
+      "text": "OK我听起来前面两个三个AHARMOMENTS"
+    },
+    {
+      "end_ms": 1058760,
+      "sid": 503,
+      "source_segment_index": 502,
+      "start_ms": 1056220,
+      "text": "其实都和模型的快速进化有关"
+    },
+    {
+      "end_ms": 1061200,
+      "sid": 504,
+      "source_segment_index": 503,
+      "start_ms": 1058760,
+      "text": "就颠覆了你之前可能认为模型做不到"
+    },
+    {
+      "end_ms": 1063940,
+      "sid": 505,
+      "source_segment_index": 504,
+      "start_ms": 1061200,
+      "text": "我们需要去就是用不管工程的手段"
+    },
+    {
+      "end_ms": 1066620,
+      "sid": 506,
+      "source_segment_index": 505,
+      "start_ms": 1063940,
+      "text": "或者这些应该就是PARADIM"
+    },
+    {
+      "end_ms": 1067700,
+      "sid": 507,
+      "source_segment_index": 506,
+      "start_ms": 1066620,
+      "text": "就是learning parradimm的"
+    },
+    {
+      "end_ms": 1072600,
+      "sid": 508,
+      "source_segment_index": 507,
+      "start_ms": 1067700,
+      "text": "是确实今年感觉还是要更加的相信模型的对"
+    },
+    {
+      "end_ms": 1074100,
+      "sid": 509,
+      "source_segment_index": 508,
+      "start_ms": 1072600,
+      "text": "而且迭代也更快了"
+    },
+    {
+      "end_ms": 1075420,
+      "sid": 510,
+      "source_segment_index": 509,
+      "start_ms": 1074100,
+      "text": "我们前面说了四个了哈"
+    },
+    {
+      "end_ms": 1077220,
+      "sid": 511,
+      "source_segment_index": 510,
+      "start_ms": 1075420,
+      "text": "然后我们第五个哈moment目的是什么"
+    },
+    {
+      "end_ms": 1078220,
+      "sid": 512,
+      "source_segment_index": 511,
+      "start_ms": 1077220,
+      "text": "第五个人是关于"
+    },
+    {
+      "end_ms": 1081669,
+      "sid": 513,
+      "source_segment_index": 512,
+      "start_ms": 1078220,
+      "text": "比如说这个research community或者学术体系"
+    },
+    {
+      "end_ms": 1083149,
+      "sid": 514,
+      "source_segment_index": 513,
+      "start_ms": 1081669,
+      "text": "这个相对来说我觉得没那么好"
+    },
+    {
+      "end_ms": 1085589,
+      "sid": 515,
+      "source_segment_index": 514,
+      "start_ms": 1083149,
+      "text": "因为从23年的时候感觉就有这种趋势"
+    },
+    {
+      "end_ms": 1087129,
+      "sid": 516,
+      "source_segment_index": 515,
+      "start_ms": 1085589,
+      "text": "但到26年开始"
+    },
+    {
+      "end_ms": 1089429,
+      "sid": 517,
+      "source_segment_index": 516,
+      "start_ms": 1087129,
+      "text": "真的发现这个临界点到了"
+    },
+    {
+      "end_ms": 1090829,
+      "sid": 518,
+      "source_segment_index": 517,
+      "start_ms": 1089429,
+      "text": "就是这个评价体系"
+    },
+    {
+      "end_ms": 1092349,
+      "sid": 519,
+      "source_segment_index": 518,
+      "start_ms": 1090829,
+      "text": "这个投稿系统"
+    },
+    {
+      "end_ms": 1094069,
+      "sid": 520,
+      "source_segment_index": 519,
+      "start_ms": 1092349,
+      "text": "这个会议系统彻底崩塌了"
+    },
+    {
+      "end_ms": 1094950,
+      "sid": 521,
+      "source_segment_index": 520,
+      "start_ms": 1094069,
+      "text": "就是这种感觉"
+    },
+    {
+      "end_ms": 1096710,
+      "sid": 522,
+      "source_segment_index": 521,
+      "start_ms": 1094950,
+      "text": "就拿我个人举例嗯"
+    },
+    {
+      "end_ms": 1100750,
+      "sid": 523,
+      "source_segment_index": 522,
+      "start_ms": 1096710,
+      "text": "我已经一年半没有投过任何一篇论文哦"
+    },
+    {
+      "end_ms": 1101990,
+      "sid": 524,
+      "source_segment_index": 523,
+      "start_ms": 1100750,
+      "text": "是什么原因呢"
+    },
+    {
+      "end_ms": 1104180,
+      "sid": 525,
+      "source_segment_index": 524,
+      "start_ms": 1101990,
+      "text": "就是不想投"
+    },
+    {
+      "end_ms": 1106100,
+      "sid": 526,
+      "source_segment_index": 525,
+      "start_ms": 1104180,
+      "text": "就不是一个很高的优先级"
+    },
+    {
+      "end_ms": 1109700,
+      "sid": 527,
+      "source_segment_index": 526,
+      "start_ms": 1106100,
+      "text": "然后另外的话我已经半年多就没有审过稿"
+    },
+    {
+      "end_ms": 1111420,
+      "sid": 528,
+      "source_segment_index": 527,
+      "start_ms": 1109700,
+      "text": "也没有去担任过这个AC"
+    },
+    {
+      "end_ms": 1113180,
+      "sid": 529,
+      "source_segment_index": 528,
+      "start_ms": 1111420,
+      "text": "就是这些服务也不太想去做"
+    },
+    {
+      "end_ms": 1117090,
+      "sid": 530,
+      "source_segment_index": 529,
+      "start_ms": 1113180,
+      "text": "就是感觉这对我的时间并不是很尊重"
+    },
+    {
+      "end_ms": 1117970,
+      "sid": 531,
+      "source_segment_index": 530,
+      "start_ms": 1117090,
+      "text": "我现在看这个事情"
+    },
+    {
+      "end_ms": 1120490,
+      "sid": 532,
+      "source_segment_index": 531,
+      "start_ms": 1117970,
+      "text": "就是因为有大量的这种a as lop"
+    },
+    {
+      "end_ms": 1121770,
+      "sid": 533,
+      "source_segment_index": 532,
+      "start_ms": 1120490,
+      "text": "大量的就是灌水"
+    },
+    {
+      "end_ms": 1123760,
+      "sid": 534,
+      "source_segment_index": 533,
+      "start_ms": 1121770,
+      "text": "就是实在是你很难去"
+    },
+    {
+      "end_ms": 1126540,
+      "sid": 535,
+      "source_segment_index": 534,
+      "start_ms": 1123760,
+      "text": "就比如说你可能当AC一个batch里面16篇文章"
+    },
+    {
+      "end_ms": 1128740,
+      "sid": 536,
+      "source_segment_index": 535,
+      "start_ms": 1126540,
+      "text": "可能最后真的能拿得出手"
+    },
+    {
+      "end_ms": 1130100,
+      "sid": 537,
+      "source_segment_index": 536,
+      "start_ms": 1128740,
+      "text": "真的质量说得过去"
+    },
+    {
+      "end_ms": 1131460,
+      "sid": 538,
+      "source_segment_index": 537,
+      "start_ms": 1130100,
+      "text": "maybe就那么一两篇"
+    },
+    {
+      "end_ms": 1134380,
+      "sid": 539,
+      "source_segment_index": 538,
+      "start_ms": 1131460,
+      "text": "然后现在确实大家对于这个中论文这个声音"
+    },
+    {
+      "end_ms": 1135780,
+      "sid": 540,
+      "source_segment_index": 539,
+      "start_ms": 1134380,
+      "text": "越来越越来越不看重"
+    },
+    {
+      "end_ms": 1139940,
+      "sid": 541,
+      "source_segment_index": 540,
+      "start_ms": 1135780,
+      "text": "所以我觉得嘶首先就是这个投稿系统就崩塌了"
+    },
+    {
+      "end_ms": 1142020,
+      "sid": 542,
+      "source_segment_index": 541,
+      "start_ms": 1139940,
+      "text": "就你现在很难拿这个去考核大家"
+    },
+    {
+      "end_ms": 1143100,
+      "sid": 543,
+      "source_segment_index": 542,
+      "start_ms": 1142020,
+      "text": "虽然以前我也不认同"
+    },
+    {
+      "end_ms": 1144180,
+      "sid": 544,
+      "source_segment_index": 543,
+      "start_ms": 1143100,
+      "text": "就是数数或者怎么样"
+    },
+    {
+      "end_ms": 1145970,
+      "sid": 545,
+      "source_segment_index": 544,
+      "start_ms": 1144180,
+      "text": "但是现在你真的已经完全"
+    },
+    {
+      "end_ms": 1147370,
+      "sid": 546,
+      "source_segment_index": 545,
+      "start_ms": 1145970,
+      "text": "完全没有任何的相关性的"
+    },
+    {
+      "end_ms": 1150650,
+      "sid": 547,
+      "source_segment_index": 546,
+      "start_ms": 1147370,
+      "text": "基本上你们招新的毕业生的时候"
+    },
+    {
+      "end_ms": 1153780,
+      "sid": 548,
+      "source_segment_index": 547,
+      "start_ms": 1150650,
+      "text": "还会看大家的论文的情况吗"
+    },
+    {
+      "end_ms": 1156340,
+      "sid": 549,
+      "source_segment_index": 548,
+      "start_ms": 1153780,
+      "text": "我觉得更多还是看聊的情况吧"
+    },
+    {
+      "end_ms": 1159640,
+      "sid": 550,
+      "source_segment_index": 549,
+      "start_ms": 1156340,
+      "text": "嗯就是你去问一个人做过的事情"
+    },
+    {
+      "end_ms": 1162200,
+      "sid": 551,
+      "source_segment_index": 550,
+      "start_ms": 1159640,
+      "text": "以及看他对于我们现在正在做的事情的理解"
+    },
+    {
+      "end_ms": 1163720,
+      "sid": 552,
+      "source_segment_index": 551,
+      "start_ms": 1162200,
+      "text": "你就很容易看出来一些事情"
+    },
+    {
+      "end_ms": 1165080,
+      "sid": 553,
+      "source_segment_index": 552,
+      "start_ms": 1163720,
+      "text": "OK包括我们的流程里面"
+    },
+    {
+      "end_ms": 1167280,
+      "sid": 554,
+      "source_segment_index": 553,
+      "start_ms": 1165080,
+      "text": "会让他去给一个research presentation"
+    },
+    {
+      "end_ms": 1169160,
+      "sid": 555,
+      "source_segment_index": 554,
+      "start_ms": 1167280,
+      "text": "我觉得presentation还是很体现一个人"
+    },
+    {
+      "end_ms": 1170080,
+      "sid": 556,
+      "source_segment_index": 555,
+      "start_ms": 1169160,
+      "text": "综合能力的对吧"
+    },
+    {
+      "end_ms": 1171710,
+      "sid": 557,
+      "source_segment_index": 556,
+      "start_ms": 1170080,
+      "text": "包括他的逻辑表达"
+    },
+    {
+      "end_ms": 1173350,
+      "sid": 558,
+      "source_segment_index": 557,
+      "start_ms": 1171710,
+      "text": "包括他QA时候的反应"
+    },
+    {
+      "end_ms": 1175269,
+      "sid": 559,
+      "source_segment_index": 558,
+      "start_ms": 1173350,
+      "text": "包括他对这个问题的理解"
+    },
+    {
+      "end_ms": 1177669,
+      "sid": 560,
+      "source_segment_index": 559,
+      "start_ms": 1175269,
+      "text": "那如果你觉得这样的体系坍塌了"
+    },
+    {
+      "end_ms": 1180240,
+      "sid": 561,
+      "source_segment_index": 560,
+      "start_ms": 1177669,
+      "text": "那什么样的体系会重建起来吗"
+    },
+    {
+      "end_ms": 1181640,
+      "sid": 562,
+      "source_segment_index": 561,
+      "start_ms": 1180240,
+      "text": "我其实觉得啊"
+    },
+    {
+      "end_ms": 1184260,
+      "sid": 563,
+      "source_segment_index": 562,
+      "start_ms": 1181640,
+      "text": "学术方面最好的评估就是同行评议嗯"
+    },
+    {
+      "end_ms": 1185840,
+      "sid": 564,
+      "source_segment_index": 563,
+      "start_ms": 1184260,
+      "text": "就不应该是一个量化的指标"
+    },
+    {
+      "end_ms": 1189179,
+      "sid": 565,
+      "source_segment_index": 564,
+      "start_ms": 1185840,
+      "text": "其实学术会议他某种程度上也是同行评议"
+    },
+    {
+      "end_ms": 1191199,
+      "sid": 566,
+      "source_segment_index": 565,
+      "start_ms": 1189179,
+      "text": "就算你的审稿过程是同事"
+    },
+    {
+      "end_ms": 1192739,
+      "sid": 567,
+      "source_segment_index": 566,
+      "start_ms": 1191199,
+      "text": "peer review是同行评议吗"
+    },
+    {
+      "end_ms": 1195600,
+      "sid": 568,
+      "source_segment_index": 567,
+      "start_ms": 1192739,
+      "text": "但是就跟我说的可能还是有点不一样吧"
+    },
+    {
+      "end_ms": 1197560,
+      "sid": 569,
+      "source_segment_index": 568,
+      "start_ms": 1195600,
+      "text": "我说的可能就是因为因为审稿人"
+    },
+    {
+      "end_ms": 1199020,
+      "sid": 570,
+      "source_segment_index": 569,
+      "start_ms": 1197560,
+      "text": "这个是没有什么bug"
+    },
+    {
+      "end_ms": 1202469,
+      "sid": 571,
+      "source_segment_index": 570,
+      "start_ms": 1199020,
+      "text": "我说的那种是真的可能得是taste比较高的"
+    },
+    {
+      "end_ms": 1206109,
+      "sid": 572,
+      "source_segment_index": 571,
+      "start_ms": 1202469,
+      "text": "你就比如说像美国的各个院校招人的时候"
+    },
+    {
+      "end_ms": 1208569,
+      "sid": 573,
+      "source_segment_index": 572,
+      "start_ms": 1206109,
+      "text": "其实就是你就can得去给job talk"
+    },
+    {
+      "end_ms": 1211789,
+      "sid": 574,
+      "source_segment_index": 573,
+      "start_ms": 1208569,
+      "text": "然后你这个院系里面可能一些senior的"
+    },
+    {
+      "end_ms": 1212309,
+      "sid": 575,
+      "source_segment_index": 574,
+      "start_ms": 1211789,
+      "text": "Professor"
+    },
+    {
+      "end_ms": 1216360,
+      "sid": 576,
+      "source_segment_index": 575,
+      "start_ms": 1212309,
+      "text": "或者一些就是比较就是强的一些老师"
+    },
+    {
+      "end_ms": 1218040,
+      "sid": 577,
+      "source_segment_index": 576,
+      "start_ms": 1216360,
+      "text": "然后可能会给一些意见"
+    },
+    {
+      "end_ms": 1220560,
+      "sid": 578,
+      "source_segment_index": 577,
+      "start_ms": 1218040,
+      "text": "就是去判断这个人本身怎么样"
+    },
+    {
+      "end_ms": 1221740,
+      "sid": 579,
+      "source_segment_index": 578,
+      "start_ms": 1220560,
+      "text": "但投稿的话"
+    },
+    {
+      "end_ms": 1224060,
+      "sid": 580,
+      "source_segment_index": 579,
+      "start_ms": 1221740,
+      "text": "就是你知道现在本科人也可以当这个审稿人"
+    },
+    {
+      "end_ms": 1224620,
+      "sid": 581,
+      "source_segment_index": 580,
+      "start_ms": 1224060,
+      "text": "对吧"
+    },
+    {
+      "end_ms": 1227550,
+      "sid": 582,
+      "source_segment_index": 581,
+      "start_ms": 1224620,
+      "text": "就你有看到什么新的体系在建立吗"
+    },
+    {
+      "end_ms": 1230810,
+      "sid": 583,
+      "source_segment_index": 582,
+      "start_ms": 1227550,
+      "text": "我觉得体系的建立肯定是有滞后性的"
+    },
+    {
+      "end_ms": 1232490,
+      "sid": 584,
+      "source_segment_index": 583,
+      "start_ms": 1230810,
+      "text": "就不管是中国和美国"
+    },
+    {
+      "end_ms": 1236300,
+      "sid": 585,
+      "source_segment_index": 584,
+      "start_ms": 1232490,
+      "text": "我觉得现在学术圈就还是在按之前的惯性来走"
+    },
+    {
+      "end_ms": 1241400,
+      "sid": 586,
+      "source_segment_index": 585,
+      "start_ms": 1236300,
+      "text": "所以导致的结果就是不管是在美国还是中国"
+    },
+    {
+      "end_ms": 1245290,
+      "sid": 587,
+      "source_segment_index": 586,
+      "start_ms": 1241400,
+      "text": "可能进大学当这个教职"
+    },
+    {
+      "end_ms": 1248650,
+      "sid": 588,
+      "source_segment_index": 587,
+      "start_ms": 1245290,
+      "text": "就这个优先级相对来说可能越来越开始往后了"
+    },
+    {
+      "end_ms": 1249850,
+      "sid": 589,
+      "source_segment_index": 588,
+      "start_ms": 1248650,
+      "text": "就是没有以前那么高了"
+    },
+    {
+      "end_ms": 1251630,
+      "sid": 590,
+      "source_segment_index": 589,
+      "start_ms": 1249850,
+      "text": "对尤其是对于AI来说"
+    },
+    {
+      "end_ms": 1252750,
+      "sid": 591,
+      "source_segment_index": 590,
+      "start_ms": 1251630,
+      "text": "主要是对AI来说"
+    },
+    {
+      "end_ms": 1254900,
+      "sid": 592,
+      "source_segment_index": 591,
+      "start_ms": 1252750,
+      "text": "你觉得是什么原因呢"
+    },
+    {
+      "end_ms": 1257430,
+      "sid": 593,
+      "source_segment_index": 592,
+      "start_ms": 1254900,
+      "text": "机会跟钱都有吧"
+    },
+    {
+      "end_ms": 1258710,
+      "sid": 594,
+      "source_segment_index": 593,
+      "start_ms": 1257430,
+      "text": "我觉得很现实一点"
+    },
+    {
+      "end_ms": 1262670,
+      "sid": 595,
+      "source_segment_index": 594,
+      "start_ms": 1258710,
+      "text": "确实你现在一个AIPAG去frontier lab"
+    },
+    {
+      "end_ms": 1265690,
+      "sid": 596,
+      "source_segment_index": 595,
+      "start_ms": 1262670,
+      "text": "或者去maybe1些new live startup"
+    },
+    {
+      "end_ms": 1267330,
+      "sid": 597,
+      "source_segment_index": 596,
+      "start_ms": 1265690,
+      "text": "其实可以赚很多钱"
+    },
+    {
+      "end_ms": 1270070,
+      "sid": 598,
+      "source_segment_index": 597,
+      "start_ms": 1267330,
+      "text": "然后你在学校的话可能待遇差很多"
+    },
+    {
+      "end_ms": 1273180,
+      "sid": 599,
+      "source_segment_index": 598,
+      "start_ms": 1270070,
+      "text": "然后你这个资源也少很多"
+    },
+    {
+      "end_ms": 1274700,
+      "sid": 600,
+      "source_segment_index": 599,
+      "start_ms": 1273180,
+      "text": "你资源少很多事情也做不了"
+    },
+    {
+      "end_ms": 1277710,
+      "sid": 601,
+      "source_segment_index": 600,
+      "start_ms": 1274700,
+      "text": "然后同时还存在这种评价体系的问题"
+    },
+    {
+      "end_ms": 1279610,
+      "sid": 602,
+      "source_segment_index": 601,
+      "start_ms": 1277710,
+      "text": "就是大家不一定愿意接受的"
+    },
+    {
+      "end_ms": 1281670,
+      "sid": 603,
+      "source_segment_index": 602,
+      "start_ms": 1279610,
+      "text": "我感觉我们聊了五个啊哈moment啊"
+    },
+    {
+      "end_ms": 1286100,
+      "sid": 604,
+      "source_segment_index": 603,
+      "start_ms": 1281670,
+      "text": "然后听起来这里面很多都是这个世界在巨变"
+    },
+    {
+      "end_ms": 1291100,
+      "sid": 605,
+      "source_segment_index": 604,
+      "start_ms": 1286100,
+      "text": "然后这个变化其实是让一些我们过去相信的"
+    },
+    {
+      "end_ms": 1295170,
+      "sid": 606,
+      "source_segment_index": 605,
+      "start_ms": 1291100,
+      "text": "或者我们过去认为就是好像很难去撼动的东西"
+    },
+    {
+      "end_ms": 1296210,
+      "sid": 607,
+      "source_segment_index": 606,
+      "start_ms": 1295170,
+      "text": "它松动了"
+    },
+    {
+      "end_ms": 1298890,
+      "sid": 608,
+      "source_segment_index": 607,
+      "start_ms": 1296210,
+      "text": "所以说哦我之前跟朋友开玩笑说"
+    },
+    {
+      "end_ms": 1302350,
+      "sid": 609,
+      "source_segment_index": 608,
+      "start_ms": 1298890,
+      "text": "我说这个可能10年之后"
+    },
+    {
+      "end_ms": 1305670,
+      "sid": 610,
+      "source_segment_index": 609,
+      "start_ms": 1302350,
+      "text": "教授的社会地位不如夜店的男模"
+    },
+    {
+      "end_ms": 1309890,
+      "sid": 611,
+      "source_segment_index": 610,
+      "start_ms": 1308130,
+      "text": "这是一个夸张的比喻"
+    },
+    {
+      "end_ms": 1312490,
+      "sid": 612,
+      "source_segment_index": 611,
+      "start_ms": 1309890,
+      "text": "还是这是一个你真的觉得这是什么地位"
+    },
+    {
+      "end_ms": 1313290,
+      "sid": 613,
+      "source_segment_index": 612,
+      "start_ms": 1312490,
+      "text": "我真这么觉得"
+    },
+    {
+      "end_ms": 1318059,
+      "sid": 614,
+      "source_segment_index": 613,
+      "start_ms": 1313290,
+      "text": "因为当你的智力不再值钱的时候"
+    },
+    {
+      "end_ms": 1321360,
+      "sid": 615,
+      "source_segment_index": 614,
+      "start_ms": 1318059,
+      "text": "可能你的你的长相跟身材更值钱"
+    },
+    {
+      "end_ms": 1322640,
+      "sid": 616,
+      "source_segment_index": 615,
+      "start_ms": 1321360,
+      "text": "这就是因为这个事情"
+    },
+    {
+      "end_ms": 1324080,
+      "sid": 617,
+      "source_segment_index": 616,
+      "start_ms": 1322640,
+      "text": "我觉得就是人类智力之前"
+    },
+    {
+      "end_ms": 1325640,
+      "sid": 618,
+      "source_segment_index": 617,
+      "start_ms": 1324080,
+      "text": "也并不是一个很长时间的事情"
+    },
+    {
+      "end_ms": 1326320,
+      "sid": 619,
+      "source_segment_index": 618,
+      "start_ms": 1325640,
+      "text": "对吧嗯"
+    },
+    {
+      "end_ms": 1327720,
+      "sid": 620,
+      "source_segment_index": 619,
+      "start_ms": 1326320,
+      "text": "人类历史上这么多年"
+    },
+    {
+      "end_ms": 1329240,
+      "sid": 621,
+      "source_segment_index": 620,
+      "start_ms": 1327720,
+      "text": "尤其是在进入现代文明之前"
+    },
+    {
+      "end_ms": 1331990,
+      "sid": 622,
+      "source_segment_index": 621,
+      "start_ms": 1329240,
+      "text": "甚至现现代文明前面的很大一部分时间"
+    },
+    {
+      "end_ms": 1333270,
+      "sid": 623,
+      "source_segment_index": 622,
+      "start_ms": 1331990,
+      "text": "体力都是更值钱的"
+    },
+    {
+      "end_ms": 1335190,
+      "sid": 624,
+      "source_segment_index": 623,
+      "start_ms": 1333270,
+      "text": "确实对强壮是更值钱的"
+    },
+    {
+      "end_ms": 1338540,
+      "sid": 625,
+      "source_segment_index": 624,
+      "start_ms": 1335190,
+      "text": "就是因为当这个机械时代到来之后"
+    },
+    {
+      "end_ms": 1340540,
+      "sid": 626,
+      "source_segment_index": 625,
+      "start_ms": 1338540,
+      "text": "就是你的强壮变得不那么重要了"
+    },
+    {
+      "end_ms": 1343340,
+      "sid": 627,
+      "source_segment_index": 626,
+      "start_ms": 1340540,
+      "text": "但是大家开始在进入这个数字世界之后"
+    },
+    {
+      "end_ms": 1345380,
+      "sid": 628,
+      "source_segment_index": 627,
+      "start_ms": 1343340,
+      "text": "你的你的脑力变得更重要"
+    },
+    {
+      "end_ms": 1347580,
+      "sid": 629,
+      "source_segment_index": 628,
+      "start_ms": 1345380,
+      "text": "但现在数字世界的机械"
+    },
+    {
+      "end_ms": 1349880,
+      "sid": 630,
+      "source_segment_index": 629,
+      "start_ms": 1347580,
+      "text": "AI就是数字世界的机械对吧"
+    },
+    {
+      "end_ms": 1350700,
+      "sid": 631,
+      "source_segment_index": 630,
+      "start_ms": 1349880,
+      "text": "那来了之后"
+    },
+    {
+      "end_ms": 1351820,
+      "sid": 632,
+      "source_segment_index": 631,
+      "start_ms": 1350700,
+      "text": "那脑力变得不重要了"
+    },
+    {
+      "end_ms": 1354029,
+      "sid": 633,
+      "source_segment_index": 632,
+      "start_ms": 1351820,
+      "text": "那有可能会有一些新的东西对吧"
+    },
+    {
+      "end_ms": 1356389,
+      "sid": 634,
+      "source_segment_index": 633,
+      "start_ms": 1354029,
+      "text": "我觉得情绪价值可能跟"
+    },
+    {
+      "end_ms": 1359380,
+      "sid": 635,
+      "source_segment_index": 634,
+      "start_ms": 1356389,
+      "text": "短期内是机器很难去取代的对嗯"
+    },
+    {
+      "end_ms": 1361640,
+      "sid": 636,
+      "source_segment_index": 635,
+      "start_ms": 1359380,
+      "text": "然后还有一个新闻是"
+    },
+    {
+      "end_ms": 1363940,
+      "sid": 637,
+      "source_segment_index": 636,
+      "start_ms": 1361640,
+      "text": "现在全世界卖的最好的两种减肥药"
+    },
+    {
+      "end_ms": 1367040,
+      "sid": 638,
+      "source_segment_index": 637,
+      "start_ms": 1363940,
+      "text": "的收入是大于这些模型公司的收入的啊"
+    },
+    {
+      "end_ms": 1368880,
+      "sid": 639,
+      "source_segment_index": 638,
+      "start_ms": 1367040,
+      "text": "这个就是减肥药"
+    },
+    {
+      "end_ms": 1370040,
+      "sid": 640,
+      "source_segment_index": 639,
+      "start_ms": 1368880,
+      "text": "只要有效果"
+    },
+    {
+      "end_ms": 1371480,
+      "sid": 641,
+      "source_segment_index": 640,
+      "start_ms": 1370040,
+      "text": "然后你你没有副作用"
+    },
+    {
+      "end_ms": 1375820,
+      "sid": 642,
+      "source_segment_index": 641,
+      "start_ms": 1371480,
+      "text": "就就很容易可以成为这个maybe世界首富"
+    },
+    {
+      "end_ms": 1376700,
+      "sid": 643,
+      "source_segment_index": 642,
+      "start_ms": 1375820,
+      "text": "干这个生意"
+    },
+    {
+      "end_ms": 1379280,
+      "sid": 644,
+      "source_segment_index": 643,
+      "start_ms": 1376700,
+      "text": "那现在如果有一个PHD过来问你"
+    },
+    {
+      "end_ms": 1381440,
+      "sid": 645,
+      "source_segment_index": 644,
+      "start_ms": 1379280,
+      "text": "他还是不是值得念PHD"
+    },
+    {
+      "end_ms": 1382740,
+      "sid": 646,
+      "source_segment_index": 645,
+      "start_ms": 1381440,
+      "text": "你会给什么建议"
+    },
+    {
+      "end_ms": 1383940,
+      "sid": 647,
+      "source_segment_index": 646,
+      "start_ms": 1382740,
+      "text": "我不给建议"
+    },
+    {
+      "end_ms": 1385520,
+      "sid": 648,
+      "source_segment_index": 647,
+      "start_ms": 1383940,
+      "text": "就是自己开心就好"
+    },
+    {
+      "end_ms": 1387980,
+      "sid": 649,
+      "source_segment_index": 648,
+      "start_ms": 1385520,
+      "text": "因为你说白了我又不知道你追求什么东西"
+    },
+    {
+      "end_ms": 1389140,
+      "sid": 650,
+      "source_segment_index": 649,
+      "start_ms": 1387980,
+      "text": "我又不知道你看重什么"
+    },
+    {
+      "end_ms": 1390650,
+      "sid": 651,
+      "source_segment_index": 650,
+      "start_ms": 1389140,
+      "text": "你自己想清楚就行对"
+    },
+    {
+      "end_ms": 1394570,
+      "sid": 652,
+      "source_segment_index": 651,
+      "start_ms": 1390650,
+      "text": "那你觉得有什么样的人在今天还适合读PHD"
+    },
+    {
+      "end_ms": 1396010,
+      "sid": 653,
+      "source_segment_index": 652,
+      "start_ms": 1394570,
+      "text": "想读PHD"
+    },
+    {
+      "end_ms": 1400589,
+      "sid": 654,
+      "source_segment_index": 653,
+      "start_ms": 1396010,
+      "text": "哈哈哈哈嗯就是想读就可以了"
+    },
+    {
+      "end_ms": 1403030,
+      "sid": 655,
+      "source_segment_index": 654,
+      "start_ms": 1400589,
+      "text": "嗯就不需要非常多理性的"
+    },
+    {
+      "end_ms": 1406810,
+      "sid": 656,
+      "source_segment_index": 655,
+      "start_ms": 1403030,
+      "text": "我觉得想想做一件事去做就是一种理性嗯"
+    },
+    {
+      "end_ms": 1407870,
+      "sid": 657,
+      "source_segment_index": 656,
+      "start_ms": 1406810,
+      "text": "你想做不去做"
+    },
+    {
+      "end_ms": 1409900,
+      "sid": 658,
+      "source_segment_index": 657,
+      "start_ms": 1407870,
+      "text": "我不知道这为什么算理性对嗯"
+    },
+    {
+      "end_ms": 1410980,
+      "sid": 659,
+      "source_segment_index": 658,
+      "start_ms": 1409900,
+      "text": "但想的背后"
+    },
+    {
+      "end_ms": 1413540,
+      "sid": 660,
+      "source_segment_index": 659,
+      "start_ms": 1410980,
+      "text": "大家有时候也会去分析我为什么想嘛"
+    },
+    {
+      "end_ms": 1415640,
+      "sid": 661,
+      "source_segment_index": 660,
+      "start_ms": 1413540,
+      "text": "这个我不知道"
+    },
+    {
+      "end_ms": 1418720,
+      "sid": 662,
+      "source_segment_index": 661,
+      "start_ms": 1415640,
+      "text": "反正他只要真的知道自己想就行了"
+    },
+    {
+      "end_ms": 1419720,
+      "sid": 663,
+      "source_segment_index": 662,
+      "start_ms": 1418720,
+      "text": "反正对我来说"
+    },
+    {
+      "end_ms": 1421100,
+      "sid": 664,
+      "source_segment_index": 663,
+      "start_ms": 1419720,
+      "text": "我只要想就行"
+    },
+    {
+      "end_ms": 1422080,
+      "sid": 665,
+      "source_segment_index": 664,
+      "start_ms": 1421100,
+      "text": "其他都不重要"
+    },
+    {
+      "end_ms": 1425610,
+      "sid": 666,
+      "source_segment_index": 665,
+      "start_ms": 1422080,
+      "text": "对诶那我很好奇你是为什么想创业"
+    },
+    {
+      "end_ms": 1427190,
+      "sid": 667,
+      "source_segment_index": 666,
+      "start_ms": 1425610,
+      "text": "其实说原因的话"
+    },
+    {
+      "end_ms": 1428950,
+      "sid": 668,
+      "source_segment_index": 667,
+      "start_ms": 1427190,
+      "text": "就是你要说理性分析"
+    },
+    {
+      "end_ms": 1429990,
+      "sid": 669,
+      "source_segment_index": 668,
+      "start_ms": 1428950,
+      "text": "确实能说出一些原因"
+    },
+    {
+      "end_ms": 1433020,
+      "sid": 670,
+      "source_segment_index": 669,
+      "start_ms": 1429990,
+      "text": "就首先就我一路都是读计算机的"
+    },
+    {
+      "end_ms": 1436260,
+      "sid": 671,
+      "source_segment_index": 670,
+      "start_ms": 1433020,
+      "text": "但是我确实就是跟这个专业"
+    },
+    {
+      "end_ms": 1437700,
+      "sid": 672,
+      "source_segment_index": 671,
+      "start_ms": 1436260,
+      "text": "很多同学有一点是不太一样"
+    },
+    {
+      "end_ms": 1440020,
+      "sid": 673,
+      "source_segment_index": 672,
+      "start_ms": 1437700,
+      "text": "就是因为在这个专业"
+    },
+    {
+      "end_ms": 1442000,
+      "sid": 674,
+      "source_segment_index": 673,
+      "start_ms": 1440020,
+      "text": "比如说尤其大家一开始上本科的时候"
+    },
+    {
+      "end_ms": 1444620,
+      "sid": 675,
+      "source_segment_index": 674,
+      "start_ms": 1442000,
+      "text": "可能身边默认的人想法就是我要进一个大厂"
+    },
+    {
+      "end_ms": 1446760,
+      "sid": 676,
+      "source_segment_index": 675,
+      "start_ms": 1444620,
+      "text": "我要拿一个好的package"
+    },
+    {
+      "end_ms": 1448600,
+      "sid": 677,
+      "source_segment_index": 676,
+      "start_ms": 1446760,
+      "text": "但我确实从头到尾没有过这种想法"
+    },
+    {
+      "end_ms": 1449780,
+      "sid": 678,
+      "source_segment_index": 677,
+      "start_ms": 1448600,
+      "text": "就是从来没有过"
+    },
+    {
+      "end_ms": 1451200,
+      "sid": 679,
+      "source_segment_index": 678,
+      "start_ms": 1449780,
+      "text": "对我跟我很多朋友说过"
+    },
+    {
+      "end_ms": 1454010,
+      "sid": 680,
+      "source_segment_index": 679,
+      "start_ms": 1451200,
+      "text": "就是我这辈子没有一秒钟想过去"
+    },
+    {
+      "end_ms": 1455970,
+      "sid": 681,
+      "source_segment_index": 680,
+      "start_ms": 1454010,
+      "text": "大厂就自始至终都没有"
+    },
+    {
+      "end_ms": 1457900,
+      "sid": 682,
+      "source_segment_index": 681,
+      "start_ms": 1455970,
+      "text": "就这这个很大的原因是"
+    },
+    {
+      "end_ms": 1459500,
+      "sid": 683,
+      "source_segment_index": 682,
+      "start_ms": 1457900,
+      "text": "我就是不喜欢那种固定的"
+    },
+    {
+      "end_ms": 1461100,
+      "sid": 684,
+      "source_segment_index": 683,
+      "start_ms": 1459500,
+      "text": "就是上班跟作息时间"
+    },
+    {
+      "end_ms": 1463020,
+      "sid": 685,
+      "source_segment_index": 684,
+      "start_ms": 1461100,
+      "text": "就这个事情对我来说非常的痛苦"
+    },
+    {
+      "end_ms": 1464429,
+      "sid": 686,
+      "source_segment_index": 685,
+      "start_ms": 1463020,
+      "text": "就是我需要灵活性"
+    },
+    {
+      "end_ms": 1468209,
+      "sid": 687,
+      "source_segment_index": 686,
+      "start_ms": 1464429,
+      "text": "就是我不需要工作跟周末的边界"
+    },
+    {
+      "end_ms": 1471400,
+      "sid": 688,
+      "source_segment_index": 687,
+      "start_ms": 1468209,
+      "text": "就我需要的事就是在我在那个状态的时候"
+    },
+    {
+      "end_ms": 1472280,
+      "sid": 689,
+      "source_segment_index": 688,
+      "start_ms": 1471400,
+      "text": "我需要去做事情"
+    },
+    {
+      "end_ms": 1473640,
+      "sid": 690,
+      "source_segment_index": 689,
+      "start_ms": 1472280,
+      "text": "在我们不在那个状态的时候"
+    },
+    {
+      "end_ms": 1474840,
+      "sid": 691,
+      "source_segment_index": 690,
+      "start_ms": 1473640,
+      "text": "我可以不做事情"
+    },
+    {
+      "end_ms": 1475560,
+      "sid": 692,
+      "source_segment_index": 691,
+      "start_ms": 1474840,
+      "text": "对对"
+    },
+    {
+      "end_ms": 1476820,
+      "sid": 693,
+      "source_segment_index": 692,
+      "start_ms": 1475560,
+      "text": "我觉得这个事情很重要"
+    },
+    {
+      "end_ms": 1479730,
+      "sid": 694,
+      "source_segment_index": 693,
+      "start_ms": 1476820,
+      "text": "然后另外的话我觉得还有一点就是创业"
+    },
+    {
+      "end_ms": 1483170,
+      "sid": 695,
+      "source_segment_index": 694,
+      "start_ms": 1479730,
+      "text": "就是你相对来说你对于除了时间上"
+    },
+    {
+      "end_ms": 1484970,
+      "sid": 696,
+      "source_segment_index": 695,
+      "start_ms": 1483170,
+      "text": "你对于做的事情的方向"
+    },
+    {
+      "end_ms": 1487460,
+      "sid": 697,
+      "source_segment_index": 696,
+      "start_ms": 1484970,
+      "text": "你有更大的这种ownership对吧"
+    },
+    {
+      "end_ms": 1491460,
+      "sid": 698,
+      "source_segment_index": 697,
+      "start_ms": 1487460,
+      "text": "你可以有更大程度的决策权"
+    },
+    {
+      "end_ms": 1493780,
+      "sid": 699,
+      "source_segment_index": 698,
+      "start_ms": 1491460,
+      "text": "去决定你做你想做的事情"
+    },
+    {
+      "end_ms": 1497230,
+      "sid": 700,
+      "source_segment_index": 699,
+      "start_ms": 1493780,
+      "text": "而不是你去完成别人给你的一个使命对吧"
+    },
+    {
+      "end_ms": 1498310,
+      "sid": 701,
+      "source_segment_index": 700,
+      "start_ms": 1497230,
+      "text": "这一点对我来说也很难"
+    },
+    {
+      "end_ms": 1500390,
+      "sid": 702,
+      "source_segment_index": 701,
+      "start_ms": 1498310,
+      "text": "就是就我很难为别人工作"
+    },
+    {
+      "end_ms": 1502910,
+      "sid": 703,
+      "source_segment_index": 702,
+      "start_ms": 1500390,
+      "text": "第三点的话就是我觉得我不抗拒创业的理由"
+    },
+    {
+      "end_ms": 1508610,
+      "sid": 704,
+      "source_segment_index": 703,
+      "start_ms": 1502910,
+      "text": "就是我对风险是没有任何的概念"
+    },
+    {
+      "end_ms": 1509870,
+      "sid": 705,
+      "source_segment_index": 704,
+      "start_ms": 1508610,
+      "text": "就一直有这种感觉"
+    },
+    {
+      "end_ms": 1510750,
+      "sid": 706,
+      "source_segment_index": 705,
+      "start_ms": 1509870,
+      "text": "就是就像我说的"
+    },
+    {
+      "end_ms": 1511550,
+      "sid": 707,
+      "source_segment_index": 706,
+      "start_ms": 1510750,
+      "text": "我做一件事情"
+    },
+    {
+      "end_ms": 1513430,
+      "sid": 708,
+      "source_segment_index": 707,
+      "start_ms": 1511550,
+      "text": "就是就是我想做的就行"
+    },
+    {
+      "end_ms": 1515370,
+      "sid": 709,
+      "source_segment_index": 708,
+      "start_ms": 1513430,
+      "text": "就是我不会去计较什么代价的"
+    },
+    {
+      "end_ms": 1516510,
+      "sid": 710,
+      "source_segment_index": 709,
+      "start_ms": 1515370,
+      "text": "那也是不是"
+    },
+    {
+      "end_ms": 1519639,
+      "sid": 711,
+      "source_segment_index": 710,
+      "start_ms": 1516510,
+      "text": "因为就是你家庭提供的这种安全感比较强"
+    },
+    {
+      "end_ms": 1524599,
+      "sid": 712,
+      "source_segment_index": 711,
+      "start_ms": 1522539,
+      "text": "父母对我确实没有什么要求"
+    },
+    {
+      "end_ms": 1526519,
+      "sid": 713,
+      "source_segment_index": 712,
+      "start_ms": 1524599,
+      "text": "就是他并不会对我有"
+    },
+    {
+      "end_ms": 1528050,
+      "sid": 714,
+      "source_segment_index": 713,
+      "start_ms": 1526519,
+      "text": "比如说世俗层面的这种"
+    },
+    {
+      "end_ms": 1529450,
+      "sid": 715,
+      "source_segment_index": 714,
+      "start_ms": 1528050,
+      "text": "包括人生节点"
+    },
+    {
+      "end_ms": 1531170,
+      "sid": 716,
+      "source_segment_index": 715,
+      "start_ms": 1529450,
+      "text": "包括你这个时间点要结婚"
+    },
+    {
+      "end_ms": 1531690,
+      "sid": 717,
+      "source_segment_index": 716,
+      "start_ms": 1531170,
+      "text": "你要干嘛"
+    },
+    {
+      "end_ms": 1532290,
+      "sid": 718,
+      "source_segment_index": 717,
+      "start_ms": 1531690,
+      "text": "这些都没有"
+    },
+    {
+      "end_ms": 1534720,
+      "sid": 719,
+      "source_segment_index": 718,
+      "start_ms": 1532290,
+      "text": "所以说可能还是有一定安全感吧"
+    },
+    {
+      "end_ms": 1536530,
+      "sid": 720,
+      "source_segment_index": 719,
+      "start_ms": 1534720,
+      "text": "然后我们刚才在说创业啊"
+    },
+    {
+      "end_ms": 1539850,
+      "sid": 721,
+      "source_segment_index": 720,
+      "start_ms": 1536530,
+      "text": "然后那创业到现在有快小一年的时间了啊"
+    },
+    {
+      "end_ms": 1541130,
+      "sid": 722,
+      "source_segment_index": 721,
+      "start_ms": 1539850,
+      "text": "对这个感受怎么样"
+    },
+    {
+      "end_ms": 1542970,
+      "sid": 723,
+      "source_segment_index": 722,
+      "start_ms": 1541130,
+      "text": "和你一开始的一些预期是一样的吗"
+    },
+    {
+      "end_ms": 1544780,
+      "sid": 724,
+      "source_segment_index": 723,
+      "start_ms": 1542970,
+      "text": "你想要的自由自主"
+    },
+    {
+      "end_ms": 1546120,
+      "sid": 725,
+      "source_segment_index": 724,
+      "start_ms": 1544780,
+      "text": "这些都拿到了吗"
+    },
+    {
+      "end_ms": 1547920,
+      "sid": 726,
+      "source_segment_index": 725,
+      "start_ms": 1546120,
+      "text": "哎这其实也是一个哈moment"
+    },
+    {
+      "end_ms": 1549180,
+      "sid": 727,
+      "source_segment_index": 726,
+      "start_ms": 1547920,
+      "text": "但我们到第几个了"
+    },
+    {
+      "end_ms": 1549460,
+      "sid": 728,
+      "source_segment_index": 727,
+      "start_ms": 1549180,
+      "text": "对"
+    },
+    {
+      "end_ms": 1550990,
+      "sid": 729,
+      "source_segment_index": 728,
+      "start_ms": 1549460,
+      "text": "刚才聊完了六个"
+    },
+    {
+      "end_ms": 1551470,
+      "sid": 730,
+      "source_segment_index": 729,
+      "start_ms": 1550990,
+      "text": "Ok"
+    },
+    {
+      "end_ms": 1552630,
+      "sid": 731,
+      "source_segment_index": 730,
+      "start_ms": 1551470,
+      "text": "那第七个是吗"
+    },
+    {
+      "end_ms": 1554910,
+      "sid": 732,
+      "source_segment_index": 731,
+      "start_ms": 1552630,
+      "text": "第七个是这个我觉得也挺有意思的"
+    },
+    {
+      "end_ms": 1556670,
+      "sid": 733,
+      "source_segment_index": 732,
+      "start_ms": 1554910,
+      "text": "就我们整个团队对吧"
+    },
+    {
+      "end_ms": 1559110,
+      "sid": 734,
+      "source_segment_index": 733,
+      "start_ms": 1556670,
+      "text": "就是在就是我的导师就是苏芮老师的带领下"
+    },
+    {
+      "end_ms": 1561050,
+      "sid": 735,
+      "source_segment_index": 734,
+      "start_ms": 1559110,
+      "text": "就是之前在学校的时候"
+    },
+    {
+      "end_ms": 1564330,
+      "sid": 736,
+      "source_segment_index": 735,
+      "start_ms": 1561050,
+      "text": "就我们整个组的就是口碑reputation还是挺好的"
+    },
+    {
+      "end_ms": 1565290,
+      "sid": 737,
+      "source_segment_index": 736,
+      "start_ms": 1564330,
+      "text": "然后很大一个程度上"
+    },
+    {
+      "end_ms": 1567640,
+      "sid": 738,
+      "source_segment_index": 737,
+      "start_ms": 1565290,
+      "text": "其实就是大家觉得我们的我们的vision"
+    },
+    {
+      "end_ms": 1568980,
+      "sid": 739,
+      "source_segment_index": 738,
+      "start_ms": 1567640,
+      "text": "我们的taste不错"
+    },
+    {
+      "end_ms": 1570080,
+      "sid": 740,
+      "source_segment_index": 739,
+      "start_ms": 1568980,
+      "text": "然后这个是什么"
+    },
+    {
+      "end_ms": 1573970,
+      "sid": 741,
+      "source_segment_index": 740,
+      "start_ms": 1570080,
+      "text": "就是你知道就是学术界有一个非常典型的"
+    },
+    {
+      "end_ms": 1575290,
+      "sid": 742,
+      "source_segment_index": 741,
+      "start_ms": 1573970,
+      "text": "就是很多人会犯的问题"
+    },
+    {
+      "end_ms": 1576850,
+      "sid": 743,
+      "source_segment_index": 742,
+      "start_ms": 1575290,
+      "text": "就是拿锤子找钉子"
+    },
+    {
+      "end_ms": 1580010,
+      "sid": 744,
+      "source_segment_index": 743,
+      "start_ms": 1576850,
+      "text": "就比如说我我先去想一个额算法"
+    },
+    {
+      "end_ms": 1581530,
+      "sid": 745,
+      "source_segment_index": 744,
+      "start_ms": 1580010,
+      "text": "或者想一个奇奇怪怪的设计"
+    },
+    {
+      "end_ms": 1583690,
+      "sid": 746,
+      "source_segment_index": 745,
+      "start_ms": 1581530,
+      "text": "然后我再想办法这个能用到什么问题"
+    },
+    {
+      "end_ms": 1584710,
+      "sid": 747,
+      "source_segment_index": 746,
+      "start_ms": 1583690,
+      "text": "然后再写一篇paper"
+    },
+    {
+      "end_ms": 1586170,
+      "sid": 748,
+      "source_segment_index": 747,
+      "start_ms": 1584710,
+      "text": "就这这种事我们从来不会干"
+    },
+    {
+      "end_ms": 1590770,
+      "sid": 749,
+      "source_segment_index": 748,
+      "start_ms": 1586170,
+      "text": "就我们会真的去比较本质的去想这个技术问题"
+    },
+    {
+      "end_ms": 1592170,
+      "sid": 750,
+      "source_segment_index": 749,
+      "start_ms": 1590770,
+      "text": "它到底有什么"
+    },
+    {
+      "end_ms": 1594030,
+      "sid": 751,
+      "source_segment_index": 750,
+      "start_ms": 1592170,
+      "text": "就fundamental的issues"
+    },
+    {
+      "end_ms": 1596450,
+      "sid": 752,
+      "source_segment_index": 751,
+      "start_ms": 1594030,
+      "text": "然后我们会从更fundamental的角度去解决问题"
+    },
+    {
+      "end_ms": 1598050,
+      "sid": 753,
+      "source_segment_index": 752,
+      "start_ms": 1596450,
+      "text": "这是我们之前在学术界"
+    },
+    {
+      "end_ms": 1599590,
+      "sid": 754,
+      "source_segment_index": 753,
+      "start_ms": 1598050,
+      "text": "一直都是这样的一个风格"
+    },
+    {
+      "end_ms": 1602580,
+      "sid": 755,
+      "source_segment_index": 754,
+      "start_ms": 1599590,
+      "text": "所以这也是为什么我们在这个NNA镜的时代"
+    },
+    {
+      "end_ms": 1604100,
+      "sid": 756,
+      "source_segment_index": 755,
+      "start_ms": 1602580,
+      "text": "做了一些开创性的工作"
+    },
+    {
+      "end_ms": 1608290,
+      "sid": 757,
+      "source_segment_index": 756,
+      "start_ms": 1604100,
+      "text": "嗯但是就是放到创业上面之后发现"
+    },
+    {
+      "end_ms": 1611840,
+      "sid": 758,
+      "source_segment_index": 757,
+      "start_ms": 1608290,
+      "text": "OK我们成了那个拿着锤子找钉子"
+    },
+    {
+      "end_ms": 1614920,
+      "sid": 759,
+      "source_segment_index": 758,
+      "start_ms": 1611840,
+      "text": "或者所谓的这个solutions in search of problems的人"
+    },
+    {
+      "end_ms": 1616740,
+      "sid": 760,
+      "source_segment_index": 759,
+      "start_ms": 1614920,
+      "text": "Sp csp right"
+    },
+    {
+      "end_ms": 1617920,
+      "sid": 761,
+      "source_segment_index": 760,
+      "start_ms": 1616740,
+      "text": "这个原因是什么呢"
+    },
+    {
+      "end_ms": 1619920,
+      "sid": 762,
+      "source_segment_index": 761,
+      "start_ms": 1617920,
+      "text": "原因是做学术研究"
+    },
+    {
+      "end_ms": 1622540,
+      "sid": 763,
+      "source_segment_index": 762,
+      "start_ms": 1619920,
+      "text": "你只要在一套技术体系内"
+    },
+    {
+      "end_ms": 1623700,
+      "sid": 764,
+      "source_segment_index": 763,
+      "start_ms": 1622540,
+      "text": "你能闭环"
+    },
+    {
+      "end_ms": 1624900,
+      "sid": 765,
+      "source_segment_index": 764,
+      "start_ms": 1623700,
+      "text": "你能自洽就行"
+    },
+    {
+      "end_ms": 1626460,
+      "sid": 766,
+      "source_segment_index": 765,
+      "start_ms": 1624900,
+      "text": "你有一套完整的system"
+    },
+    {
+      "end_ms": 1629380,
+      "sid": 767,
+      "source_segment_index": 766,
+      "start_ms": 1626460,
+      "text": "但是做startup你光自洽不行"
+    },
+    {
+      "end_ms": 1630740,
+      "sid": 768,
+      "source_segment_index": 767,
+      "start_ms": 1629380,
+      "text": "光自洽是自娱自乐"
+    },
+    {
+      "end_ms": 1632840,
+      "sid": 769,
+      "source_segment_index": 768,
+      "start_ms": 1630740,
+      "text": "你需要和market一起完成闭环"
+    },
+    {
+      "end_ms": 1634600,
+      "sid": 770,
+      "source_segment_index": 769,
+      "start_ms": 1632840,
+      "text": "你还得想这fundamental problems"
+    },
+    {
+      "end_ms": 1636429,
+      "sid": 771,
+      "source_segment_index": 770,
+      "start_ms": 1634600,
+      "text": "能解决别人的什么问题"
+    },
+    {
+      "end_ms": 1641469,
+      "sid": 772,
+      "source_segment_index": 771,
+      "start_ms": 1636429,
+      "text": "能带来什么样的这个business value商业价值"
+    },
+    {
+      "end_ms": 1641949,
+      "sid": 773,
+      "source_segment_index": 772,
+      "start_ms": 1641469,
+      "text": "Right"
+    },
+    {
+      "end_ms": 1644880,
+      "sid": 774,
+      "source_segment_index": 773,
+      "start_ms": 1641949,
+      "text": "所以这就是我们就是过去可能"
+    },
+    {
+      "end_ms": 1647799,
+      "sid": 775,
+      "source_segment_index": 774,
+      "start_ms": 1644880,
+      "text": "几个月或者一年时间再交的学费"
+    },
+    {
+      "end_ms": 1648979,
+      "sid": 776,
+      "source_segment_index": 775,
+      "start_ms": 1647799,
+      "text": "就我们可能一直"
+    },
+    {
+      "end_ms": 1651359,
+      "sid": 777,
+      "source_segment_index": 776,
+      "start_ms": 1648979,
+      "text": "还是从这个根本的技术问题出发"
+    },
+    {
+      "end_ms": 1654130,
+      "sid": 778,
+      "source_segment_index": 777,
+      "start_ms": 1651359,
+      "text": "比如肯定learning他确实是现在的"
+    },
+    {
+      "end_ms": 1656450,
+      "sid": 779,
+      "source_segment_index": 778,
+      "start_ms": 1654130,
+      "text": "就是这个AI的一个fundamental problem"
+    },
+    {
+      "end_ms": 1658760,
+      "sid": 780,
+      "source_segment_index": 779,
+      "start_ms": 1656450,
+      "text": "但是你要把它放到market里面"
+    },
+    {
+      "end_ms": 1659880,
+      "sid": 781,
+      "source_segment_index": 780,
+      "start_ms": 1658760,
+      "text": "你要把它放到产品里面"
+    },
+    {
+      "end_ms": 1661220,
+      "sid": 782,
+      "source_segment_index": 781,
+      "start_ms": 1659880,
+      "text": "它应该是什么样的形式"
+    },
+    {
+      "end_ms": 1662580,
+      "sid": 783,
+      "source_segment_index": 782,
+      "start_ms": 1661220,
+      "text": "它应该去解决什么样的问题"
+    },
+    {
+      "end_ms": 1666230,
+      "sid": 784,
+      "source_segment_index": 783,
+      "start_ms": 1662580,
+      "text": "这个确实是就过去我们交的学费吧"
+    },
+    {
+      "end_ms": 1669410,
+      "sid": 785,
+      "source_segment_index": 784,
+      "start_ms": 1666230,
+      "text": "就是很多时候还是就是感觉这个道理都懂对吧"
+    },
+    {
+      "end_ms": 1672390,
+      "sid": 786,
+      "source_segment_index": 785,
+      "start_ms": 1669410,
+      "text": "但是自己做的时候才发现就纸上得来终觉浅"
+    },
+    {
+      "end_ms": 1675550,
+      "sid": 787,
+      "source_segment_index": 786,
+      "start_ms": 1672390,
+      "text": "就因为其实你在讲的好像是一个挺浅的道理"
+    },
+    {
+      "end_ms": 1677570,
+      "sid": 788,
+      "source_segment_index": 787,
+      "start_ms": 1675550,
+      "text": "就是说做公司要考虑怎么赚钱"
+    },
+    {
+      "end_ms": 1678810,
+      "sid": 789,
+      "source_segment_index": 788,
+      "start_ms": 1677570,
+      "text": "但确实如果不是自己做"
+    },
+    {
+      "end_ms": 1680010,
+      "sid": 790,
+      "source_segment_index": 789,
+      "start_ms": 1678810,
+      "text": "别人直接告诉你"
+    },
+    {
+      "end_ms": 1682530,
+      "sid": 791,
+      "source_segment_index": 790,
+      "start_ms": 1680010,
+      "text": "你是没有那么深刻的体感的啊"
+    },
+    {
+      "end_ms": 1686120,
+      "sid": 792,
+      "source_segment_index": 791,
+      "start_ms": 1682530,
+      "text": "是人说了跟没说一样哈哈"
+    },
+    {
+      "end_ms": 1688800,
+      "sid": 793,
+      "source_segment_index": 792,
+      "start_ms": 1686120,
+      "text": "但是但是但是做起来确实就是"
+    },
+    {
+      "end_ms": 1690900,
+      "sid": 794,
+      "source_segment_index": 793,
+      "start_ms": 1688800,
+      "text": "一旦进入到做事的状态时候"
+    },
+    {
+      "end_ms": 1694820,
+      "sid": 795,
+      "source_segment_index": 794,
+      "start_ms": 1691240,
+      "text": "你可能会局限在自己的BIOS里面跳不出来嗯"
+    },
+    {
+      "end_ms": 1699270,
+      "sid": 796,
+      "source_segment_index": 795,
+      "start_ms": 1694820,
+      "text": "所以确实人要经常跳出来来反思一下自己嗯"
+    },
+    {
+      "end_ms": 1702410,
+      "sid": 797,
+      "source_segment_index": 796,
+      "start_ms": 1699270,
+      "text": "然后可能会产生一些对自己的HARMOMENT"
+    },
+    {
+      "end_ms": 1704350,
+      "sid": 798,
+      "source_segment_index": 797,
+      "start_ms": 1702410,
+      "text": "然后可能会帮自己去完成迭代"
+    },
+    {
+      "end_ms": 1706890,
+      "sid": 799,
+      "source_segment_index": 798,
+      "start_ms": 1704350,
+      "text": "对我觉得其实有一个例子我还挺想讲的"
+    },
+    {
+      "end_ms": 1710159,
+      "sid": 800,
+      "source_segment_index": 799,
+      "start_ms": 1706890,
+      "text": "VC有一个理论就是当一个人头上着火了"
+    },
+    {
+      "end_ms": 1712739,
+      "sid": 801,
+      "source_segment_index": 800,
+      "start_ms": 1710159,
+      "text": "他是不会等着你给他一盆水"
+    },
+    {
+      "end_ms": 1714499,
+      "sid": 802,
+      "source_segment_index": 801,
+      "start_ms": 1712739,
+      "text": "或者这个一个灭火器"
+    },
+    {
+      "end_ms": 1715759,
+      "sid": 803,
+      "source_segment_index": 802,
+      "start_ms": 1714499,
+      "text": "他手头有个砖头"
+    },
+    {
+      "end_ms": 1717730,
+      "sid": 804,
+      "source_segment_index": 803,
+      "start_ms": 1715759,
+      "text": "他也得把他头上的火给拍灭了哈"
+    },
+    {
+      "end_ms": 1718730,
+      "sid": 805,
+      "source_segment_index": 804,
+      "start_ms": 1717730,
+      "text": "所以这个什么意思"
+    },
+    {
+      "end_ms": 1719930,
+      "sid": 806,
+      "source_segment_index": 805,
+      "start_ms": 1718730,
+      "text": "就是我们的学术团队出来"
+    },
+    {
+      "end_ms": 1721210,
+      "sid": 807,
+      "source_segment_index": 806,
+      "start_ms": 1719930,
+      "text": "我们做事很solid"
+    },
+    {
+      "end_ms": 1722410,
+      "sid": 808,
+      "source_segment_index": 807,
+      "start_ms": 1721210,
+      "text": "我们一直去想"
+    },
+    {
+      "end_ms": 1724930,
+      "sid": 809,
+      "source_segment_index": 808,
+      "start_ms": 1722410,
+      "text": "OK我们要造出一个好的灭火器"
+    },
+    {
+      "end_ms": 1727350,
+      "sid": 810,
+      "source_segment_index": 809,
+      "start_ms": 1724930,
+      "text": "但可能在你灭火器造出来之前"
+    },
+    {
+      "end_ms": 1729760,
+      "sid": 811,
+      "source_segment_index": 810,
+      "start_ms": 1727350,
+      "text": "别人卖砖头的已经卖100个"
+    },
+    {
+      "end_ms": 1732760,
+      "sid": 812,
+      "source_segment_index": 811,
+      "start_ms": 1729760,
+      "text": "这个具体投射到你们的业务上是什么呀"
+    },
+    {
+      "end_ms": 1735120,
+      "sid": 813,
+      "source_segment_index": 812,
+      "start_ms": 1732760,
+      "text": "这个灭火器和砖头分别对应什么"
+    },
+    {
+      "end_ms": 1737680,
+      "sid": 814,
+      "source_segment_index": 813,
+      "start_ms": 1735120,
+      "text": "我们对于发布的标准太高了"
+    },
+    {
+      "end_ms": 1741440,
+      "sid": 815,
+      "source_segment_index": 814,
+      "start_ms": 1737680,
+      "text": "OK我们总是要release一个我们觉得自己特别满意"
+    },
+    {
+      "end_ms": 1743090,
+      "sid": 816,
+      "source_segment_index": 815,
+      "start_ms": 1741440,
+      "text": "特别骚类的东西"
+    },
+    {
+      "end_ms": 1746050,
+      "sid": 817,
+      "source_segment_index": 816,
+      "start_ms": 1743090,
+      "text": "但是你作为一个公司的层面来说"
+    },
+    {
+      "end_ms": 1748410,
+      "sid": 818,
+      "source_segment_index": 817,
+      "start_ms": 1746050,
+      "text": "你有时候可能真的就maybe"
+    },
+    {
+      "end_ms": 1751790,
+      "sid": 819,
+      "source_segment_index": 818,
+      "start_ms": 1748410,
+      "text": "必先发布一些不那么成熟的东西"
+    },
+    {
+      "end_ms": 1754760,
+      "sid": 820,
+      "source_segment_index": 819,
+      "start_ms": 1751790,
+      "text": "然后你可能先把这个闭环跑起来"
+    },
+    {
+      "end_ms": 1758360,
+      "sid": 821,
+      "source_segment_index": 820,
+      "start_ms": 1754760,
+      "text": "甚至有时候你你就先把牛吹出去都行对"
+    },
+    {
+      "end_ms": 1761280,
+      "sid": 822,
+      "source_segment_index": 821,
+      "start_ms": 1758360,
+      "text": "但我们我们确实这方面太本分了"
+    },
+    {
+      "end_ms": 1766740,
+      "sid": 823,
+      "source_segment_index": 822,
+      "start_ms": 1761280,
+      "text": "但嗯在这个方面有谁做的是你觉得足够好的吗"
+    },
+    {
+      "end_ms": 1768440,
+      "sid": 824,
+      "source_segment_index": 823,
+      "start_ms": 1766740,
+      "text": "因为你肯定不能不laugh嘛对吧"
+    },
+    {
+      "end_ms": 1770070,
+      "sid": 825,
+      "source_segment_index": 824,
+      "start_ms": 1768440,
+      "text": "或者你说了之后deliver不了"
+    },
+    {
+      "end_ms": 1772750,
+      "sid": 826,
+      "source_segment_index": 825,
+      "start_ms": 1770070,
+      "text": "但这里面的节奏其实把握还是重要的"
+    },
+    {
+      "end_ms": 1773550,
+      "sid": 827,
+      "source_segment_index": 826,
+      "start_ms": 1772750,
+      "text": "因为你说的早"
+    },
+    {
+      "end_ms": 1776840,
+      "sid": 828,
+      "source_segment_index": 827,
+      "start_ms": 1773550,
+      "text": "你会成为这个第一个momentum的创造者"
+    },
+    {
+      "end_ms": 1778460,
+      "sid": 829,
+      "source_segment_index": 828,
+      "start_ms": 1776840,
+      "text": "然后你后面会有很多的红利"
+    },
+    {
+      "end_ms": 1780120,
+      "sid": 830,
+      "source_segment_index": 829,
+      "start_ms": 1778460,
+      "text": "那你最后当然你要不断的deliver"
+    },
+    {
+      "end_ms": 1782340,
+      "sid": 831,
+      "source_segment_index": 830,
+      "start_ms": 1780120,
+      "text": "有谁是你觉得做得好的吗"
+    },
+    {
+      "end_ms": 1784040,
+      "sid": 832,
+      "source_segment_index": 831,
+      "start_ms": 1782340,
+      "text": "那最典型的就是马斯克嘛"
+    },
+    {
+      "end_ms": 1787110,
+      "sid": 833,
+      "source_segment_index": 832,
+      "start_ms": 1784040,
+      "text": "嗯我觉得马斯克就是硅谷这种fake tale"
+    },
+    {
+      "end_ms": 1788510,
+      "sid": 834,
+      "source_segment_index": 833,
+      "start_ms": 1787110,
+      "text": "make it的机制"
+    },
+    {
+      "end_ms": 1788710,
+      "sid": 835,
+      "source_segment_index": 834,
+      "start_ms": 1788510,
+      "text": "诶"
+    },
+    {
+      "end_ms": 1789270,
+      "sid": 836,
+      "source_segment_index": 835,
+      "start_ms": 1788710,
+      "text": "那你怎么看"
+    },
+    {
+      "end_ms": 1791740,
+      "sid": 837,
+      "source_segment_index": 836,
+      "start_ms": 1789270,
+      "text": "今天确实开始有一批高中生毕业"
+    },
+    {
+      "end_ms": 1792940,
+      "sid": 838,
+      "source_segment_index": 837,
+      "start_ms": 1791740,
+      "text": "甚至连本科都不读"
+    },
+    {
+      "end_ms": 1794300,
+      "sid": 839,
+      "source_segment_index": 838,
+      "start_ms": 1792940,
+      "text": "然后就直接开始工作"
+    },
+    {
+      "end_ms": 1795570,
+      "sid": 840,
+      "source_segment_index": 839,
+      "start_ms": 1794300,
+      "text": "你怎么看这个趋势"
+    },
+    {
+      "end_ms": 1797710,
+      "sid": 841,
+      "source_segment_index": 840,
+      "start_ms": 1795570,
+      "text": "我怎么看这个趋势"
+    },
+    {
+      "end_ms": 1799690,
+      "sid": 842,
+      "source_segment_index": 841,
+      "start_ms": 1797710,
+      "text": "我觉得其实合理吧"
+    },
+    {
+      "end_ms": 1803210,
+      "sid": 843,
+      "source_segment_index": 842,
+      "start_ms": 1799690,
+      "text": "很多人比如说在一些教育资源比较丰富的地方"
+    },
+    {
+      "end_ms": 1804870,
+      "sid": 844,
+      "source_segment_index": 843,
+      "start_ms": 1803210,
+      "text": "比如北京上海这种嗯"
+    },
+    {
+      "end_ms": 1808830,
+      "sid": 845,
+      "source_segment_index": 844,
+      "start_ms": 1804870,
+      "text": "你可能可以很早的去做一些真正有价值的事情"
+    },
+    {
+      "end_ms": 1810390,
+      "sid": 846,
+      "source_segment_index": 845,
+      "start_ms": 1808830,
+      "text": "去接受一些真正有价值的训练"
+    },
+    {
+      "end_ms": 1813490,
+      "sid": 847,
+      "source_segment_index": 846,
+      "start_ms": 1810390,
+      "text": "就首先我我认可就是我们国家的这个教育体系"
+    },
+    {
+      "end_ms": 1813850,
+      "sid": 848,
+      "source_segment_index": 847,
+      "start_ms": 1813490,
+      "text": "对吧"
+    },
+    {
+      "end_ms": 1815550,
+      "sid": 849,
+      "source_segment_index": 848,
+      "start_ms": 1813850,
+      "text": "对于我们国情是符合的"
+    },
+    {
+      "end_ms": 1817050,
+      "sid": 850,
+      "source_segment_index": 849,
+      "start_ms": 1815550,
+      "text": "但是对于个体来说"
+    },
+    {
+      "end_ms": 1819990,
+      "sid": 851,
+      "source_segment_index": 850,
+      "start_ms": 1817050,
+      "text": "那确实可能你前十几年并不是真的"
+    },
+    {
+      "end_ms": 1822810,
+      "sid": 852,
+      "source_segment_index": 851,
+      "start_ms": 1819990,
+      "text": "在去磨练你自己的能力"
+    },
+    {
+      "end_ms": 1826210,
+      "sid": 853,
+      "source_segment_index": 852,
+      "start_ms": 1822810,
+      "text": "他更多更多只是为了去完成筛选对吧"
+    },
+    {
+      "end_ms": 1828370,
+      "sid": 854,
+      "source_segment_index": 853,
+      "start_ms": 1826210,
+      "text": "但如果你能把这个时间用到学习"
+    },
+    {
+      "end_ms": 1830750,
+      "sid": 855,
+      "source_segment_index": 854,
+      "start_ms": 1828370,
+      "text": "真正就是有价值的事情上"
+    },
+    {
+      "end_ms": 1832750,
+      "sid": 856,
+      "source_segment_index": 855,
+      "start_ms": 1831190,
+      "text": "确实我觉得你在高中的时候"
+    },
+    {
+      "end_ms": 1834790,
+      "sid": 857,
+      "source_segment_index": 856,
+      "start_ms": 1832750,
+      "text": "能去做一些非常有意义的贡献"
+    },
+    {
+      "end_ms": 1835710,
+      "sid": 858,
+      "source_segment_index": 857,
+      "start_ms": 1834790,
+      "text": "我觉得是合理的对"
+    },
+    {
+      "end_ms": 1836969,
+      "sid": 859,
+      "source_segment_index": 858,
+      "start_ms": 1835710,
+      "text": "所以我觉得就是"
+    },
+    {
+      "end_ms": 1839449,
+      "sid": 860,
+      "source_segment_index": 859,
+      "start_ms": 1836969,
+      "text": "但这个确实不会成为一个大众化的事情"
+    },
+    {
+      "end_ms": 1840729,
+      "sid": 861,
+      "source_segment_index": 860,
+      "start_ms": 1839449,
+      "text": "这个对于教育资源"
+    },
+    {
+      "end_ms": 1842849,
+      "sid": 862,
+      "source_segment_index": 861,
+      "start_ms": 1840729,
+      "text": "对于这个环境的要求太高了"
+    },
+    {
+      "end_ms": 1844830,
+      "sid": 863,
+      "source_segment_index": 862,
+      "start_ms": 1842849,
+      "text": "我们前面聊了七个哈默们嗯"
+    },
+    {
+      "end_ms": 1846610,
+      "sid": 864,
+      "source_segment_index": 863,
+      "start_ms": 1844830,
+      "text": "第八个是什么"
+    },
+    {
+      "end_ms": 1850330,
+      "sid": 865,
+      "source_segment_index": 864,
+      "start_ms": 1846610,
+      "text": "我觉得创业环境就是就最近这一年多"
+    },
+    {
+      "end_ms": 1852450,
+      "sid": 866,
+      "source_segment_index": 865,
+      "start_ms": 1850330,
+      "text": "让我哈了好多次对"
+    },
+    {
+      "end_ms": 1855370,
+      "sid": 867,
+      "source_segment_index": 866,
+      "start_ms": 1852450,
+      "text": "就是首先就是有一个现象很有意思啊"
+    },
+    {
+      "end_ms": 1858780,
+      "sid": 868,
+      "source_segment_index": 867,
+      "start_ms": 1855370,
+      "text": "就是就比如说可能在过去很长一段时间里"
+    },
+    {
+      "end_ms": 1861020,
+      "sid": 869,
+      "source_segment_index": 868,
+      "start_ms": 1858780,
+      "text": "大家都觉得创业是一个非主流的路径"
+    },
+    {
+      "end_ms": 1864429,
+      "sid": 870,
+      "source_segment_index": 869,
+      "start_ms": 1861020,
+      "text": "和大家可能想法不太一样的人会出来走这条路"
+    },
+    {
+      "end_ms": 1867340,
+      "sid": 871,
+      "source_segment_index": 870,
+      "start_ms": 1864429,
+      "text": "但是过去这一年时间"
+    },
+    {
+      "end_ms": 1870060,
+      "sid": 872,
+      "source_segment_index": 871,
+      "start_ms": 1867340,
+      "text": "我开始频繁的听到身边有人去说"
+    },
+    {
+      "end_ms": 1870940,
+      "sid": 873,
+      "source_segment_index": 872,
+      "start_ms": 1870060,
+      "text": "大家都在创业"
+    },
+    {
+      "end_ms": 1871740,
+      "sid": 874,
+      "source_segment_index": 873,
+      "start_ms": 1870940,
+      "text": "我周围人都在创业"
+    },
+    {
+      "end_ms": 1872380,
+      "sid": 875,
+      "source_segment_index": 874,
+      "start_ms": 1871740,
+      "text": "我也想去创业"
+    },
+    {
+      "end_ms": 1873700,
+      "sid": 876,
+      "source_segment_index": 875,
+      "start_ms": 1872380,
+      "text": "这种话就感觉好诡异"
+    },
+    {
+      "end_ms": 1875600,
+      "sid": 877,
+      "source_segment_index": 876,
+      "start_ms": 1873700,
+      "text": "这件事情就是就什么时候"
+    },
+    {
+      "end_ms": 1877520,
+      "sid": 878,
+      "source_segment_index": 877,
+      "start_ms": 1875600,
+      "text": "就是创业成了一个随大流的事情"
+    },
+    {
+      "end_ms": 1879880,
+      "sid": 879,
+      "source_segment_index": 878,
+      "start_ms": 1877520,
+      "text": "我觉得这个事情对我来说是一个很大的"
+    },
+    {
+      "end_ms": 1880360,
+      "sid": 880,
+      "source_segment_index": 879,
+      "start_ms": 1879880,
+      "text": "好moment的"
+    },
+    {
+      "end_ms": 1881429,
+      "sid": 881,
+      "source_segment_index": 880,
+      "start_ms": 1880360,
+      "text": "觉得这这确实"
+    },
+    {
+      "end_ms": 1883229,
+      "sid": 882,
+      "source_segment_index": 881,
+      "start_ms": 1881429,
+      "text": "然后另外的话就为什么会这样"
+    },
+    {
+      "end_ms": 1885629,
+      "sid": 883,
+      "source_segment_index": 882,
+      "start_ms": 1883229,
+      "text": "就原因还是大家还是趋利的嘛"
+    },
+    {
+      "end_ms": 1886709,
+      "sid": 884,
+      "source_segment_index": 883,
+      "start_ms": 1885629,
+      "text": "这个很容易理解"
+    },
+    {
+      "end_ms": 1889210,
+      "sid": 885,
+      "source_segment_index": 884,
+      "start_ms": 1886709,
+      "text": "然后确实就是现在的市场环境"
+    },
+    {
+      "end_ms": 1890190,
+      "sid": 886,
+      "source_segment_index": 885,
+      "start_ms": 1889210,
+      "text": "钱是真的多"
+    },
+    {
+      "end_ms": 1891610,
+      "sid": 887,
+      "source_segment_index": 886,
+      "start_ms": 1890190,
+      "text": "确实投的太多了"
+    },
+    {
+      "end_ms": 1894860,
+      "sid": 888,
+      "source_segment_index": 887,
+      "start_ms": 1891610,
+      "text": "就是甚至就是我是到今年6月才知道"
+    },
+    {
+      "end_ms": 1896660,
+      "sid": 889,
+      "source_segment_index": 888,
+      "start_ms": 1894860,
+      "text": "就国内原来会投这么多的钱"
+    },
+    {
+      "end_ms": 1898560,
+      "sid": 890,
+      "source_segment_index": 889,
+      "start_ms": 1896660,
+      "text": "因为在之前大家的印象一直都是"
+    },
+    {
+      "end_ms": 1900290,
+      "sid": 891,
+      "source_segment_index": 890,
+      "start_ms": 1898560,
+      "text": "硅谷比国内钱更多嘛"
+    },
+    {
+      "end_ms": 1902450,
+      "sid": 892,
+      "source_segment_index": 891,
+      "start_ms": 1900290,
+      "text": "你像我们公司其实作为一个iing startup"
+    },
+    {
+      "end_ms": 1903970,
+      "sid": 893,
+      "source_segment_index": 892,
+      "start_ms": 1902450,
+      "text": "都是拿了4000万美元种子轮"
+    },
+    {
+      "end_ms": 1905050,
+      "sid": 894,
+      "source_segment_index": 893,
+      "start_ms": 1903970,
+      "text": "在硅谷已经算挺大"
+    },
+    {
+      "end_ms": 1907570,
+      "sid": 895,
+      "source_segment_index": 894,
+      "start_ms": 1905050,
+      "text": "因为最常见的一种责任其实就500万美元"
+    },
+    {
+      "end_ms": 1908250,
+      "sid": 896,
+      "source_segment_index": 895,
+      "start_ms": 1907570,
+      "text": "1000万美元"
+    },
+    {
+      "end_ms": 1909890,
+      "sid": 897,
+      "source_segment_index": 896,
+      "start_ms": 1908250,
+      "text": "如果在国内就很多"
+    },
+    {
+      "end_ms": 1910930,
+      "sid": 898,
+      "source_segment_index": 897,
+      "start_ms": 1909890,
+      "text": "包括2324年川"
+    },
+    {
+      "end_ms": 1912850,
+      "sid": 899,
+      "source_segment_index": 898,
+      "start_ms": 1910930,
+      "text": "我知道有些很厉害的老师对吧"
+    },
+    {
+      "end_ms": 1914790,
+      "sid": 900,
+      "source_segment_index": 899,
+      "start_ms": 1912850,
+      "text": "他也就拿500万1000万美元"
+    },
+    {
+      "end_ms": 1917210,
+      "sid": 901,
+      "source_segment_index": 900,
+      "start_ms": 1914790,
+      "text": "但是从今年这个上半年"
+    },
+    {
+      "end_ms": 1919430,
+      "sid": 902,
+      "source_segment_index": 901,
+      "start_ms": 1917210,
+      "text": "就是国内可能有一些所谓的NeoLab"
+    },
+    {
+      "end_ms": 1922280,
+      "sid": 903,
+      "source_segment_index": 902,
+      "start_ms": 1919430,
+      "text": "就是直接two billion估值"
+    },
+    {
+      "end_ms": 1923660,
+      "sid": 904,
+      "source_segment_index": 903,
+      "start_ms": 1922280,
+      "text": "two bon达二四的估值"
+    },
+    {
+      "end_ms": 1925640,
+      "sid": 905,
+      "source_segment_index": 904,
+      "start_ms": 1923660,
+      "text": "这对我来说确实非常非常震惊"
+    },
+    {
+      "end_ms": 1928680,
+      "sid": 906,
+      "source_segment_index": 905,
+      "start_ms": 1925640,
+      "text": "就是可能是因为确实国内房地产崩了"
+    },
+    {
+      "end_ms": 1930300,
+      "sid": 907,
+      "source_segment_index": 906,
+      "start_ms": 1928680,
+      "text": "这个钱不知道去哪里了"
+    },
+    {
+      "end_ms": 1931920,
+      "sid": 908,
+      "source_segment_index": 907,
+      "start_ms": 1930300,
+      "text": "我确实不太懂对嗯"
+    },
+    {
+      "end_ms": 1936050,
+      "sid": 909,
+      "source_segment_index": 908,
+      "start_ms": 1931920,
+      "text": "当然这个可能柯基老师看的更清楚一点的"
+    },
+    {
+      "end_ms": 1938090,
+      "sid": 910,
+      "source_segment_index": 909,
+      "start_ms": 1936050,
+      "text": "我觉得鼓励创业创新"
+    },
+    {
+      "end_ms": 1940450,
+      "sid": 911,
+      "source_segment_index": 910,
+      "start_ms": 1938090,
+      "text": "肯定这个in general对一个社会是好事"
+    },
+    {
+      "end_ms": 1941370,
+      "sid": 912,
+      "source_segment_index": 911,
+      "start_ms": 1940450,
+      "text": "机会肯定是好事"
+    },
+    {
+      "end_ms": 1944020,
+      "sid": 913,
+      "source_segment_index": 912,
+      "start_ms": 1941370,
+      "text": "而且让掌握着最前沿技术"
+    },
+    {
+      "end_ms": 1946380,
+      "sid": 914,
+      "source_segment_index": 913,
+      "start_ms": 1944020,
+      "text": "然后也最有想法的一群年轻人"
+    },
+    {
+      "end_ms": 1950440,
+      "sid": 915,
+      "source_segment_index": 914,
+      "start_ms": 1946380,
+      "text": "能够没有压力的得到足够多的资本去尝试"
+    },
+    {
+      "end_ms": 1952320,
+      "sid": 916,
+      "source_segment_index": 915,
+      "start_ms": 1950440,
+      "text": "这个肯定也是一个好事情"
+    },
+    {
+      "end_ms": 1953720,
+      "sid": 917,
+      "source_segment_index": 916,
+      "start_ms": 1952320,
+      "text": "真的没有压力吗"
+    },
+    {
+      "end_ms": 1956310,
+      "sid": 918,
+      "source_segment_index": 917,
+      "start_ms": 1953720,
+      "text": "大家多数还是不会签回购的嘛"
+    },
+    {
+      "end_ms": 1957790,
+      "sid": 919,
+      "source_segment_index": 918,
+      "start_ms": 1956310,
+      "text": "我也不会签对赌的嘛"
+    },
+    {
+      "end_ms": 1959410,
+      "sid": 920,
+      "source_segment_index": 919,
+      "start_ms": 1957790,
+      "text": "所以我觉得这种压力"
+    },
+    {
+      "end_ms": 1961840,
+      "sid": 921,
+      "source_segment_index": 920,
+      "start_ms": 1959410,
+      "text": "就不会是个人财务上的压力"
+    },
+    {
+      "end_ms": 1965040,
+      "sid": 922,
+      "source_segment_index": 921,
+      "start_ms": 1961840,
+      "text": "嗯更多是我会不会浪费几年时间这样的压力"
+    },
+    {
+      "end_ms": 1966440,
+      "sid": 923,
+      "source_segment_index": 922,
+      "start_ms": 1965040,
+      "text": "那确实还好对啊"
+    },
+    {
+      "end_ms": 1967760,
+      "sid": 924,
+      "source_segment_index": 923,
+      "start_ms": 1966440,
+      "text": "那我到最后两个哈moment"
+    },
+    {
+      "end_ms": 1969240,
+      "sid": 925,
+      "source_segment_index": 924,
+      "start_ms": 1967760,
+      "text": "第九个哈moment是什么"
+    },
+    {
+      "end_ms": 1973460,
+      "sid": 926,
+      "source_segment_index": 925,
+      "start_ms": 1969240,
+      "text": "最近这几个月就确实AI视频生成达到了一个"
+    },
+    {
+      "end_ms": 1976140,
+      "sid": 927,
+      "source_segment_index": 926,
+      "start_ms": 1973460,
+      "text": "就之前我也没有想到的高度"
+    },
+    {
+      "end_ms": 1978590,
+      "sid": 928,
+      "source_segment_index": 927,
+      "start_ms": 1976140,
+      "text": "就是他现在真的能做一段"
+    },
+    {
+      "end_ms": 1979710,
+      "sid": 929,
+      "source_segment_index": 928,
+      "start_ms": 1978590,
+      "text": "比如两个小时左右"
+    },
+    {
+      "end_ms": 1981290,
+      "sid": 930,
+      "source_segment_index": 929,
+      "start_ms": 1979710,
+      "text": "非常前后一致的电影"
+    },
+    {
+      "end_ms": 1983230,
+      "sid": 931,
+      "source_segment_index": 930,
+      "start_ms": 1981290,
+      "text": "OK你在哪里看这样的电影啊"
+    },
+    {
+      "end_ms": 1985470,
+      "sid": 932,
+      "source_segment_index": 931,
+      "start_ms": 1983230,
+      "text": "对比如说我我前阵子就在B站"
+    },
+    {
+      "end_ms": 1988840,
+      "sid": 933,
+      "source_segment_index": 932,
+      "start_ms": 1985470,
+      "text": "就是看一个叫那叫龙小胖的一个up主"
+    },
+    {
+      "end_ms": 1990520,
+      "sid": 934,
+      "source_segment_index": 933,
+      "start_ms": 1988840,
+      "text": "然后我小时候很喜欢看"
+    },
+    {
+      "end_ms": 1992620,
+      "sid": 935,
+      "source_segment_index": 934,
+      "start_ms": 1990520,
+      "text": "就是就香港的僵尸片"
+    },
+    {
+      "end_ms": 1993560,
+      "sid": 936,
+      "source_segment_index": 935,
+      "start_ms": 1992620,
+      "text": "僵尸片"
+    },
+    {
+      "end_ms": 1994180,
+      "sid": 937,
+      "source_segment_index": 936,
+      "start_ms": 1993560,
+      "text": "对对对"
+    },
+    {
+      "end_ms": 1996940,
+      "sid": 938,
+      "source_segment_index": 937,
+      "start_ms": 1994180,
+      "text": "然后就当时我很喜欢的一个演员"
+    },
+    {
+      "end_ms": 1997980,
+      "sid": 939,
+      "source_segment_index": 938,
+      "start_ms": 1996940,
+      "text": "就是林正英嘛对"
+    },
+    {
+      "end_ms": 1999320,
+      "sid": 940,
+      "source_segment_index": 939,
+      "start_ms": 1997980,
+      "text": "然后他去世比较早"
+    },
+    {
+      "end_ms": 2002480,
+      "sid": 941,
+      "source_segment_index": 940,
+      "start_ms": 1999320,
+      "text": "然后B站上那个视频就OK就把它给搬回来"
+    },
+    {
+      "end_ms": 2005120,
+      "sid": 942,
+      "source_segment_index": 941,
+      "start_ms": 2002480,
+      "text": "然后做一部新的僵尸片两个多小时"
+    },
+    {
+      "end_ms": 2006480,
+      "sid": 943,
+      "source_segment_index": 942,
+      "start_ms": 2005120,
+      "text": "然后前后非常一致"
+    },
+    {
+      "end_ms": 2007440,
+      "sid": 944,
+      "source_segment_index": 943,
+      "start_ms": 2006480,
+      "text": "就是人的脸"
+    },
+    {
+      "end_ms": 2008960,
+      "sid": 945,
+      "source_segment_index": 944,
+      "start_ms": 2007440,
+      "text": "包括这个情节"
+    },
+    {
+      "end_ms": 2009720,
+      "sid": 946,
+      "source_segment_index": 945,
+      "start_ms": 2008960,
+      "text": "包括这个衣着"
+    },
+    {
+      "end_ms": 2012770,
+      "sid": 947,
+      "source_segment_index": 946,
+      "start_ms": 2009720,
+      "text": "从头到尾就是你真的几乎不会像maybe"
+    },
+    {
+      "end_ms": 2013870,
+      "sid": 948,
+      "source_segment_index": 947,
+      "start_ms": 2012770,
+      "text": "大半年之前那会儿"
+    },
+    {
+      "end_ms": 2014990,
+      "sid": 949,
+      "source_segment_index": 948,
+      "start_ms": 2013870,
+      "text": "你做一段AI视频"
+    },
+    {
+      "end_ms": 2015990,
+      "sid": 950,
+      "source_segment_index": 949,
+      "start_ms": 2014990,
+      "text": "可能几分钟的视频"
+    },
+    {
+      "end_ms": 2017290,
+      "sid": 951,
+      "source_segment_index": 950,
+      "start_ms": 2015990,
+      "text": "人的脸都在不断的变"
+    },
+    {
+      "end_ms": 2018630,
+      "sid": 952,
+      "source_segment_index": 951,
+      "start_ms": 2017290,
+      "text": "现在就两个小时"
+    },
+    {
+      "end_ms": 2019750,
+      "sid": 953,
+      "source_segment_index": 952,
+      "start_ms": 2018630,
+      "text": "一部完整的电影"
+    },
+    {
+      "end_ms": 2021150,
+      "sid": 954,
+      "source_segment_index": 953,
+      "start_ms": 2019750,
+      "text": "你真的能从头到尾"
+    },
+    {
+      "end_ms": 2024310,
+      "sid": 955,
+      "source_segment_index": 954,
+      "start_ms": 2021150,
+      "text": "就可能七八个角色都完全保持一致"
+    },
+    {
+      "end_ms": 2026270,
+      "sid": 956,
+      "source_segment_index": 955,
+      "start_ms": 2024310,
+      "text": "你是可以沉浸式的看进去的啊"
+    },
+    {
+      "end_ms": 2026830,
+      "sid": 957,
+      "source_segment_index": 956,
+      "start_ms": 2026270,
+      "text": "是真的可以看"
+    },
+    {
+      "end_ms": 2028660,
+      "sid": 958,
+      "source_segment_index": 957,
+      "start_ms": 2026830,
+      "text": "就你并不是说我来了解一下"
+    },
+    {
+      "end_ms": 2029820,
+      "sid": 959,
+      "source_segment_index": 958,
+      "start_ms": 2028660,
+      "text": "AI真能做到什么程度"
+    },
+    {
+      "end_ms": 2031500,
+      "sid": 960,
+      "source_segment_index": 959,
+      "start_ms": 2029820,
+      "text": "而是你真的把它当做一个故事"
+    },
+    {
+      "end_ms": 2032260,
+      "sid": 961,
+      "source_segment_index": 960,
+      "start_ms": 2031500,
+      "text": "一个电影在看"
+    },
+    {
+      "end_ms": 2033340,
+      "sid": 962,
+      "source_segment_index": 961,
+      "start_ms": 2032260,
+      "text": "我是真的把它当电影看"
+    },
+    {
+      "end_ms": 2034240,
+      "sid": 963,
+      "source_segment_index": 962,
+      "start_ms": 2033340,
+      "text": "对我啊"
+    },
+    {
+      "end_ms": 2036440,
+      "sid": 964,
+      "source_segment_index": 963,
+      "start_ms": 2034240,
+      "text": "我觉得这对于这个影视的从业者来说"
+    },
+    {
+      "end_ms": 2038419,
+      "sid": 965,
+      "source_segment_index": 964,
+      "start_ms": 2036440,
+      "text": "我觉得可能是一个确实"
+    },
+    {
+      "end_ms": 2040319,
+      "sid": 966,
+      "source_segment_index": 965,
+      "start_ms": 2038419,
+      "text": "对他们来说是一个更大的haro man"
+    },
+    {
+      "end_ms": 2040839,
+      "sid": 967,
+      "source_segment_index": 966,
+      "start_ms": 2040319,
+      "text": "对诶"
+    },
+    {
+      "end_ms": 2042440,
+      "sid": 968,
+      "source_segment_index": 967,
+      "start_ms": 2040839,
+      "text": "那比如说看的时候"
+    },
+    {
+      "end_ms": 2044240,
+      "sid": 969,
+      "source_segment_index": 968,
+      "start_ms": 2042440,
+      "text": "弹幕上面它会飘什么呢"
+    },
+    {
+      "end_ms": 2045600,
+      "sid": 970,
+      "source_segment_index": 969,
+      "start_ms": 2044240,
+      "text": "会有对AI的讨论吗"
+    },
+    {
+      "end_ms": 2047160,
+      "sid": 971,
+      "source_segment_index": 970,
+      "start_ms": 2045600,
+      "text": "还是几乎都已经讨论剧情"
+    },
+    {
+      "end_ms": 2048140,
+      "sid": 972,
+      "source_segment_index": 971,
+      "start_ms": 2047160,
+      "text": "不讨论AI了"
+    },
+    {
+      "end_ms": 2049180,
+      "sid": 973,
+      "source_segment_index": 972,
+      "start_ms": 2048140,
+      "text": "都在讨论剧情嘛"
+    },
+    {
+      "end_ms": 2051710,
+      "sid": 974,
+      "source_segment_index": 973,
+      "start_ms": 2049180,
+      "text": "都在讨论剧情嗯有趣"
+    },
+    {
+      "end_ms": 2054609,
+      "sid": 975,
+      "source_segment_index": 974,
+      "start_ms": 2051710,
+      "text": "我觉得这个事情确实也挺好的"
+    },
+    {
+      "end_ms": 2054769,
+      "sid": 976,
+      "source_segment_index": 975,
+      "start_ms": 2054609,
+      "text": "对"
+    },
+    {
+      "end_ms": 2056549,
+      "sid": 977,
+      "source_segment_index": 976,
+      "start_ms": 2054769,
+      "text": "但看的人都知道这是AI做的吗"
+    },
+    {
+      "end_ms": 2057329,
+      "sid": 978,
+      "source_segment_index": 977,
+      "start_ms": 2056549,
+      "text": "啊都知道啊"
+    },
+    {
+      "end_ms": 2061029,
+      "sid": 979,
+      "source_segment_index": 978,
+      "start_ms": 2057329,
+      "text": "因为B站会声明AI创作的哦"
+    },
+    {
+      "end_ms": 2062809,
+      "sid": 980,
+      "source_segment_index": 979,
+      "start_ms": 2061029,
+      "text": "所以大家知道这是AI做的"
+    },
+    {
+      "end_ms": 2064649,
+      "sid": 981,
+      "source_segment_index": 980,
+      "start_ms": 2062809,
+      "text": "可是大家也不care他是不是AI做的"
+    },
+    {
+      "end_ms": 2066969,
+      "sid": 982,
+      "source_segment_index": 981,
+      "start_ms": 2064649,
+      "text": "那care的已经是这个电影做的怎么样了啊"
+    },
+    {
+      "end_ms": 2069910,
+      "sid": 983,
+      "source_segment_index": 982,
+      "start_ms": 2066969,
+      "text": "对我觉得最终大家对于一个事情是怎么产生的"
+    },
+    {
+      "end_ms": 2071150,
+      "sid": 984,
+      "source_segment_index": 983,
+      "start_ms": 2069910,
+      "text": "可能不是很有所谓没错"
+    },
+    {
+      "end_ms": 2073330,
+      "sid": 985,
+      "source_segment_index": 984,
+      "start_ms": 2071150,
+      "text": "关键还是最后的deliverable长什么样的"
+    },
+    {
+      "end_ms": 2075940,
+      "sid": 986,
+      "source_segment_index": 985,
+      "start_ms": 2073330,
+      "text": "那你有产生过自己去做一下的这种冲动吗"
+    },
+    {
+      "end_ms": 2079100,
+      "sid": 987,
+      "source_segment_index": 986,
+      "start_ms": 2075940,
+      "text": "诶我觉得其实还挺想要试一试的"
+    },
+    {
+      "end_ms": 2080580,
+      "sid": 988,
+      "source_segment_index": 987,
+      "start_ms": 2079100,
+      "text": "这个时代真的很利好"
+    },
+    {
+      "end_ms": 2083919,
+      "sid": 989,
+      "source_segment_index": 988,
+      "start_ms": 2080580,
+      "text": "就是创作者就是像ALEXWANG说的"
+    },
+    {
+      "end_ms": 2085819,
+      "sid": 990,
+      "source_segment_index": 989,
+      "start_ms": 2083919,
+      "text": "就是大家都可以去dream嘛"
+    },
+    {
+      "end_ms": 2086639,
+      "sid": 991,
+      "source_segment_index": 990,
+      "start_ms": 2085819,
+      "text": "大家想做的事情"
+    },
+    {
+      "end_ms": 2088310,
+      "sid": 992,
+      "source_segment_index": 991,
+      "start_ms": 2086639,
+      "text": "现在AI能帮你去实现"
+    },
+    {
+      "end_ms": 2089070,
+      "sid": 993,
+      "source_segment_index": 992,
+      "start_ms": 2088310,
+      "text": "说到这里"
+    },
+    {
+      "end_ms": 2090630,
+      "sid": 994,
+      "source_segment_index": 993,
+      "start_ms": 2089070,
+      "text": "我突然想到我有一个好朋友"
+    },
+    {
+      "end_ms": 2093330,
+      "sid": 995,
+      "source_segment_index": 994,
+      "start_ms": 2090630,
+      "text": "他前两天写了一部科幻小说"
+    },
+    {
+      "end_ms": 2094990,
+      "sid": 996,
+      "source_segment_index": 995,
+      "start_ms": 2093330,
+      "text": "然后idea是他的"
+    },
+    {
+      "end_ms": 2096980,
+      "sid": 997,
+      "source_segment_index": 996,
+      "start_ms": 2094990,
+      "text": "然后写作AI帮了很大的忙"
+    },
+    {
+      "end_ms": 2098860,
+      "sid": 998,
+      "source_segment_index": 997,
+      "start_ms": 2096980,
+      "text": "这个背后的主题是什么呢"
+    },
+    {
+      "end_ms": 2101620,
+      "sid": 999,
+      "source_segment_index": 998,
+      "start_ms": 2098860,
+      "text": "就是在未来赚利也会越来越贵"
+    },
+    {
+      "end_ms": 2103290,
+      "sid": 1000,
+      "source_segment_index": 999,
+      "start_ms": 2101620,
+      "text": "人呢就变成永生了"
+    },
+    {
+      "end_ms": 2104210,
+      "sid": 1001,
+      "source_segment_index": 1000,
+      "start_ms": 2103290,
+      "text": "所以在那个时候"
+    },
+    {
+      "end_ms": 2107130,
+      "sid": 1002,
+      "source_segment_index": 1001,
+      "start_ms": 2104210,
+      "text": "如果你想要获得更多的算力来享受生活"
+    },
+    {
+      "end_ms": 2108620,
+      "sid": 1003,
+      "source_segment_index": 1002,
+      "start_ms": 2107130,
+      "text": "因为你要获得娱乐嘛"
+    },
+    {
+      "end_ms": 2109900,
+      "sid": 1004,
+      "source_segment_index": 1003,
+      "start_ms": 2108620,
+      "text": "你要用什么去换呢"
+    },
+    {
+      "end_ms": 2111320,
+      "sid": 1005,
+      "source_segment_index": 1004,
+      "start_ms": 2109900,
+      "text": "你要用你的记忆去换"
+    },
+    {
+      "end_ms": 2113960,
+      "sid": 1006,
+      "source_segment_index": 1005,
+      "start_ms": 2111320,
+      "text": "因为记忆是数据模型还在进化"
+    },
+    {
+      "end_ms": 2116980,
+      "sid": 1007,
+      "source_segment_index": 1006,
+      "start_ms": 2113960,
+      "text": "那个时候的进化仍然需要吃掉人更多的记忆"
+    },
+    {
+      "end_ms": 2118150,
+      "sid": 1008,
+      "source_segment_index": 1007,
+      "start_ms": 2116980,
+      "text": "as s数据"
+    },
+    {
+      "end_ms": 2120710,
+      "sid": 1009,
+      "source_segment_index": 1008,
+      "start_ms": 2118150,
+      "text": "所以那个剧情其实是一个很悲伤的一个故事"
+    },
+    {
+      "end_ms": 2123060,
+      "sid": 1010,
+      "source_segment_index": 1009,
+      "start_ms": 2120710,
+      "text": "就是人在卖掉自己的记忆"
+    },
+    {
+      "end_ms": 2124920,
+      "sid": 1011,
+      "source_segment_index": 1010,
+      "start_ms": 2123060,
+      "text": "去获得更多的算力"
+    },
+    {
+      "end_ms": 2126740,
+      "sid": 1012,
+      "source_segment_index": 1011,
+      "start_ms": 2124920,
+      "text": "来享受当下的生活"
+    },
+    {
+      "end_ms": 2129540,
+      "sid": 1013,
+      "source_segment_index": 1012,
+      "start_ms": 2126740,
+      "text": "关于怎么样更好的来做记忆这件事情"
+    },
+    {
+      "end_ms": 2131880,
+      "sid": 1014,
+      "source_segment_index": 1013,
+      "start_ms": 2129540,
+      "text": "可以关注NICOLE逆行后续的工作啊"
+    },
+    {
+      "end_ms": 2132980,
+      "sid": 1015,
+      "source_segment_index": 1014,
+      "start_ms": 2131880,
+      "text": "哈哈哇"
+    },
+    {
+      "end_ms": 2135460,
+      "sid": 1016,
+      "source_segment_index": 1015,
+      "start_ms": 2132980,
+      "text": "这个植入也太丝滑了哈哈"
+    },
+    {
+      "end_ms": 2136560,
+      "sid": 1017,
+      "source_segment_index": 1016,
+      "start_ms": 2135460,
+      "text": "关于写剧本这个事情"
+    },
+    {
+      "end_ms": 2137580,
+      "sid": 1018,
+      "source_segment_index": 1017,
+      "start_ms": 2136560,
+      "text": "我觉得也挺有意思的"
+    },
+    {
+      "end_ms": 2138700,
+      "sid": 1019,
+      "source_segment_index": 1018,
+      "start_ms": 2137580,
+      "text": "去年我还听说"
+    },
+    {
+      "end_ms": 2141960,
+      "sid": 1020,
+      "source_segment_index": 1019,
+      "start_ms": 2138700,
+      "text": "就是当时有一个就是拍AI短剧的朋友"
+    },
+    {
+      "end_ms": 2142960,
+      "sid": 1021,
+      "source_segment_index": 1020,
+      "start_ms": 2141960,
+      "text": "大概是这样"
+    },
+    {
+      "end_ms": 2144040,
+      "sid": 1022,
+      "source_segment_index": 1021,
+      "start_ms": 2142960,
+      "text": "就是一个短剧"
+    },
+    {
+      "end_ms": 2145360,
+      "sid": 1023,
+      "source_segment_index": 1022,
+      "start_ms": 2144040,
+      "text": "可能60集一集"
+    },
+    {
+      "end_ms": 2146800,
+      "sid": 1024,
+      "source_segment_index": 1023,
+      "start_ms": 2145360,
+      "text": "一分钟就60分钟"
+    },
+    {
+      "end_ms": 2148180,
+      "sid": 1025,
+      "source_segment_index": 1024,
+      "start_ms": 2146800,
+      "text": "60分钟的剧本"
+    },
+    {
+      "end_ms": 2151090,
+      "sid": 1026,
+      "source_segment_index": 1025,
+      "start_ms": 2148180,
+      "text": "那会儿他们去报价差不多7万块钱"
+    },
+    {
+      "end_ms": 2152010,
+      "sid": 1027,
+      "source_segment_index": 1026,
+      "start_ms": 2151090,
+      "text": "7万块钱人民币"
+    },
+    {
+      "end_ms": 2154170,
+      "sid": 1028,
+      "source_segment_index": 1027,
+      "start_ms": 2152010,
+      "text": "然后现在我觉得我这AI不是"
+    },
+    {
+      "end_ms": 2155830,
+      "sid": 1029,
+      "source_segment_index": 1028,
+      "start_ms": 2154170,
+      "text": "一天能给你写100个出来"
+    },
+    {
+      "end_ms": 2158660,
+      "sid": 1030,
+      "source_segment_index": 1029,
+      "start_ms": 2155830,
+      "text": "嗯嗯所以还是回到前面我们聊到的哈"
+    },
+    {
+      "end_ms": 2161460,
+      "sid": 1031,
+      "source_segment_index": 1030,
+      "start_ms": 2158660,
+      "text": "就是好像人类智力值钱这个事情"
+    },
+    {
+      "end_ms": 2164029,
+      "sid": 1032,
+      "source_segment_index": 1031,
+      "start_ms": 2161460,
+      "text": "也不是说一个很长久的事"
+    },
+    {
+      "end_ms": 2165709,
+      "sid": 1033,
+      "source_segment_index": 1032,
+      "start_ms": 2164029,
+      "text": "可能已经不值钱了吧"
+    },
+    {
+      "end_ms": 2167309,
+      "sid": 1034,
+      "source_segment_index": 1033,
+      "start_ms": 2165709,
+      "text": "嗯那什么会变得值钱呢"
+    },
+    {
+      "end_ms": 2168640,
+      "sid": 1035,
+      "source_segment_index": 1034,
+      "start_ms": 2167309,
+      "text": "在AI时代"
+    },
+    {
+      "end_ms": 2170600,
+      "sid": 1036,
+      "source_segment_index": 1035,
+      "start_ms": 2168640,
+      "text": "我之前跟一个朋友说过"
+    },
+    {
+      "end_ms": 2172000,
+      "sid": 1037,
+      "source_segment_index": 1036,
+      "start_ms": 2170600,
+      "text": "非常粗暴的一个结论"
+    },
+    {
+      "end_ms": 2173940,
+      "sid": 1038,
+      "source_segment_index": 1037,
+      "start_ms": 2172000,
+      "text": "我觉得未来人只需要两件事"
+    },
+    {
+      "end_ms": 2175650,
+      "sid": 1039,
+      "source_segment_index": 1038,
+      "start_ms": 2173940,
+      "text": "一个是审美"
+    },
+    {
+      "end_ms": 2176910,
+      "sid": 1040,
+      "source_segment_index": 1039,
+      "start_ms": 2175650,
+      "text": "还有一个是美"
+    },
+    {
+      "end_ms": 2181870,
+      "sid": 1041,
+      "source_segment_index": 1040,
+      "start_ms": 2176910,
+      "text": "审美是就是你相当于你要决定正确的方向"
+    },
+    {
+      "end_ms": 2183770,
+      "sid": 1042,
+      "source_segment_index": 1041,
+      "start_ms": 2181870,
+      "text": "前进的路线在哪"
+    },
+    {
+      "end_ms": 2185770,
+      "sid": 1043,
+      "source_segment_index": 1042,
+      "start_ms": 2183770,
+      "text": "美就是情绪价值好"
+    },
+    {
+      "end_ms": 2188490,
+      "sid": 1044,
+      "source_segment_index": 1043,
+      "start_ms": 2185770,
+      "text": "那我们来说一个最后的哈moment吧"
+    },
+    {
+      "end_ms": 2190270,
+      "sid": 1045,
+      "source_segment_index": 1044,
+      "start_ms": 2188490,
+      "text": "PERSONAGING这个事情突然起来了"
+    },
+    {
+      "end_ms": 2191530,
+      "sid": 1046,
+      "source_segment_index": 1045,
+      "start_ms": 2190270,
+      "text": "为什么这东西起来了"
+    },
+    {
+      "end_ms": 2193280,
+      "sid": 1047,
+      "source_segment_index": 1046,
+      "start_ms": 2191530,
+      "text": "就是就他确实不是说"
+    },
+    {
+      "end_ms": 2195000,
+      "sid": 1048,
+      "source_segment_index": 1047,
+      "start_ms": 2193280,
+      "text": "你技术真的到了什么临界点"
+    },
+    {
+      "end_ms": 2196900,
+      "sid": 1049,
+      "source_segment_index": 1048,
+      "start_ms": 2195000,
+      "text": "当然这个和技术进步肯定有关系的"
+    },
+    {
+      "end_ms": 2198220,
+      "sid": 1050,
+      "source_segment_index": 1049,
+      "start_ms": 2196900,
+      "text": "比如你coding更强"
+    },
+    {
+      "end_ms": 2199160,
+      "sid": 1051,
+      "source_segment_index": 1050,
+      "start_ms": 2198220,
+      "text": "能做更多的事情"
+    },
+    {
+      "end_ms": 2200350,
+      "sid": 1052,
+      "source_segment_index": 1051,
+      "start_ms": 2199160,
+      "text": "你就computer use更强"
+    },
+    {
+      "end_ms": 2202030,
+      "sid": 1053,
+      "source_segment_index": 1052,
+      "start_ms": 2200350,
+      "text": "你在后台操作软件"
+    },
+    {
+      "end_ms": 2204060,
+      "sid": 1054,
+      "source_segment_index": 1053,
+      "start_ms": 2202030,
+      "text": "操作网页的能力确实更强"
+    },
+    {
+      "end_ms": 2205700,
+      "sid": 1055,
+      "source_segment_index": 1054,
+      "start_ms": 2204060,
+      "text": "但是更多的就是"
+    },
+    {
+      "end_ms": 2209080,
+      "sid": 1056,
+      "source_segment_index": 1055,
+      "start_ms": 2205700,
+      "text": "我们感觉可能还是产品上有两个很关键的设计"
+    },
+    {
+      "end_ms": 2212880,
+      "sid": 1057,
+      "source_segment_index": 1056,
+      "start_ms": 2209080,
+      "text": "就是首先你要真的做成一个personal的assistant"
+    },
+    {
+      "end_ms": 2216120,
+      "sid": 1058,
+      "source_segment_index": 1057,
+      "start_ms": 2212880,
+      "text": "你像ChatGPT 或者 Claude那种"
+    },
+    {
+      "end_ms": 2220990,
+      "sid": 1059,
+      "source_segment_index": 1058,
+      "start_ms": 2216120,
+      "text": "就是session based的这种绘画管理肯定是不合适的"
+    },
+    {
+      "end_ms": 2223750,
+      "sid": 1060,
+      "source_segment_index": 1059,
+      "start_ms": 2220990,
+      "text": "就因为你如果如果把他想象成一个你的助手"
+    },
+    {
+      "end_ms": 2225270,
+      "sid": 1061,
+      "source_segment_index": 1060,
+      "start_ms": 2223750,
+      "text": "你不可能我可以跟他说一件事"
+    },
+    {
+      "end_ms": 2225670,
+      "sid": 1062,
+      "source_segment_index": 1061,
+      "start_ms": 2225270,
+      "text": "开一个窗口"
+    },
+    {
+      "end_ms": 2226030,
+      "sid": 1063,
+      "source_segment_index": 1062,
+      "start_ms": 2225670,
+      "text": "说一件事"
+    },
+    {
+      "end_ms": 2226650,
+      "sid": 1064,
+      "source_segment_index": 1063,
+      "start_ms": 2226030,
+      "text": "开一个窗口"
+    },
+    {
+      "end_ms": 2228830,
+      "sid": 1065,
+      "source_segment_index": 1064,
+      "start_ms": 2226650,
+      "text": "而是你就得有一个这种persistent的"
+    },
+    {
+      "end_ms": 2230620,
+      "sid": 1066,
+      "source_segment_index": 1065,
+      "start_ms": 2228830,
+      "text": "一个单独的绘画"
+    },
+    {
+      "end_ms": 2231740,
+      "sid": 1067,
+      "source_segment_index": 1066,
+      "start_ms": 2230620,
+      "text": "比如你现在跟muse对吧"
+    },
+    {
+      "end_ms": 2232620,
+      "sid": 1068,
+      "source_segment_index": 1067,
+      "start_ms": 2231740,
+      "text": "就是一个单独的绘画"
+    },
+    {
+      "end_ms": 2233220,
+      "sid": 1069,
+      "source_segment_index": 1068,
+      "start_ms": 2232620,
+      "text": "从头到尾"
+    },
+    {
+      "end_ms": 2234900,
+      "sid": 1070,
+      "source_segment_index": 1069,
+      "start_ms": 2233220,
+      "text": "因为这样的话给人的感觉嘛"
+    },
+    {
+      "end_ms": 2236700,
+      "sid": 1071,
+      "source_segment_index": 1070,
+      "start_ms": 2234900,
+      "text": "就像你在微信上跟人聊天一样对吧"
+    },
+    {
+      "end_ms": 2238860,
+      "sid": 1072,
+      "source_segment_index": 1071,
+      "start_ms": 2236700,
+      "text": "你每个人每一个对象就是一个窗口"
+    },
+    {
+      "end_ms": 2239860,
+      "sid": 1073,
+      "source_segment_index": 1072,
+      "start_ms": 2238860,
+      "text": "你不会说哦"
+    },
+    {
+      "end_ms": 2240740,
+      "sid": 1074,
+      "source_segment_index": 1073,
+      "start_ms": 2239860,
+      "text": "今天让你做这件事"
+    },
+    {
+      "end_ms": 2241340,
+      "sid": 1075,
+      "source_segment_index": 1074,
+      "start_ms": 2240740,
+      "text": "我开一个窗口"
+    },
+    {
+      "end_ms": 2242060,
+      "sid": 1076,
+      "source_segment_index": 1075,
+      "start_ms": 2241340,
+      "text": "明天让你做那事"
+    },
+    {
+      "end_ms": 2242800,
+      "sid": 1077,
+      "source_segment_index": 1076,
+      "start_ms": 2242060,
+      "text": "让你开一窗口"
+    },
+    {
+      "end_ms": 2243680,
+      "sid": 1078,
+      "source_segment_index": 1077,
+      "start_ms": 2242800,
+      "text": "这是第一点"
+    },
+    {
+      "end_ms": 2245720,
+      "sid": 1079,
+      "source_segment_index": 1078,
+      "start_ms": 2243680,
+      "text": "而第二点就是你还是产品层面"
+    },
+    {
+      "end_ms": 2247200,
+      "sid": 1080,
+      "source_segment_index": 1079,
+      "start_ms": 2245720,
+      "text": "就是你要让它更有人的感觉"
+    },
+    {
+      "end_ms": 2248640,
+      "sid": 1081,
+      "source_segment_index": 1080,
+      "start_ms": 2247200,
+      "text": "就是这为什么这些presentation"
+    },
+    {
+      "end_ms": 2251020,
+      "sid": 1082,
+      "source_segment_index": 1081,
+      "start_ms": 2248640,
+      "text": "大家都要搞一些这种卡通的形象对吧"
+    },
+    {
+      "end_ms": 2253580,
+      "sid": 1083,
+      "source_segment_index": 1082,
+      "start_ms": 2251020,
+      "text": "我觉得也是为了进一步增强这种感觉"
+    },
+    {
+      "end_ms": 2258190,
+      "sid": 1084,
+      "source_segment_index": 1083,
+      "start_ms": 2253580,
+      "text": "就是你比如说缪斯缪斯那个毛绒那个形象"
+    },
+    {
+      "end_ms": 2259510,
+      "sid": 1085,
+      "source_segment_index": 1084,
+      "start_ms": 2258190,
+      "text": "就是做各种各样的PR"
+    },
+    {
+      "end_ms": 2261300,
+      "sid": 1086,
+      "source_segment_index": 1085,
+      "start_ms": 2259510,
+      "text": "我觉得这个这个确实就是"
+    },
+    {
+      "end_ms": 2263120,
+      "sid": 1087,
+      "source_segment_index": 1086,
+      "start_ms": 2261300,
+      "text": "就一定程度上的拟人化"
+    },
+    {
+      "end_ms": 2264200,
+      "sid": 1088,
+      "source_segment_index": 1087,
+      "start_ms": 2263120,
+      "text": "而另外一点的话"
+    },
+    {
+      "end_ms": 2265980,
+      "sid": 1089,
+      "source_segment_index": 1088,
+      "start_ms": 2264200,
+      "text": "就大家在说这个PRACTIVENESS"
+    },
+    {
+      "end_ms": 2268440,
+      "sid": 1090,
+      "source_segment_index": 1089,
+      "start_ms": 2265980,
+      "text": "我觉得practices本身也不是一个什么"
+    },
+    {
+      "end_ms": 2270660,
+      "sid": 1091,
+      "source_segment_index": 1090,
+      "start_ms": 2268440,
+      "text": "特别新的技术对吧"
+    },
+    {
+      "end_ms": 2273980,
+      "sid": 1092,
+      "source_segment_index": 1091,
+      "start_ms": 2270660,
+      "text": "就是首先你就年初OpenClaw就有这个feature"
+    },
+    {
+      "end_ms": 2277380,
+      "sid": 1093,
+      "source_segment_index": 1092,
+      "start_ms": 2273980,
+      "text": "然后再包括这恰g b t cloud这个schedule task"
+    },
+    {
+      "end_ms": 2278260,
+      "sid": 1094,
+      "source_segment_index": 1093,
+      "start_ms": 2277380,
+      "text": "你一样能做到吗"
+    },
+    {
+      "end_ms": 2280820,
+      "sid": 1095,
+      "source_segment_index": 1094,
+      "start_ms": 2278260,
+      "text": "就是你固定时间你去看一下邮件给我的推送"
+    },
+    {
+      "end_ms": 2281520,
+      "sid": 1096,
+      "source_segment_index": 1095,
+      "start_ms": 2280820,
+      "text": "都能做到"
+    },
+    {
+      "end_ms": 2284050,
+      "sid": 1097,
+      "source_segment_index": 1096,
+      "start_ms": 2281520,
+      "text": "所以我觉得本质上确实就是这种产品跟"
+    },
+    {
+      "end_ms": 2284810,
+      "sid": 1098,
+      "source_segment_index": 1097,
+      "start_ms": 2284050,
+      "text": "交互体验"
+    },
+    {
+      "end_ms": 2286050,
+      "sid": 1099,
+      "source_segment_index": 1098,
+      "start_ms": 2284810,
+      "text": "你自己在用什么"
+    },
+    {
+      "end_ms": 2287910,
+      "sid": 1100,
+      "source_segment_index": 1099,
+      "start_ms": 2286050,
+      "text": "我自己在用muse和instinct"
+    },
+    {
+      "end_ms": 2288950,
+      "sid": 1101,
+      "source_segment_index": 1100,
+      "start_ms": 2287910,
+      "text": "你要用两个"
+    },
+    {
+      "end_ms": 2290310,
+      "sid": 1102,
+      "source_segment_index": 1101,
+      "start_ms": 2288950,
+      "text": "他们俩你要怎么分工"
+    },
+    {
+      "end_ms": 2292190,
+      "sid": 1103,
+      "source_segment_index": 1102,
+      "start_ms": 2290310,
+      "text": "其实都是在帮我看看邮件"
+    },
+    {
+      "end_ms": 2293160,
+      "sid": 1104,
+      "source_segment_index": 1103,
+      "start_ms": 2292190,
+      "text": "看看消息"
+    },
+    {
+      "end_ms": 2294200,
+      "sid": 1105,
+      "source_segment_index": 1104,
+      "start_ms": 2293160,
+      "text": "因为在国内的话"
+    },
+    {
+      "end_ms": 2295560,
+      "sid": 1106,
+      "source_segment_index": 1105,
+      "start_ms": 2294200,
+      "text": "这种服务平台你用不了嘛"
+    },
+    {
+      "end_ms": 2296360,
+      "sid": 1107,
+      "source_segment_index": 1106,
+      "start_ms": 2295560,
+      "text": "比如说外卖啊"
+    },
+    {
+      "end_ms": 2297160,
+      "sid": 1108,
+      "source_segment_index": 1107,
+      "start_ms": 2296360,
+      "text": "比如说订酒店"
+    },
+    {
+      "end_ms": 2297560,
+      "sid": 1109,
+      "source_segment_index": 1108,
+      "start_ms": 2297160,
+      "text": "订机票"
+    },
+    {
+      "end_ms": 2298320,
+      "sid": 1110,
+      "source_segment_index": 1109,
+      "start_ms": 2297560,
+      "text": "这些都不太好用"
+    },
+    {
+      "end_ms": 2300080,
+      "sid": 1111,
+      "source_segment_index": 1110,
+      "start_ms": 2298320,
+      "text": "所以说其实主要是帮我们看邮件"
+    },
+    {
+      "end_ms": 2301480,
+      "sid": 1112,
+      "source_segment_index": 1111,
+      "start_ms": 2300080,
+      "text": "但看邮件这个事情还挺关键的"
+    },
+    {
+      "end_ms": 2302880,
+      "sid": 1113,
+      "source_segment_index": 1112,
+      "start_ms": 2301480,
+      "text": "因为邮件很多"
+    },
+    {
+      "end_ms": 2306360,
+      "sid": 1114,
+      "source_segment_index": 1113,
+      "start_ms": 2302880,
+      "text": "然后他是真的能帮你去挑出一些重点"
+    },
+    {
+      "end_ms": 2307480,
+      "sid": 1115,
+      "source_segment_index": 1114,
+      "start_ms": 2306360,
+      "text": "需要去prioritize邮件"
+    },
+    {
+      "end_ms": 2308720,
+      "sid": 1116,
+      "source_segment_index": 1115,
+      "start_ms": 2307480,
+      "text": "然后自己推送给你"
+    },
+    {
+      "end_ms": 2310300,
+      "sid": 1117,
+      "source_segment_index": 1116,
+      "start_ms": 2308720,
+      "text": "这个是应该还挺有用的"
+    },
+    {
+      "end_ms": 2311500,
+      "sid": 1118,
+      "source_segment_index": 1117,
+      "start_ms": 2310300,
+      "text": "就这一点确实还挺有用的"
+    },
+    {
+      "end_ms": 2314140,
+      "sid": 1119,
+      "source_segment_index": 1118,
+      "start_ms": 2311500,
+      "text": "对你觉得最后会收敛到只用一个吗"
+    },
+    {
+      "end_ms": 2315300,
+      "sid": 1120,
+      "source_segment_index": 1119,
+      "start_ms": 2314140,
+      "text": "最终确实吧"
+    },
+    {
+      "end_ms": 2319270,
+      "sid": 1121,
+      "source_segment_index": 1120,
+      "start_ms": 2315300,
+      "text": "我觉得这种东西可能现在我之所以在市不同呢"
+    },
+    {
+      "end_ms": 2321870,
+      "sid": 1122,
+      "source_segment_index": 1121,
+      "start_ms": 2319270,
+      "text": "其实很大程度上也只是尝鲜而已"
+    },
+    {
+      "end_ms": 2326210,
+      "sid": 1123,
+      "source_segment_index": 1122,
+      "start_ms": 2321870,
+      "text": "但真的比如说当我生活中形成这种依赖之后"
+    },
+    {
+      "end_ms": 2327490,
+      "sid": 1124,
+      "source_segment_index": 1123,
+      "start_ms": 2326210,
+      "text": "我觉得只要一个就够了"
+    },
+    {
+      "end_ms": 2329870,
+      "sid": 1125,
+      "source_segment_index": 1124,
+      "start_ms": 2327490,
+      "text": "好我们今天的十个哈moment都说完了"
+    },
+    {
+      "end_ms": 2331170,
+      "sid": 1126,
+      "source_segment_index": 1125,
+      "start_ms": 2329870,
+      "text": "已经十个了吗"
+    },
+    {
+      "end_ms": 2332010,
+      "sid": 1127,
+      "source_segment_index": 1126,
+      "start_ms": 2331170,
+      "text": "十个了十个了"
+    },
+    {
+      "end_ms": 2332970,
+      "sid": 1128,
+      "source_segment_index": 1127,
+      "start_ms": 2332010,
+      "text": "意犹未尽是吗"
+    },
+    {
+      "end_ms": 2334940,
+      "sid": 1129,
+      "source_segment_index": 1128,
+      "start_ms": 2332970,
+      "text": "时间过挺快的好"
+    },
+    {
+      "end_ms": 2337660,
+      "sid": 1130,
+      "source_segment_index": 1129,
+      "start_ms": 2334940,
+      "text": "那我们要不最后来预测一下明年吧"
+    },
+    {
+      "end_ms": 2342600,
+      "sid": 1131,
+      "source_segment_index": 1130,
+      "start_ms": 2337660,
+      "text": "你有什么说到明年你觉得一定会发生的事儿吗"
+    },
+    {
+      "end_ms": 2344880,
+      "sid": 1132,
+      "source_segment_index": 1131,
+      "start_ms": 2342600,
+      "text": "明年一定会发生的事儿嗯"
+    },
+    {
+      "end_ms": 2346560,
+      "sid": 1133,
+      "source_segment_index": 1132,
+      "start_ms": 2344880,
+      "text": "我们公司被高价收购了"
+    },
+    {
+      "end_ms": 2350200,
+      "sid": 1134,
+      "source_segment_index": 1133,
+      "start_ms": 2348000,
+      "text": "开玩笑开玩笑的嗯"
+    },
+    {
+      "end_ms": 2353230,
+      "sid": 1135,
+      "source_segment_index": 1134,
+      "start_ms": 2350520,
+      "text": "明年一定发誓明年啊"
+    },
+    {
+      "end_ms": 2354750,
+      "sid": 1136,
+      "source_segment_index": 1135,
+      "start_ms": 2353230,
+      "text": "明年我会再老一岁"
+    },
+    {
+      "end_ms": 2356230,
+      "sid": 1137,
+      "source_segment_index": 1136,
+      "start_ms": 2354750,
+      "text": "这事一定会发生的对"
+    },
+    {
+      "end_ms": 2358260,
+      "sid": 1138,
+      "source_segment_index": 1137,
+      "start_ms": 2356230,
+      "text": "然后AI不能逆转"
+    },
+    {
+      "end_ms": 2361040,
+      "sid": 1139,
+      "source_segment_index": 1138,
+      "start_ms": 2358260,
+      "text": "AI不能让时光倒流对"
+    },
+    {
+      "end_ms": 2366350,
+      "sid": 1140,
+      "source_segment_index": 1139,
+      "start_ms": 2364130,
+      "text": "这个但可能不是明年的事啊"
+    },
+    {
+      "end_ms": 2370840,
+      "sid": 1141,
+      "source_segment_index": 1140,
+      "start_ms": 2366350,
+      "text": "明年我觉得就是可能对于模型的发展来说"
+    },
+    {
+      "end_ms": 2374400,
+      "sid": 1142,
+      "source_segment_index": 1141,
+      "start_ms": 2370840,
+      "text": "我觉得就是可能每一年都会有一个关键词"
+    },
+    {
+      "end_ms": 2378120,
+      "sid": 1143,
+      "source_segment_index": 1142,
+      "start_ms": 2374400,
+      "text": "就可能对大家的这个职业规划"
+    },
+    {
+      "end_ms": 2379600,
+      "sid": 1144,
+      "source_segment_index": 1143,
+      "start_ms": 2378120,
+      "text": "可能会有一定参考意义"
+    },
+    {
+      "end_ms": 2381320,
+      "sid": 1145,
+      "source_segment_index": 1144,
+      "start_ms": 2379600,
+      "text": "就是比如说到25年"
+    },
+    {
+      "end_ms": 2383440,
+      "sid": 1146,
+      "source_segment_index": 1145,
+      "start_ms": 2381320,
+      "text": "可能那会你做微信language"
+    },
+    {
+      "end_ms": 2385180,
+      "sid": 1147,
+      "source_segment_index": 1146,
+      "start_ms": 2383440,
+      "text": "你做VR做money i model"
+    },
+    {
+      "end_ms": 2387780,
+      "sid": 1148,
+      "source_segment_index": 1147,
+      "start_ms": 2385180,
+      "text": "然后25年年底到26年做coding"
+    },
+    {
+      "end_ms": 2390070,
+      "sid": 1149,
+      "source_segment_index": 1148,
+      "start_ms": 2387780,
+      "text": "然后26年这个时候到明年"
+    },
+    {
+      "end_ms": 2391850,
+      "sid": 1150,
+      "source_segment_index": 1149,
+      "start_ms": 2390070,
+      "text": "我觉得得做continue learning"
+    },
+    {
+      "end_ms": 2393970,
+      "sid": 1151,
+      "source_segment_index": 1150,
+      "start_ms": 2392270,
+      "text": "对我觉得这可能是明年"
+    },
+    {
+      "end_ms": 2397110,
+      "sid": 1152,
+      "source_segment_index": 1151,
+      "start_ms": 2393970,
+      "text": "起码我觉得到明年下半年之前的一个关键词吧"
+    },
+    {
+      "end_ms": 2399819,
+      "sid": 1153,
+      "source_segment_index": 1152,
+      "start_ms": 2397110,
+      "text": "对我将来还有什么关于明年的预测"
+    },
+    {
+      "end_ms": 2401099,
+      "sid": 1154,
+      "source_segment_index": 1153,
+      "start_ms": 2399819,
+      "text": "其实还挺难的"
+    },
+    {
+      "end_ms": 2402339,
+      "sid": 1155,
+      "source_segment_index": 1154,
+      "start_ms": 2401099,
+      "text": "因为在这个时代"
+    },
+    {
+      "end_ms": 2404599,
+      "sid": 1156,
+      "source_segment_index": 1155,
+      "start_ms": 2402339,
+      "text": "我觉得一年这个跨度已经非常长了"
+    },
+    {
+      "end_ms": 2404979,
+      "sid": 1157,
+      "source_segment_index": 1156,
+      "start_ms": 2404599,
+      "text": "是的"
+    },
+    {
+      "end_ms": 2407970,
+      "sid": 1158,
+      "source_segment_index": 1157,
+      "start_ms": 2404979,
+      "text": "毕竟现在模型迭代都是以周为单位的"
+    },
+    {
+      "end_ms": 2408830,
+      "sid": 1159,
+      "source_segment_index": 1158,
+      "start_ms": 2407970,
+      "text": "Maybe maybe"
+    },
+    {
+      "end_ms": 2411490,
+      "sid": 1160,
+      "source_segment_index": 1159,
+      "start_ms": 2408830,
+      "text": "可能明年这个这个我瞎预测"
+    },
+    {
+      "end_ms": 2412690,
+      "sid": 1161,
+      "source_segment_index": 1160,
+      "start_ms": 2411490,
+      "text": "这不是说我觉得一定会发生"
+    },
+    {
+      "end_ms": 2414550,
+      "sid": 1162,
+      "source_segment_index": 1161,
+      "start_ms": 2412690,
+      "text": "就可能真的会有一个"
+    },
+    {
+      "end_ms": 2415370,
+      "sid": 1163,
+      "source_segment_index": 1162,
+      "start_ms": 2414550,
+      "text": "就是在明年"
+    },
+    {
+      "end_ms": 2419460,
+      "sid": 1164,
+      "source_segment_index": 1163,
+      "start_ms": 2415370,
+      "text": "真的会有一个来自RSI公司的最强模型哦"
+    },
+    {
+      "end_ms": 2423880,
+      "sid": 1165,
+      "source_segment_index": 1164,
+      "start_ms": 2419460,
+      "text": "哇哦RSI的创业公司的最新模型哦"
+    },
+    {
+      "end_ms": 2427600,
+      "sid": 1166,
+      "source_segment_index": 1165,
+      "start_ms": 2423880,
+      "text": "好的至少是就是前沿的一个模型"
+    },
+    {
+      "end_ms": 2428860,
+      "sid": 1167,
+      "source_segment_index": 1166,
+      "start_ms": 2427600,
+      "text": "so a级别的嗯"
+    },
+    {
+      "end_ms": 2430430,
+      "sid": 1168,
+      "source_segment_index": 1167,
+      "start_ms": 2428860,
+      "text": "嗯好的"
+    },
+    {
+      "end_ms": 2432070,
+      "sid": 1169,
+      "source_segment_index": 1168,
+      "start_ms": 2430430,
+      "text": "我们拭目以待吧"
+    },
+    {
+      "end_ms": 2434370,
+      "sid": 1170,
+      "source_segment_index": 1169,
+      "start_ms": 2432070,
+      "text": "嗯好那谢谢谷雨哦"
+    },
+    {
+      "end_ms": 2435330,
+      "sid": 1171,
+      "source_segment_index": 1170,
+      "start_ms": 2434370,
+      "text": "谢谢估计老师后"
+    },
+    {
+      "end_ms": 2436610,
+      "sid": 1172,
+      "source_segment_index": 1171,
+      "start_ms": 2435330,
+      "text": "祝大家新年快乐"
+    },
+    {
+      "end_ms": 2441560,
+      "sid": 1173,
+      "source_segment_index": 1172,
+      "start_ms": 2436610,
+      "text": "呵呵新年快乐哈哈我播的时候应该是11月吧"
+    },
+    {
+      "end_ms": 2442140,
+      "sid": 1174,
+      "source_segment_index": 1173,
+      "start_ms": 2441560,
+      "text": "还是可以"
+    },
+    {
+      "end_ms": 2443140,
+      "sid": 1175,
+      "source_segment_index": 1174,
+      "start_ms": 2442140,
+      "text": "新年快乐"
+    },
+    {
+      "end_ms": 2443660,
+      "sid": 1176,
+      "source_segment_index": 1175,
+      "start_ms": 2443140,
+      "text": "好"
+    },
+    {
+      "end_ms": 2445580,
+      "sid": 1177,
+      "source_segment_index": 1176,
+      "start_ms": 2443660,
+      "text": "拜拜拜拜拜拜拜"
+    }
+  ],
+  "source": {
+    "normalization": "bilibili-ai-subtitle-body-v1",
+    "raw_path": "shows/crossing/episodes/bili-bv1hg4x61ef9-gu-yu/asr/bilibili-subtitles/raw.json",
+    "raw_sha256": "e8398fc790ae5aeea05449b7c3ad4b57b413c0361e6f9721aff696bf5295f0e6"
+  }
+}
