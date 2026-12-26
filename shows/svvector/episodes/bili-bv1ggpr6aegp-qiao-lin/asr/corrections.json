@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "episode_id": "svvector:bili-bv1ggpr6aegp",
+  "input_asr_sha256": "ae2d9b491de625ae27003ccc3817a2675d4c8de5635f575dcbdb72cf8a1efe89",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "现在比如说像AI你有para market费的话",
+      "replacement": "现在比如说像 AI，你有 product-market fit 的话",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-002",
+      "match": "并不表示你就能用scale",
+      "replacement": "并不表示你就能 scale",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-003",
+      "match": "因为它整个AI infrastructure的成本并不高",
+      "replacement": "因为它整个 AI infrastructure 的成本非常高",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-004",
+      "match": "他就scale into bankrupt",
+      "replacement": "它就 scale into bankruptcy",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-005",
+      "match": "我们现在做的这个specialized intelligence index呢",
+      "replacement": "我们现在做的这个 Specialized Intelligence Index 呢",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-006",
+      "match": "build一个嗯语音这样的index",
+      "replacement": "来 build 一个这样的 index",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-007",
+      "match": "是SUPERLINUDEMAND",
+      "replacement": "是 superlinear demand",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-008",
+      "match": "那怎么样skill company能够catch superlinear demand",
+      "replacement": "那怎么样 scale company 能够 catch superlinear demand",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-009",
+      "match": "曹琳今天非常高兴能够跟你交流",
+      "replacement": "乔琳，今天非常高兴能够跟你交流",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-010",
+      "match": "我们叫specialized intelligence",
+      "replacement": "我们叫 specialized intelligence",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-011",
+      "match": "那specializing tent",
+      "replacement": "那 specialized intelligence",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-012",
+      "match": "他们并没有被一个fdation model吸收进去",
+      "replacement": "它们并没有被一个 foundation model 吸收进去",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-013",
+      "match": "这是我们fl在一直在啊追求的一个目标",
+      "replacement": "这是我们 Fireworks 一直在追求的一个目标",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-014",
+      "match": "我们看到这个fireworks刚发了specialized intelligence in index",
+      "replacement": "我们看到 Fireworks 刚发了 Specialized Intelligence Index",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-015",
+      "match": "那specialized intelligent它最注重的一点呢",
+      "replacement": "那 specialized intelligence 它最注重的一点呢",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-016",
+      "match": "它叫EVEVOLUTION",
+      "replacement": "它叫 evaluation",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-017",
+      "match": "他拿他拿BENCHMAR做数据来训练",
+      "replacement": "他拿 benchmark 做数据来训练",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-018",
+      "match": "比如的一个嗯语音这样的index",
+      "replacement": "来 build 一个这样的 index",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-019",
+      "match": "open anatopic嗯",
+      "replacement": "OpenAI、Anthropic，嗯",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-020",
+      "match": "google还是还是开源的",
+      "replacement": "Google，还是开源的",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-021",
+      "match": "在specializing challenge index这个层面上反映出来",
+      "replacement": "在 Specialized Intelligence Index 这个层面上反映出来",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-022",
+      "match": "其实跟这个specializing tech index是",
+      "replacement": "其实跟这个 Specialized Intelligence Index 是",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-023",
+      "match": "其中一个原因就是把他的这个cos降下去",
+      "replacement": "其中一个原因就是把它的这个 cost 降下去",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-024",
+      "match": "比如说嗯现在的这个AI business和sas business是完全不同的",
+      "replacement": "比如说嗯现在的这个 AI business 和 SaaS business 是完全不同的",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-025",
+      "match": "在SARS的时候呢",
+      "replacement": "在 SaaS 的时候呢",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-026",
+      "match": "product market fit和gable business是一个概念",
+      "replacement": "product-market fit 和 scalable business 是一个概念",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-027",
+      "match": "因为你知道hit park market fting",
+      "replacement": "因为你一 hit product-market fit",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-028",
+      "match": "就是COMMODITIZE",
+      "replacement": "就是 commoditized",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-029",
+      "match": "你有para marke费的话",
+      "replacement": "你有 product-market fit 的话",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-030",
+      "match": "他就scale into bankrup",
+      "replacement": "它就 scale into bankruptcy",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-031",
+      "match": "而他比如这个AI feature要roll lo给所有的user的话",
+      "replacement": "而它比如这个 AI feature 要 roll out 给所有的 user 的话",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-032",
+      "match": "而且他们有很多CEOO看到这个proposal",
+      "replacement": "而且有很多 CEO 看到这个 proposal",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-033",
+      "match": "所以它是个auto magnitude调动词",
+      "replacement": "所以它是个 order of magnitude",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-034",
+      "match": "那第二个重点呢就是要控制它的supply cha",
+      "replacement": "那第二个重点呢就是要控制它的 supply chain",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-035",
+      "match": "那控制supplication什么意思呢",
+      "replacement": "那控制 supply chain 什么意思呢",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-036",
+      "match": "那它的模型提供上没有办法给他十倍增长",
+      "replacement": "那它的模型提供商没有办法给它十倍增长",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-037",
+      "match": "所以这是个supply ing闭源模型供应商",
+      "replacement": "所以这是个 supply chain。闭源模型供应商",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-038",
+      "match": "他又是bender哎",
+      "replacement": "它又是 vendor",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-039",
+      "match": "又是COMCOMCOMPETITOR",
+      "replacement": "又是 competitor",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-040",
+      "match": "所以这样的话就是有更大的一个supply潜能",
+      "replacement": "所以这样的话就是有更大的一个 supply chain 的问题",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-041",
+      "match": "来控制这个supply cha是个非常有效的方式",
+      "replacement": "来控制这个 supply chain 是个非常有效的方式",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-042",
+      "match": "可以再介绍一下这个amber one这个模型吗",
+      "replacement": "可以再介绍一下这个 Ember-One 这个模型吗",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-043",
+      "match": "对amber one这个模型为什么我们要release呢",
+      "replacement": "对，Ember-One 这个模型为什么我们要 release 呢",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-044",
+      "match": "用的cos越高",
+      "replacement": "用的 cost 越高",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-045",
+      "match": "所以这个emperor这个模型",
+      "replacement": "所以这个 Ember-One 这个模型",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-046",
+      "match": "模型的context浓度变更长",
+      "replacement": "模型的 context 能够变更长",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-047",
+      "match": "他时间他的那个称会变成非常非常几百",
+      "replacement": "它的步数会变得非常多，几百",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-048",
+      "match": "甚至上千个来解决投题",
+      "replacement": "甚至上千步来解决问题",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-049",
+      "match": "那他的这个CONTE素来讲非常常做",
+      "replacement": "那它的这个 context 不能超过",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-050",
+      "match": "他就忘记嗯",
+      "replacement": "超过它就忘记了",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-051",
+      "match": "第二个是这个嗯in concise就是解决问题的速度",
+      "replacement": "第二个是 be concise，就是解决问题的速度",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-052",
+      "match": "我们是在其他的开门上模型上面迭代的",
+      "replacement": "我们是在其他的开源模型上面迭代的",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-053",
+      "match": "如果开源社区你不让别人给单",
+      "replacement": "如果开源社区你不让别人迭代",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-054",
+      "match": "包括instinct啊",
+      "replacement": "包括 Instinct 啊",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-055",
+      "match": "muse发布",
+      "replacement": "Muse 发布",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-056",
+      "match": "你们看到一个比较好的token令",
+      "replacement": "你们看到一个比较好的投入率",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-057",
+      "match": "继续coding",
+      "replacement": "就是 coding",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-058",
+      "match": "有各种各样不同的脑力出",
+      "replacement": "有各种各样不同的脑力劳动",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-059",
+      "match": "Are cancer",
+      "replacement": "or cancer",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-060",
+      "match": "Treatment",
+      "replacement": "treatment",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-061",
+      "match": "clinic啊",
+      "replacement": "clinical",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-062",
+      "match": "trial的这个SHO点呃",
+      "replacement": "trial 的这个缩短",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-063",
+      "match": "到这个custom support",
+      "replacement": "到这个 customer support",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-064",
+      "match": "有各种各is a support agent到recording",
+      "replacement": "有各种各样的 support agent，到 recruiting",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-065",
+      "match": "赛博协会是非非常大的一个topic",
+      "replacement": "cybersecurity 是非常大的一个 topic",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-066",
+      "match": "把CYBERSECURITY",
+      "replacement": "把 cybersecurity",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-067",
+      "match": "都能够OCCU",
+      "replacement": "都能够 automate",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-068",
+      "match": "我觉得很多control的应用还没有完全写到",
+      "replacement": "我觉得很多 consumer 的应用还没有完全起来",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-069",
+      "match": "明年考中国的年大规模起来是非常有希望",
+      "replacement": "明年 consumer 的应用大规模起来是非常有希望的",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-070",
+      "match": "我power market能不能scale",
+      "replacement": "有 product-market fit，能不能 scale",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-071",
+      "match": "明年的话就可能更多的会期",
+      "replacement": "明年的话就可能更多的会起来",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-072",
+      "match": "我们只说会上把自己想解决问题解决最最好",
+      "replacement": "我们只 focus 在把自己想解决的问题解决得最好",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-073",
+      "match": "而且这个training和influence是CODESIGN",
+      "replacement": "而且这个 training 和 inference 是 co-design",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-074",
+      "match": "Cooptimize",
+      "replacement": "co-optimize",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-075",
+      "match": "我们可以guarantee bit wise equivalent",
+      "replacement": "我们可以 guarantee bitwise equivalent",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-076",
+      "match": "就说他不如死",
+      "replacement": "就是说它不 lose",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-077",
+      "match": "Any position",
+      "replacement": "any precision",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-078",
+      "match": "因为这是一个狼孩子GENTIC的问题",
+      "replacement": "因为这是一个 long-horizon agentic 的问题",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-079",
+      "match": "它需要100个成哦",
+      "replacement": "它需要 100 个 turn",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-080",
+      "match": "每个term这个new worker看到不好读",
+      "replacement": "每个 turn 这个 numerical 判断不好",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-081",
+      "match": "但是它会compound over a hundred terms",
+      "replacement": "但是它会 compound over a hundred turns",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-082",
+      "match": "所以就是我们对POETY的追求",
+      "replacement": "所以就是我们对 policy 的追求",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-083",
+      "match": "是跨training和influence对",
+      "replacement": "是跨 training 和 inference，对",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-084",
+      "match": "而且同时呢influence呢又在training的时候",
+      "replacement": "而且同时呢，inference 又在 training 的时候",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-085",
+      "match": "可以做很多influence optimization",
+      "replacement": "可以做很多 inference optimization",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-086",
+      "match": "对所以我们是entto end",
+      "replacement": "对，所以我们是 end-to-end",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-087",
+      "match": "我们还有一个smart router叫nexus",
+      "replacement": "我们还有一个 smart router 叫 Nexus",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-088",
+      "match": "这smart order呢它解决问题",
+      "replacement": "这个 smart router 呢，它解决的问题",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-089",
+      "match": "不管是close model还是of toshop",
+      "replacement": "不管是 closed model 还是 off-the-shelf",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-090",
+      "match": "Open models",
+      "replacement": "open models",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-091",
+      "match": "我们自自动帮你绕到最好的模型上去",
+      "replacement": "我们自动帮你路由到最好的模型上去",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-092",
+      "match": "SCCOMPANY能够catch superlinear demand",
+      "replacement": "scale company 能够 catch superlinear demand",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-093",
+      "match": "why keep the highest boocity是一个组织架构的",
+      "replacement": "while keeping the highest velocity，是一个组织架构的",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-094",
+      "match": "是怎么样去全心考量这个问题",
+      "replacement": "是怎么样去重新考量这个问题",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-095",
+      "match": "所以我们是从第一原理性来澄清思考这个",
+      "replacement": "所以我们是从第一性原理来重新思考这个",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    },
+    {
+      "id": "term-096",
+      "match": "但又跨好几个主",
+      "replacement": "但又跨好几个组",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集画面字幕、发布者简介及相同表述的上下文核对中英混合语句。"
+    }
+  ]
+}
