@@ -371,8 +371,16 @@ importer 绑定 BVID/aid/cid/page、发布者与公开免费状态，验证严�
 类型、中文轨、非空单调 segment 与前后各最多 30 秒的媒体边缘覆盖，并生成
 `asr/bilibili-subtitles/raw.json`、`refined.json`、run Markdown 和字节一致的根中文稿。
 selected run 使用 engine `bilibili-subtitles`、model `bilibili-ai-subtitle-zh`、
-`acquisition_method: platform-ai-subtitle`；状态保持 `machine`。登录态实际没有受支持
-字幕时才进入音频与 Qwen 路径；出现其他字幕格式时停止，不自行转换。
+`acquisition_method: platform-ai-subtitle`，状态保持 `machine`。
+
+**英语原声的中文译轨**。如果核实 `english_v2` 是平台从英文翻译的中文轨，
+用上面的导入命令加 `--translation-reference` 保存原始响应、分段和独立 Markdown。
+保留源 `sid`，从零开始的编号必须逐项连续。这个选项只写入
+`asr/bilibili-subtitles/`，不套用英语原稿的纠错表，也不写两份根稿。
+将该轨按 `selection_status: candidate`、`options.role: translation-reference`
+登记。平台译轨不能当作英文来源。只有确认没有可用的英文字幕且已获准处理英文
+原声时，才按音频流程生成英文原稿，再依第 8 节以英文分段为准做逐段中译。
+普通中文原声字幕仍走默认导入路径。出现其他不支持的字幕格式时停止，不自行转换。
 
 ### YouTube 发布者字幕
 

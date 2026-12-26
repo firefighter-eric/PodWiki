@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "episode_id": "svvector:bili-bv1vg15z8ezg",
+  "input_asr_sha256": "a6371d4dc4f9a9fa7fd366167dc7fcef3362bb91b9183bc0b55c09fb3a245ba1",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "Lutheran Williams",
+      "replacement": "Luthern Williams",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "按发布者标题、嘉宾介绍、节目开场与结尾核对校名、姓名及称呼。"
+    },
+    {
+      "id": "term-002",
+      "match": "Luther, welcome to Silicon Valley.",
+      "replacement": "Luthern, welcome to Silicon Valley",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "按发布者标题、嘉宾介绍、节目开场与结尾核对校名、姓名及称呼。"
+    },
+    {
+      "id": "term-003",
+      "match": "Vector, it's a real pleasure",
+      "replacement": "Vector. It's a real pleasure",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "按发布者标题、嘉宾介绍、节目开场与结尾核对校名、姓名及称呼。"
+    },
+    {
+      "id": "term-004",
+      "match": "Thank you, Luther.",
+      "replacement": "Thank you, Luthern.",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "按发布者标题、嘉宾介绍、节目开场与结尾核对校名、姓名及称呼。"
+    },
+    {
+      "id": "term-005",
+      "match": "Tessellation was founded",
+      "replacement": "Tessellations was founded",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "按发布者标题、嘉宾介绍、节目开场与结尾核对校名、姓名及称呼。"
+    },
+    {
+      "id": "term-006",
+      "match": "TESOLATIONS",
+      "replacement": "Tessellations",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "按发布者标题、嘉宾介绍、节目开场与结尾核对校名、姓名及称呼。"
+    },
+    {
+      "id": "term-007",
+      "match": "Tassalations",
+      "replacement": "Tessellations",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "按发布者标题、嘉宾介绍、节目开场与结尾核对校名、姓名及称呼。"
+    },
+    {
+      "id": "term-008",
+      "match": "Teslaians",
+      "replacement": "Tessellations",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "按发布者标题、嘉宾介绍、节目开场与结尾核对校名、姓名及称呼。"
+    },
+    {
+      "id": "term-009",
+      "match": "built into tessellations",
+      "replacement": "built into Tessellations",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "按发布者标题、嘉宾介绍、节目开场与结尾核对校名、姓名及称呼。"
+    },
+    {
+      "id": "term-010",
+      "match": "Oh, Theron,",
+      "replacement": "Oh, Luthern,",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "按发布者标题、嘉宾介绍、节目开场与结尾核对校名、姓名及称呼。"
+    },
+    {
+      "id": "term-011",
+      "match": "at TESI,",
+      "replacement": "at Tessie,",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "按发布者标题、嘉宾介绍、节目开场与结尾核对校名、姓名及称呼。"
+    },
+    {
+      "id": "term-012",
+      "match": "行业是他反复",
+      "replacement": "行业是它反复",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "根据中文引语原声及发布者文字说明修正同音词，分开中英文句子。"
+    },
+    {
+      "id": "term-013",
+      "match": "被拖住",
+      "replacement": "被托住",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "根据中文引语原声及发布者文字说明修正同音词，分开中英文句子。"
+    },
+    {
+      "id": "term-014",
+      "match": "beings.这套",
+      "replacement": "beings. 这套",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "根据中文引语原声及发布者文字说明修正同音词，分开中英文句子。"
+    },
+    {
+      "id": "term-015",
+      "match": "norm.学校",
+      "replacement": "norm. 学校",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "根据中文引语原声及发布者文字说明修正同音词，分开中英文句子。"
+    },
+    {
+      "id": "term-016",
+      "match": "think.这种",
+      "replacement": "think. 这种",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "根据中文引语原声及发布者文字说明修正同音词，分开中英文句子。"
+    },
+    {
+      "id": "term-017",
+      "match": "time.而当",
+      "replacement": "time. 而当",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "根据中文引语原声及发布者文字说明修正同音词，分开中英文句子。"
+    },
+    {
+      "id": "term-018",
+      "match": "less.这一期",
+      "replacement": "less. 这一期",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "根据中文引语原声及发布者文字说明修正同音词，分开中英文句子。"
+    },
+    {
+      "id": "term-019",
+      "match": "child derives the best",
+      "replacement": "child thrives the best",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据原声核对主持人提问、学生引语以及嘉宾的停顿和自我修正。"
+    },
+    {
+      "id": "term-020",
+      "match": "Where do we get our food?",
+      "replacement": "Where do we get our food?\"",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据原声核对主持人提问、学生引语以及嘉宾的停顿和自我修正。"
+    },
+    {
+      "id": "term-021",
+      "match": "\" A child starts",
+      "replacement": "A child starts",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据原声核对主持人提问、学生引语以及嘉宾的停顿和自我修正。"
+    },
+    {
+      "id": "term-022",
+      "match": "graders, \"I'm like, why do you like nature connections?",
+      "replacement": "graders, I'm like, \"Why do you like nature connections?\"",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据原声核对主持人提问、学生引语以及嘉宾的停顿和自我修正。"
+    },
+    {
+      "id": "term-023",
+      "match": "\" He said, \"Oh, Luthern,",
+      "replacement": "He said, \"Oh, Luthern,",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据原声核对主持人提问、学生引语以及嘉宾的停顿和自我修正。"
+    },
+    {
+      "id": "term-024",
+      "match": "not almost nothing.",
+      "replacement": "not—almost nothing.",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据原声核对主持人提问、学生引语以及嘉宾的停顿和自我修正。"
+    },
+    {
+      "id": "term-025",
+      "match": "very much develop thin.",
+      "replacement": "very much developed then.",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据原声核对主持人提问、学生引语以及嘉宾的停顿和自我修正。"
+    },
+    {
+      "id": "term-026",
+      "match": "the cycle motor,",
+      "replacement": "the psychomotor,",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "按本期 08:43 及 19:55 附近原声复核有关心理运动、应对挫折和作出判断的表述。"
+    },
+    {
+      "id": "term-027",
+      "match": "manage set.",
+      "replacement": "manage setbacks,",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "按本期 08:43 及 19:55 附近原声复核有关心理运动、应对挫折和作出判断的表述。"
+    },
+    {
+      "id": "term-028",
+      "match": "And exercise judgment.",
+      "replacement": "and exercise judgment.",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "按本期 08:43 及 19:55 附近原声复核有关心理运动、应对挫折和作出判断的表述。"
+    }
+  ]
+}
