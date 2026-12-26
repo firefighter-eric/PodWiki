@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "episode_id": "svvector:bili-bv11ipb6repf",
+  "input_asr_sha256": "c355863e183fc2b8921f4f3ba351463080ea32751d49cca0e24c4fb9c261a5b8",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "open ways",
+      "replacement": "open weights",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "依据本期开放权重、云端调度、技术护城河与模型路由的讨论核对英文术语和专名。"
+    },
+    {
+      "id": "term-002",
+      "match": "Sky Pilot",
+      "replacement": "SkyPilot",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本期开放权重、云端调度、技术护城河与模型路由的讨论核对英文术语和专名。"
+    },
+    {
+      "id": "term-003",
+      "match": "technical mode",
+      "replacement": "technical moat",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本期开放权重、云端调度、技术护城河与模型路由的讨论核对英文术语和专名。"
+    },
+    {
+      "id": "term-004",
+      "match": "huge mode",
+      "replacement": "huge moat",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本期开放权重、云端调度、技术护城河与模型路由的讨论核对英文术语和专名。"
+    },
+    {
+      "id": "term-005",
+      "match": "build a mode",
+      "replacement": "build a moat",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本期开放权重、云端调度、技术护城河与模型路由的讨论核对英文术语和专名。"
+    },
+    {
+      "id": "term-006",
+      "match": "also a mode",
+      "replacement": "also a moat",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本期开放权重、云端调度、技术护城河与模型路由的讨论核对英文术语和专名。"
+    },
+    {
+      "id": "term-007",
+      "match": "or the mode",
+      "replacement": "or the moat",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本期开放权重、云端调度、技术护城河与模型路由的讨论核对英文术语和专名。"
+    },
+    {
+      "id": "term-008",
+      "match": "Versel",
+      "replacement": "Vercel",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本期开放权重、云端调度、技术护城河与模型路由的讨论核对英文术语和专名。"
+    },
+    {
+      "id": "term-009",
+      "match": "Yeah, and it's very nice to have you.",
+      "replacement": "Ion, it's very nice to have you.",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "对照 B 站公开音轨、画面双语字幕与嘉宾名称，核对称呼、版本号、Linux 创始人及否定词。"
+    },
+    {
+      "id": "term-010",
+      "match": "You have Opus 5.",
+      "replacement": "You have Opus 5.5,",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "对照 B 站公开音轨、画面双语字幕与嘉宾名称，核对称呼、版本号、Linux 创始人及否定词。"
+    },
+    {
+      "id": "term-011",
+      "match": "5 also very good.",
+      "replacement": "also very good.",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "对照 B 站公开音轨、画面双语字幕与嘉宾名称，核对称呼、版本号、Linux 创始人及否定词。"
+    },
+    {
+      "id": "term-012",
+      "match": "you have GLM 5.",
+      "replacement": "you have GLM 5.3,",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "对照 B 站公开音轨、画面双语字幕与嘉宾名称，核对称呼、版本号、Linux 创始人及否定词。"
+    },
+    {
+      "id": "term-013",
+      "match": "3, Kimi 3, which",
+      "replacement": "Kimi 3, which",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "对照 B 站公开音轨、画面双语字幕与嘉宾名称，核对称呼、版本号、Linux 创始人及否定词。"
+    },
+    {
+      "id": "term-014",
+      "match": "Linux, right?",
+      "replacement": "Linus, right?",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "对照 B 站公开音轨、画面双语字幕与嘉宾名称，核对称呼、版本号、Linux 创始人及否定词。"
+    },
+    {
+      "id": "term-015",
+      "match": "Like I gave examples, Linus, right?",
+      "replacement": "Like I gave examples, Linux, right?",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "对照 B 站公开音轨、画面双语字幕与嘉宾名称，核对称呼、版本号、Linux 创始人及否定词。"
+    },
+    {
+      "id": "term-016",
+      "match": "Build Linux.",
+      "replacement": "Built Linux.",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "对照 B 站公开音轨、画面双语字幕与嘉宾名称，核对称呼、版本号、Linux 创始人及否定词。"
+    },
+    {
+      "id": "term-017",
+      "match": "It's like this can happen in the US and right.",
+      "replacement": "It's like, this didn't happen in the US, right?",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "对照 B 站公开音轨、画面双语字幕与嘉宾名称，核对称呼、版本号、Linux 创始人及否定词。"
+    },
+    {
+      "id": "term-018",
+      "match": "Thank you, Yan.",
+      "replacement": "Thank you, Ion.",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "对照 B 站公开音轨、画面双语字幕与嘉宾名称，核对称呼、版本号、Linux 创始人及否定词。"
+    }
+  ]
+}
