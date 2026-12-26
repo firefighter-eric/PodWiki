@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "episode_id": "crossing:bili-bv1xd1kbke37",
+  "version": 1,
+  "input_asr_sha256": "738797aee3b2692d2407ba73bed6db669b5caaabd690d5ac01d38f7678e95544",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "CEEO",
+      "replacement": "CEO",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-002",
+      "match": "马笑",
+      "replacement": "马啸",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 3,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-003",
+      "match": "马潇",
+      "replacement": "马啸",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-004",
+      "match": "你好你好科技",
+      "replacement": "你好你好 Koji",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-005",
+      "match": "你好你好荣辉",
+      "replacement": "你好你好 Ronghui",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-006",
+      "match": "比如COCI讲的话或者是融汇",
+      "replacement": "比如 Koji 讲的话或者是 Ronghui",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-007",
+      "match": "BLEGATT",
+      "replacement": "BLE GATT",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-008",
+      "match": "插GBT",
+      "replacement": "ChatGPT",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-009",
+      "match": "这个公关和优化",
+      "replacement": "这个攻关和优化",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-010",
+      "match": "那个冰雪豹那个美剧",
+      "replacement": "那个《冰血暴》那个美剧",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-011",
+      "match": "但是每盖一样",
+      "replacement": "但是每一样",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    },
+    {
+      "id": "term-012",
+      "match": "不值入法眼",
+      "replacement": "不入法眼",
+      "reason": "依据本期发布者节目说明、专名拼写及对话上下文校正字幕识别。",
+      "expected_hits": 1,
+      "case_sensitive": true
+    }
+  ]
+}
