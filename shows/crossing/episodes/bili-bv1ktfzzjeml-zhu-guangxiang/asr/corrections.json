@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "episode_id": "crossing:bili-bv1ktfzzjeml",
+  "input_asr_sha256": "3874c4e5b14c6377bcffc6e758413cb445cd294c1a5a9039ebf871228ab91ba6",
+  "rules": [
+    {
+      "id": "term-001",
+      "match": "我是Colby",
+      "replacement": "我是 Koji",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-002",
+      "match": "广祥",
+      "replacement": "广翔",
+      "expected_hits": 7,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-003",
+      "match": "广香",
+      "replacement": "广翔",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-004",
+      "match": "秒搭",
+      "replacement": "秒哒",
+      "expected_hits": 57,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-005",
+      "match": "秒达",
+      "replacement": "秒哒",
+      "expected_hits": 14,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-006",
+      "match": "秒答",
+      "replacement": "秒哒",
+      "expected_hits": 6,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-007",
+      "match": "秒大",
+      "replacement": "秒哒",
+      "expected_hits": 5,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-008",
+      "match": "科色",
+      "replacement": "Cursor",
+      "expected_hits": 5,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-009",
+      "match": "科舍",
+      "replacement": "Cursor",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-010",
+      "match": "拉奥包",
+      "replacement": "Lovable",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-011",
+      "match": "Loveable",
+      "replacement": "Lovable",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-012",
+      "match": "Labob",
+      "replacement": "Lovable",
+      "expected_hits": 7,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-013",
+      "match": "Superbase",
+      "replacement": "Supabase",
+      "expected_hits": 5,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-014",
+      "match": "Minas",
+      "replacement": "Manus",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-015",
+      "match": "Cloud Scale",
+      "replacement": "Claude Skill",
+      "expected_hits": 6,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-016",
+      "match": "Scale",
+      "replacement": "Skill",
+      "expected_hits": 11,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-017",
+      "match": "scale",
+      "replacement": "skill",
+      "expected_hits": 5,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-018",
+      "match": "被Cloud干掉",
+      "replacement": "被 Claude 干掉",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-019",
+      "match": "Cloud Code",
+      "replacement": "Claude Code",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-020",
+      "match": "部署到Cloud去",
+      "replacement": "部署到 Claude 去",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-021",
+      "match": "然后Cloud也",
+      "replacement": "然后 Claude 也",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-022",
+      "match": "Bot New",
+      "replacement": "bolt.new",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-023",
+      "match": "Web Coding",
+      "replacement": "Vibe Coding",
+      "expected_hits": 7,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-024",
+      "match": "web coding",
+      "replacement": "Vibe Coding",
+      "expected_hits": 3,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-025",
+      "match": "Web coding",
+      "replacement": "Vibe Coding",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-026",
+      "match": "广湘",
+      "replacement": "广翔",
+      "expected_hits": 2,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-027",
+      "match": "经常改查",
+      "replacement": "增删改查",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-028",
+      "match": "神经原理",
+      "replacement": "神经元里",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-029",
+      "match": "minus也没有",
+      "replacement": "Manus 也没有",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    },
+    {
+      "id": "term-030",
+      "match": "像Minus、",
+      "replacement": "像 Manus、",
+      "expected_hits": 1,
+      "case_sensitive": true,
+      "reason": "依据本集发布者节目说明、人物及上下文核对专名和同音词。"
+    }
+  ]
+}
