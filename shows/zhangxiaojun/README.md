@@ -72,6 +72,7 @@ last_verified_at: 2026-11-09
 
 | 标题 | 播客名称 | 日期 | 总结链接 | 逐字稿链接 |
 | --- | --- | --- | --- | --- |
+| [2026-2027跨年对谈：和Freda聊智能通缩、大模型一统江湖、投资的优美、VC二级化和AI时代古希腊人](https://www.xiaoyuzhoufm.com/episode/6b34bf2b73f16d796037cf3c) | 张小珺商业访谈录 | 2026-12-31 | [总结](./episodes/162-freda/summary.zh-CN.md) | [逐字稿](./episodes/162-freda/transcript.zh-CN.md) |
 | [对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来](https://www.xiaoyuzhoufm.com/episode/6b28e2f7f59d3cbe22727da9) | 张小珺商业访谈录 | 2026-12-21 | [总结](./episodes/161-cong-le/summary.zh-CN.md) | [逐字稿](./episodes/161-cong-le/transcript.zh-CN.md) |
 | [齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络](https://www.xiaoyuzhoufm.com/episode/6b1ac8891cf81347ed8c0e05) | 张小珺商业访谈录 | 2026-12-11 | [总结](./episodes/160-qi-junyuan/summary.zh-CN.md) | [逐字稿](./episodes/160-qi-junyuan/transcript.zh-CN.md) |
 | [对数学家邓煜的3小时访谈：你会是最后的“纯人类”菲尔兹奖得主吗？我想恐怕是的](https://www.xiaoyuzhoufm.com/episode/6b0b07524f8498e1dc57b4d1) | 张小珺商业访谈录 | 2026-11-30 | [总结](./episodes/159-deng-yu/summary.zh-CN.md) | [逐字稿](./episodes/159-deng-yu/transcript.zh-CN.md) |
