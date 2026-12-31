@@ -65,6 +65,7 @@ npm run check
 
 | 标题 | 访谈人物 | 播客名称 | 日期 | 总结 | 逐字稿 |
 | --- | --- | --- | --- | --- | --- |
+| [2026-2027跨年对谈：和Freda聊智能通缩、大模型一统江湖、投资的优美、VC二级化和AI时代古希腊人](https://www.xiaoyuzhoufm.com/episode/6b34bf2b73f16d796037cf3c) | Freda | [张小珺商业访谈录](./shows/zhangxiaojun/) | 2026-12-31 | [总结](./shows/zhangxiaojun/episodes/162-freda/summary.zh-CN.md) | [逐字稿](./shows/zhangxiaojun/episodes/162-freda/transcript.zh-CN.md) |
 | [2026 年终盘点：今年留在《十字路口Crossing》的 23 个故事](https://www.xiaoyuzhoufm.com/episode/6b3379cc9f0fd4d038064f4d) | — | [十字路口Crossing](./shows/crossing/) | 2026-12-29 | [总结](./shows/crossing/episodes/xiaoyuzhou-6b3379cc9f0fd4d038064f4d-2026-review/summary.zh-CN.md) | [逐字稿](./shows/crossing/episodes/xiaoyuzhou-6b3379cc9f0fd4d038064f4d-2026-review/transcript.zh-CN.md) |
 | [【十字路口】巨头环伺之下，如何做出世界第一的视频模型？｜对谈 Sand AI，复盘 MAGI-2 的几个关键决策【视频播客】](https://www.bilibili.com/video/BV1aSUQz6EHA/) | 李凌志、王佳 | [十字路口Crossing](./shows/crossing/) | 2026-12-24 | [总结](./shows/crossing/episodes/bili-bv1asuqz6eha-sand-ai/summary.zh-CN.md) | [逐字稿](./shows/crossing/episodes/bili-bv1asuqz6eha-sand-ai/transcript.zh-CN.md) |
 | [硅谷坐标XRain Capital创始人王晨曦：前沿模型入局网络安全，竞争格局、龙头护城河与下一个巨头在哪里](https://www.bilibili.com/video/BV1dwSxz6EsX/) | 王晨曦 | [硅谷坐标 SV-Vector](./shows/svvector/) | 2026-12-24 | [总结](./shows/svvector/episodes/bili-bv1dwsxz6esx-chenxi-wang/summary.zh-CN.md) | [英文逐字稿](./shows/svvector/episodes/bili-bv1dwsxz6esx-chenxi-wang/transcript.en.md) · [中文译稿](./shows/svvector/episodes/bili-bv1dwsxz6esx-chenxi-wang/transcript.zh-CN.md) |
